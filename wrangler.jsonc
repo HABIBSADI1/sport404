@@ -1,0 +1,10 @@
+// Static export only: `pnpm build` writes out/, and `wrangler deploy` uploads it as assets (no Worker code).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sport404",
+  "compatibility_date": "2026-12-03",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
