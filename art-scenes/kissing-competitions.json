@@ -1,0 +1,37 @@
+{
+  "slug": "kissing-competitions",
+  "scenes": [
+    {
+      "title": "Poolside kissing contest",
+      "kind": "hero",
+      "description": "Wide view of a water-park pool with colourful slides, bunting and loungers. Couples Pip and Dot, Moss and a friend float with a large vermilion heart-shaped float between them, faces turned toward each other chastely. Crowd of clothed spectators cheers. Vermilion is the heart float.",
+      "famousFor": "Pool-based kissing contests are the best-known examples of the format.",
+      "alt": "Cartoon couples floating in a pool with a big heart-shaped float and spectators.",
+      "referenceSearch": ["World Kissing Competition", "Pattaya kissing marathon"]
+    },
+    {
+      "title": "Judges and stopwatch",
+      "kind": "action",
+      "description": "Close view of a judge Bram with a stopwatch and a clipboard marked with hearts, watching a pair of couples seated on stools holding drinking straws. Dot cheers. Vermilion is the heart.",
+      "famousFor": "Judges timing the longest kiss are the format's core.",
+      "alt": "A cartoon judge with stopwatch watching couples seated on stools with straws.",
+      "referenceSearch": ["longest kiss record", "kissing marathon Pattaya"]
+    },
+    {
+      "title": "Valentine marathon stage",
+      "kind": "moment",
+      "description": "Open-air stage decorated with ribbons and heart-shaped balloons, couples seated on benches in matching jackets, a big clock without numbers and a crowd. Vermilion is the heart balloon.",
+      "famousFor": "The Valentine's Day marathon produced the longest recorded kiss.",
+      "alt": "A cartoon stage with couples on benches, heart balloons and a big clock.",
+      "referenceSearch": ["Pattaya Valentine's Day kissing contest", "longest kiss"]
+    },
+    {
+      "title": "Contest kit",
+      "kind": "detail",
+      "description": "Still life on empty paper: a pair of drinking straws, a stopwatch, a heart-shaped balloon, a trophy cup and a bench. Arrows only. Vermilion is the heart.",
+      "famousFor": "The straw and stopwatch are the contest's simple tools.",
+      "alt": "A neat illustration of straws, a stopwatch, a heart balloon and trophy.",
+      "referenceSearch": ["drinking straw", "heart balloon"]
+    }
+  ]
+}

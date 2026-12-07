@@ -1,0 +1,37 @@
+{
+  "slug": "ostrich-racing",
+  "scenes": [
+    {
+      "title": "Long legs on the oval",
+      "kind": "hero",
+      "description": "A wide dusty oval track in sunny South African farmland with rocky hills behind. Three healthy cartoon ostriches stride along the rail, each with a small jockey in a helmet, one pulling a light cart. Pip and Dot cheer from a fence, tiny spectators on a grandstand. The jockeys' helmets and flags are vermilion. Birds calm and well kept.",
+      "famousFor": "Tall, fast birds striding around a dusty track with helmeted riders is the unmistakable sight.",
+      "alt": "Cartoon ostriches with helmeted riders stride around a dusty oval track as spectators watch from a fence.",
+      "referenceSearch": ["ostrich racing Oudtshoorn", "ostrich race jockey"]
+    },
+    {
+      "title": "Saddle up",
+      "kind": "action",
+      "description": "Close view of an ostrich at a starting gate with a small jockey in a helmet gripping the reins and the saddle, a handler beside it with a flag. The bird looks calm and curious, long neck high. Dust drifts across the track. The saddle blanket is vermilion.",
+      "famousFor": "A rider steering a calm, long-legged bird with a saddle and reins is the unique challenge of the sport.",
+      "alt": "A helmeted cartoon jockey sits in a saddle on a calm ostrich at a starting gate beside a flag-waving handler.",
+      "referenceSearch": ["ostrich saddle rider", "Oudtshoorn ostrich farm"]
+    },
+    {
+      "title": "Cart behind the bird",
+      "kind": "moment",
+      "description": "A sulky-style light cart pulled by a healthy ostrich along the straight, the driver leaning forward with reins in both hands, wheel spokes a blur, dust trailing, a long white fence and green hills. Bram with his moustache cheers on the rail. The cart is vermilion.",
+      "famousFor": "Ostriches pulling light carts around a track is the quirky variation that made the sport famous.",
+      "alt": "A cartoon ostrich pulls a light cart with a driver down a straight track beside a white fence.",
+      "referenceSearch": ["ostrich cart race", "ostrich racing South Africa"]
+    },
+    {
+      "title": "Racing gear",
+      "kind": "detail",
+      "description": "A field-guide still life on empty paper: a saddle with reins, a rider's helmet, a light two-wheeled cart, a feather, a bucket of feed and a finish flag. Neatly arranged with arrows only (no lettering). Vermilion saddle.",
+      "famousFor": "A saddle, reins and a helmet are all the gear used to ride the world's fastest bird.",
+      "alt": "A tidy illustration of a saddle with reins, a helmet, a light cart, a feather, a feed bucket and a flag.",
+      "referenceSearch": ["ostrich feather", "ostrich farm"]
+    }
+  ]
+}

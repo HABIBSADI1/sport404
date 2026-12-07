@@ -1,0 +1,37 @@
+{
+  "slug": "hemp-olympics",
+  "scenes": [
+    {
+      "title": "Games on the Nimbin field",
+      "kind": "hero",
+      "description": "Wide view of a sunny village field with rainbow bunting, a painted bus, and Pip, Dot, Moss and Bram competing in a comic tug of war with a thick rope. Spectators in tie-dye clothes and a hill behind. Vermilion is the rope.",
+      "famousFor": "A comic hemp-rope tug of war sums up the festival's tongue-in-cheek games.",
+      "alt": "Cartoon contestants in a tug of war on a sunny festival field with rainbow bunting.",
+      "referenceSearch": ["Nimbin MardiGrass", "Hemp Olympix Nimbin"]
+    },
+    {
+      "title": "Ironperson obstacle dash",
+      "kind": "action",
+      "description": "Close view of Bram running with a heavy sack on his shoulder and a bucket in each hand, spilling, over a muddy obstacle with cones. Moss with a stopwatch cheers. Vermilion is the sack.",
+      "famousFor": "Hauling a fertiliser sack and buckets through an obstacle course is the main endurance test.",
+      "alt": "A cartoon runner carrying a sack and two buckets across an obstacle course.",
+      "referenceSearch": ["Nimbin MardiGrass", "Growers Ironperson Nimbin"]
+    },
+    {
+      "title": "Nimbin street festival",
+      "kind": "moment",
+      "description": "Village main street scene with colourful shopfronts, rainbow bunting, a band on a flatbed truck, and festival-goers in colourful hats dancing. Pip waves a flag. No text, no substances shown. Vermilion is the flag.",
+      "famousFor": "The Nimbin main street festival is where the games take place each May.",
+      "alt": "A cartoon colourful village street festival with a band, bunting and dancing crowd.",
+      "referenceSearch": ["Nimbin New South Wales", "Nimbin MardiGrass festival"]
+    },
+    {
+      "title": "Games kit",
+      "kind": "detail",
+      "description": "Still life on empty paper: a coil of thick rope, a sack with a stripe, a bucket, a stopwatch, a ribbon medal and a paper cone. No substances. Arrows only. Vermilion is the medal ribbon.",
+      "famousFor": "The rope, sack and buckets are the props that stand in for the games.",
+      "alt": "A neat illustration of a rope coil, sack, bucket, stopwatch and medal.",
+      "referenceSearch": ["rope tug of war", "sack race"]
+    }
+  ]
+}

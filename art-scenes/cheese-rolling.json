@@ -1,0 +1,37 @@
+{
+  "slug": "cheese-rolling",
+  "scenes": [
+    {
+      "title": "The chase down Cooper's Hill",
+      "kind": "hero",
+      "description": "Wide view from beside the course of a near-vertical grassy hill. A round wheel of cheese bounces ahead down the slope while Pip, Dot and two other runners in mid-tumble chase it, arms flailing, one somersaulting. A line of tiny cartoon spectators and a few orange-vested catchers stand along the bottom fence. A single tree and a flag at the hilltop mark the place. Vermilion cheese wheel is the key colour.",
+      "famousFor": "The head-over-heels downhill chase after a rolling wheel of Double Gloucester is the image everyone associates with the event.",
+      "alt": "Cartoon runners tumbling head over heels down a steep green hill chasing a bouncing round cheese, with spectators waiting at the bottom.",
+      "referenceSearch": ["Cooper's Hill cheese rolling", "cheese rolling Brockworth race"]
+    },
+    {
+      "title": "Three, two, one, release",
+      "kind": "action",
+      "description": "Close view at the hilltop start line: Bram, in a traditional white coat and top hat as master of ceremonies, holds the wheel of cheese high while Pip, Dot and Moss crouch on the edge, leaning forward like sprinters. The ground drops away steeply behind them. A rope barrier and a few raised hands in the crowd frame the scene.",
+      "famousFor": "The countdown and release of the cheese at the top is the tense moment before the whole hill erupts.",
+      "alt": "A cartoon master of ceremonies in a top hat lifts a cheese wheel above a row of crouching runners at the top of a steep hill.",
+      "referenceSearch": ["cheese rolling start Cooper's Hill", "Cooper's Hill Brockworth summit crowd"]
+    },
+    {
+      "title": "Safe hands at the bottom",
+      "kind": "moment",
+      "description": "The foot of the hill: a pile of tangled cartoon runners rolling to a stop in a heap, while orange-vested volunteer catchers with open arms and a first-aid tent with a simple cross symbol wait behind a barrier. One runner lifts the cheese wheel triumphantly, dizzy stars drawn above their head. The hillside rises behind them.",
+      "famousFor": "The messy pile-up at the bottom, with volunteers catching runners, shows both the fun and the real risk of the event.",
+      "alt": "Cartoon runners tangled in a heap at the bottom of a hill while volunteers hold out their arms and one winner holds up a cheese wheel.",
+      "referenceSearch": ["cheese rolling catchers bottom of hill", "Cooper's Hill cheese rolling winner"]
+    },
+    {
+      "title": "The prize cheese",
+      "kind": "detail",
+      "description": "A field-guide style still life on empty paper: a round Double Gloucester cheese wheel with a ribbon and wooden carrying frame, a pair of grippy shoes, a small trophy-style ribbon rosette, a bandage roll and a wooden whistle. Neatly arranged with small hand-drawn labels shown as simple arrows only (no lettering).",
+      "famousFor": "The traditionally decorated wheel of Double Gloucester cheese is the prize that gives the event its name.",
+      "alt": "A neat illustration of a round decorated cheese wheel with a ribbon, grippy shoes, a bandage roll, a whistle and a rosette.",
+      "referenceSearch": ["Double Gloucester cheese wheel", "cheese rolling cheese decorated"]
+    }
+  ]
+}

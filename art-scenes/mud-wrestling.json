@@ -1,0 +1,37 @@
+{
+  "slug": "mud-wrestling",
+  "scenes": [
+    {
+      "title": "The mud pit party",
+      "kind": "hero",
+      "description": "Wide festival scene: a square pit of glossy brown mud ringed by a low fence and waving spectators, bunting overhead. Pip and Dot, in old T-shirts and swim shorts caked with mud, grapple playfully in the middle, mud splashing in arcs. A hose and rinsing station stand nearby. Vermilion bunting is the key colour.",
+      "famousFor": "A slippery pit of wet mud with two muddy friends grappling and a laughing crowd is the image of the sport.",
+      "alt": "Two cartoon friends in muddy clothes grapple in a pit of brown mud while a crowd cheers behind a fence.",
+      "referenceSearch": ["mud wrestling pit", "Boryeong Mud Festival"]
+    },
+    {
+      "title": "Slip and slam",
+      "kind": "action",
+      "description": "Close view of Bram and Moss in the mud, both caked brown, Bram lifting Moss for a comic splashy takedown while mud arcs outward. Their feet slide out from under them. A referee in clean clothes holds a whistle at the edge. The whistle is vermilion.",
+      "famousFor": "Two wrestlers sliding and tumbling in slippery mud, laughing as they fall, is the heart of the fun.",
+      "alt": "Two muddy cartoon wrestlers slip and tumble in a mud pit as a referee watches from the edge.",
+      "referenceSearch": ["mud wrestling match", "mud wrestling festival"]
+    },
+    {
+      "title": "Rinse off at the festival",
+      "kind": "moment",
+      "description": "A beach festival scene: a long row of muddy cartoon friends lined up under showers and hoses, mud streaming off them, a giant mud-filled pool behind, tents and flags on a shore. Pip waves a bucket and Dot holds a scrub brush. The shower hose is vermilion.",
+      "famousFor": "Festivals like Boryeong turn mud into a mass seaside party, with everyone covered head to toe.",
+      "alt": "Cartoon friends covered in mud line up under hoses beside a mud pool at a seaside festival.",
+      "referenceSearch": ["Boryeong Mud Festival Daecheon beach", "mud festival Korea"]
+    },
+    {
+      "title": "Pit kit",
+      "kind": "detail",
+      "description": "A field-guide still life on empty paper: a plan view of a square mud pit, old shorts and T-shirt, a hose with spray nozzle, a bucket, a towel and a clean pair of flip-flops. Neatly arranged with arrows only (no lettering). Vermilion hose.",
+      "famousFor": "A pit, a hose and old clothes are all it takes to stage a mud wrestling night.",
+      "alt": "A tidy illustration of a mud pit plan, old clothes, a hose, a bucket, a towel and flip-flops.",
+      "referenceSearch": ["mud pit", "hose nozzle garden"]
+    }
+  ]
+}

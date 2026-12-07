@@ -1,0 +1,37 @@
+{
+  "slug": "running-of-the-reindeer",
+  "scenes": [
+    {
+      "title": "Costumes down Fourth Avenue",
+      "kind": "hero",
+      "description": "Wide snowy downtown street in Anchorage with mountains behind. Pip, Dot, Bram and Moss in winter coats and silly costumes sprint along with a crowd of runners, a calm herd of reindeer trotting well behind them near a barrier, spectators lining the fences. Snowflakes drift. Vermilion beanie and a vermilion costume cape are the key colour.",
+      "famousFor": "Costumed runners in a snowy street with calm reindeer following is the joke that spoofs the famous Spanish bull run.",
+      "alt": "Cartoon costumed runners dash down a snowy city street with a reindeer herd trotting behind them.",
+      "referenceSearch": ["Running of the Reindeer Anchorage", "Fur Rendezvous Anchorage"]
+    },
+    {
+      "title": "A reindeer steps out",
+      "kind": "action",
+      "description": "Close view of Pip in a vermilion beanie and a dinosaur-style costume jogging while a single healthy reindeer with big antlers trots calmly beside him, snow on the ground, and a friendly child in the crowd waving. Calm, happy mood.",
+      "famousFor": "A reindeer trotting calmly alongside a costumed runner is the endearing image of the race.",
+      "alt": "A cartoon runner in a costume jogs beside a calm reindeer on a snowy street.",
+      "referenceSearch": ["Running of the Reindeer", "reindeer Anchorage Alaska"]
+    },
+    {
+      "title": "The start line parade",
+      "kind": "moment",
+      "description": "The start at the top of a snowy city street: a big crowd of costumed runners in tutus, animal suits and capes lined up behind a rope, Moss holding a horn, mountains and bare trees behind, gentle snowfall. A reindeer pen with calm animals off to the side. Vermilion capes are the key colour.",
+      "famousFor": "A crowd dressed in outrageous costumes waiting for the start is what makes this race a winter party.",
+      "alt": "A crowd of costumed cartoon runners lines up in a snowy street with mountains behind.",
+      "referenceSearch": ["Fur Rendezvous Anchorage costume", "Anchorage Fourth Avenue winter"]
+    },
+    {
+      "title": "Runner's winter kit",
+      "kind": "detail",
+      "description": "A tidy still life on empty paper: a pair of grippy snow boots, a woolly hat with antlers, a costume cape, a mitten pair and a small toy-charity box. No people, no animals, no text, small arrows. Vermilion cape and hat are the key colour.",
+      "famousFor": "Antler hats and snow boots are the gear everyone remembers from the race.",
+      "alt": "Neat illustration of snow boots, an antler hat, a cape and mittens.",
+      "referenceSearch": ["antler hat reindeer", "snow boots"]
+    }
+  ]
+}

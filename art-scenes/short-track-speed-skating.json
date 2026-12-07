@@ -1,0 +1,37 @@
+{
+  "slug": "short-track-speed-skating",
+  "scenes": [
+    {
+      "title": "Hands on the ice",
+      "kind": "hero",
+      "description": "Wide view of a small oval ice rink with padded boards. A pack of four skaters, Pip, Dot, Moss and Bram, leaning deeply into a left corner with gloved hands brushing the ice, blades flashing. Spectators in blank-faced rows behind the boards, a marker block on the ice. Vermilion helmet on the leader is the key colour.",
+      "famousFor": "A pack of skaters leaning low into a tight corner, one hand touching the ice, is the signature sight of short track.",
+      "alt": "Four cartoon skaters in a tight pack lean into a corner of a small ice oval with one hand brushing the ice.",
+      "referenceSearch": ["short track speed skating corner", "short track skating pack"]
+    },
+    {
+      "title": "Off the line",
+      "kind": "action",
+      "description": "Close view of the start: Dot and Pip crouch on the line, blades angled, helmets low, and an official stands with a raised arm in a plain jacket. Ice marks and a corner block in the distance.",
+      "famousFor": "The explosive start decides the shortest races and sets up the fight for the inside track.",
+      "alt": "Cartoon skaters crouch at the start line of a short track race while an official raises an arm.",
+      "referenceSearch": ["short track start line", "short track speed skating start"]
+    },
+    {
+      "title": "Pile-up on the last lap",
+      "kind": "moment",
+      "description": "A gentle comic tangle at the final bend: three skaters sliding on their bottoms toward padded boards, helmets bumping, while the last skater, Bram, glides past with arms wide. Foam board pads absorb the slide; stars and dust drawn in simple shapes.",
+      "famousFor": "The last-lap pile-up that lets a distant skater win is one of the most famous kinds of moment in short track.",
+      "alt": "Cartoon skaters tumble toward padded boards on the final bend while a fourth skater glides past to the finish.",
+      "referenceSearch": ["short track crash", "short track final lap fall"]
+    },
+    {
+      "title": "Skates and safety kit",
+      "kind": "detail",
+      "description": "Field-guide still life on empty paper: a short track skate with an offset blade, a helmet, cut-resistant gloves, shin guards, a neck guard and safety glasses laid out neatly with arrows only, no lettering.",
+      "famousFor": "Offset blades and heavy protective kit explain how skaters lean and survive crashes.",
+      "alt": "An illustration of an offset-blade skate, helmet, gloves, shin guards, neck guard and glasses laid out neatly.",
+      "referenceSearch": ["short track speed skates", "speed skating helmet gloves"]
+    }
+  ]
+}

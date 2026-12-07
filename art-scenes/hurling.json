@@ -1,0 +1,49 @@
+{
+  "slug": "hurling",
+  "scenes": [
+    {
+      "title": "Match at the ground",
+      "kind": "hero",
+      "description": "Wide view of a green pitch with H-shaped posts at each end, a distant stand and hills. Pip, Dot, Moss, Bram and others in two jersey colours rush after a small ball with curved sticks swinging. Crowd silhouettes. Vermilion is one team's jerseys.",
+      "famousFor": "A fast match with curved sticks and a small ball is hurling's signature scene.",
+      "alt": "Illustration of helmeted hurlers in green and orange chasing a white sliotar with their hurleys in front of H-shaped goalposts",
+      "referenceSearch": [
+        "hurling All-Ireland",
+        "hurling match Croke Park"
+      ]
+    },
+    {
+      "title": "The high catch",
+      "kind": "action",
+      "description": "Close view of Dot leaping with one hand on a hurley as the sliotar arcs overhead, a defender jumping beside, helmets with face guards drawn. Vermilion is the sliotar.",
+      "famousFor": "The leaping catch and strike is hurling's fast, skilful instant.",
+      "alt": "Illustration of a hurler in a helmet leaping with her hurley raised to win a high ball as an opponent jumps beside her",
+      "referenceSearch": [
+        "hurling sliotar",
+        "hurling players jumping"
+      ]
+    },
+    {
+      "title": "Cup final day",
+      "kind": "moment",
+      "description": "Stadium scene: Bram, the captain, lifts a large silver cup above his head surrounded by cheering teammates and fans waving flags in team colours. A tall stand behind. Vermilion is one scarf.",
+      "famousFor": "Lifting the cup on All-Ireland final day is the sport's highest moment.",
+      "alt": "Illustration of a referee throwing the sliotar in between four helmeted midfielders holding their hurleys low",
+      "referenceSearch": [
+        "Liam MacCarthy Cup",
+        "All-Ireland Hurling Final"
+      ]
+    },
+    {
+      "title": "Hurley and sliotar",
+      "kind": "detail",
+      "description": "Still life on empty paper: a curved ash hurley, a stitched leather sliotar, a helmet with face guard, a pair of boots and a flag. Arrows only. Vermilion is the sliotar.",
+      "famousFor": "The hurley and sliotar are the sport's defining equipment.",
+      "alt": "Illustration of a hurley, a helmet with a face guard, a sliotar and a pair of studded boots",
+      "referenceSearch": [
+        "hurley sliotar",
+        "hurling helmet"
+      ]
+    }
+  ]
+}

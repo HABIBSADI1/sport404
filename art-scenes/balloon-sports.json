@@ -1,0 +1,37 @@
+{
+  "slug": "balloon-sports",
+  "scenes": [
+    {
+      "title": "The living-room rally",
+      "kind": "hero",
+      "description": "Wide cutaway view of a cosy living room with a sofa, low table and floor lamp. Pip and Dot, two players, dive and stretch, each tapping a single balloon upwards just before it reaches the floor, while Moss watches from the sofa with glasses and Bram holds up fingers to count. A small rug and window behind. Vermilion is the balloon.",
+      "famousFor": "Keeping a lone balloon off the floor amid furniture is the familiar household game that became a world cup.",
+      "alt": "Two cartoon players dive to keep a balloon off the floor in a cosy living room while friends watch from a sofa.",
+      "referenceSearch": ["Balloon World Cup", "balloon keep up game", "PortAventura Convention Centre"]
+    },
+    {
+      "title": "Save with the toe",
+      "kind": "action",
+      "description": "Tight dynamic view of Dot lunging low over a table edge and flicking a balloon up with the tip of one foot, ponytail flying, the balloon floating just above the carpet with motion lines. Pip, off to the side, looks on with mouth open. Vermilion is the balloon.",
+      "famousFor": "A last-second save with a toe to keep the balloon airborne is the moment every rally hinges on.",
+      "alt": "A cartoon player stretches low over a table edge and flicks a balloon up with the tip of a foot.",
+      "referenceSearch": ["balloon World Cup match", "balloon keep up"]
+    },
+    {
+      "title": "The World Cup court",
+      "kind": "moment",
+      "description": "Wide view of a square court on a convention floor furnished like a living room, with chairs, a table and even a small toy car as obstacles, taped boundary lines on the floor. Two cartoon finalists face each other mid-rally, a balloon high between them, with a ring of spectators and a camera operator watching. Vermilion is the balloon.",
+      "famousFor": "An eight-metre court dressed as a living room, complete with a toy car, made the Balloon World Cup a surreal sporting stage.",
+      "alt": "Two cartoon finalists rally a balloon on a square court furnished with chairs, a table and a toy car as spectators watch.",
+      "referenceSearch": ["Balloon World Cup court", "Vila-seca Tarragona convention centre"]
+    },
+    {
+      "title": "Balloons and furniture",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: three balloons of different sizes on ribbons, a tiny sofa model, a chair, a floor lamp and a stopwatch, laid out neatly with a simple double-headed arrow showing the court width and no lettering. Vermilion is the balloon.",
+      "famousFor": "A balloon and a few pieces of furniture are the whole kit of the game.",
+      "alt": "A neat illustration of balloons, a small sofa, a chair, a floor lamp and a stopwatch on plain paper.",
+      "referenceSearch": ["party balloons", "living room furniture"]
+    }
+  ]
+}

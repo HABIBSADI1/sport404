@@ -1,0 +1,37 @@
+{
+  "slug": "tuna-toss",
+  "scenes": [
+    {
+      "title": "Hammer-throw spin by the bay",
+      "kind": "hero",
+      "description": "Wide seaside festival field in Port Lincoln: Bram spins like a hammer thrower, arms stretched, holding a rope handle with a big weighted plastic tuna replica swinging out at the end of the rope. Dot and Pip watch beside a measuring tape, spectators in clothes line a rope. Bay water and a fishing boat behind. Vermilion tuna is the key colour.",
+      "famousFor": "Spinning like a hammer thrower to launch a tuna is the unmistakable image of the festival.",
+      "alt": "A cartoon thrower spins with a big fish on a rope at a seaside field while friends and spectators watch.",
+      "referenceSearch": ["Tunarama Port Lincoln", "Port Lincoln tuna toss"]
+    },
+    {
+      "title": "The release",
+      "kind": "action",
+      "description": "Close view of Dot at the instant of release: her ponytail whipping, arms extended, the rope handle let go and a chunky vermilion tuna replica arcing through the air with speed lines. A line on the grass behind her and a distant measured landing zone with little flags. Empty sky.",
+      "famousFor": "The release after several spinning turns decides the whole throw.",
+      "alt": "A cartoon thrower lets go and a big fish flies in a long arc past a throwing line on the grass.",
+      "referenceSearch": ["Tunarama tuna throw", "hammer throw release"]
+    },
+    {
+      "title": "Measuring the long throw",
+      "kind": "moment",
+      "description": "A landing zone on the field: a big tuna replica stuck belly-down in the grass, Moss crouched with a long tape measure drawn as a line to a peg, Pip raising two thumbs, a scoreboard-like flag shown as an up arrow only and a small crowd of spectators in clothes clapping. Fishing boats at the harbour behind.",
+      "famousFor": "The measured distance, with the record unbeaten since 1998, is the crowd's focus.",
+      "alt": "Cartoon officials measure the landing of a big thrown fish with a tape while spectators clap.",
+      "referenceSearch": ["Port Lincoln Tunarama festival", "southern bluefin tuna Port Lincoln"]
+    },
+    {
+      "title": "Tuna and rope kit",
+      "kind": "detail",
+      "description": "Neat still life on empty paper: a weighted plastic tuna replica with a rope handle, a coiled rope, a measuring tape, a small flag marker and a throwing-line peg. Arrows only for labels, no lettering. Vermilion tuna is the key colour.",
+      "famousFor": "The fish on a rope handle is the prop that makes this event unique.",
+      "alt": "A tidy illustration of a big fish on a rope handle, a measuring tape, a coiled rope and a flag marker on plain paper.",
+      "referenceSearch": ["tuna fish", "measuring tape"]
+    }
+  ]
+}

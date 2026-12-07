@@ -1,0 +1,37 @@
+{
+  "slug": "sign-spinning",
+  "scenes": [
+    {
+      "title": "Spinning on the street corner",
+      "kind": "hero",
+      "description": "Wide sunny street corner with a palm tree, a low shop front and a pavement. Pip, Dot and Moss each twirl an arrow-shaped sign in different tricks: one overhead, one behind the back, one mid-throw. A few passers-by watch. Pip's vermilion beanie and a vermilion arrow sign are the key colour.",
+      "famousFor": "Dancers flipping an arrow sign on a street corner is how this sport grew out of street advertising.",
+      "alt": "Cartoon spinners flip arrow-shaped signs on a sunny street corner as passers-by watch.",
+      "referenceSearch": ["sign spinning", "sign spinner street"]
+    },
+    {
+      "title": "Mid-air catch",
+      "kind": "action",
+      "description": "Close view of Dot leaping with her ponytail flying, an arrow-shaped sign spinning in the air above her head with curved motion lines, her other hand reaching for it, and a splash of vermilion on the sign. Low-angle with a few dots of crowd silhouette.",
+      "famousFor": "Throwing the sign high and catching it in a jump is the moment judges and crowds wait for.",
+      "alt": "A cartoon girl leaps to catch an arrow-shaped sign spinning above her in mid-air.",
+      "referenceSearch": ["sign spinning trick", "World Sign Spinning Championship"]
+    },
+    {
+      "title": "Championship stage",
+      "kind": "moment",
+      "description": "A Las Vegas-style stage with sparkling plain shapes, a speaker stack, three judges at a table holding blank score cards and Bram performing a breakdance freeze with a sign balanced on his foot. Crowd silhouettes cheer in the dark. Vermilion sign is the key colour.",
+      "famousFor": "Judged routines of flips, tricks and dance on stage make sign spinning a real competition.",
+      "alt": "A cartoon performer balances a sign on his foot on a stage while judges and a crowd watch.",
+      "referenceSearch": ["sign spinning championship Las Vegas", "sign spinner performance"]
+    },
+    {
+      "title": "The spinner's gear",
+      "kind": "detail",
+      "description": "A tidy still life on empty paper: an arrow-shaped sign on a short pole, a portable speaker, a pair of comfortable trainers, a water bottle and a gold medal. No people, no text, small arrows. Vermilion sign is the key colour.",
+      "famousFor": "The arrow sign is the one prop every spinner has in hand.",
+      "alt": "Neat illustration of an arrow-shaped sign, a speaker, trainers, a bottle and a medal.",
+      "referenceSearch": ["arrow sign advertising", "sign spinning equipment"]
+    }
+  ]
+}

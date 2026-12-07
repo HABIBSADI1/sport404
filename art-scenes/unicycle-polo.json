@@ -1,0 +1,37 @@
+{
+  "slug": "unicycle-polo",
+  "scenes": [
+    {
+      "title": "Mallet polo in the car park",
+      "kind": "hero",
+      "description": "Wide view of a tarmac car park or tennis court with makeshift goals: Pip, Dot and Moss ride unicycles of different sizes with homemade mallets while Bram and a bike-polo friend on a bicycle join in. A few kids watch from a kerb. Vermilion ball.",
+      "famousFor": "Mixed games with unicycles and bikes on hard courts are the sport's down-to-earth image.",
+      "alt": "Cartoon unicycle and bicycle riders play mallet polo on a car park with makeshift goals.",
+      "referenceSearch": ["hardcourt bike polo", "unicycle polo"]
+    },
+    {
+      "title": "Swing and roll",
+      "kind": "action",
+      "description": "Close view: Moss swings a long ski-pole mallet at a small ball while balancing on a skinny-tyred unicycle, his round glasses and tall frame leaning out, ball bounding past the wheel. Vermilion ball.",
+      "famousFor": "Hitting a ball with a mallet from a wobbling wheel is the key move.",
+      "alt": "A cartoon rider on a unicycle swings a long mallet at a ball.",
+      "referenceSearch": ["unicycle polo mallet", "bike polo game"]
+    },
+    {
+      "title": "Mixed game at the club",
+      "kind": "moment",
+      "description": "A community scene: a mixed-up game with bike and unicycle riders in rainbow bright jerseys, a sign shown as a plain wheel symbol, spectators with picnic chairs, goals made of cones. Vermilion ball and a vermilion unicycle seat.",
+      "famousFor": "Mixed games with bike polo players are how unicycle polo is usually played.",
+      "alt": "Cartoon bicycle and unicycle riders share a hard-court polo game watched by friends with picnic chairs.",
+      "referenceSearch": ["bike polo court", "unicycle club game"]
+    },
+    {
+      "title": "Homemade mallet and ball",
+      "kind": "detail",
+      "description": "Still life on empty paper: a homemade mallet with a ski-pole shaft and a plastic pipe head, a street-hockey ball, a unicycle, a helmet and gloves. Arrows only for labels. Vermilion ball is the key colour.",
+      "famousFor": "The homemade mallet shows the game's relaxed, improvised nature.",
+      "alt": "A tidy illustration of a homemade mallet, a ball, a unicycle, a helmet and gloves on plain paper.",
+      "referenceSearch": ["bicycle polo mallet", "unicycle wheel"]
+    }
+  ]
+}

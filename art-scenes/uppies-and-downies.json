@@ -1,0 +1,37 @@
+{
+  "slug": "uppies-and-downies",
+  "scenes": [
+    {
+      "title": "The Easter scrum",
+      "kind": "hero",
+      "description": "Wide view of a rolling mass of cheerful townspeople in old clothes pushing in a huge scrum on open riverside ground, arms up around a leather ball held aloft. A harbour crane and a stone gate drawn on opposite edges as the two goals. Rows of spectators on a bank. Vermilion ball is the key colour.",
+      "famousFor": "The huge rolling scrum for a leather ball, played in the streets at Easter, is the unmistakable image of Workington.",
+      "alt": "A cartoon crowd of townspeople pushes in a huge scrum around a leather ball by a river with harbour and gate behind.",
+      "referenceSearch": ["Uppies and Downies Workington", "Workington Easter football"]
+    },
+    {
+      "title": "Hailing the ball",
+      "kind": "action",
+      "description": "Close view: Bram lifts the stitched leather ball high with both hands above the crowd and Dot reaches to touch it to a capstan on the quay, hands all around reaching. Mud on boots. Vermilion ball.",
+      "famousFor": "Touching the ball to the goal is called hailing, which wins the game.",
+      "alt": "A cartoon player touches a leather ball to a harbour capstan while others reach in.",
+      "referenceSearch": ["Workington Uppies Downies", "Workington harbour capstan"]
+    },
+    {
+      "title": "Through the streets",
+      "kind": "moment",
+      "description": "A narrow street between terraced houses with a stream of players pushing through, pubs' shutters pulled, spectators looking from doorways and windows, a few children running alongside. A distant harbour and a hill. Vermilion ball in the heart of the crowd.",
+      "famousFor": "The game spills over streets, rivers and fields, using the whole town as a pitch.",
+      "alt": "Cartoon players push a ball through a town street between terraced houses while spectators watch from doors and windows.",
+      "referenceSearch": ["Workington town centre", "Uppies Downies Easter Tuesday"]
+    },
+    {
+      "title": "The dated leather ball",
+      "kind": "detail",
+      "description": "Still life on empty paper: a stitched four-panel leather ball with a ribbon, a pair of sturdy boots, a muddy scarf, a small cup for the charity prize, and a small cannon-like starting signal shown as a drawn arrow. Tidy, arrows only for labels. Vermilion ball is the key colour.",
+      "famousFor": "The handmade, dated leather ball is the one precious object of the game.",
+      "alt": "A tidy illustration of a stitched leather ball, sturdy boots, a scarf and a small cup on plain paper.",
+      "referenceSearch": ["Workington Uppies and Downies ball", "traditional leather football"]
+    }
+  ]
+}

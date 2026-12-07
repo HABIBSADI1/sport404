@@ -1,0 +1,37 @@
+{
+  "slug": "woolsack-race",
+  "scenes": [
+    {
+      "title": "Up Gumstool Hill",
+      "kind": "hero",
+      "description": "Wide view of a steep cobbled hill in a stone market town: runners in shorts staggering uphill, each with a huge sack across the shoulders, between two pubs shown as simple buildings with hanging boards (no lettering). Crowds line both pavements, bunting shown as triangles. Vermilion sack.",
+      "famousFor": "Staggering up a steep hill under a heavy sack is the sight of the Tetbury race.",
+      "alt": "Cartoon runners carry huge wool sacks up a steep cobbled hill past cheering crowds.",
+      "referenceSearch": ["Tetbury Woolsack Race", "Gumstool Hill Tetbury"]
+    },
+    {
+      "title": "The sack on the shoulders",
+      "kind": "action",
+      "description": "Close view of Bram bent forward with a bulging sack on his shoulders, tongue out, running up the slope, with Pip behind with a smaller sack. Cobbles drawn as simple shapes, a roadside barrier. Vermilion sack.",
+      "famousFor": "The weight of the sack on the shoulders makes the hill into a test.",
+      "alt": "A cartoon runner bends under a heavy wool sack while sprinting uphill.",
+      "referenceSearch": ["Woolsack race Tetbury", "Tetbury woolsack"]
+    },
+    {
+      "title": "Team relay",
+      "kind": "moment",
+      "description": "A relay hand-over at the foot of the hill: Dot slaps the sack onto Moss's back, while Pip and a child with a pillowcase run behind, people clapping on pavements, a pub sign shown as a plain rectangle. Vermilion sack.",
+      "famousFor": "The team relay down and up the hill, with children carrying pillowcases, is part of the festivity.",
+      "alt": "Cartoon relay runners pass a sack at the foot of a hill while crowds clap.",
+      "referenceSearch": ["Woolsack race relay", "Tetbury bank holiday"]
+    },
+    {
+      "title": "Sack and shoes",
+      "kind": "detail",
+      "description": "Still life on empty paper: a bulging woolsack with a rope, grippy running shoes, a stopwatch, a pillowcase and a small cup. Arrows only for labels. Vermilion sack is the key colour.",
+      "famousFor": "The heavy woolsack recalls the town's medieval wool trade.",
+      "alt": "A tidy illustration of a wool sack, running shoes, a stopwatch, a pillowcase and a cup on plain paper.",
+      "referenceSearch": ["woolsack", "wool bale"]
+    }
+  ]
+}

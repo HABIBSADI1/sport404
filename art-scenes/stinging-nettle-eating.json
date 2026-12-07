@@ -1,0 +1,37 @@
+{
+  "slug": "stinging-nettle-eating",
+  "scenes": [
+    {
+      "title": "Nettles at the village pub",
+      "kind": "hero",
+      "description": "Wide Dorset pub garden with a thatched pub, long tables and bunting of plain triangles. Pip, Dot, Bram and Moss sit at a table, each stripping leaves from a long stalk of nettle with big gloved hands and nibbling, small green leaf piles beside them, with spectators and a pint glass for each. Vermilion stalks ties and a pint glass are the key colour.",
+      "famousFor": "A village pub garden full of people munching raw nettle leaves is the odd charm of this world championship.",
+      "alt": "Cartoon contestants strip leaves from nettle stalks at long tables outside a thatched pub.",
+      "referenceSearch": ["World Nettle Eating Championship Marshwood", "Bottle Inn Marshwood"]
+    },
+    {
+      "title": "Stripping the stalk",
+      "kind": "action",
+      "description": "Close view of Dot tearing leaves off a long nettle stalk with a determined face, grimace lines, a pint beside her and a small pile of bare stalks, another hand holding a fresh stalk. Vermilion drinks mug is the key colour.",
+      "famousFor": "Stripping the leaves from the stalk and chewing is the entire skill of the contest.",
+      "alt": "A cartoon contestant strips leaves from a long nettle stalk with a pint of drink beside her.",
+      "referenceSearch": ["nettle eating", "stinging nettle stalk"]
+    },
+    {
+      "title": "Measuring the bare stalks",
+      "kind": "moment",
+      "description": "A judge Moss with a tape measure along a row of long bare nettle stalks laid on a table, a chalkboard drawn with only a ruler symbol, a smiling winner Bram holding a stalk like a trophy with a garland of leaves around his neck, drink in hand. Vermilion tape measure is the key colour.",
+      "famousFor": "The winner is whoever leaves the longest total length of bare stalk.",
+      "alt": "A cartoon judge measures bare nettle stalks with a tape while the winner holds a stalk trophy.",
+      "referenceSearch": ["nettle eating championship measure", "Dorset village pub fete"]
+    },
+    {
+      "title": "Nettle contestant kit",
+      "kind": "detail",
+      "description": "A tidy still life on empty paper: a bundle of stinging nettle stalks, a measuring tape, a pint glass, a jug of water and a garland of leaves. No people, no text, small arrows. Vermilion tape is the key colour.",
+      "famousFor": "A bunch of stalks and a tape measure are the whole judging kit.",
+      "alt": "Neat illustration of nettle stalks, a measuring tape, a pint glass and a jug.",
+      "referenceSearch": ["stinging nettle plant", "tape measure"]
+    }
+  ]
+}

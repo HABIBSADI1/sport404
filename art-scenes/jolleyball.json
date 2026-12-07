@@ -1,0 +1,37 @@
+{
+  "slug": "jolleyball",
+  "scenes": [
+    {
+      "title": "Juggling over the net",
+      "kind": "hero",
+      "description": "Wide view of a gym court with a low net. Two teams of two: Pip and Dot each keep two balls spinning in the air, while Moss and Bram on the other side juggle three balls. Spectators on a bench. Vermilion is one ball.",
+      "famousFor": "Teams juggling two balls each across a net is the sport's unmistakable sight.",
+      "alt": "Cartoon players juggling balls on both sides of a net on a gym court.",
+      "referenceSearch": ["jolleyball", "juggling ball"]
+    },
+    {
+      "title": "The catch into the pattern",
+      "kind": "action",
+      "description": "Close view of Dot catching an incoming ball mid-juggle, hands tracing three-ball arcs, tongue out in concentration. Vermilion is the incoming ball.",
+      "famousFor": "Catching the ball into a three-ball pattern is the decisive move.",
+      "alt": "A cartoon girl catching a ball into a juggling pattern.",
+      "referenceSearch": ["juggling", "juggling balls"]
+    },
+    {
+      "title": "The tournament",
+      "kind": "moment",
+      "description": "Gym scene: banners without text, benches, juggling clubs and balls around, Pip holding a trophy and Bram juggling. Vermilion is the trophy.",
+      "famousFor": "University tournaments made the sport a juggler favourite.",
+      "alt": "A cartoon juggling tournament in a gym with trophies and benches.",
+      "referenceSearch": ["juggling convention", "juggling"]
+    },
+    {
+      "title": "Juggler's kit",
+      "kind": "detail",
+      "description": "Still life on empty paper: a set of juggling balls, a net with posts, a whistle, a scorecard, a juggling club and a water bottle. Arrows only. Vermilion is a ball.",
+      "famousFor": "Juggling balls and the net combine the two sports.",
+      "alt": "A neat illustration of juggling balls, net, whistle and club.",
+      "referenceSearch": ["juggling balls", "volleyball net"]
+    }
+  ]
+}

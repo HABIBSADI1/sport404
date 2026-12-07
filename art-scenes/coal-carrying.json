@@ -1,0 +1,37 @@
+{
+  "slug": "coal-carrying",
+  "scenes": [
+    {
+      "title": "Up the street with a sack",
+      "kind": "hero",
+      "description": "A steep terraced Yorkshire village street with stone houses and a pub sign symbol at the bottom. Four runners (Bram, Pip, Dot, Moss) stagger uphill with black sacks of coal on their shoulders, bent forward, faces red. Spectators lean over the pavement railings with flags. The sacks are black, one runner's vest is vermilion.",
+      "famousFor": "Dozens of runners hauling coal sacks uphill through a village is the image of the Gawthorpe race.",
+      "alt": "Cartoon runners carrying sacks of coal on their shoulders up a steep village street while spectators cheer from the pavement.",
+      "referenceSearch": ["World Coal Carrying Championships Gawthorpe", "coal carrying race Yorkshire"]
+    },
+    {
+      "title": "The sack on the shoulder",
+      "kind": "action",
+      "description": "Close view of Bram bending to heave a heavy black coal sack onto his shoulder at the start line, both hands gripping the neck, knees bent, a cloud of coal dust drawn as simple dots. Pip holds the next sack steady. A start line and a few spectators behind a rope. The sack tie is vermilion.",
+      "famousFor": "The heave of the 50 kg sack onto the shoulder is the opening test of the race.",
+      "alt": "A cartoon runner heaving a heavy black coal sack onto his shoulder at the start line while a helper steadies another sack.",
+      "referenceSearch": ["coal sack start line race", "Gawthorpe Maypole coal race start"]
+    },
+    {
+      "title": "Drop on the hay bales",
+      "kind": "moment",
+      "description": "The finish at a village green with a tall maypole with ribbons and a stack of hay bales. Dot, worn out, drops her sack onto the bales with arms thrown up while Moss gives a thumbs-up and a timekeeper in a flat cap holds a stopwatch. Cheering villagers with flags. The maypole ribbons are vermilion.",
+      "famousFor": "A run only counts when the sack is dropped on the hay bales at the maypole, a fixed ritual finish.",
+      "alt": "Cartoon runner dropping a coal sack on hay bales beside a ribboned maypole while a timekeeper and cheering crowd look on.",
+      "referenceSearch": ["Maypole Green Gawthorpe", "coal carrying finish hay bales"]
+    },
+    {
+      "title": "Sack, scales and flat cap",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a bulging coal sack tied at the neck, a hand scale, a lump of coal, a pair of thin gloves, a flat cap, a stopwatch and a pair of running shoes. The stopwatch is vermilion. No people, no text.",
+      "famousFor": "The weighed sack of coal is the simple prop that gives the race its meaning.",
+      "alt": "Neat illustration of a coal sack, a hand scale, a lump of coal, gloves, a flat cap, running shoes and a vermilion stopwatch.",
+      "referenceSearch": ["sack of coal", "coal lumps sack"]
+    }
+  ]
+}

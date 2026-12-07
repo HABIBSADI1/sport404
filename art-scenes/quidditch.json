@@ -1,0 +1,37 @@
+{
+  "slug": "quidditch",
+  "scenes": [
+    {
+      "title": "Pipes between the legs",
+      "kind": "hero",
+      "description": "Wide grass pitch with three tall hoops at each end. Teams of seven in matching bibs, including Pip, Dot, Moss and Bram, run with sticks held between their legs, a deflated volleyball carried in one arm, others dodging a ball. Tiny spectators on the touchline and a vermilion flag on a pole. The sticks of the lead team are vermilion.",
+      "famousFor": "Players sprinting with sticks between their legs while chasing a ball toward tall hoops is the real-world version of a boy-wizard sport with brooms.",
+      "alt": "Cartoon players run on a pitch with sticks between their legs towards tall goal hoops while spectators watch.",
+      "referenceSearch": ["quadball match", "quidditch World Cup"]
+    },
+    {
+      "title": "Beater strike",
+      "kind": "action",
+      "description": "Close view of Bram mid-throw hurling a dodgeball with a stick between his legs, a rival ducking behind a wide-eyed runner. Hoops loom behind. A motion line shows the ball's flight. The dodgeball is vermilion.",
+      "famousFor": "Beaters throwing dodgeballs to sideline opponents is the most distinctive tactic in the sport.",
+      "alt": "A cartoon player with a stick between his legs hurls a dodgeball as an opponent ducks.",
+      "referenceSearch": ["quadball beater dodgeball", "quidditch beater"]
+    },
+    {
+      "title": "Chase for the flag",
+      "kind": "moment",
+      "description": "The decisive moment: a neutral runner in yellow with a pouch-tail of a small tennis ball dashes away while two stick-riding seekers lunge for it, hands outstretched. Pip and Dot cheer from the touchline and the hoops stand behind. The pouch is vermilion.",
+      "famousFor": "Chasing the neutral flag runner for the tennis ball pouch ends the match.",
+      "alt": "Two cartoon seekers with sticks between their legs lunge for a runner's yellow pouch while teammates cheer.",
+      "referenceSearch": ["quidditch snitch runner", "quadball seeker flag"]
+    },
+    {
+      "title": "Match gear",
+      "kind": "detail",
+      "description": "A field-guide still life on empty paper: a pipe stick, a volleyball, a dodgeball, a pouch with a tennis ball, a headband and a hoop. Neatly arranged with arrows only (no lettering). Vermilion volleyball.",
+      "famousFor": "A pipe, a volleyball and a headband are all it takes to play.",
+      "alt": "A tidy illustration of a pipe stick, a volleyball, a dodgeball, a pouch, a headband and a hoop.",
+      "referenceSearch": ["quidditch equipment", "PVC pipe volleyball hoop"]
+    }
+  ]
+}

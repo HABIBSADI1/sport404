@@ -1,0 +1,37 @@
+{
+  "slug": "jump-rope-sprint",
+  "scenes": [
+    {
+      "title": "Sprint lanes with ropes",
+      "kind": "hero",
+      "description": "Wide view of a running track with six lanes and four sprinters Pip, Dot, Moss and Bram turning ropes in mid-stride. A stand with spectators behind and a finish arch. Vermilion is one rope.",
+      "famousFor": "Sprinting while skipping a rope over each stride is the event's signature sight.",
+      "alt": "Cartoon sprinters skipping ropes in lanes on a running track.",
+      "referenceSearch": ["jump rope sprint", "JumpRopeSprint"]
+    },
+    {
+      "title": "Rope over the stride",
+      "kind": "action",
+      "description": "Close view of Dot airborne in a stride with her rope curving over her head, ponytail flying and a spiky speed line. Vermilion is the rope.",
+      "famousFor": "One rope turn per stride is the defining skill.",
+      "alt": "A cartoon girl skipping a rope mid-stride.",
+      "referenceSearch": ["jump rope", "skipping rope sprint"]
+    },
+    {
+      "title": "Finish line",
+      "kind": "moment",
+      "description": "Finish arch scene: runners crossing the line with ropes in hand, a timing board with symbols, spectators cheering, and a medal. Vermilion is the finish tape.",
+      "famousFor": "Racing 100 metres with a rope is the headline race.",
+      "alt": "Cartoon athletes crossing a finish line with ropes in hand.",
+      "referenceSearch": ["100 metres sprint finish", "jump rope competition"]
+    },
+    {
+      "title": "Rope and spikes",
+      "kind": "detail",
+      "description": "Still life on empty paper: a jump rope with handles, a pair of track spikes, a stopwatch, a starting block and a medal. Arrows only. Vermilion is the rope.",
+      "famousFor": "The jump rope and sprinting spikes combine the two sports.",
+      "alt": "A neat illustration of a jump rope, track spikes, stopwatch and medal.",
+      "referenceSearch": ["jump rope", "starting blocks"]
+    }
+  ]
+}

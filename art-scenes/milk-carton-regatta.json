@@ -1,0 +1,37 @@
+{
+  "slug": "milk-carton-regatta",
+  "scenes": [
+    {
+      "title": "Boats of cartons",
+      "kind": "hero",
+      "description": "Wide view of a sunny lake with a dozen odd boats made of taped milk cartons: a pirate galleon, a swan and a plain raft, crews paddling and splashing. Pip, Dot and Bram in life jackets paddle a raft; spectators line the shore with bunting. A vermilion flag tops the galleon.",
+      "famousFor": "A flotilla of wild home-made boats floating on empty milk cartons is the picture of the regatta.",
+      "alt": "Cartoon crews paddle odd-shaped boats made of milk cartons across a lake as spectators cheer from the shore.",
+      "referenceSearch": ["Milk Carton Regatta", "Milk carton boat race Green Lake"]
+    },
+    {
+      "title": "Sinking in style",
+      "kind": "action",
+      "description": "Close view of a carton boat breaking up mid-race: cartons floating loose, Moss waist-deep in the water still paddling, a wave of splash around him, Pip laughing in a rival boat nearby. The sinking boat's flag is vermilion.",
+      "famousFor": "Many boats fall apart before the finish, and the crews take it with a laugh.",
+      "alt": "A cartoon crew in life jackets is surrounded by floating cartons as their boat comes apart mid-race.",
+      "referenceSearch": ["milk carton boat sinking", "milk carton derby"]
+    },
+    {
+      "title": "The showboat parade",
+      "kind": "moment",
+      "description": "A shoreline parade of costumed showboats: a dragon, a castle and a rocket, each made of cartons and decorated with paint, crews waving at judges on a small platform. Bunting and balloons frame the scene. Vermilion dragon head.",
+      "famousFor": "The judged parade of decorated showboats turns recycled cartons into a floating art show.",
+      "alt": "Cartoon decorated boats shaped like a dragon, a castle and a rocket parade past judges on a dock.",
+      "referenceSearch": ["Seafair Milk Carton Derby", "Royal Rosarians Milk Carton Boat Race"]
+    },
+    {
+      "title": "Boat builder's kit",
+      "kind": "detail",
+      "description": "A field-guide still life on empty paper: a stack of empty milk cartons, a roll of tape, a paddle, a life jacket, a small paintbrush and a toy sailboat built from cartons. Neatly arranged with arrows only (no lettering). Vermilion life jacket.",
+      "famousFor": "Empty cartons, tape and a paddle are all a crew needs to build a boat.",
+      "alt": "A tidy illustration of milk cartons, tape, a paddle, a life jacket and a small carton boat.",
+      "referenceSearch": ["milk carton boat", "milk cartons stacked"]
+    }
+  ]
+}

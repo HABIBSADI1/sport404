@@ -1,0 +1,37 @@
+{
+  "slug": "rhythmic-gymnastics",
+  "scenes": [
+    {
+      "title": "Ribbon spirals on the carpet",
+      "kind": "hero",
+      "description": "Wide view of a square carpet floor in a hall with a plain wall behind. Dot dances in the centre with a long ribbon tracing a large vermilion spiral, while Pip and Moss sit as small judges at a table and Bram tends a music player. A few spectators sit on bleachers. Vermilion ribbon is the key colour.",
+      "famousFor": "The ribbon tracing great spirals across the floor is the best-known image of rhythmic gymnastics.",
+      "alt": "A cartoon gymnast dances with a long ribbon in a spiral on a carpet floor while friends watch as judges.",
+      "referenceSearch": ["Rhythmic gymnastics Olympic Games", "Rhythmic gymnastics ribbon"]
+    },
+    {
+      "title": "Hoop toss",
+      "kind": "action",
+      "description": "Close view of Dot tossing a large hoop high above her while she leaps in a split below, one arm reaching up. The hoop is drawn as a clean ring with a simple spin line. Pip watches wide-eyed beside the carpet.",
+      "famousFor": "Throwing the hoop and leaping beneath it is a classic rhythmic move.",
+      "alt": "A cartoon gymnast leaps in a split beneath a hoop she has thrown high above her.",
+      "referenceSearch": ["Rhythmic gymnastics hoop", "Rhythmic gymnastics leap"]
+    },
+    {
+      "title": "Five in step",
+      "kind": "moment",
+      "description": "A group of five cartoon gymnasts, Pip, Dot, Moss, Bram and a new friend, in matching leotards pass balls to each other across the carpet in a clean line, one ball in mid-air. Simple arrows suggest the flow. The carpet edge and a small crowd frame the scene.",
+      "famousFor": "The group exercise, with five gymnasts passing apparatus in sync, is a highlight of every competition.",
+      "alt": "Five cartoon gymnasts in matching leotards pass balls to each other in a line across a carpet.",
+      "referenceSearch": ["Rhythmic gymnastics group", "Rhythmic gymnastics group exercise"]
+    },
+    {
+      "title": "The apparatus set",
+      "kind": "detail",
+      "description": "A field-guide style still life on empty paper: a hoop, a ball, a pair of clubs and a coiled ribbon on a stick, with a small leotard and soft shoes. Neatly arranged with arrows only and no lettering.",
+      "famousFor": "Hoop, ball, clubs and ribbon are the four senior apparatus.",
+      "alt": "A neat illustration of a hoop, a ball, a pair of clubs, a ribbon on a stick and a leotard.",
+      "referenceSearch": ["Rhythmic gymnastics apparatus", "Rhythmic gymnastics clubs"]
+    }
+  ]
+}

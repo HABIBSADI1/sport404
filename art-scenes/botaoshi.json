@@ -1,0 +1,37 @@
+{
+  "slug": "botaoshi",
+  "scenes": [
+    {
+      "title": "Two armies, two poles",
+      "kind": "hero",
+      "description": "Wide view of a large green parade field with two tall poles at opposite ends. A sea of cartoon cadets in white shirts crowd round one pole, a sea in red shirts attack from the other direction, bodies piled and clambering in a huge heaving mass of bean shapes, with a few rows of spectators in the stands. Vermilion is the attackers' shirts.",
+      "famousFor": "Hundreds of cadets in two colours charging a single pole across a field is the dramatic picture of bo-taoshi.",
+      "alt": "Two cartoon armies in white and red shirts surge across a green field toward tall poles while spectators watch from the stands.",
+      "referenceSearch": ["bo-taoshi", "bo-taoshi National Defense Academy", "bōtaoshi"]
+    },
+    {
+      "title": "Over the human wall",
+      "kind": "action",
+      "description": "Tight view of Pip, an attacker in a red shirt, being boosted on the shoulders of teammates onto a heap, leaping toward the top of a tall pole while a white-shirted defender clutches the pole's base and another clings halfway up. Dust drawn as halftone dots. Vermilion is Pip's shirt.",
+      "famousFor": "Attackers scrambling up over a human heap to hang from the pole and tilt it is the central struggle of the game.",
+      "alt": "A cartoon attacker in red leaps from a pile of teammates toward a tall pole held upright by white-shirted defenders.",
+      "referenceSearch": ["bo-taoshi attackers", "bo-taoshi pole"]
+    },
+    {
+      "title": "Down to thirty degrees",
+      "kind": "moment",
+      "description": "The moment of victory: a tall pole leaning dramatically to a clear thirty-degree angle drawn with a small angle arc, a heap of red-shirted cadets swarming it and raising fists while white-shirted defenders collapse backwards in a cartoon heap. A referee drops a flag. Vermilion is the attackers' shirts.",
+      "famousFor": "The instant the pole tilts to thirty degrees and the match ends ends two frantic minutes of struggle.",
+      "alt": "A tall pole leans to a clear angle as cartoon attackers in red swarm it and defenders in white fall back.",
+      "referenceSearch": ["bo-taoshi victory", "bo-taoshi 30 degrees"]
+    },
+    {
+      "title": "Pole, shirts and colours",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a long wooden pole with a flag on top, a white shirt, a red shirt, a blue shirt, a stopwatch, a flag and a small nail clipper, laid out neatly with small arrows and no lettering. Vermilion is the red shirt.",
+      "famousFor": "A single tall pole and two coloured shirts are the whole kit.",
+      "alt": "A neat illustration of a tall pole with a flag, three coloured shirts, a stopwatch and nail clippers on plain paper.",
+      "referenceSearch": ["bo-taoshi pole", "wooden pole flag"]
+    }
+  ]
+}

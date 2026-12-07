@@ -1,0 +1,37 @@
+{
+  "slug": "sack-race",
+  "scenes": [
+    {
+      "title": "Hopping across the sports day field",
+      "kind": "hero",
+      "description": "Wide village green on a sunny sports day with bunting of plain triangles and a finish tape. Pip, Dot, Bram and Moss hop side by side, each with both legs inside burlap sacks held up at the waist, some tumbling. Cheering parents on picnic blankets and a tent in the distance. Pip's vermilion beanie and one vermilion sack are the key colour.",
+      "famousFor": "A line of children and adults hopping in sacks is the most nostalgic image of a village sports day.",
+      "alt": "Cartoon runners hop in sacks across a village green while spectators on blankets cheer.",
+      "referenceSearch": ["sack race", "sack race sports day"]
+    },
+    {
+      "title": "The big hop",
+      "kind": "action",
+      "description": "Close view of Dot in a vermilion sack, mid-air with both feet off the ground, hands gripping the sack's top, ponytail flying, dust puffs underneath, with Pip tipping over beside her. Grass and a tape line.",
+      "famousFor": "The two-footed bounding leap is the whole technique of a sack race.",
+      "alt": "A cartoon girl leaps forward in a red sack while a friend tumbles beside her.",
+      "referenceSearch": ["sack race jump", "sack racing competition"]
+    },
+    {
+      "title": "Across the line",
+      "kind": "moment",
+      "description": "The finish line with Bram in a sack falling forward through the tape, arms outstretched, while Moss and Pip tumble behind in a heap of sacks. A parent with a stopwatch cheers. A small ribbon rosette lies ready. Vermilion finish tape is the key colour.",
+      "famousFor": "A messy tumble across the tape captures the joy of the classic sports-day finish.",
+      "alt": "A cartoon man in a sack falls forward across a finish tape while others tumble behind.",
+      "referenceSearch": ["sack race finish line", "sports day race village fete"]
+    },
+    {
+      "title": "Sacks and markers",
+      "kind": "detail",
+      "description": "A tidy still life on empty paper: a stack of burlap sacks, a pillowcase, start and finish cones, a rolled ribbon tape and a ribbon rosette. No people, no text, small arrows. Vermilion cones and rosette are the key colour.",
+      "famousFor": "A few sacks and cones are all the equipment this timeless game needs.",
+      "alt": "Neat illustration of folded sacks, cones, a finish tape and a rosette.",
+      "referenceSearch": ["burlap sacks", "sports day equipment cones"]
+    }
+  ]
+}

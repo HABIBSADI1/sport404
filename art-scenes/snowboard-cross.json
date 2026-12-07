@@ -1,0 +1,37 @@
+{
+  "slug": "snowboard-cross",
+  "scenes": [
+    {
+      "title": "Four riders into the first berm",
+      "kind": "hero",
+      "description": "Wide side view of a snowy course carved into a mountainside. Four cartoon snowboarders, Pip, Dot, Moss and Bram, in plain coloured jackets and helmets crowd into a high banked turn, their boards spraying snow, while a small cartoon crowd waves from behind orange safety netting. Rolling bumps and a jump lead away down the slope behind them. Pale blue sky, plain coloured bibs and helmets with no logos.",
+      "famousFor": "The side-by-side charge of four riders into the first banked turn is the picture of the sport.",
+      "alt": "Four cartoon snowboarders race side by side around a high banked turn on a snowy course while spectators cheer behind netting.",
+      "referenceSearch": ["snowboard cross race", "snowboard cross Winter Olympics"]
+    },
+    {
+      "title": "Waiting at the start gate",
+      "kind": "action",
+      "description": "Close view at the top of the course: Pip, Dot, Moss and Bram stand side by side behind a lowered start gate, boards strapped on, knees bent and helmets on, eyes forward. Steam rises from their breath. The course drops steeply away behind the gate, a starter in a puffy coat holds a simple flag at the side, and mountains fill the background.",
+      "famousFor": "The tense moment before the gate drops, with four riders poised to launch together, defines every heat.",
+      "alt": "Four cartoon snowboarders crouch behind a start gate at the top of a steep snowy course while a starter raises a flag.",
+      "referenceSearch": ["snowboard cross start gate", "snowboard cross start"]
+    },
+    {
+      "title": "Airborne over the roller",
+      "kind": "moment",
+      "description": "A cartoon rider, Moss, flies over a rounded roller with the board tucked and snow flying, while Pip and Dot ride just behind him, one low in a crouch to keep speed. Bram has just fallen into a soft pile of snow at the side and is waving cheerfully, a little cartoon dizziness spiral over his head. The track curves away beneath a bright sky.",
+      "famousFor": "Absorbing rollers and jumps while others crash alongside is where heats are won and lost.",
+      "alt": "A cartoon snowboarder leaps over a roller with rivals crouched behind, while another rider tumbles into soft snow at the side.",
+      "referenceSearch": ["snowboard cross jump", "snowboard cross rollers"]
+    },
+    {
+      "title": "The racer kit",
+      "kind": "detail",
+      "description": "A field-guide style still life on empty paper: a snowboard with a plain painted base, a hard helmet, a mouthguard, a spine protector, a pair of gloves, a close-fitting race jacket and a start gate drawn as a simple rectangular frame. Neatly arranged, with labels shown as simple arrows only and no lettering.",
+      "famousFor": "Helmets, protection and a freeride board are the kit that lets riders race in close contact.",
+      "alt": "A neat illustration of a snowboard, helmet, mouthguard, spine protector, gloves and race jacket arranged beside a simple start gate.",
+      "referenceSearch": ["snowboard helmet", "snowboard cross equipment"]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "axe-throwing",
+  "scenes": [
+    {
+      "title": "Lanes at the axe bar",
+      "kind": "hero",
+      "description": "Wide view into a cosy indoor venue with three fenced wooden lanes side by side. In each lane a thrower faces a painted wooden target: Pip mid-throw with a hatchet spinning through the air, Dot celebrating a stuck axe, Bram waiting with arms crossed. Moss in glasses watches from behind the cage. Vermilion is the bullseye and axe handle.",
+      "famousFor": "Fenced lanes with axes thudding into a painted wooden bullseye define the urban axe-throwing venue.",
+      "alt": "Cartoon throwers in three fenced lanes hurl hatchets at wooden ring targets while friends watch from behind the barrier.",
+      "referenceSearch": [
+        "axe throwing venue",
+        "World Axe Throwing League target",
+        "urban axe throwing lanes"
+      ]
+    },
+    {
+      "title": "The spin and release",
+      "kind": "action",
+      "description": "Tight side view of Dot just after releasing a hatchet overhead: arm extended, one foot forward on a throw line, the axe tumbling in the air with motion lines towards a painted wooden board a short distance away. A cage mesh frames the lane. Vermilion is the tumbling axe.",
+      "famousFor": "The single-handed overhead throw, with one clean rotation to stick the blade, is the sport's signature move.",
+      "alt": "A cartoon thrower releases a spinning hatchet from behind the throw line toward a wooden ring target while friends watch from outside the lane.",
+      "referenceSearch": [
+        "axe throwing overhead throw",
+        "hatchet throwing"
+      ]
+    },
+    {
+      "title": "Stuck in the bullseye",
+      "kind": "moment",
+      "description": "Close on a round wooden target with painted rings and a tiny dot in each upper corner, a hatchet buried dead centre in the bullseye with splinter lines. Pip and Bram jump in celebration on the lane floor, Moss holds up a tally drawn as simple marks. Vermilion is the bullseye and the hatchet handle.",
+      "famousFor": "A hatchet sticking dead centre in the bullseye is the satisfying thunk every thrower is chasing.",
+      "alt": "A cartoon thrower behind the line punches the air as his hatchet sticks in the bullseye and friends cheer from the fence.",
+      "referenceSearch": [
+        "axe throwing bullseye",
+        "axe in target wood"
+      ]
+    },
+    {
+      "title": "Hatchets and the board",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a wooden target board with concentric rings, a hatchet, a larger two-handed axe, a leather blade cover, a small foot-line marker on the floor and a tally board drawn with simple marks, laid out with arrows and no lettering. Vermilion is the target centre.",
+      "famousFor": "A painted target board, a hatchet and a big axe are the standard kit of the urban league sport.",
+      "alt": "A tidy illustration of a round wooden target, a hatchet, a larger axe, a leather blade cover, a foot-line marker and a tally board.",
+      "referenceSearch": [
+        "throwing axe",
+        "wooden target board axe"
+      ]
+    }
+  ]
+}

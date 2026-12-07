@@ -1,0 +1,37 @@
+{
+  "slug": "camel-jumping",
+  "scenes": [
+    {
+      "title": "The line of camels",
+      "kind": "hero",
+      "description": "Wide view of a sandy open space near a palm-lined coast with a row of calm camels standing side by side. A cartoon jumper in a rolled-up blue robe sprints barefoot toward a small mud mound, a crowd of spectators in robes and headcloths watching on both sides, drummers beating drums. Pip leaps in the foreground. Vermilion is the jumper's sash.",
+      "famousFor": "A young man sprinting to leap over a wall of standing camels is the thrilling spectacle of the Zaraniq tribe.",
+      "alt": "A cartoon jumper in a rolled-up robe sprints toward a mound and a row of camels as spectators watch.",
+      "referenceSearch": ["Zaraniq camel jumping Yemen", "camel jumping Tihama", "Tihama Yemen festival"]
+    },
+    {
+      "title": "Over the humps",
+      "kind": "action",
+      "description": "Tight view of a jumper in mid-air, both knees tucked, robe flapping, arms out, clearing the backs of four calm camels standing in a row, their ears relaxed, a sharp blue sky behind. The mud mound is just visible at the bottom. Vermilion is the jumper's sash.",
+      "famousFor": "Sailing cleanly over the backs of standing camels without touching any of them is the point of the contest.",
+      "alt": "A cartoon jumper soars with tucked knees over the backs of four calm camels in a row.",
+      "referenceSearch": ["camel jumping Yemen", "Zaraniq jump over camels"]
+    },
+    {
+      "title": "Drums and cheers at the wedding",
+      "kind": "moment",
+      "description": "A festive circle around the camels: spectators in headcloths clapping in a ring, drummers beating drums and tambourines, children sitting on a wall waving, a jumper holding his arms up after a clean leap, a small tent with draped cloth behind. Vermilion is the draped cloth and the drums.",
+      "famousFor": "Camel jumping is part of weddings and festivals, with drums and clapping crowds around the performers.",
+      "alt": "A ring of cartoon spectators and drummers cheer a jumper who raises his arms in front of a row of camels.",
+      "referenceSearch": ["Yemen Tihama wedding festival", "Zaraniq tribe Yemen"]
+    },
+    {
+      "title": "Mound, robe and sash",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a small rounded mud mound, a rolled-up blue robe with a sash, a pair of bare footprints in a row, a small drum, a rope halter and a water jug, laid out neatly with small arrows and no lettering. Vermilion is the sash.",
+      "famousFor": "A small mud mound and a tucked-up robe are the only equipment a jumper needs.",
+      "alt": "A neat illustration of a mud mound, a rolled blue robe with sash, footprints, a drum and a jug on plain paper.",
+      "referenceSearch": ["mud mound sand", "traditional Yemen robe"]
+    }
+  ]
+}

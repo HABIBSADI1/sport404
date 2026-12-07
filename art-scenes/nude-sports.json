@@ -1,0 +1,37 @@
+{
+  "slug": "nude-sports",
+  "scenes": [
+    {
+      "title": "A sunlit naturist ground",
+      "kind": "hero",
+      "description": "A wide empty green sports ground behind a hedge and a gate with a sign shown as a simple sun symbol, a volleyball net, a running track and a clubhouse with an awning. A few tiny distant silhouettes in robes stroll far off. No figures in the foreground. A vermilion flag flies above the clubhouse.",
+      "famousFor": "A tidy club ground with ordinary courts, where familiar sports are played in a relaxed setting, is the common image of the scene.",
+      "alt": "An empty sunny naturist club ground with a volleyball net, a running track and a clubhouse behind a hedge.",
+      "referenceSearch": ["naturist club grounds", "volleyball net lawn"]
+    },
+    {
+      "title": "Ancient track at Olympia",
+      "kind": "action",
+      "description": "An empty ancient stone running track with a starting line of carved stones, columns in the distance and olive trees, a discus and a javelin resting on a stone block. No people. The olive wreath on the block is vermilion-ribboned.",
+      "famousFor": "Athletes at the ancient Games are said to have competed unclothed, which is where the idea of nude sports began.",
+      "alt": "An empty ancient stone running track with columns, olive trees, a discus and a javelin on a block.",
+      "referenceSearch": ["Olympia ancient stadium Greece", "ancient Greek stadium running track"]
+    },
+    {
+      "title": "A protest run, symbolised",
+      "kind": "moment",
+      "description": "A city square scene shown with distant silhouettes in coats and scarves watching, barriers, a lamp post and a banner without text. A single pair of running shoes sits on the cobbles with a bunch of balloons. No figures undressed. The balloons are vermilion.",
+      "famousFor": "Pamplona's Running of the Nudes is a protest run, remembered for its crowds and its message rather than the sport itself.",
+      "alt": "A city square with barriers and a distant crowd in coats, a pair of running shoes and balloons on the cobblestones.",
+      "referenceSearch": ["Pamplona plaza crowd", "Pamplona old town street"]
+    },
+    {
+      "title": "Sports and sunscreen",
+      "kind": "detail",
+      "description": "A field-guide still life on empty paper: a volleyball, a towel, a bottle of sunscreen, a hat, a frisbee and a pair of sandals. Neatly arranged with arrows only (no lettering). Vermilion volleyball stripe.",
+      "famousFor": "A towel, sunscreen and a ball are the basic kit of naturist sport.",
+      "alt": "A tidy illustration of a volleyball, a towel, sunscreen, a hat, a frisbee and sandals.",
+      "referenceSearch": ["volleyball", "beach towel sunscreen"]
+    }
+  ]
+}

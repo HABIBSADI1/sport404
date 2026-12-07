@@ -1,0 +1,37 @@
+{
+  "slug": "lingerie-football",
+  "scenes": [
+    {
+      "title": "Empty field and goalposts",
+      "kind": "hero",
+      "description": "Wide view of an empty football field at dusk with end-zone markings, stadium lights, goalposts and empty stands, a lone football resting on the grass with a vermilion stripe. No figures. Open, quiet, atmospheric.",
+      "famousFor": "The shrunken gridiron with end zones is where the league played.",
+      "alt": "A cartoon empty football field at dusk with goalposts, stadium lights and a lone football.",
+      "referenceSearch": ["empty football field stadium", "American football goal posts"]
+    },
+    {
+      "title": "Protective gear",
+      "kind": "action",
+      "description": "Still life on empty paper: a helmet with visor, shoulder pads, elbow pads, knee pads and a mouthguard. No figures. Neat arrangement, arrows only. Vermilion is the visor trim.",
+      "famousFor": "Protective gear became a key part of the league's later reforms.",
+      "alt": "A neat illustration of a visored helmet, shoulder pads, elbow and knee pads.",
+      "referenceSearch": ["football helmet", "shoulder pads football"]
+    },
+    {
+      "title": "Scoreboard at the stadium",
+      "kind": "moment",
+      "description": "Stadium exterior scene: a distant tall scoreboard without text, a ticket booth, empty seats and a banner showing only a football symbol. No figures. Vermilion is the banner.",
+      "famousFor": "The league grew from a pay-per-view alternative to the Super Bowl half-time show.",
+      "alt": "An empty cartoon stadium with scoreboard, ticket booth and banner showing a football symbol.",
+      "referenceSearch": ["stadium scoreboard", "stadium empty seats"]
+    },
+    {
+      "title": "Football and cup",
+      "kind": "detail",
+      "description": "Still life on empty paper: an American football, a trophy cup, a whistle, a clipboard with a play diagram of x and o shapes and a flag. No figures. Arrows only. Vermilion is the cup ribbon.",
+      "famousFor": "The football and the championship cup are the sport's simple symbols.",
+      "alt": "A neat illustration of a football, trophy, whistle and playbook diagram.",
+      "referenceSearch": ["American football ball", "football trophy"]
+    }
+  ]
+}

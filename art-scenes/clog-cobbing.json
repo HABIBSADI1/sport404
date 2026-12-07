@@ -1,0 +1,37 @@
+{
+  "slug": "clog-cobbing",
+  "scenes": [
+    {
+      "title": "Easter at the Roebuck",
+      "kind": "hero",
+      "description": "A village pub with a stone front on a hillside lane, flag bunting hanging between lampposts. Bram bends over mid-throw, a clog flying backwards over his head in an arc. Pip, Dot and Moss watch with pints and raised hands, cheering villagers lined along the path. The flying clog is vermilion.",
+      "famousFor": "The Easter clog-throwing at a Lancashire pub, where clogs sail backwards over heads, is the event's spirit.",
+      "alt": "Cartoon man throwing a clog backwards over his head beside a village pub while a cheering crowd watches and bunting hangs overhead.",
+      "referenceSearch": ["clog cobbing Rossendale", "Roebuck Waterfoot clog throwing"]
+    },
+    {
+      "title": "Between the legs",
+      "kind": "action",
+      "description": "Close view of Bram, bent forward, swinging a wooden-soled clog between his legs, the other hand on his knee, a grin on his tiny face. Dot waits behind him in line, tying her shoe. A line of short lines marks the distance on the path. The clog is vermilion.",
+      "famousFor": "The backwards, between-the-legs swing is the technique that defines clog cobbing.",
+      "alt": "Cartoon thrower bent forward swinging a wooden-soled clog between his legs while a woman waits behind in line.",
+      "referenceSearch": ["clog throwing backwards", "Lancashire clog"]
+    },
+    {
+      "title": "Measuring the winning throw",
+      "kind": "moment",
+      "description": "A path beside the pub: a clog lies far down the track with a tall measuring stick beside it. Moss in round glasses reads a tape measure, Pip holds the other end, Dot punches the air in triumph and Bram shrugs. A small trophy on a table and a charity bucket nearby. The clog and the trophy ribbon are vermilion.",
+      "famousFor": "Measuring the longest throw down the pub path is the climax of the championship.",
+      "alt": "Cartoon judges measuring a clog's landing spot on a path while the winner celebrates beside a small trophy and a charity bucket.",
+      "referenceSearch": ["clog cobbin' championship", "measuring tape athletics throw"]
+    },
+    {
+      "title": "A proper pair of clogs",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a pair of Lancashire clogs with leather uppers and thick wooden soles, laces and metal clasps, a measuring tape coiled beside them, a small trophy cup and a charity jar. One clog has a vermilion lace. No people, no text.",
+      "famousFor": "The heavy wooden-soled clog is what gives the throw its weight and its name.",
+      "alt": "Neat illustration of a pair of wooden-soled clogs with a vermilion lace, a tape measure, a small trophy and a charity jar.",
+      "referenceSearch": ["Lancashire clogs wooden sole", "clogs traditional footwear"]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "beer-can-regatta",
+  "scenes": [
+    {
+      "title": "Can boats on Mindil Beach",
+      "kind": "hero",
+      "description": "Wide view of a tropical beach under a bright sky with palm trees. A fleet of homemade boats made from stacked cans, plastic bottles and milk cartons bobs in shallow water, each paddled by two or three cartoon crew with plastic paddles. Pip and Dot in one can boat, Bram's boat built like a cartoon ship. A crowd on the sand and a buoy in the distance. Vermilion is the lead boat.",
+      "famousFor": "A whole fleet of boats built from empty cans paddling out from the beach is the whimsical spectacle of the regatta.",
+      "alt": "Cartoon crews paddle homemade boats built from cans and bottles in shallow water off a tropical beach with a crowd on the sand.",
+      "referenceSearch": ["Darwin Beer Can Regatta", "Mindil Beach Darwin", "beer can boat regatta"]
+    },
+    {
+      "title": "Paddle for the buoy",
+      "kind": "action",
+      "description": "Tight view of Dot and Pip in a squat can boat paddling furiously with plastic paddles, spray flying, a crushed can ship crumpling at the bow while a rival boat shipping water swerves in. Palm trees on the shore. Vermilion is the paddles.",
+      "famousFor": "Paddling a boat made of rubbish to a buoy and back is the main race of the regatta.",
+      "alt": "Two cartoon crew paddle a boat built from cans furiously through spray as a rival boat swerves close.",
+      "referenceSearch": ["beer can regatta paddling", "can boat race Darwin"]
+    },
+    {
+      "title": "Flour bombs and sinking ships",
+      "kind": "moment",
+      "description": "A mock sea battle in the shallows: a can-built pirate ship with a paper sail fires puffs of flour from a cannon toward another boat that is tipping over, crew sitting in knee-deep water with arms up and laughing. Spectators on the beach cheer with flags. Vermilion is the pirate ship's flag.",
+      "famousFor": "The flour-bomb battle and boats that sink in the shallows are the happily chaotic highlight of the day.",
+      "alt": "A cartoon can-built pirate ship fires flour puffs at a tipping boat while crew sit laughing in shallow water.",
+      "referenceSearch": ["Darwin beer can regatta battle", "Henley-on-Mindil"]
+    },
+    {
+      "title": "Building a boat from cans",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a stack of empty drink cans, a plastic bottle, a milk carton, a roll of tape, a paddle, a life jacket and a small boat model made of cans, laid out neatly with small arrows and no lettering. Vermilion is the boat model flag.",
+      "famousFor": "Empty cans, tape and a paddle are the whole shipyard for a regatta boat.",
+      "alt": "A neat illustration of stacked cans, a bottle, a carton, tape, a paddle and a small can boat on plain paper.",
+      "referenceSearch": ["beer can boat", "empty cans stacked"]
+    }
+  ]
+}

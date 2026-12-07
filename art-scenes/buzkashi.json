@@ -1,0 +1,50 @@
+{
+  "slug": "buzkashi",
+  "scenes": [
+    {
+      "title": "Riders on the steppe",
+      "kind": "hero",
+      "description": "Wide view of a dusty open plain with mountains in the distance. A dozen cartoon riders in padded coats and caps on strong healthy horses gallop together in a tight pack around a small circle painted on the ground, Dot and Pip near the front, dust drawn as halftone dots, a ring of spectators on horseback and on foot around the edge. A rolled sack stands in for the prize. Vermilion is the lead rider's coat.",
+      "famousFor": "A pack of horsemen thundering across a dusty plain in pursuit of one prize is the dramatic picture of buzkashi.",
+      "alt": "Illustration of a buzkashi rider in a padded coat galloping away from the pack with the wrapped prize under his arm towards the scoring circle as spectators cheer",
+      "referenceSearch": [
+        "buzkashi",
+        "kok-boru game",
+        "World Nomad Games kok boru"
+      ]
+    },
+    {
+      "title": "Scooping from the saddle",
+      "kind": "action",
+      "description": "Close view of Dot leaning far out of the saddle on a galloping horse, one arm stretched toward a rolled cloth sack on the ground while another rider leans in from the other side, their stirrups clinging, a whip held in her teeth. Dust and motion lines. Vermilion is Dot's coat.",
+      "famousFor": "Leaning out of the saddle at a gallop to lift the prize from the ground is the move every rider must master.",
+      "alt": "A cartoon rider leans far out of the saddle at a gallop to scoop a rolled sack from the ground as a rival closes in.",
+      "referenceSearch": [
+        "buzkashi rider leaning",
+        "kok-boru rider"
+      ]
+    },
+    {
+      "title": "Reaching the circle",
+      "kind": "moment",
+      "description": "A rider with a rolled sack under his arm gallops toward a white painted circle in the dust while a crowd of cartoon spectators in turbans and caps cheers behind a rope, a few holding up flags, an elder on a stool watching. A distant mountain line. Vermilion is the rider's coat.",
+      "famousFor": "The rider breaking away from the pack and reaching the scoring circle is the peak of every game.",
+      "alt": "A cartoon rider with a rolled sack gallops toward a painted circle as spectators cheer behind a rope.",
+      "referenceSearch": [
+        "buzkashi goal circle",
+        "buzkashi spectators"
+      ]
+    },
+    {
+      "title": "Rider's gear",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a padded quilted coat, a helmet, tall boots, a leather whip, a saddle with decorated blanket, a rolled cloth sack and a bridle, laid out neatly with small arrows and no lettering. Vermilion is the saddle blanket.",
+      "famousFor": "A padded coat, tall boots and a whip are the protective gear of the chapandaz.",
+      "alt": "Illustration of buzkashi kit: a quilted padded coat, a fur-trimmed helmet, tall leather boots, a whip, a saddle on a decorated blanket and a bridle",
+      "referenceSearch": [
+        "horse saddle decorated Afghanistan",
+        "padded coat helmet horse rider"
+      ]
+    }
+  ]
+}

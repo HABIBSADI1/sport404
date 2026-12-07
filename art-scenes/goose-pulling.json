@@ -1,0 +1,37 @@
+{
+  "slug": "goose-pulling",
+  "scenes": [
+    {
+      "title": "Carnival square with the hanging rope",
+      "kind": "hero",
+      "description": "Wide view of a village square at carnival time. A rope is strung between two tall poles with a plain vermilion ribbon bunting hanging from its middle and no bird anywhere. Pip, Dot and Bram in festive hats stand on the cobbles with a few distant clothed spectators, a small stage and a calm horse waiting at the edge. Cheerful, nothing harmed. Vermilion is the bunting.",
+      "famousFor": "The strung rope over a festive square is the setting every goose-pulling carnival is built around.",
+      "alt": "A cheerful cartoon village square with a rope strung between two poles, vermilion bunting hanging in the middle and a few festival-goers watching.",
+      "referenceSearch": ["Gansabhauet Sursee", "Antzar Eguna Lekeitio"]
+    },
+    {
+      "title": "Rider and the sabre",
+      "kind": "action",
+      "description": "Close view of Moss in a carnival cap and a ceremonial sash standing beside a calm brown horse, holding a plain sabre upright in a salute. A simple wooden frame behind them holds a vermilion ribbon bow. Dot holds the horse's reins. Friendly, ceremonial feeling, no animal shown in any distress. Vermilion is the bow.",
+      "famousFor": "Carnival versions revolve around a ceremonial turn with a sabre or a gallop beneath the rope.",
+      "alt": "A cartoon rider in a sash salutes with a sabre beside a calm horse, with a vermilion ribbon bow on a wooden frame behind.",
+      "referenceSearch": ["Gansabhauet Sursee sabre", "goose pulling carnival Belgium"]
+    },
+    {
+      "title": "Crowning the village king",
+      "kind": "moment",
+      "description": "Village green with Bram on a small wooden podium receiving a paper crown and a sash from Pip, while Dot waves a flag. A line of clothed spectators and a brass band cheer behind a rope barrier. A vermilion ribbon sash on Bram is the key colour. Celebratory scene only; no animals shown.",
+      "famousFor": "In the Belgian villages the winner is crowned king for the year, the festival's ceremonial high point.",
+      "alt": "Cartoon villagers crown a smiling man with a paper crown on a podium while a band and spectators cheer.",
+      "referenceSearch": ["Lillo Belgium village festival", "Antzar Eguna Lekeitio"]
+    },
+    {
+      "title": "Carnival keepsakes",
+      "kind": "detail",
+      "description": "Still life on empty paper: a ceremonial sabre, a feathered carnival cap, a coil of rope with two wooden pegs, a sash with a rosette and a small wooden horse figurine. Tidy field-guide arrangement, arrows instead of labels, no animals. Vermilion is the sash.",
+      "famousFor": "The rope, sabre and carnival costume are the tradition's lasting symbols.",
+      "alt": "A neat illustration of a sabre, feathered cap, coil of rope, rosette sash and a small wooden horse figurine.",
+      "referenceSearch": ["Gansabhauet Sursee", "carnival sabre festival costume"]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "hot-dog-eating",
+  "scenes": [
+    {
+      "title": "Coney Island stage",
+      "kind": "hero",
+      "description": "Wide view of a boardwalk stage with a long table of contestants Bram, Pip, Dot and Moss, each with a plate stacked high with hot dogs in buns and a cup of water, under a banner without text. Crowd silhouettes cheer, a Ferris wheel and rollercoaster loom behind. Vermilion is the banner trim.",
+      "famousFor": "The Fourth of July stage at Coney Island is the home of competitive hot dog eating.",
+      "alt": "Cartoon contestants at a long table piled with hot dogs on a boardwalk stage with a Ferris wheel behind.",
+      "referenceSearch": ["Nathan's Hot Dog Eating Contest", "Coney Island boardwalk"]
+    },
+    {
+      "title": "The dunk and swallow",
+      "kind": "action",
+      "description": "Close view of Bram dunking a hot dog bun into a cup of water, cheeks puffed, eyes focused as tiny dots. A timer clock behind. Dot holds a stopwatch. Vermilion is the hot dog.",
+      "famousFor": "Dunking the bun in water is the signature technique.",
+      "alt": "A cartoon man dunking a bun in water with puffed cheeks at a table of hot dogs.",
+      "referenceSearch": ["hot dog eating contest", "Nathan's Famous contest"]
+    },
+    {
+      "title": "Winner's belt",
+      "kind": "moment",
+      "description": "The winning contestant Pip, stuffed but smiling, holds up a big championship belt with a golden buckle while confetti falls. A tally board uses stacked hot dog symbols instead of numbers. Crowd cheers. Vermilion is the belt.",
+      "famousFor": "The winner lifting the belt is the emotional peak of the day.",
+      "alt": "A smiling cartoon winner holding up a championship belt amid confetti.",
+      "referenceSearch": ["Nathan's Hot Dog Eating Contest", "Coney Island July 4"]
+    },
+    {
+      "title": "Hot dog kit",
+      "kind": "detail",
+      "description": "Still life on empty paper: a stack of hot dogs in buns, a cup of water, a mustard bottle, a champion belt, a stopwatch and a paper plate. Arrows only. Vermilion is the mustard.",
+      "famousFor": "The hot dog, bun and belt are the sport's icons.",
+      "alt": "A neat illustration of hot dogs in buns, a cup of water, mustard, belt and stopwatch.",
+      "referenceSearch": ["hot dog", "hot dog eating"]
+    }
+  ]
+}

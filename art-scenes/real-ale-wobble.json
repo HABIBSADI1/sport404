@@ -1,0 +1,37 @@
+{
+  "slug": "real-ale-wobble",
+  "scenes": [
+    {
+      "title": "Wobbling through the Welsh forest",
+      "kind": "hero",
+      "description": "Wide view of a muddy forest track in the Welsh hills in November. Pip, Dot and Bram ride chunky mountain bikes in a loose line, splashing through puddles, with Moss wobbling behind. Bare trees, a misty ridge and a few sheep dot the background. Each rider wears a helmet and waterproof jacket. Pip's vermilion helmet and a vermilion bike frame are the key colour.",
+      "famousFor": "A relaxed, muddy group ride through the hills of mid Wales is the heart of this non-competitive beer festival opener.",
+      "alt": "Cartoon cyclists on mountain bikes splash along a muddy forest track under misty hills.",
+      "referenceSearch": ["Llanwrtyd Wells mountain biking", "Irfon Forest mountain bike track"]
+    },
+    {
+      "title": "Splash through the ford",
+      "kind": "action",
+      "description": "Tight view of Pip and Dot riding side by side through a shallow stream crossing, brown water fanning out in flat arcs from the wheels, mud flecks on their jackets, both grinning with dot eyes. Wet stones and a few bare branches frame the scene. A vermilion bike frame is the key colour.",
+      "famousFor": "Muddy streams and technical forest descents are what riders remember most from the wet November ride.",
+      "alt": "Two cartoon mountain bikers splash through a shallow stream, spraying muddy water.",
+      "referenceSearch": ["mountain biker stream crossing mud", "Llanwrtyd Wells cycling event"]
+    },
+    {
+      "title": "Tokens for a pint at the finish",
+      "kind": "moment",
+      "description": "The finish in a small Welsh town square at dusk: muddy bikes leaning against a stone wall, Bram, Moss and Pip holding wooden tokens and raising glasses of amber ale, a pub with warm lit windows and a hanging pub sign showing only a barrel symbol. A few villagers clap. A vermilion token is the key colour.",
+      "famousFor": "Swapping beer tokens for locally brewed real ale at the finish is the whole joke and reward of the Wobble.",
+      "alt": "Muddy cartoon riders raise glasses of ale beside parked bikes outside a lit village pub.",
+      "referenceSearch": ["Llanwrtyd Wells", "real ale pint pub"]
+    },
+    {
+      "title": "Wobbler's kit laid out",
+      "kind": "detail",
+      "description": "A tidy still life on empty paper: a mountain bike helmet, a pair of muddy waterproof gloves, a rolled waterproof jacket, a few round wooden beer tokens on a string, a foaming pint glass and a small folded trail map without any lettering. Neatly spaced with small arrows only. Vermilion tokens are the key colour.",
+      "famousFor": "The beer tokens, helmet and waterproofs sum up a muddy ride that ends with real ale.",
+      "alt": "Neat illustration of a bike helmet, gloves, jacket, wooden beer tokens and a pint of ale.",
+      "referenceSearch": ["mountain bike helmet", "real ale pint glass"]
+    }
+  ]
+}

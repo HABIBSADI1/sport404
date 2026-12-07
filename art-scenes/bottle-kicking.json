@@ -1,0 +1,41 @@
+{
+  "slug": "bottle-kicking",
+  "scenes": [
+    {
+      "title": "The village scrum on Easter Monday",
+      "kind": "hero",
+      "description": "Wide view of green English countryside fields with hedges and a stream, a church spire behind a hill. A huge heaving scrum of cartoon villagers in old clothes in the middle of a field, steam rising, a small wooden barrel passed over their heads, a few spectators on a hedge bank. Two sides in different coloured scarves. Vermilion is the barrel and scarves of one village.",
+      "famousFor": "A huge muddy scrum surging across fields behind a small wooden barrel is the heart of the Hallaton tradition.",
+      "alt": "A large cartoon scrum of villagers surges across a green field with a small wooden barrel passed overhead.",
+      "referenceSearch": [
+        "Hallaton bottle kicking",
+        "Hallaton Hare Pie Scramble and Bottle Kicking",
+        "Hallaton Leicestershire"
+      ]
+    },
+    {
+      "title": "Over the stream",
+      "kind": "action",
+      "description": "Close view of the stream goal: a pile of cartoon villagers pushing a little barrel across a narrow stream, Dot and Bram knee-deep pushing, spray in halftone dots, a few spectators on the opposite bank cheering. A hedge and bare tree behind. Vermilion is the barrel.",
+      "famousFor": "Forcing the barrel across the stream is the whole goal of each of the three rounds.",
+      "alt": "Cartoon villagers push a small barrel across a narrow stream while spectators cheer from the bank.",
+      "referenceSearch": ["bottle kicking stream", "Hallaton Medbourne bottle kicking"]
+    },
+    {
+      "title": "Hare pie on the hill",
+      "kind": "moment",
+      "description": "A cartoon villager in a long coat holds up a large pie and a basket of small loaves on a stone cross-shaped monument, scattering crumbs while a crowd of children and adults catch pie pieces with outstretched hands, beside a church and village green. Vermilion is the pie.",
+      "famousFor": "The blessing and scattering of the hare pie to the crowd opens the day in a ceremony older than the game.",
+      "alt": "A cartoon villager scatters a big pie and loaves to a crowd of reaching hands beside a stone monument.",
+      "referenceSearch": ["Hallaton hare pie scramble", "Hallaton Buttercross"]
+    },
+    {
+      "title": "Bottles and the hare pie",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: three small wooden barrels with rope handles, one painted in two bands, a large round pie with a decorative top, two penny loaves, a pair of muddy boots and a scarf, laid out neatly with small arrows and no lettering. Vermilion is the painted barrel.",
+      "famousFor": "Three small wooden barrels, one painted red and white, are the prized objects of the fight.",
+      "alt": "A neat illustration of three small barrels, a pie, small loaves, muddy boots and a scarf on plain paper.",
+      "referenceSearch": ["wooden barrel small", "hare pie"]
+    }
+  ]
+}

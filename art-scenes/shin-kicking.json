@@ -1,0 +1,37 @@
+{
+  "slug": "shin-kicking",
+  "scenes": [
+    {
+      "title": "Bout on Dover's Hill",
+      "kind": "hero",
+      "description": "Wide Cotswold hillside amphitheatre with a grassy ring marked by hay bales, spectators in a ring, bunting of plain triangles and a pair of players facing off in white smocks. Pip and Bram grip each other's shoulders at arm's length, two judges in hats stand by. Rolling hills and a flag behind. Vermilion sash and flag are the key colour.",
+      "famousFor": "Two players gripping shoulders on a grassy hill ring in front of a crowd is the old Cotswold Olimpicks picture.",
+      "alt": "Two cartoon players in white smocks grip shoulders in a grassy ring surrounded by spectators.",
+      "referenceSearch": ["Dover's Hill Cotswold Olimpicks", "shin kicking"]
+    },
+    {
+      "title": "Hold tight, swing and trip",
+      "kind": "action",
+      "description": "Close view of Bram and Dot gripping each other's shoulders, one lifting a foot in a soft shoe to tap the other's padded trouser leg, both bodies leaning, hay and straw flying in flat shapes, comic wobble. Light-hearted and sporting. Vermilion sash is the key colour.",
+      "famousFor": "Tripping rather than hurting the opponent off their feet is how a bout is won.",
+      "alt": "Two cartoon players grip each other and swing a foot as straw flies in a grassy ring.",
+      "referenceSearch": ["shin kicking contest", "Cotswold Olimpicks"]
+    },
+    {
+      "title": "Stuffing straw in the trousers",
+      "kind": "moment",
+      "description": "A tent corner behind the ring: Pip stuffing straw down the legs of Moss's long trousers, with a pile of straw on the ground, a white smock draped on a rail, and a friendly crowd peeking in. A trophy on a table. Vermilion sash is the key colour.",
+      "famousFor": "Stuffing straw into the trousers is the famous, funny preparation before a bout.",
+      "alt": "A cartoon man stuffs straw into a friend's trouser legs inside a tent before a bout.",
+      "referenceSearch": ["shin kicking straw trousers", "Cotswold Olimpicks Chipping Campden"]
+    },
+    {
+      "title": "The shin-kicker's kit",
+      "kind": "detail",
+      "description": "A tidy still life on empty paper: a white smock, a pair of long trousers, a bundle of straw, a pair of soft shoes and a rosette ribbon. No people, no text, small arrows. Vermilion rosette is the key colour.",
+      "famousFor": "A white smock and straw padding are the traditional dress of the shin-kicker.",
+      "alt": "Neat illustration of a white smock, trousers, a bundle of straw, soft shoes and a rosette.",
+      "referenceSearch": ["straw bundle", "white smock traditional"]
+    }
+  ]
+}

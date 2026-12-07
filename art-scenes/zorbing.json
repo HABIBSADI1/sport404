@@ -1,0 +1,37 @@
+{
+  "slug": "zorbing",
+  "scenes": [
+    {
+      "title": "Rolling down the hill",
+      "kind": "hero",
+      "description": "Wide view of a green hill in New Zealand with a track and barriers: a giant clear plastic ball rolls downhill with Pip tumbling inside, arms and legs out, another zorb at the top with Dot inside waiting. Bram and Moss waving at the bottom. A few sheep and a tree. Vermilion beanie and harness straps.",
+      "famousFor": "A transparent ball tumbling down a grassy hill with a rider inside is the unmistakable image.",
+      "alt": "Cartoon rider tumbles inside a giant transparent ball rolling down a grassy hill.",
+      "referenceSearch": ["zorbing Rotorua", "zorb ball hill"]
+    },
+    {
+      "title": "Inside the ball",
+      "kind": "action",
+      "description": "Close view of Dot inside a clear double-skinned ball, strapped by a harness, upside down mid-roll with hair flying, the inner ball floating inside the outer layer with an air gap shown as a ring. Grass blurred outside. Vermilion harness.",
+      "famousFor": "The view from inside, upside down and strapped in, is the thrill of the ride.",
+      "alt": "A cartoon rider tumbles upside down in a clear ball held by harness straps.",
+      "referenceSearch": ["zorbing inside", "zorb harness"]
+    },
+    {
+      "title": "Wet ride",
+      "kind": "moment",
+      "description": "A zorb sliding down a wet slope with splashes, a rider (Pip) tumbling inside with a water ball layer, two attendants Bram and Moss holding the ball at the bottom barrier, a small crowd, a few bubbles. Blue-grey water; vermilion strap.",
+      "famousFor": "The water-filled ride, where riders slide and swirl, is the splashy variant.",
+      "alt": "A cartoon rider slides in a clear water-filled ball down a wet slope with splashes.",
+      "referenceSearch": ["Zorb water ride", "zorbing New Zealand"]
+    },
+    {
+      "title": "The zorb and the harness",
+      "kind": "detail",
+      "description": "Still life on empty paper: a clear double-skinned ball cut-away showing the inner chamber and air gap as a ring, a harness with straps, a pair of shoes, a helmet and a small barrier flag. Arrows only for labels. Vermilion harness is the key colour.",
+      "famousFor": "The double-skinned ball is the clever piece of kit.",
+      "alt": "A tidy illustration of a clear double-skinned ball, a harness, shoes, a helmet and a flag on plain paper.",
+      "referenceSearch": ["zorb ball", "inflatable ball"]
+    }
+  ]
+}

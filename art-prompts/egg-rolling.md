@@ -1,0 +1,69 @@
+# Egg Rolling: image prompts
+
+Category: `festivals-and-games` · Accent: violet #7A4FB5
+
+## Attach these references
+
+- **A. Style anchors (always):** 1–2 approved Offside Atlas illustrations from `art-refs/_anchors/`. Copy their line weight, palette, grain and character design.
+- **B. Content references:** 2–5 real photos or video stills from `art-refs/egg-rolling/`. Copy ONLY pose, equipment shape and setting. Do NOT copy the photographic look, lighting or real faces.
+
+Sentence to add when your tool takes reference images:
+
+> Use image set A purely as the style reference and image set B purely as the content reference. Redraw the scene of set B in the style of set A: replace real people with simplified house-style characters, keep the equipment and setting accurate.
+
+## Style block (paste before every scene)
+
+```
+Offside Atlas house style: hand-inked monoline editorial illustration. One uniform, confident charcoal (#1F1C18) outline of medium weight with slightly imperfect hand-inked edges. Flat colour fills only: warm paper background (#F4EFE6), charcoal ink, vermilion (#D9481C) used for the key object or action, and ONE accent colour, violet (#7A4FB5). Maximum 4 colours in total. Subtle risograph grain and a few halftone dots in shadow areas. No gradients, no soft shadows, no glossy lighting, no 3D, no photorealism. Characters are the recurring Offside Atlas cast of cute cartoon people (faces are never realistic): bean-shaped rounded bodies, big heads, large hands and feet, tiny dot eyes, a small smile line, optional blush circles, clear silhouettes, caught mid-action and never posing for the camera. Cast: Pip (small, round head, spiky black hair, never a hat, always the one in the thick of it), Moss (tall and lanky, round glasses, calm), Dot (short, big ponytail, fearless), Bram (broad and strong, bushy moustache, gentle), plus a few extra background villagers and spectators in the same style, varied ages and skin tones. Equipment is drawn accurately in shape and proportion but simplified into clean shapes. Minimal setting: three to five line elements for place, generous empty paper space. 3:2 landscape composition with the main subject inside the central 80 percent. No text, letters, numbers, logos, watermarks, frames or borders.
+
+```
+
+## Negative prompt
+
+```
+photograph, photorealistic, 3D render, CGI, gradient, soft shadow, glossy, blur, depth of field, text, letters, numbers, logo, watermark, signature, frame, border, realistic human face, extra fingers, distorted hands, gore, blood, nudity, more than four colours
+```
+
+## Shot 1: Eggs down the hill | `egg-rolling`
+
+```
+Offside Atlas house style: hand-inked monoline editorial illustration. One uniform, confident charcoal (#1F1C18) outline of medium weight with slightly imperfect hand-inked edges. Flat colour fills only: warm paper background (#F4EFE6), charcoal ink, vermilion (#D9481C) used for the key object or action, and ONE accent colour, violet (#7A4FB5). Maximum 4 colours in total. Subtle risograph grain and a few halftone dots in shadow areas. No gradients, no soft shadows, no glossy lighting, no 3D, no photorealism. Characters are the recurring Offside Atlas cast of cute cartoon people (faces are never realistic): bean-shaped rounded bodies, big heads, large hands and feet, tiny dot eyes, a small smile line, optional blush circles, clear silhouettes, caught mid-action and never posing for the camera. Cast: Pip (small, round head, spiky black hair, never a hat, always the one in the thick of it), Moss (tall and lanky, round glasses, calm), Dot (short, big ponytail, fearless), Bram (broad and strong, bushy moustache, gentle), plus a few extra background villagers and spectators in the same style, varied ages and skin tones. Equipment is drawn accurately in shape and proportion but simplified into clean shapes. Minimal setting: three to five line elements for place, generous empty paper space. 3:2 landscape composition with the main subject inside the central 80 percent. No text, letters, numbers, logos, watermarks, frames or borders. SCENE: A grassy park hillside at Easter with a few trees. A crowd of cartoon children and families at the top roll brightly decorated eggs down the slope, eggs bouncing and rolling in lines, Pip, Dot and Moss lying on the grass cheering, Bram hands out eggs from a basket. A vermilion egg leads the race at the bottom. (Famous for: Dyed eggs racing down a grassy slope at Easter is the heart of the pace-egging tradition.)
+```
+
+Alt text: Cartoon children and families rolling decorated eggs down a grassy hillside at Easter while a vermilion egg leads.
+
+Commons reference searches: `Avenham Park egg rolling Preston`, `Easter egg rolling hill`
+
+## Shot 2: Spoon push on the lawn | `egg-rolling-2`
+
+```
+Offside Atlas house style: hand-inked monoline editorial illustration. One uniform, confident charcoal (#1F1C18) outline of medium weight with slightly imperfect hand-inked edges. Flat colour fills only: warm paper background (#F4EFE6), charcoal ink, vermilion (#D9481C) used for the key object or action, and ONE accent colour, violet (#7A4FB5). Maximum 4 colours in total. Subtle risograph grain and a few halftone dots in shadow areas. No gradients, no soft shadows, no glossy lighting, no 3D, no photorealism. Characters are the recurring Offside Atlas cast of cute cartoon people (faces are never realistic): bean-shaped rounded bodies, big heads, large hands and feet, tiny dot eyes, a small smile line, optional blush circles, clear silhouettes, caught mid-action and never posing for the camera. Cast: Pip (small, round head, spiky black hair, never a hat, always the one in the thick of it), Moss (tall and lanky, round glasses, calm), Dot (short, big ponytail, fearless), Bram (broad and strong, bushy moustache, gentle), plus a few extra background villagers and spectators in the same style, varied ages and skin tones. Equipment is drawn accurately in shape and proportion but simplified into clean shapes. Minimal setting: three to five line elements for place, generous empty paper space. 3:2 landscape composition with the main subject inside the central 80 percent. No text, letters, numbers, logos, watermarks, frames or borders. SCENE: A wide green lawn with a rope lane. Children in a line, among them Pip and Dot, kneel and push eggs forward with long-handled spoons, concentrating hard, one egg wobbling off course. Bram stands by with a whistle. Spring blossom trees behind. Pip's spoon is vermilion. (Famous for: Pushing an egg across the lawn with a long-handled spoon is the White House version of the tradition.)
+```
+
+Alt text: Cartoon children kneeling in a line pushing eggs across a lawn with long-handled spoons.
+
+Commons reference searches: `White House Easter Egg Roll`, `Easter egg roll spoon children`
+
+## Shot 3: Painting the eggs | `egg-rolling-3`
+
+```
+Offside Atlas house style: hand-inked monoline editorial illustration. One uniform, confident charcoal (#1F1C18) outline of medium weight with slightly imperfect hand-inked edges. Flat colour fills only: warm paper background (#F4EFE6), charcoal ink, vermilion (#D9481C) used for the key object or action, and ONE accent colour, violet (#7A4FB5). Maximum 4 colours in total. Subtle risograph grain and a few halftone dots in shadow areas. No gradients, no soft shadows, no glossy lighting, no 3D, no photorealism. Characters are the recurring Offside Atlas cast of cute cartoon people (faces are never realistic): bean-shaped rounded bodies, big heads, large hands and feet, tiny dot eyes, a small smile line, optional blush circles, clear silhouettes, caught mid-action and never posing for the camera. Cast: Pip (small, round head, spiky black hair, never a hat, always the one in the thick of it), Moss (tall and lanky, round glasses, calm), Dot (short, big ponytail, fearless), Bram (broad and strong, bushy moustache, gentle), plus a few extra background villagers and spectators in the same style, varied ages and skin tones. Equipment is drawn accurately in shape and proportion but simplified into clean shapes. Minimal setting: three to five line elements for place, generous empty paper space. 3:2 landscape composition with the main subject inside the central 80 percent. No text, letters, numbers, logos, watermarks, frames or borders. SCENE: A cosy kitchen table scene before the roll: Moss, Dot and Pip dip hard-boiled eggs in colourful dye cups and paint patterns with brushes, onion skins and flowers on a cloth. A finished tray of eggs sits to one side, one vermilion egg highlighted. No text. (Famous for: Dyeing eggs with onion skins and paint for the roll is a beloved part of the Easter custom.)
+```
+
+Alt text: Cartoon children dyeing and painting hard-boiled eggs on a kitchen table, with a tray of decorated eggs beside them.
+
+Commons reference searches: `decorating Easter eggs`, `onion skin dyed eggs`
+
+## Shot 4: Egg basket and spoon | `egg-rolling-4`
+
+```
+Offside Atlas house style: hand-inked monoline editorial illustration. One uniform, confident charcoal (#1F1C18) outline of medium weight with slightly imperfect hand-inked edges. Flat colour fills only: warm paper background (#F4EFE6), charcoal ink, vermilion (#D9481C) used for the key object or action, and ONE accent colour, violet (#7A4FB5). Maximum 4 colours in total. Subtle risograph grain and a few halftone dots in shadow areas. No gradients, no soft shadows, no glossy lighting, no 3D, no photorealism. Characters are the recurring Offside Atlas cast of cute cartoon people (faces are never realistic): bean-shaped rounded bodies, big heads, large hands and feet, tiny dot eyes, a small smile line, optional blush circles, clear silhouettes, caught mid-action and never posing for the camera. Cast: Pip (small, round head, spiky black hair, never a hat, always the one in the thick of it), Moss (tall and lanky, round glasses, calm), Dot (short, big ponytail, fearless), Bram (broad and strong, bushy moustache, gentle), plus a few extra background villagers and spectators in the same style, varied ages and skin tones. Equipment is drawn accurately in shape and proportion but simplified into clean shapes. Minimal setting: three to five line elements for place, generous empty paper space. 3:2 landscape composition with the main subject inside the central 80 percent. No text, letters, numbers, logos, watermarks, frames or borders. SCENE: Tidy still life on empty paper: a basket of decorated eggs, a long-handled spoon, a paintbrush, a dye cup, a small ribbon and a few spring flowers. One egg is vermilion. No people, no text. (Famous for: A basket of painted eggs is the simple symbol of the Easter egg roll.)
+```
+
+Alt text: Neat illustration of a basket of decorated eggs with one vermilion egg, a long spoon, a brush, a dye cup and spring flowers.
+
+Commons reference searches: `Easter eggs basket`, `painted eggs`
+
+## Alt text (frontmatter `imageAlt`)
+
+Current: Stylised illustration of brightly painted eggs rolling down a grassy hill on a sunny spring day

@@ -1,0 +1,37 @@
+{
+  "slug": "eton-wall-game",
+  "scenes": [
+    {
+      "title": "The scrum on the Furrow",
+      "kind": "hero",
+      "description": "A narrow strip of grass beside a long curved old brick wall. Two teams of ten pack in a slow heaving scrum against the wall, arms linked, heads down, Bram at the heart with his moustache, Pip squeezed in at the edge. Spectators in coats line the far fence. A tree and a garden door mark the two ends. Shirts are vermilion and plain.",
+      "famousFor": "A slow heaving scrum pressed against a Georgian brick wall is the unique picture of the Eton Wall Game.",
+      "alt": "Cartoon teams pressed in a slow scrum against a long brick wall on a narrow grass strip while spectators in coats watch.",
+      "referenceSearch": ["Eton Wall Game", "Eton College wall game St Andrew's Day"]
+    },
+    {
+      "title": "The bully",
+      "kind": "action",
+      "description": "Close view of the scrum against the wall: tangled limbs, boots, long sleeves, an arm reaching for the ball buried at the foot of the wall. Pip's beanie appears at the bottom, and Dot's ponytail at the side. Brick lines and small scraped patches. The ball is vermilion.",
+      "famousFor": "The slow shoving 'bully' against the wall is how the game is played and why scores are so rare.",
+      "alt": "Cartoon players tangled in a bully pressed against a brick wall, with the ball at the foot of the wall.",
+      "referenceSearch": ["Eton wall game bully", "Eton Wall Game scrum"]
+    },
+    {
+      "title": "No goal since 1909",
+      "kind": "moment",
+      "description": "The end of the wall with a garden door and a shy marked at the base. A tiny cartoon runner lifts the ball against the door as a few players and spectators in scarves gasp. Moss scratches his head with a stopwatch at the fence. The door is vermilion. A bare tree behind. No text, no numbers.",
+      "famousFor": "A goal in the St Andrew's Day match is so rare that none has been scored since 1909.",
+      "alt": "Cartoon player pressing the ball at a garden door at the end of an old wall while spectators in scarves gasp.",
+      "referenceSearch": ["Eton College wall", "Eton Wall Game calx"]
+    },
+    {
+      "title": "The old wall and ball",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a short section of curved brick wall, a round leather ball, two long-sleeved shirts folded, a pair of boots, a knitted scarf and a small garden door. The scarf is vermilion. No people, no text.",
+      "famousFor": "The slightly curved 1717 brick wall is the true star of the game.",
+      "alt": "Neat illustration of a curved brick wall, a ball, folded long-sleeved shirts, boots and a vermilion scarf.",
+      "referenceSearch": ["Eton wall brick", "Eton College fields"]
+    }
+  ]
+}

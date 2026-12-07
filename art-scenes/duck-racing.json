@@ -1,0 +1,37 @@
+{
+  "slug": "duck-racing",
+  "scenes": [
+    {
+      "title": "A flood of rubber ducks",
+      "kind": "hero",
+      "description": "A wide river seen from a stone bridge, covered with hundreds of identical yellow rubber ducks drifting downstream toward a finish boom of floating barrels. Pip, Dot, Moss and Bram lean over the bridge railing with flags and cheering families on the bank, a charity gazebo and bunting. One duck in the lead has a vermilion beak.",
+      "famousFor": "Thousands of identical ducks bobbing downstream for charity is the sight of rubber duck races worldwide.",
+      "alt": "Cartoon river full of yellow rubber ducks floating toward a finish boom while families cheer from a bridge and the bank.",
+      "referenceSearch": ["rubber duck race river", "Great British Duck Race"]
+    },
+    {
+      "title": "Tip the crate",
+      "kind": "action",
+      "description": "Close view from a bridge: Bram tips a huge net crate of rubber ducks over the railing into the river in a cascade of yellow dots, Dot holds a stopwatch up and Pip cheers. Splash curls below. A few ducks still tumble mid-air. The crate rope is vermilion.",
+      "famousFor": "The mass release of ducks from a bridge or crane starts every rubber duck race.",
+      "alt": "A cartoon man tipping a crate of rubber ducks over a bridge railing into a river while a child cheers.",
+      "referenceSearch": ["rubber ducks released into river", "charity duck race start"]
+    },
+    {
+      "title": "Live ducks on the dry track",
+      "kind": "moment",
+      "description": "A fairground track with eight narrow lanes and low wooden dividers. Eight calm cartoon ducks waddle toward a finish line, each lane with an owner crouching and calling at the end, Pip, Dot and Moss among them. Spectators with bunting behind a fence. The finish ribbon is vermilion. Ducks healthy and unhurried.",
+      "famousFor": "Live ducks waddling down short lanes at the Deming fair is the other, older, form of duck racing.",
+      "alt": "Cartoon ducks waddling down eight lanes toward a ribbon finish with owners crouching and calling them on.",
+      "referenceSearch": ["Great American Duck Race Deming", "live duck race lanes"]
+    },
+    {
+      "title": "Numbered duck and finish boom",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a single rubber duck with a flat base and a small weight, a few smaller ducks in a row, a float boom with barrels, a landing net, a raffle ticket and a trophy rosette. The rosette is vermilion. No people, no text, no numbers.",
+      "famousFor": "The weighted rubber duck and floating boom are the simple kit behind every charity duck race.",
+      "alt": "Neat illustration of a rubber duck, a row of ducks, a floating boom, a net, a ticket and a vermilion rosette.",
+      "referenceSearch": ["rubber duck", "duck race finish net"]
+    }
+  ]
+}

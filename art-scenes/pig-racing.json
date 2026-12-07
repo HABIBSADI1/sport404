@@ -1,0 +1,37 @@
+{
+  "slug": "pig-racing",
+  "scenes": [
+    {
+      "title": "Piglets on the track",
+      "kind": "hero",
+      "description": "A sunny county fair with a small straw-lined oval track. Four plump healthy cartoon piglets in numbered-colour vests (symbols only) trot toward a treat bowl at the finish, ears flapping. Pip, Dot and a crowd of tiny spectators lean on the fence, a barn and bunting behind. The lead piglet's vest is vermilion.",
+      "famousFor": "Plump piglets scampering around a small track at a country fair is the sight everyone associates with pig racing.",
+      "alt": "Cartoon piglets in coloured vests trot around a small fenced track at a fair while spectators lean on the fence.",
+      "referenceSearch": ["pig racing fair", "pig race agricultural show"]
+    },
+    {
+      "title": "Over the hurdle",
+      "kind": "action",
+      "description": "Close view of a healthy piglet in a vermilion vest hopping over a low hurdle on a straw track, ears flying, a biscuit waiting in a bowl at the finish. Bram with a bushy moustache holds a small flag and leans over the rail. Calm and happy animal.",
+      "famousFor": "A piglet hopping a hurdle towards a treat is the funniest moment of the race.",
+      "alt": "A cartoon piglet in a vest hops a low hurdle towards a treat bowl as a spectator waves a flag.",
+      "referenceSearch": ["pig racing hurdles", "Robinson's Racing Pigs"]
+    },
+    {
+      "title": "A splash for the swimmer",
+      "kind": "moment",
+      "description": "The pig-diving variant: a healthy cartoon pig running up a short ramp and leaping into a small pool of water, a gentle splash around it, a crowd of tiny spectators and a bunting-draped stage behind. Moss in round glasses holds an umbrella. The ramp edge is vermilion.",
+      "famousFor": "Pigs leaping into a pool is the splashy show that follows the races at some fairs.",
+      "alt": "A cartoon pig runs up a ramp and leaps into a pool of water while spectators watch from behind a fence.",
+      "referenceSearch": ["pig diving show", "swimming pigs fair"]
+    },
+    {
+      "title": "Fair-day kit",
+      "kind": "detail",
+      "description": "A field-guide still life on empty paper: three small coloured racing vests, a feed bowl with a sandwich biscuit, a low hurdle, a finish flag, a bale of straw and a rosette. Neatly arranged with arrows only (no lettering). Vermilion vest.",
+      "famousFor": "A vest and a biscuit at the finish line are all it takes to motivate a racing pig.",
+      "alt": "A tidy illustration of small racing vests, a feed bowl with a biscuit, a hurdle, a flag, straw and a rosette.",
+      "referenceSearch": ["straw bale", "pig race hurdle"]
+    }
+  ]
+}

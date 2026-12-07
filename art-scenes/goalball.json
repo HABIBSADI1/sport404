@@ -1,0 +1,37 @@
+{
+  "slug": "goalball",
+  "scenes": [
+    {
+      "title": "Diving to block a belled ball",
+      "kind": "hero",
+      "description": "Wide view of an indoor court with raised tape lines and a goal across the full end. Three cartoon players in blackout eyeshades, Pip, Dot and Moss, slide across the floor side by side with their arms stretched overhead as a ball flies in, small curved sound lines showing the bells. A hushed audience sits quietly behind the barrier with fingers on lips. Plain kit with no logos.",
+      "famousFor": "The line of three blindfolded defenders sliding across the floor to block the ball is the sport signature image.",
+      "alt": "Three cartoon players in blackout eyeshades slide across a gym floor with arms overhead to block a ball, with sound lines around it.",
+      "referenceSearch": ["goalball Paralympic", "goalball match"]
+    },
+    {
+      "title": "The throw",
+      "kind": "action",
+      "description": "Close view of Bram in eyeshades in a deep crouch at the back of the court, swinging his arm back to roll a heavy ball low across the floor. Small bell-sound lines trail it. At the far end three defenders wait low on their knees, heads tilted to listen. A referee on the side holds a simple whistle.",
+      "famousFor": "A low, hard throw rolled along the floor towards listening defenders is the core action of every possession.",
+      "alt": "A cartoon player in eyeshades crouches and rolls a belled ball across the floor towards three listening defenders.",
+      "referenceSearch": ["goalball throw", "goalball player throwing"]
+    },
+    {
+      "title": "Quiet please",
+      "kind": "moment",
+      "description": "A calm view of the crowd as the referee raises a hand: spectators in rows lean forward with fingers to lips, a small flag-waver freezes mid-wave. Down on court the players crouch ready and Pip tilts his head toward the ball. A soft hush is shown by tiny floating stars rather than words.",
+      "famousFor": "The crowd falling silent so players can hear the ball is one of the most distinctive moments in any sport.",
+      "alt": "Cartoon spectators with fingers to their lips lean forward in silence as eyeshaded players crouch ready on the court below.",
+      "referenceSearch": ["goalball crowd", "goalball spectators silence"]
+    },
+    {
+      "title": "The goalball kit",
+      "kind": "detail",
+      "description": "A field-guide style still life on empty paper: a heavy ball with eight holes, a pair of blackout eyeshades, knee and hip pads, a roll of raised tape for court lines and a whistle. Neatly arranged with simple arrows in place of labels and no lettering.",
+      "famousFor": "The belled ball and eyeshades are the equipment that defines the game.",
+      "alt": "A neat illustration of a belled goalball, eyeshades, protective pads, a roll of tape and a whistle arranged on paper.",
+      "referenceSearch": ["goalball ball", "goalball eyeshades"]
+    }
+  ]
+}

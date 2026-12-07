@@ -1,0 +1,37 @@
+{
+  "slug": "beer-sculling",
+  "scenes": [
+    {
+      "title": "The race to the bottom of the glass",
+      "kind": "hero",
+      "description": "Wide view of a cheerful pub room with a long wooden bar and string lights. Four cartoon contestants side by side at the counter each tipping back a tall glass, Pip with a yard-long glass, Dot with a mug, Bram with a pint, Moss with a stopwatch officiating. Friends cheer behind. Vermilion is the yard glass.",
+      "famousFor": "A row of contestants tipping their glasses back at a pub bar is the classic scene of a drinking race.",
+      "alt": "Cartoon contestants tip glasses back at a pub counter while friends cheer and a referee holds a stopwatch.",
+      "referenceSearch": ["yard of ale", "beer drinking contest", "pub bar drinking race"]
+    },
+    {
+      "title": "Yard glass tilt",
+      "kind": "action",
+      "description": "Tight view of Pip raising a very tall yard glass with a bulb at the base above his head, mouth open, elbows high, the foam trailing in a swirl, a friend crouching beside him ready to catch the splash with a towel. Vermilion is the glass.",
+      "famousFor": "The metre-long yard glass, with its bulb waiting at the end, is the most famous vessel for the contest.",
+      "alt": "A cartoon contestant tilts a very tall yard glass above his head while a friend holds a towel ready.",
+      "referenceSearch": ["yard of ale glass", "yard glass drinking"]
+    },
+    {
+      "title": "Upside-down glass",
+      "kind": "moment",
+      "description": "The winner, Dot, slams an empty glass upside down on the bar with a triumphant arm raised and a splash of foam drops, while the other contestants still tip glasses behind her and the crowd roars. A scoreboard drawn as tally marks. Vermilion is the empty glass.",
+      "famousFor": "Slamming the empty glass upside down to claim victory is the proud gesture of the winner.",
+      "alt": "A cartoon winner slams an empty glass upside down on the bar with an arm raised while rivals still drink behind her.",
+      "referenceSearch": ["beer chugging contest", "pint glass bar"]
+    },
+    {
+      "title": "Glasses of every size",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a tall yard glass, a pint glass, a small cup, a stopwatch, a bottle of water, a towel and a plate of snacks, laid out neatly with small arrows and no lettering. Vermilion is the yard glass.",
+      "famousFor": "From a tiny cup up to the yard glass, the vessel sets the size of the race.",
+      "alt": "A neat illustration of a yard glass, a pint glass, a small cup, a stopwatch, water and a towel on plain paper.",
+      "referenceSearch": ["yard of ale", "pint glass"]
+    }
+  ]
+}

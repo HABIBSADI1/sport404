@@ -1,0 +1,37 @@
+{
+  "slug": "crawling-races",
+  "scenes": [
+    {
+      "title": "Babies to the finish",
+      "kind": "hero",
+      "description": "A soft carpeted lane in a bright hall, with low side barriers. Four tiny cartoon babies in nappies and vests crawl determinedly along four lanes towards waving parents at the far end: Dot, Moss, Bram and Pip crouch with toys held high. A few spectators clap behind a rope. One baby's vest is vermilion.",
+      "famousFor": "Babies crawling for glory while parents wave toys is the sweet chaos of the race.",
+      "alt": "Cartoon babies crawling along carpeted lanes towards parents who wave toys at the finish line.",
+      "referenceSearch": ["baby crawling race", "Vilnius baby crawling competition"]
+    },
+    {
+      "title": "Eyes on the toy",
+      "kind": "action",
+      "description": "Close view of one baby mid-crawl, big determined dot eyes on a vermilion rattle held out by a kneeling parent Dot, whose ponytail swings. Another baby beside it has sat down, chewing its own foot. Padded lane lines. Simple motion lines behind the knees.",
+      "famousFor": "A baby ignoring the race for a toy or a snack is the comic spirit of the event.",
+      "alt": "A cartoon baby crawling towards a vermilion rattle while a rival baby sits down chewing its foot.",
+      "referenceSearch": ["baby crawling toy lure", "crawling race parents finish line"]
+    },
+    {
+      "title": "Diaper derby winner",
+      "kind": "moment",
+      "description": "A 1940s-style fairground. A cheerful baby sits at the finish line holding a tiny trophy, with Bram, huge in a flat cap, lifting it. Moss reads a result board with simple symbols, Pip and Dot cheer. Bunting overhead. The baby's bow and trophy ribbon are vermilion. No text anywhere.",
+      "famousFor": "The old diaper derbies, run as publicity stunts, made crawling races a popular fair attraction.",
+      "alt": "Cartoon fairground scene where a baby holds a tiny trophy at a finish line while parents and onlookers cheer.",
+      "referenceSearch": ["Diaper Derby 1940s", "baby crawling contest fair"]
+    },
+    {
+      "title": "Lures and soft track",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a short strip of soft carpet lane, a rattle, a small teddy, a baby biscuit, a phone, a teething ring and a tiny finish ribbon. The rattle is vermilion. No people, no text.",
+      "famousFor": "Toys and snacks used as lures are the secret weapon of every parent at the finish.",
+      "alt": "Neat illustration of a soft lane strip, a vermilion rattle, a teddy, a biscuit, a phone and a teething ring.",
+      "referenceSearch": ["baby toys rattle", "baby crawling mat"]
+    }
+  ]
+}

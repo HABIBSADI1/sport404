@@ -1,0 +1,37 @@
+{
+  "slug": "outhouse-racing",
+  "scenes": [
+    {
+      "title": "Outhouses on skis",
+      "kind": "hero",
+      "description": "Wide snowy main street lined with cheering spectators in winter coats. Three little outdoor-toilet sheds on skis race down the packed snow, each pushed by a team in costumes, Pip leaning out of a door waving. Pine trees and a banner without text frame the scene. The outhouse in front is vermilion.",
+      "famousFor": "Small outdoor-toilet sheds sliding down a snowy street with costumed pushers is the funniest picture of the sport.",
+      "alt": "Cartoon teams push small toilet sheds on skis along a snowy street as spectators cheer.",
+      "referenceSearch": ["Trenary Outhouse Classic", "outhouse race Michigan"]
+    },
+    {
+      "title": "Rider inside",
+      "kind": "action",
+      "description": "Close view of an outhouse shed with the door open: Dot in a helmet sits on the toilet seat clutching a roll of toilet paper high like a flag while Bram and Moss push from behind, snow flying from the skis. The crescent moon cut-out in the door is a small detail. The roll of paper is vermilion.",
+      "famousFor": "A rider seated inside with a roll of toilet paper while the crew pushes is the sport's delightfully silly core.",
+      "alt": "A cartoon rider in a helmet sits inside a racing outhouse holding toilet paper while two teammates push it.",
+      "referenceSearch": ["outhouse race", "Fur Rondy outhouse race"]
+    },
+    {
+      "title": "Klondike finish line",
+      "kind": "moment",
+      "description": "A gold-rush town street with wooden false-front buildings: a wheeled outhouse crossing a finish line made of toilet paper streamers, crowds in old-time costumes, a red lantern held up by a small dog-sled flag. Pip and Dot cheer. Vermilion paper streamer.",
+      "famousFor": "A finish line made of toilet paper in an old gold-rush street is the quirkiest sight of the Yukon race.",
+      "alt": "A cartoon wheeled outhouse crosses a toilet paper finish line on a gold-rush town street as costumed crowds cheer.",
+      "referenceSearch": ["Dawson City outhouse races", "Dawson City Klondike street"]
+    },
+    {
+      "title": "Outhouse racer kit",
+      "kind": "detail",
+      "description": "A field-guide still life on empty paper: a small plywood outhouse on skis, a toilet seat, a roll of toilet paper, a helmet, a pair of ski poles and a red lantern. Neatly arranged with arrows only (no lettering). Vermilion lantern.",
+      "famousFor": "A toilet seat, a roll of paper and a shed on skis make up a racing outhouse.",
+      "alt": "A tidy illustration of an outhouse on skis, a toilet seat, a roll of paper, a helmet, poles and a lantern.",
+      "referenceSearch": ["outhouse", "toilet paper roll"]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "polish-dragon-boat-racing",
+  "scenes": [
+    {
+      "title": "Tug of oars",
+      "kind": "hero",
+      "description": "Wide lake scene with a long dragon boat floating dead-centre: the front half of paddlers faces forward and the back half faces the other way, both groups paddling hard in opposite directions. A centre line of buoys crosses the water, and spectators cheer from a jetty. Pip, Dot and Moss paddle on one side. The boat's dragon head is vermilion.",
+      "famousFor": "Two crews sitting in one dragon boat and paddling in opposite directions is the image that made it famous.",
+      "alt": "Cartoon crews in one dragon boat face opposite ways and paddle hard against each other beside a line of buoys.",
+      "referenceSearch": ["Polish dragon boat tug of war Olsztyn", "dragon boat tug of oars"]
+    },
+    {
+      "title": "Backwards surge",
+      "kind": "action",
+      "description": "Close view of the boat tilting, Bram with his bushy moustache digging a paddle deep while Dot behind him leans back, water spraying from every blade, the boat nose pointing slightly up. Two crews in life jackets strain in opposite directions, one side clearly gaining. The paddles are vermilion.",
+      "famousFor": "The violent rocking as both crews pull hard against each other is the thrill of the contest.",
+      "alt": "A cartoon crew leans hard on paddles as a dragon boat tilts in a spray of water.",
+      "referenceSearch": ["dragon boat race paddling", "dragon war Poland"]
+    },
+    {
+      "title": "Over the centre line",
+      "kind": "moment",
+      "description": "The decisive moment: the boat's middle crosses the buoy line, one crew cheering with paddles raised, the other drooping. The judge on a pontoon waves a flag, spectators erupt on the shore, and a gull flaps by. The flag is vermilion.",
+      "famousFor": "The moment the boat crosses the centre line decides the winner of the tug.",
+      "alt": "A cartoon dragon boat crosses a line of buoys as one crew raises paddles and a judge waves a flag.",
+      "referenceSearch": ["dragon boat festival Poland", "Olsztyn lake dragon boat"]
+    },
+    {
+      "title": "Crew kit",
+      "kind": "detail",
+      "description": "A field-guide still life on empty paper: a long dragon boat outline with a dragon head, a pair of paddles, a life jacket, a drum, a flag and a buoy line. Neatly arranged with arrows only (no lettering). Vermilion dragon head.",
+      "famousFor": "A shared dragon boat and paddles are all that two crews need for a tug of oars.",
+      "alt": "A tidy illustration of a dragon boat outline, paddles, a life jacket, a drum, a flag and buoys.",
+      "referenceSearch": ["dragon boat paddle", "dragon boat drum"]
+    }
+  ]
+}

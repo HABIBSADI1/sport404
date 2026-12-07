@@ -1,0 +1,50 @@
+{
+  "slug": "birdman-rally",
+  "scenes": [
+    {
+      "title": "Leaping off the pier end",
+      "kind": "hero",
+      "description": "Wide view of a seaside pier jutting into a blue sea, with a ramp at the end. A series of home-made flying machines in mid-air: Pip in a stripy hang glider, Dot flapping a pair of cardboard wings, Bram in a gigantic bird costume, Moss in a paper plane. Rescue boats and swimmers wait below. A cheering crowd lines the pier. Vermilion is Pip's glider wing.",
+      "famousFor": "Ordinary people in home-built wings launching off the end of a pier is the gleeful image of every birdman rally.",
+      "alt": "A cartoon flyer in a helmet glides off the end of a pier under a striped home-made hang glider while costumed flyers queue for their turn.",
+      "referenceSearch": [
+        "Bognor Birdman",
+        "birdman rally pier",
+        "Worthing Birdman"
+      ]
+    },
+    {
+      "title": "The take-off run",
+      "kind": "action",
+      "description": "Tight view of Pip sprinting down a wooden launch ramp in a handmade glider with wide fabric wings and a bamboo frame, arms outstretched and mouth open, a starter with a flag at the ramp edge and the sea waiting below. Vermilion is the glider fabric.",
+      "famousFor": "The last frantic run down the ramp and leap into the air is the thrilling instant of every flight.",
+      "alt": "A helmeted cartoon flyer runs down the launch ramp in a bamboo-framed glider as a starter waves a flag and rescue swimmers wait below.",
+      "referenceSearch": [
+        "birdman launch ramp",
+        "pier end launch glider"
+      ]
+    },
+    {
+      "title": "A splashdown to remember",
+      "kind": "moment",
+      "description": "A fancy-dress birdman in an enormous fluffy bird costume and flapping cardboard wings splashes down in the sea in a big halftone spray, rescue swimmers paddling toward him with floats, a rescue boat and a cheering crowd on the pier. Seagulls wheel above. Vermilion is the costume's beak.",
+      "famousFor": "Comic costumes and splashing down in the sea is as much the tradition as any record flight.",
+      "alt": "A cartoon birdman in a helmet and fluffy bird costume splashes into the sea as rescue swimmers paddle over on floats.",
+      "referenceSearch": [
+        "birdman rally splash",
+        "birdman fancy dress sea"
+      ]
+    },
+    {
+      "title": "Wings and flying machines",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a small hang glider frame with a wing, a pair of cardboard wings, a helmet, a rescue ring, a tape measure and a flag, laid out neatly with small arrows and no lettering. Vermilion is the glider wing.",
+      "famousFor": "Home-made wings and a rescue ring sum up how flimsy and brave a birdman flight is.",
+      "alt": "A tidy illustration of a hang glider, cardboard wings, a helmet, a rescue ring, a tape measure and a flag.",
+      "referenceSearch": [
+        "hang glider",
+        "rescue ring lifebuoy"
+      ]
+    }
+  ]
+}

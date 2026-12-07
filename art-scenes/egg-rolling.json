@@ -1,0 +1,37 @@
+{
+  "slug": "egg-rolling",
+  "scenes": [
+    {
+      "title": "Eggs down the hill",
+      "kind": "hero",
+      "description": "A grassy park hillside at Easter with a few trees. A crowd of cartoon children and families at the top roll brightly decorated eggs down the slope, eggs bouncing and rolling in lines, Pip, Dot and Moss lying on the grass cheering, Bram hands out eggs from a basket. A vermilion egg leads the race at the bottom.",
+      "famousFor": "Dyed eggs racing down a grassy slope at Easter is the heart of the pace-egging tradition.",
+      "alt": "Cartoon children and families rolling decorated eggs down a grassy hillside at Easter while a vermilion egg leads.",
+      "referenceSearch": ["Avenham Park egg rolling Preston", "Easter egg rolling hill"]
+    },
+    {
+      "title": "Spoon push on the lawn",
+      "kind": "action",
+      "description": "A wide green lawn with a rope lane. Children in a line, among them Pip and Dot, kneel and push eggs forward with long-handled spoons, concentrating hard, one egg wobbling off course. Bram stands by with a whistle. Spring blossom trees behind. Pip's spoon is vermilion.",
+      "famousFor": "Pushing an egg across the lawn with a long-handled spoon is the White House version of the tradition.",
+      "alt": "Cartoon children kneeling in a line pushing eggs across a lawn with long-handled spoons.",
+      "referenceSearch": ["White House Easter Egg Roll", "Easter egg roll spoon children"]
+    },
+    {
+      "title": "Painting the eggs",
+      "kind": "moment",
+      "description": "A cosy kitchen table scene before the roll: Moss, Dot and Pip dip hard-boiled eggs in colourful dye cups and paint patterns with brushes, onion skins and flowers on a cloth. A finished tray of eggs sits to one side, one vermilion egg highlighted. No text.",
+      "famousFor": "Dyeing eggs with onion skins and paint for the roll is a beloved part of the Easter custom.",
+      "alt": "Cartoon children dyeing and painting hard-boiled eggs on a kitchen table, with a tray of decorated eggs beside them.",
+      "referenceSearch": ["decorating Easter eggs", "onion skin dyed eggs"]
+    },
+    {
+      "title": "Egg basket and spoon",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a basket of decorated eggs, a long-handled spoon, a paintbrush, a dye cup, a small ribbon and a few spring flowers. One egg is vermilion. No people, no text.",
+      "famousFor": "A basket of painted eggs is the simple symbol of the Easter egg roll.",
+      "alt": "Neat illustration of a basket of decorated eggs with one vermilion egg, a long spoon, a brush, a dye cup and spring flowers.",
+      "referenceSearch": ["Easter eggs basket", "painted eggs"]
+    }
+  ]
+}

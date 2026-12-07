@@ -1,0 +1,37 @@
+{
+  "slug": "ferret-legging",
+  "scenes": [
+    {
+      "title": "The village show is ready",
+      "kind": "hero",
+      "description": "A summer village show field on a Yorkshire hillside: a tent with bunting, a trestle table with a stopwatch and a ribbon, a hay bale seat, and a crowd of bean-shaped spectators in flat caps and woollen scarves standing in silhouette, drinking tea. A distant stone wall. A vermilion rosette on the table. No contestants, no animals.",
+      "famousFor": "A hill-country show with a crowd and a stopwatch on a table is the setting of the old endurance contests.",
+      "alt": "Cartoon village show field with a tent, bunting, a trestle table with a stopwatch and rosette and a crowd of onlookers in caps.",
+      "referenceSearch": ["Holmfirth village show", "Yorkshire agricultural show tent"]
+    },
+    {
+      "title": "Tied at the ankle",
+      "kind": "action",
+      "description": "A pair of empty white trousers laid out flat on a table, ankle cuffs tied tightly with string, a belt buckled at the waist, beside a stopwatch and a flat cap. A vermilion string at the ankles. No person, no animal, no text.",
+      "famousFor": "Trousers tied at the ankles and buckled at the belt are the signature preparation for the stunt.",
+      "alt": "Illustration of empty white trousers laid on a table with ankles tied by vermilion string, a belt, a stopwatch and a flat cap.",
+      "referenceSearch": ["white trousers laid out", "Yorkshire flat cap"]
+    },
+    {
+      "title": "The record clock",
+      "kind": "moment",
+      "description": "A close view of a big stopwatch on a trestle table beside a trophy cup and a framed ribbon, with a handwritten-style scoreboard drawn with tally marks only. Behind it a quiet summer hillside show and a line of crowd silhouettes in caps. The ribbon is vermilion. No people in detail, no animals, no text, no numbers.",
+      "famousFor": "The legendary five-and-a-half-hour record, set at a Yorkshire show, is the best-known number in the sport.",
+      "alt": "Illustration of a large stopwatch, a trophy and a vermilion ribbon on a table with show-goers in silhouette behind.",
+      "referenceSearch": ["stopwatch trophy table", "Pennine Show Holmfirth"]
+    },
+    {
+      "title": "A ferret's rest",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a woven basket with a soft blanket and a sleepy calm cartoon ferret curled up inside, a water bowl, a small toy and a flat cap. The blanket is vermilion. No contestant, no trousers, no text.",
+      "famousFor": "The ferret is the unlikely star of the sport, shown here safe and calm in its basket.",
+      "alt": "Neat illustration of a calm sleepy ferret in a basket with a vermilion blanket, a water bowl, a toy and a flat cap.",
+      "referenceSearch": ["ferret basket", "ferret sleeping"]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "bed-racing",
+  "scenes": [
+    {
+      "title": "Beds on the cobbles",
+      "kind": "hero",
+      "description": "Wide view of a steep cobbled street in an old English town with stone cottages and bunting. Three decorated beds on small wheels rush downhill, each pushed by five runners in fancy dress while a passenger in a nightcap sits upright on the mattress holding on. A crowd lines the pavement. A river bridge in the distance. Vermilion is the lead bed's blanket.",
+      "famousFor": "Teams in fancy dress pushing wheeled beds with passengers through a town centre is the image that defines bed racing.",
+      "alt": "Two cartoon teams of six in pyjamas and onesies push wheeled beds with helmeted passengers down a cobbled town street lined with spectators.",
+      "referenceSearch": [
+        "Great Knaresborough Bed Race",
+        "bed race Knaresborough",
+        "bed racing river"
+      ]
+    },
+    {
+      "title": "Hurry, the horn is blaring",
+      "kind": "action",
+      "description": "Close view of Dot and Pip running hard at the back of a bed, hands on the frame, mouths wide, while Moss as passenger in a nightcap and helmet blows a horn and clutches a teddy. The bed has four tiny wheels and a canopy. Motion lines trail behind. Vermilion is the blanket.",
+      "famousFor": "Runners shoving a rattling bed along with the passenger blasting a horn is the chaotic core of the race.",
+      "alt": "Cartoon runners push a wheeled bed while the passenger in a nightcap blows a horn.",
+      "referenceSearch": [
+        "bed race runners",
+        "Knaresborough Bed Race team"
+      ]
+    },
+    {
+      "title": "The river splash finish",
+      "kind": "moment",
+      "description": "At a river bank: the team wades into shallow water pushing a floating bed with its passenger aboard in a lifejacket and helmet, flotation drawn as a blue-painted base, fancy-dress costumes soaking, spectators on the bank with raised arms. A bridge and willow trees behind. Vermilion is the bed's blanket.",
+      "famousFor": "Pushing the bed through the river is the soggy final test that gives the race its finish.",
+      "alt": "Six cartoon runners in pyjamas wade through a river pushing a bed with a passenger in a helmet and lifejacket.",
+      "referenceSearch": [
+        "bed race river Nidd",
+        "Knaresborough bed race river"
+      ]
+    },
+    {
+      "title": "Bed, wheels and hooter",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a bed frame on four small wheels with a canopy, a pillow, a teddy bear, a hooter horn, a helmet, a lifejacket and a nightcap, arranged neatly with small arrows and no lettering. Vermilion is the horn.",
+      "famousFor": "A wheeled bed, a helmet and a hooter are the only kit rules ask of a racing team.",
+      "alt": "A tidy illustration of a canopy bed on wheels, a pillow, a teddy bear, a horn, a helmet, a lifejacket and a nightcap.",
+      "referenceSearch": [
+        "bed on wheels race",
+        "air horn"
+      ]
+    }
+  ]
+}

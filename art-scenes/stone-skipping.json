@@ -1,0 +1,37 @@
+{
+  "slug": "stone-skipping",
+  "scenes": [
+    {
+      "title": "Skipping across a still lake",
+      "kind": "hero",
+      "description": "Wide calm lake at morning with misty hills behind and a pebbly shore. Pip, Dot and Bram stand in a row in side-on throwing poses; a flat stone skips across the water in a long chain of small hops, each marked with a neat ring. Moss crouches nearby counting on his fingers. Vermilion stone and ripples are the key colour.",
+      "famousFor": "A stone bouncing across still water in a chain of rings is the image everyone knows.",
+      "alt": "Cartoon throwers on a lake shore as a stone skips across the still water leaving a chain of rings.",
+      "referenceSearch": ["skipping stones", "Easdale quarry"]
+    },
+    {
+      "title": "The low sidearm throw",
+      "kind": "action",
+      "description": "Close view of Dot crouched low, one knee bent, arm swung out sideways, a flat vermilion stone just leaving her fingers with a spin line, ponytail swinging. Skimming water at the bottom of the frame.",
+      "famousFor": "A low sidearm flick with spin is the technique behind a long run of skips.",
+      "alt": "A cartoon girl crouches low and flicks a flat stone sideways towards the water.",
+      "referenceSearch": ["stone skipping technique", "skipping stones"]
+    },
+    {
+      "title": "World stone skimming on Easdale",
+      "kind": "moment",
+      "description": "A former slate quarry on a small Scottish island, flooded with water and ringed by stone walls, a line of competitors in colourful jackets taking turns, a judge on a ledge with a measuring flag, spectators on stone terraces and a ferry in the distance. Vermilion stone mid-skip is the key colour.",
+      "famousFor": "A flooded slate quarry on Easdale Island is the setting of the World Stone Skimming Championships.",
+      "alt": "Cartoon competitors skim stones across a flooded slate quarry with spectators on stone ledges.",
+      "referenceSearch": ["Easdale Island slate quarry", "World Stone Skimming Championships"]
+    },
+    {
+      "title": "Choosing the perfect stone",
+      "kind": "detail",
+      "description": "A tidy still life on empty paper: a handful of flat, round, smooth pebbles in a row from poor to perfect, one in vermilion, a rolled up wristband and a small ribbon medal. No people, no text, small arrows. Vermilion pebble is the key colour.",
+      "famousFor": "A flat, smooth, palm-sized stone is the secret of a long skip.",
+      "alt": "Neat illustration of flat pebbles in a row with one red pebble and a small medal.",
+      "referenceSearch": ["flat skipping stones pebbles", "skimming stone"]
+    }
+  ]
+}

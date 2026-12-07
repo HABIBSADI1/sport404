@@ -1,0 +1,37 @@
+{
+  "slug": "wheelchair-rugby",
+  "scenes": [
+    {
+      "title": "Collision at the key",
+      "kind": "hero",
+      "description": "Wide view of a bright indoor arena. Cartoon players in sports wheelchairs with bumpers and wings, Pip, Moss and Dot, collide near a marked key area at the end of a basketball-style court while Bram carries a ball in his lap towards the goal line. Bits of motion lines and a few sparks show the impact. A cartoon crowd waves simple flags. Plain kit, no logos.",
+      "famousFor": "The full-contact clash of armoured chairs near the goal line is the sport most iconic image.",
+      "alt": "Cartoon players in armoured sports wheelchairs collide near the goal line as one rolls forward holding a ball.",
+      "referenceSearch": ["wheelchair rugby Paralympic", "wheelchair rugby match"]
+    },
+    {
+      "title": "Over the line",
+      "kind": "action",
+      "description": "Close view of Bram crossing the goal line between two cones with a volleyball held on his lap, his chair tilted slightly with a big grin. Moss, a defender, tries to block with his bumper from the side. A referee with a raised arm signals a goal and a tiny scoreboard glows in colours only.",
+      "famousFor": "Rolling across the goal line with the ball in control is how every goal is scored.",
+      "alt": "A cartoon player in a sports wheelchair rolls over a goal line between cones holding a ball while a defender chases.",
+      "referenceSearch": ["wheelchair rugby goal", "wheelchair rugby scoring"]
+    },
+    {
+      "title": "The pick that opens the lane",
+      "kind": "moment",
+      "description": "Two cartoon chairs lock together at the edge of the key, with Dot, a low-pointer, pinning a defender chair while Pip, the ball carrier, slips past on the outside. Arrows drawn as simple curved lines show the movement. A coach on the sideline waves a clipboard with a simple diagram and no words.",
+      "famousFor": "The teamwork of a low-pointer setting a pick for a ball carrier shows what makes the sport a team game.",
+      "alt": "Two cartoon wheelchairs lock at the edge of a key area while a teammate rolls past holding a ball.",
+      "referenceSearch": ["wheelchair rugby pick", "wheelchair rugby defence"]
+    },
+    {
+      "title": "A rugby chair and ball",
+      "kind": "detail",
+      "description": "A field-guide style still life on empty paper: a sports wheelchair with front bumper, side wings and spoke guards, a soft volleyball, a pair of grippy gloves, a roll of tape and a pair of small cones. Neatly arranged, labels shown as arrows only and no lettering.",
+      "famousFor": "The armoured chair with its bumper and wings is the equipment that defines the sport.",
+      "alt": "A neat illustration of a sports wheelchair with bumper and wings, a volleyball, gloves, tape and small cones on paper.",
+      "referenceSearch": ["wheelchair rugby chair", "wheelchair rugby equipment"]
+    }
+  ]
+}

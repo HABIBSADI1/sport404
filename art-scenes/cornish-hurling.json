@@ -1,0 +1,37 @@
+{
+  "slug": "cornish-hurling",
+  "scenes": [
+    {
+      "title": "A parish after one silver ball",
+      "kind": "hero",
+      "description": "A narrow Cornish town street with granite houses and a church tower. A packed mass of cartoon players, townsmen and countrymen, surge in a rolling scrum across the cobbles, one runner breaking free with a small shining silver ball held high. Pip, Dot, Moss and Bram among them. Spectators lean from windows. The silver ball is vermilion-ringed.",
+      "famousFor": "A whole parish chasing one small silver ball through the streets is the heart of St Columb hurling.",
+      "alt": "Cartoon townsmen and countrymen surging through a Cornish street after a small silver ball while spectators watch from windows.",
+      "referenceSearch": ["St Columb hurling", "Cornish hurling Shrove Tuesday"]
+    },
+    {
+      "title": "Throw-up at the square",
+      "kind": "action",
+      "description": "Close view: a person in the middle of a ring of eager players throws a shining silver ball high into the air at the start of the game, hands thrown up, mouths open mid-cry. Bram looms nearest, Pip leaps. Dot and Moss are crouched, ready to chase. The ball is vermilion-ringed.",
+      "famousFor": "The throw-up with the cry 'Town and Country do your best' starts the hurl.",
+      "alt": "Cartoon players ring a person throwing a silver ball high into the air to start a Cornish hurling match.",
+      "referenceSearch": ["St Columb Major hurling throw-up", "hurling silver ball Cornwall"]
+    },
+    {
+      "title": "Over the parish line",
+      "kind": "moment",
+      "description": "A granite trough in an open green field, the goal of the game, with a muddy runner, Dot, dropping the silver ball into it with arms raised. Pip, Moss and Bram run behind her, others flop in the grass. A distant church tower and hedgerows. A small crowd waves. The trough rim is vermilion.",
+      "famousFor": "Carrying the ball to a granite trough a mile from town wins the game.",
+      "alt": "A cartoon runner placing a silver ball in a granite trough in a field while exhausted players and onlookers follow.",
+      "referenceSearch": ["granite trough St Columb hurling goal", "Cornish hurling goal"]
+    },
+    {
+      "title": "The silver ball",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a shining silver ball with an applewood core cut open beside it, a ring of chased silver bands, a small granite trough, a ribbon and a wooden mallet. The ribbon is vermilion. No people, no text.",
+      "famousFor": "The hand-made silver ball is the prized object of the game.",
+      "alt": "Neat illustration of a silver ball with a cut-open applewood core, a small granite trough, a vermilion ribbon and a wooden mallet.",
+      "referenceSearch": ["silver hurling ball Cornwall", "St Columb Major hurling ball"]
+    }
+  ]
+}

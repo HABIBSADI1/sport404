@@ -1,0 +1,37 @@
+{
+  "slug": "volcano-surfing",
+  "scenes": [
+    {
+      "title": "Down the black cone",
+      "kind": "hero",
+      "description": "Wide view of a steep black volcano slope with a thin trail of ash and a few climbers walking up in a line. Pip slides down sitting on a thin board, rope handle in his fists, dust trailing behind him, while Dot stands upright on a board nearby. Hills and a plume of cloud behind. Vermilion board and jumpsuit.",
+      "famousFor": "Riders in jumpsuits sliding down a black ash slope at speed is the image of volcano boarding.",
+      "alt": "Cartoon riders slide down a steep black volcanic slope on thin boards in a cloud of dust.",
+      "referenceSearch": ["Cerro Negro volcano boarding", "volcano boarding Nicaragua"]
+    },
+    {
+      "title": "Sit and slide",
+      "kind": "action",
+      "description": "Close view of Pip seated on a plywood board, goggles on his head, jumpsuit billowing, a rope handle in both hands and feet raised, a wedge of ash flying up behind, rocks scattered. Vermilion board.",
+      "famousFor": "Holding on to the rope handle and flying down loose ash is the thrill of the sport.",
+      "alt": "A cartoon rider sits on a plywood board, gripping a rope handle, sliding down loose ash.",
+      "referenceSearch": ["volcano boarding", "Cerro Negro ash slope"]
+    },
+    {
+      "title": "The climb up",
+      "kind": "moment",
+      "description": "A line of cheerful hikers in jumpsuits, goggles and gloves climb a steep ash trail carrying boards on their backs, a guide Moss leading, with the black cone and a small steam plume above. A few small tents or a hut at the base. Vermilion boards.",
+      "famousFor": "Carrying your board up the steep ash cone is the long first half of every ride.",
+      "alt": "Cartoon hikers in jumpsuits carry boards up a steep black volcanic slope.",
+      "referenceSearch": ["Cerro Negro hike", "Nicaragua volcano hike"]
+    },
+    {
+      "title": "Board, suit and goggles",
+      "kind": "detail",
+      "description": "Still life on empty paper: a thin plywood board with a rope handle, a jumpsuit, goggles, gloves and sturdy shoes, neatly arranged. Arrows only for labels. Vermilion board is the key colour.",
+      "famousFor": "The thin sled-like board and sturdy protective kit are what make the descent possible.",
+      "alt": "A tidy illustration of a plywood board, jumpsuit, goggles, gloves and shoes on plain paper.",
+      "referenceSearch": ["volcano boarding board", "goggles gloves jumpsuit"]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "land-diving",
+  "scenes": [
+    {
+      "title": "The naghol tower",
+      "kind": "hero",
+      "description": "Wide view of a tropical forest clearing on Pentecost Island. A tall hand-built wooden tower of lashed timber stands against a green hill, vines coiled on its platforms. Villagers in traditional clothing gather at its base, drums and ferns around. A vermilion banner of leaves flutters. Respectful, ceremonial, dignified.",
+      "famousFor": "The tall wooden tower is the symbol of Pentecost land diving.",
+      "alt": "A cartoon tall wooden tower in a forest clearing with villagers gathered below.",
+      "referenceSearch": ["Land diving Pentecost Island", "Naghol Vanuatu"]
+    },
+    {
+      "title": "Vines tied to ankles",
+      "kind": "action",
+      "description": "Close view of an elder carefully tying a long vine around the ankle of a diver standing at a tower platform, other participants watching with respect. Vermilion is the vine.",
+      "famousFor": "Binding the vines to the ankles sets the dive in motion.",
+      "alt": "A cartoon elder tying a vine to a diver's ankle on a tower platform.",
+      "referenceSearch": ["Pentecost Island land diving", "Naghol"]
+    },
+    {
+      "title": "Harvest ritual dance",
+      "kind": "moment",
+      "description": "Ground-level scene: villagers sing and dance in a ring around the tower with ferns, drums and feathered headpieces, soft earth cleared in front. Pip and Dot as visitors watch from the edge. Vermilion is a headdress feather.",
+      "famousFor": "The dive is a yam harvest ritual, shown with song and dance.",
+      "alt": "A cartoon ring of villagers dancing around a wooden tower with drums and ferns.",
+      "referenceSearch": ["Naghol Pentecost", "Vanuatu yam festival"]
+    },
+    {
+      "title": "Tower and vines",
+      "kind": "detail",
+      "description": "Still life on empty paper: a bundle of lashed timber poles, coiled vines, a yam, a drum, a feather and a spade. Arrows only. Vermilion is the vine coil.",
+      "famousFor": "The vines and timber tower are what the tradition is built from.",
+      "alt": "A neat illustration of timber poles, coiled vines, a yam, a drum and a feather.",
+      "referenceSearch": ["Pentecost Island Vanuatu", "yam harvest"]
+    }
+  ]
+}

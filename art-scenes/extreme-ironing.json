@@ -1,0 +1,37 @@
+{
+  "slug": "extreme-ironing",
+  "scenes": [
+    {
+      "title": "Pressing on the peak",
+      "kind": "hero",
+      "description": "A rocky mountain ridge under a wide sky with snowy peaks. On a flat ledge Moss in a helmet stands calmly ironing a shirt on a folding board, rope tied to his harness, while Pip and Dot watch from nearby with climbing gear and Bram holds the rope. A valley and clouds below. The shirt is vermilion.",
+      "famousFor": "A person calmly ironing a shirt in an impossible place, such as a mountain ledge, is the sport's signature joke.",
+      "alt": "Cartoon climber ironing a vermilion shirt on a board on a mountain ledge while friends hold a rope and watch.",
+      "referenceSearch": ["extreme ironing mountain", "extreme ironing"]
+    },
+    {
+      "title": "Underwater press",
+      "kind": "action",
+      "description": "Cutaway of a swimming pool or sea: Dot in a snorkel mask and flippers floats beside a folding ironing board anchored to the bottom, pressing a tea towel with an iron, bubbles rising in circles. Simple fish shapes and wavy lines. Bram waves from the surface. The iron is vermilion.",
+      "famousFor": "Ironing underwater shows how far ironists will go for the perfect crease.",
+      "alt": "Cartoon diver in a mask and flippers pressing a cloth on an ironing board underwater with bubbles rising and fish nearby.",
+      "referenceSearch": ["underwater ironing", "extreme ironing diving"]
+    },
+    {
+      "title": "Ironing across the gorge",
+      "kind": "moment",
+      "description": "A deep gorge with a rope bridge or abseil line. A tiny Pip sits suspended in a harness above a drop with an ironing board clipped beside him, pressing a flag, while Moss and Dot cheer from the cliff top and Bram holds the line. Cliff textures and a river far below. The flag is vermilion.",
+      "famousFor": "Ironing a flag across a gorge won an international trophy, a high point of the sport.",
+      "alt": "Cartoon ironist suspended over a gorge in a harness pressing a vermilion flag while friends cheer from the cliff top.",
+      "referenceSearch": ["extreme ironing gorge", "extreme ironing championship"]
+    },
+    {
+      "title": "The ironist's kit",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a folding ironing board, an iron with a coiled cable, a creased shirt, a climbing helmet, a rope coil and a carabiner. The shirt is vermilion. No people, no text.",
+      "famousFor": "A folding board and a household iron carried to a wild place are the sport's odd kit.",
+      "alt": "Neat illustration of a folding ironing board, an iron, a vermilion shirt, a helmet, a rope and a carabiner.",
+      "referenceSearch": ["ironing board iron", "climbing helmet rope"]
+    }
+  ]
+}

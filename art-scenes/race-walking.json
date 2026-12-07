@@ -1,0 +1,37 @@
+{
+  "slug": "race-walking",
+  "scenes": [
+    {
+      "title": "A road race under watchful eyes",
+      "kind": "hero",
+      "description": "Wide view of a tree-lined city road with a looping course. Pip, Dot and Moss stride in a tight bunch with exaggerated hip swing, arms bent. A judge in a bib stands at the kerb with a small paddle. A few cartoon spectators with flags line the barrier. Vermilion paddle is the key colour.",
+      "famousFor": "Judges watching walkers on a loop road course is the everyday image of the sport.",
+      "alt": "Cartoon race walkers stride along a road past a judge holding a paddle while spectators watch.",
+      "referenceSearch": ["Race walking Olympic Games", "Racewalking road course"]
+    },
+    {
+      "title": "Heel down, knee straight",
+      "kind": "action",
+      "description": "Close side-on view of Dot mid-stride, front heel touching the ground, front leg straight, back toe still on the ground, arms bent at right angles. Light motion lines trail behind. Pip jogs beside her, clearly lifting off, with a small cloud of surprise above his head.",
+      "famousFor": "The straight leg and constant ground contact are the two rules that define race walking.",
+      "alt": "A cartoon walker strides with a straight front leg and heel down while another figure beside her lifts off the ground.",
+      "referenceSearch": ["Race walking technique", "Racewalker stride"]
+    },
+    {
+      "title": "The red paddle",
+      "kind": "moment",
+      "description": "A walker, Pip, stops at the roadside as a judge holds up a large red paddle. Moss stands as a second judge with a clipboard. Pip's hands are raised in dismay, his sweatband askew. A cheering crowd behind a barrier looks on. No text on any item.",
+      "famousFor": "The disqualification near the finish is race walking's most dramatic and heartbreaking moment.",
+      "alt": "A cartoon walker stops dismayed as a judge holds up a red paddle while a crowd watches behind a barrier.",
+      "referenceSearch": ["Race walking disqualification", "Race walking judge"]
+    },
+    {
+      "title": "The walker's kit",
+      "kind": "detail",
+      "description": "A field-guide style still life on empty paper: a pair of lightweight shoes, a race bib with only a simple pictogram, a red paddle and a white paddle, a water bottle, a sponge and a small stopwatch. Neatly arranged with arrows only and no lettering.",
+      "famousFor": "Judges' paddles and light shoes are the tools of the sport.",
+      "alt": "A neat illustration of light shoes, a race bib, red and white paddles, a water bottle, a sponge and a stopwatch.",
+      "referenceSearch": ["Race walking shoes", "Race walking judge paddle"]
+    }
+  ]
+}

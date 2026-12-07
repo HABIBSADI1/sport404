@@ -1,0 +1,37 @@
+{
+  "slug": "tombstoning",
+  "scenes": [
+    {
+      "title": "Leap from the harbour wall",
+      "kind": "hero",
+      "description": "Wide seaside view: a stone harbour wall and pier on the left, a calm sea below. Pip, Dot and Bram stand in a row on the wall edge while Moss, arms straight at his sides, drops feet-first and rigid mid-air above the water. A few spectators in clothes lean on a railing, a lifebuoy hangs on a post. Vermilion beanie on Pip and the lifebuoy are the key colour.",
+      "famousFor": "The rigid, upright feet-first drop from a pier or harbour wall gives the activity its gravestone name.",
+      "alt": "Cartoon friends on a harbour wall watch a tall friend drop feet-first and stiff into the sea.",
+      "referenceSearch": ["tombstoning harbour wall jump", "jumping off pier into sea"]
+    },
+    {
+      "title": "Straight as a headstone",
+      "kind": "action",
+      "description": "Close view of Moss falling in mid-air above the sea, body stiff and upright, feet together, arms pressed to his sides, round glasses catching the light, a few splash lines below. A small gull flies past. Empty sky and sea give breathing space; the lifebuoy-red band on a pier post is the vermilion accent.",
+      "famousFor": "The straight, stiff body shape is exactly what the name tombstoning describes.",
+      "alt": "A cartoon figure falls feet-first with a straight body above the sea, with a few splash marks below.",
+      "referenceSearch": ["tombstoning jump", "cliff jumping feet first"]
+    },
+    {
+      "title": "The warning on the cliff top",
+      "kind": "moment",
+      "description": "A quiet cliff top above the sea with nobody jumping: a coastguard sign shown only as a red triangle with a wave symbol, a lifebuoy on a post, a rope barrier and a tiny lifeboat on the water far below. Pip and Dot stand back from the edge reading the sign, thinking. Vermilion triangle and lifebuoy are key colour.",
+      "famousFor": "Coastguards and lifeboat crews warn against jumping, so the warning sign at the edge is part of the scene.",
+      "alt": "Two cartoon friends step back from a cliff edge beside a warning sign and lifebuoy, with a lifeboat far below.",
+      "referenceSearch": ["Plymouth Hoe diving platform", "coastguard warning sign cliff"]
+    },
+    {
+      "title": "Cold water and a rescue kit",
+      "kind": "detail",
+      "description": "Neat still life on empty paper: a lifebuoy ring, a coiled rescue rope, a thermometer showing cold water as a small blue bulb, a folded towel, a whistle and a rescue throw bag. Drawn tidy, labels shown as simple arrows only, no lettering. Vermilion lifebuoy is the key colour.",
+      "famousFor": "Safety gear and cold water are the real story behind the jump.",
+      "alt": "A tidy illustration of a lifebuoy, rescue rope, thermometer, towel, whistle and throw bag on plain paper.",
+      "referenceSearch": ["lifebuoy ring", "rescue throw bag"]
+    }
+  ]
+}

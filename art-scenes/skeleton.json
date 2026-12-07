@@ -1,0 +1,37 @@
+{
+  "slug": "skeleton",
+  "scenes": [
+    {
+      "title": "Head-first through the curve",
+      "kind": "hero",
+      "description": "Wide view of an icy track curving through a snowy mountain bend. Dot lies face down on a tiny sled, chin just above the ice, speeding through the wall of the curve with a small spray of ice. Pip and Moss watch from behind a safety barrier with a timing board shown only as bars. A pine tree and mountain ridge mark the place. Vermilion sled is the key colour.",
+      "famousFor": "A rider flat on their stomach, head first, skimming a curved ice track is the image that defines skeleton.",
+      "alt": "A cartoon rider lying face down on a small sled skims through a curve on an icy track while friends watch from behind a barrier.",
+      "referenceSearch": ["skeleton sled track curve", "skeleton bobsleigh track slider"]
+    },
+    {
+      "title": "The push and the dive",
+      "kind": "action",
+      "description": "Close view at the start gate: Pip sprints bent forward beside the sled, one hand on the frame, spiked shoes biting the ice, about to dive onto it. Track walls and a starting beam frame the scene, with small speed lines behind.",
+      "famousFor": "The sprint and dive onto the sled at the start sets up the whole run and is a signature moment of the sport.",
+      "alt": "A cartoon athlete sprints beside a tiny sled, about to dive onto it at the top of an ice track.",
+      "referenceSearch": ["skeleton start push", "skeleton sled start dive"]
+    },
+    {
+      "title": "The finish and the slow-down",
+      "kind": "moment",
+      "description": "At the finish run-out: Dot sits up on the sled, dragging her toes on the ice to brake, with Bram holding a blanket and Pip waving. A scoreboard is suggested by plain bars and a small crowd cheers behind a fence. Snow banks line the edges.",
+      "famousFor": "Crossing the line and braking after nearly a minute at high speed is the relief moment every rider knows.",
+      "alt": "A cartoon rider sits up and brakes on a small sled at the finish of an ice track while a friend holds out a blanket.",
+      "referenceSearch": ["skeleton finish area", "skeleton run-out slider braking"]
+    },
+    {
+      "title": "Sled and helmet",
+      "kind": "detail",
+      "description": "Field-guide still life on empty paper: a bare skeleton sled with runners, a helmet with a chin guard, spiked shoes, gloves and a skin-tight suit laid out neatly with arrows only, no lettering.",
+      "famousFor": "The compact steel-framed sled that gives the sport its name is its signature object.",
+      "alt": "An illustration of a small racing sled, a chin-guard helmet, spiked shoes and gloves laid out neatly.",
+      "referenceSearch": ["skeleton sled", "skeleton helmet racing"]
+    }
+  ]
+}

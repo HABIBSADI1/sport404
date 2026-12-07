@@ -1,0 +1,37 @@
+{
+  "slug": "snow-blower-racing",
+  "scenes": [
+    {
+      "title": "Blowing a path through the drift",
+      "kind": "hero",
+      "description": "Wide Lapland winter festival scene with a long heap of snow in a lane, ice sculptures and a pale low sun. Pip, Dot and Bram in big coats push their snow blowers side by side through the heap, jets of snow arcing from the chutes, Moss waving a start flag. Crowds in woolly hats on the sides. Vermilion snow blowers are the key colour.",
+      "famousFor": "Machines blasting a path through a heap of snow in a race to the end is the whole spectacle.",
+      "alt": "Cartoon racers push snow blowers through a long snow heap while arcs of snow fly and a crowd cheers.",
+      "referenceSearch": ["Kiruna Snow Festival", "snow blower race"]
+    },
+    {
+      "title": "The chute spray",
+      "kind": "action",
+      "description": "Close view of Dot leaning into a vermilion snow blower, arms bracing, a big fan of snow arcing from the chute and flakes dotting her hat and scarf, a tunnel of cleared path behind her. Snow drawn in flat white shapes with halftone shadows.",
+      "famousFor": "A great arc of snow flying from the chute is the picture of the race.",
+      "alt": "A cartoon racer pushes a red snow blower as a great arc of snow flies from the chute.",
+      "referenceSearch": ["snow blower in action", "Snow Blower World Championships"]
+    },
+    {
+      "title": "The twenty-metre dash",
+      "kind": "moment",
+      "description": "Two racers side by side at the end of the snow heap breaking through the final bit, Pip with a vermilion beanie under a hat, tape finish flags, Bram raising both arms while a judge in a bobble hat points. Northern-lights ribbon shapes in the sky. Vermilion blower is the key colour.",
+      "famousFor": "The first racer to clear a path to the end of the heap wins the world title.",
+      "alt": "Two cartoon racers break through the end of a snow heap under a ribbon sky while a judge points.",
+      "referenceSearch": ["Kiruna Snow Festival race", "snow heap finish line"]
+    },
+    {
+      "title": "Racer's winter kit",
+      "kind": "detail",
+      "description": "A tidy still life on empty paper: a walk-behind snow blower with a curved chute, a thick glove pair, a woolly hat with a bobble, ear defenders and a small trophy. No people, no text, small arrows. Vermilion snow blower is the key colour.",
+      "famousFor": "A walk-behind snow blower and ear defenders are the only kit the race demands.",
+      "alt": "Neat illustration of a snow blower, gloves, a bobble hat, ear defenders and a trophy.",
+      "referenceSearch": ["walk-behind snow blower", "bobble hat gloves"]
+    }
+  ]
+}

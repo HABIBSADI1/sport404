@@ -1,0 +1,37 @@
+{
+  "slug": "redneck-skeet",
+  "scenes": [
+    {
+      "title": "Cans in the evening sky",
+      "kind": "hero",
+      "description": "Wide view of a rural field at golden hour with a hay-bale backstop in the distance. A pickup truck carries a big slingshot frame on its bed; Pip and Dot stand beside it, while Moss, wearing ear defenders and safety glasses, stands well back. Several empty cans arc through the sky. Distant barn and fence. Vermilion cans in the air are the key colour.",
+      "famousFor": "Beer cans sailing through the air above a pickup truck is the instant picture of this backyard version of skeet.",
+      "alt": "Cartoon friends beside a pickup with a slingshot as empty cans fly across a rural evening sky.",
+      "referenceSearch": ["pickup truck rural field sunset", "skeet shooting"]
+    },
+    {
+      "title": "Stretch and launch",
+      "kind": "action",
+      "description": "Close view of the slingshot on the truck bed: Bram pulls back the thick elastic bands with both big hands, a single can in the pouch, leaning back with effort. Pip waits with arms up, ready to watch. A hay-bale backstop is behind. Vermilion can is the key colour.",
+      "famousFor": "Stretching the slingshot and loosing the can is the comic start of every round.",
+      "alt": "A cartoon man pulls back a big slingshot on a truck bed with a can in the pouch.",
+      "referenceSearch": ["large slingshot", "slingshot launcher"]
+    },
+    {
+      "title": "Pull!",
+      "kind": "moment",
+      "description": "A backyard shooting spot with a clear safe backstop of hay bales. Dot, in ear protection and safety glasses, raises a shotgun towards a can high in the air while Moss stands behind her, hands over his ears, and Bram holds a launch rope. A dotted arrow shows the can's arc. Vermilion can is the key colour.",
+      "famousFor": "The instant a shooter tracks a can in the sky echoes the formal clay-target shooting the game borrows its name from.",
+      "alt": "A cartoon shooter wearing ear protection follows a flying can while friends stand safely behind.",
+      "referenceSearch": ["skeet shooting action", "shotgun shooter ear protection"]
+    },
+    {
+      "title": "Target and safety kit",
+      "kind": "detail",
+      "description": "A tidy still life on empty paper: a pile of crushed empty cans, a wooden slingshot frame with thick bands, ear defenders, safety glasses and a box of shotgun shells drawn simply. Nothing pointed at anything, small arrows as labels. Vermilion cans are the key colour.",
+      "famousFor": "Cans for targets plus ear and eye protection sum up a game where safety gear matters as much as aim.",
+      "alt": "Neat illustration of empty cans, a slingshot frame, ear defenders and safety glasses.",
+      "referenceSearch": ["ear defenders safety glasses shooting", "clay pigeon shooting equipment"]
+    }
+  ]
+}

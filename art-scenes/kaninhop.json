@@ -1,0 +1,37 @@
+{
+  "slug": "kaninhop",
+  "scenes": [
+    {
+      "title": "Rabbit course",
+      "kind": "hero",
+      "description": "Wide view of a lawn with a winding course of small jumps in bright colours. Dot jogs beside a rabbit on a harness and lead that hops over a low jump. Pip and Moss queue with their rabbits, spectators on a picnic blanket. Vermilion is the lead.",
+      "famousFor": "Rabbits hopping over small fences beside their handlers is the sport's image.",
+      "alt": "Cartoon handler running beside a harnessed rabbit as it jumps a low fence.",
+      "referenceSearch": ["Kaninhop", "rabbit show jumping"]
+    },
+    {
+      "title": "The leap",
+      "kind": "action",
+      "description": "Close view of a brown rabbit mid-leap over a pole, ears streaming, handler Pip crouching with a loose lead. Vermilion is the lead.",
+      "famousFor": "The rabbit's leap over the rail is the decisive instant.",
+      "alt": "A cartoon rabbit in a harness leaping over a jump while a child holds a loose lead.",
+      "referenceSearch": ["rabbit hopping", "rabbit jumping competition"]
+    },
+    {
+      "title": "The judge's table",
+      "kind": "moment",
+      "description": "A competition scene with Bram as judge at a small table with a scoreboard and rosettes. Rabbits wait in carrier baskets and children clap. Vermilion is the rosette.",
+      "famousFor": "The rosettes and judge represent the sport's friendly competition.",
+      "alt": "A cartoon judge's table with rosettes and children and rabbits waiting.",
+      "referenceSearch": ["rabbit jumping", "kaninhop Sweden"]
+    },
+    {
+      "title": "Jumping kit",
+      "kind": "detail",
+      "description": "Still life on empty paper: a rabbit harness and lead, a set of small jump poles, a rosette, a carrot and a measuring stick. Arrows only. Vermilion is the harness.",
+      "famousFor": "The rabbit harness and fences are the sport's essentials.",
+      "alt": "A neat illustration of a rabbit harness, jump poles, rosette and carrot.",
+      "referenceSearch": ["rabbit harness", "show jumping fence"]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "black-pudding-throwing",
+  "scenes": [
+    {
+      "title": "Pudding versus Yorkshire",
+      "kind": "hero",
+      "description": "Wide view of a market-town street with red-brick buildings, a tall plinth topped with a pile of golden Yorkshire puddings and a golden grid on the ground in front. Pip winds up an underarm throw of a stocking-wrapped black pudding, Bram and Dot wait in line, and a crowd in flat caps cheers behind a barrier. Vermilion is the flying black pudding.",
+      "famousFor": "A tall pile of Yorkshire puddings on a plinth, bombarded with black puddings, is the offbeat image of the Ramsbottom championship.",
+      "alt": "A cartoon thrower winds up to lob a black pudding at a tall plinth of Yorkshire puddings while a crowd watches.",
+      "referenceSearch": [
+        "World Black Pudding Throwing Championships",
+        "Ramsbottom black pudding throwing",
+        "Ramsbottom Lancashire"
+      ]
+    },
+    {
+      "title": "Underarm lob",
+      "kind": "action",
+      "description": "Tight view of Dot with one foot planted on a golden grid, her arm swung back, the stocking-wrapped pudding leaving her hand in a high arc toward the tall plinth, Moss counting with fingers beside her. Motion lines trail the pudding. Vermilion is the pudding.",
+      "famousFor": "The underarm lob, with one foot on the golden grid, is the signature throw.",
+      "alt": "A cartoon thrower stands on a golden grid and lobs a stocking-wrapped pudding in a high arc toward a plinth.",
+      "referenceSearch": ["black pudding throwing", "Ramsbottom Yorkshire pudding plinth"]
+    },
+    {
+      "title": "Yorkshires come tumbling down",
+      "kind": "moment",
+      "description": "The plinth with a Yorkshire pudding tumbling off its top in a golden shower of halftone crumbs as a black pudding bounces past, the thrower leaping with fists up and the crowd roaring, a small golden trophy shape on a table. Vermilion is the falling pudding.",
+      "famousFor": "Knocking a pile of Yorkshire puddings off the plinth settles the old Lancashire and Yorkshire rivalry in a single throw.",
+      "alt": "A Yorkshire pudding tumbles off a tall plinth as a thrower leaps with raised fists and a crowd roars.",
+      "referenceSearch": ["Yorkshire pudding", "black pudding throw plinth"]
+    },
+    {
+      "title": "Puddings and stockings",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: three black puddings each wrapped in a stocking, a stack of giant Yorkshire puddings, a golden brick, a small flat cap and a trophy cup, laid out neatly with small arrows and no lettering. Vermilion is the black puddings.",
+      "famousFor": "Stocking-wrapped black puddings and a stack of Yorkshires are the odd ammunition and targets of the day.",
+      "alt": "A neat illustration of stocking-wrapped black puddings, giant Yorkshire puddings, a golden brick and a trophy on plain paper.",
+      "referenceSearch": ["black pudding", "Yorkshire pudding"]
+    }
+  ]
+}

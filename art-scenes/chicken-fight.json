@@ -1,0 +1,37 @@
+{
+  "slug": "chicken-fight",
+  "scenes": [
+    {
+      "title": "Shoulder wars in the pool",
+      "kind": "hero",
+      "description": "A sunny outdoor pool, waist-deep water drawn with simple wave lines. Three pairs of cartoon players: Bram carrying Pip on his shoulders, Moss carrying Dot, and a third pair, riders grappling with hands interlocked. A lifeguard chair and a few spectators on the edge. One rider's swim cap is vermilion.",
+      "famousFor": "Riders on shoulders wrestling in a pool is the instantly recognisable summer-holiday battle.",
+      "alt": "Cartoon pairs of swimmers in a pool, each with a rider on a partner's shoulders, grappling in a friendly shoulder fight.",
+      "referenceSearch": ["chicken fight swimming pool", "shoulder wars pool game"]
+    },
+    {
+      "title": "The topple",
+      "kind": "action",
+      "description": "Close view of two pairs colliding: Dot on Bram's shoulders pushes Pip off Moss's shoulders, Pip tipping backwards with arms flung wide into a big cartoon splash. The carriers lean into each other chest to chest, hands behind their backs. Spray is drawn as simple droplet shapes. Dot's cap is vermilion.",
+      "famousFor": "The moment a rider is pushed backwards into a splash decides every round.",
+      "alt": "Cartoon rider toppling backwards off a partner's shoulders into a splash while the rival pair stays upright.",
+      "referenceSearch": ["chicken fight water splash", "shoulder fight lake game"]
+    },
+    {
+      "title": "Kibasen on sports day",
+      "kind": "moment",
+      "description": "A school sports day field. Two teams, each with three carriers forming a cavalry-style base with one rider on top, wearing vermilion and plain headbands. They face each other, riders grabbing for each other's headbands. Pip, Dot, Moss and Bram take part, with a teacher with a whistle and cheering schoolchildren on the sidelines.",
+      "famousFor": "The dry-land cousin kibasen is a fixture of Japanese school sports days.",
+      "alt": "Cartoon sports day with two teams of carriers and headband-wearing riders facing off while schoolchildren cheer.",
+      "referenceSearch": ["kibasen", "Undokai sports day cavalry battle"]
+    },
+    {
+      "title": "Water game essentials",
+      "kind": "detail",
+      "description": "A still life on empty paper: a lifeguard whistle, a folded towel, a pair of goggles, a vermilion swim cap, a small float ring and a pair of flip-flops, arranged neatly beside a simple wavy water line. No people, no text.",
+      "famousFor": "The only kit needed is swimwear and a safe stretch of water, which makes the game easy to play anywhere.",
+      "alt": "Neat illustration of a whistle, towel, goggles, a vermilion swim cap, a float ring and flip-flops by a wavy water line.",
+      "referenceSearch": ["swimming pool lifeguard whistle", "swim cap goggles"]
+    }
+  ]
+}

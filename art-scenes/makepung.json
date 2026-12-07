@@ -1,0 +1,37 @@
+{
+  "slug": "makepung",
+  "scenes": [
+    {
+      "title": "Buffalo carts at full gallop",
+      "kind": "hero",
+      "description": "Wide view of a Balinese racing track beside green rice fields and palms. Two pairs of water buffalo in crown-like head ornaments pull carved wooden carts side by side, each with a jockey standing on the back in batik headwear. Pip, Dot and a crowd of tiny spectators cheer behind a fence; green and red flags fly along the rail. Vermilion cart is the key colour.",
+      "famousFor": "Pairs of ornamented buffalo thundering down the track pulling carved carts is the signature sight of Jembrana.",
+      "alt": "Cartoon water buffalo pairs in ornate headdresses pull carts with standing jockeys along a track beside rice fields.",
+      "referenceSearch": ["Makepung Jembrana buffalo race", "Mekepung Bali"]
+    },
+    {
+      "title": "Standing on the cart",
+      "kind": "action",
+      "description": "Close side view of one cart in motion: a jockey in batik headwear stands braced on the small platform holding the reins, two buffalo with painted horn covers and crown ornaments stretch forward, dust and clods flying. Moss watches from the rail with a flag. The cart carving is vermilion.",
+      "famousFor": "The jockey riding the platform and steering a pair of buffalo at speed is the heart of the race.",
+      "alt": "A cartoon jockey stands on a carved cart steering a pair of galloping buffalo with painted horns.",
+      "referenceSearch": ["Makepung jockey cart buffalo", "mekepung Negara"]
+    },
+    {
+      "title": "Mud through the paddies",
+      "kind": "moment",
+      "description": "The lampit version: a pair of buffalo splashing through a flooded rice paddy, throwing arcs of brown water as the cart wheels spray mud. Bram and Pip, laughing, stand on the earthen bund with green and red flags. Palm trees and paddy terraces fill the background. Vermilion flag is the key colour.",
+      "famousFor": "Racing through waterlogged rice fields turns the sport into a muddy, splashing spectacle.",
+      "alt": "Cartoon buffalo pull a cart through a flooded rice field in a spray of mud while spectators wave flags.",
+      "referenceSearch": ["Mekepung Lampit Kaliakah", "Jembrana buffalo race mud"]
+    },
+    {
+      "title": "Ornaments and cart",
+      "kind": "detail",
+      "description": "A field-guide still life on empty paper: a carved two-wheeled cart, a crown-like head ornament, coloured horn covers, a wooden yoke, a batik headcloth and a coil of reins. Neatly arranged with arrows only (no lettering). Vermilion horn covers.",
+      "famousFor": "The carved cart and crown-like ornaments are what make the buffalo racers so colourful.",
+      "alt": "A tidy illustration of a carved cart, a crown headdress, horn covers, a yoke and a batik headcloth.",
+      "referenceSearch": ["Makepung cart ornaments", "Balinese buffalo race decorations"]
+    }
+  ]
+}

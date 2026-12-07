@@ -1,0 +1,37 @@
+{
+  "slug": "bathtubbing",
+  "scenes": [
+    {
+      "title": "Tubs racing across the strait",
+      "kind": "hero",
+      "description": "Wide view of open blue water with a distant forested coast. Four bathtub-hulled boats, each with one small pilot in a life jacket and a little outboard motor trailing white spray, race in a loose line while escort boats follow close behind. A few seagulls overhead and a spectator boat bobbing at the side. Vermilion is the lead tub.",
+      "famousFor": "Ordinary bathtubs skimming across open sea behind outboard motors is the gloriously silly picture of the race.",
+      "alt": "Cartoon pilots race bathtub-shaped boats with outboard motors across open water with escort boats behind them.",
+      "referenceSearch": ["bathtub race", "Bathtub Race Nanaimo"]
+    },
+    {
+      "title": "Hold on to the tiller",
+      "kind": "action",
+      "description": "Tight view of Pip in a life jacket and helmet gripping the tiller of a small outboard on a bathtub boat, bow lifting, spray flying in halftone dots, a wave about to slap the side. A taps and plug detail on the tub's rim. Vermilion is the tub and Pip's beanie.",
+      "famousFor": "Piloting a lone bathtub through chop and spray is the daring heart of the race.",
+      "alt": "A cartoon pilot in a life jacket grips the tiller of an outboard on a bathtub boat that bounces through spray.",
+      "referenceSearch": ["bathtub racing outboard", "bathtub boat racing"]
+    },
+    {
+      "title": "The start from the beach",
+      "kind": "moment",
+      "description": "Wide beach start: a row of bathtubs lined up in shallow water with pilots on the sand running toward them, Bram holding a starter flag high, Dot and Moss pushing a tub into the water, and a crowd on a pier cheering with bunting. A float with a ring of lifebuoys. Vermilion is the starter flag.",
+      "famousFor": "Pilots sprinting into the water to start their tubs while the whole waterfront cheers kicks off the legendary parade.",
+      "alt": "Cartoon pilots run to a row of bathtub boats in shallow water as a starter raises a flag and a crowd cheers from a pier.",
+      "referenceSearch": ["bathtub race"]
+    },
+    {
+      "title": "Tub, motor and lifejacket",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a clawfoot bathtub shape with a rope and flag, a small outboard motor, a life jacket, a radio handset, a coil of rope and a paddle, laid out neatly with small arrows and no lettering. Vermilion is the life jacket.",
+      "famousFor": "A real tub shape plus a small outboard and safety gear is all a bathtub racer needs.",
+      "alt": "A neat illustration of a bathtub, outboard motor, life jacket, radio, rope and paddle laid out on plain paper.",
+      "referenceSearch": ["clawfoot bathtub", "outboard motor boat"]
+    }
+  ]
+}

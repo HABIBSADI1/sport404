@@ -1,0 +1,37 @@
+{
+  "slug": "curling",
+  "scenes": [
+    {
+      "title": "The skip calls the sweep",
+      "kind": "hero",
+      "description": "Wide view down a long sheet of ice with a bullseye house at the far end in vermilion and charcoal rings. Pip slides low behind a polished stone while Dot and Moss sweep furiously in front of it, brooms blurred, and Bram stands at the house with arms raised as skip. A few spectators lean on a low barrier. Vermilion rings are the key colour.",
+      "famousFor": "Sweepers racing ahead of a gliding granite stone while the skip shouts directions is the image that defines curling.",
+      "alt": "Cartoon curlers sweeping in front of a gliding stone while a skip at the far end holds up his arms beside a ringed target.",
+      "referenceSearch": ["curling sweeping stone", "curling sheet house skip"]
+    },
+    {
+      "title": "Out of the hack",
+      "kind": "action",
+      "description": "Close side view of Pip crouched low in the hack with one leg stretched behind, a granite stone with a handle gripped in front, about to slide. A brush lies on the ice beside the stance. Ice texture shown with tiny dots, a sliver of the hog line behind.",
+      "famousFor": "The low, balanced slide out of the hack is the start of every shot and the most recognisable curling pose.",
+      "alt": "A cartoon curler crouched low in the hack gripping a stone with one leg extended, ready to slide down the ice.",
+      "referenceSearch": ["curling delivery slide", "curling hack release stone"]
+    },
+    {
+      "title": "Last stone for the win",
+      "kind": "moment",
+      "description": "The house seen from behind the throwing end: stones clustered on the rings, Bram bending to throw the final stone while Dot and Pip crouch with brooms ready and Moss as skip points at the button. A small crowd of cartoon fans sits behind the glass in the background, hands raised in suspense.",
+      "famousFor": "The tense final stone of an end, when the hammer can turn a game, is the classic curling moment.",
+      "alt": "A cartoon curler about to throw the last stone towards a crowded target while teammates wait with brooms and fans watch.",
+      "referenceSearch": ["curling last stone house", "curling end hammer final shot"]
+    },
+    {
+      "title": "Stones and brooms",
+      "kind": "detail",
+      "description": "Field-guide still life on empty paper: a granite curling stone with a handle, a broom, slider and gripper shoes, a ringed house sketched as a circle, and a small timer. Neatly arranged with arrows only, no lettering.",
+      "famousFor": "The polished granite stone, shaped from Scottish and Welsh granite, is the signature object of the sport.",
+      "alt": "An illustration of a curling stone, broom, slider shoes, a ringed target and a timer laid out neatly.",
+      "referenceSearch": ["curling stone granite", "curling broom shoes equipment"]
+    }
+  ]
+}

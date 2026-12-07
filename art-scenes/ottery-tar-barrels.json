@@ -1,0 +1,37 @@
+{
+  "slug": "ottery-tar-barrels",
+  "scenes": [
+    {
+      "title": "Fire through the streets",
+      "kind": "hero",
+      "description": "Night view of a crowded narrow Devon town street between stone houses and pubs, shopfronts boarded up. A cartoon runner in tough gloves and a jacket carries a blazing barrel on his shoulder, flames and sparks streaming upward, tiny spectators pressed against the walls and Pip and Dot watching from a safe doorway. The flames are vermilion.",
+      "famousFor": "A flaming barrel carried through a packed night-time street is the unforgettable image of Bonfire Night in Ottery.",
+      "alt": "A cartoon runner carries a blazing barrel through a packed night-time street as spectators press against the walls.",
+      "referenceSearch": ["Ottery St Mary Tar Barrels", "Ottery St Mary Bonfire Night"]
+    },
+    {
+      "title": "Hoisting the barrel",
+      "kind": "action",
+      "description": "Close view of two cartoon men in gloves and thick jackets heaving a burning tar barrel onto the shoulders of a third in front of a pub door, flames licking the dark sky, sparks flying. A boarded window and a rope barrier frame them. Bram stands with a bucket of water at the side. The flames are vermilion.",
+      "famousFor": "Hoisting the lit barrel onto the carrier's shoulders is the daring moment each run starts with.",
+      "alt": "Cartoon men in gloves lift a blazing barrel onto a carrier's shoulders outside a pub at night.",
+      "referenceSearch": ["Ottery tar barrel carrying", "tar barrels Ottery St Mary pub"]
+    },
+    {
+      "title": "The Midnight Barrel in the square",
+      "kind": "moment",
+      "description": "The square at midnight: a huge blazing barrel carried to the middle, a ring of tiny spectators silhouetted against the orange glow, church tower behind, stars and sparks drifting overhead. Pip and Moss hold up a lantern. Flames are vermilion.",
+      "famousFor": "The final and heaviest barrel carried into the crowded square at midnight is the climax of the night.",
+      "alt": "A cartoon figure carries a huge blazing barrel into a crowded night-time square beneath a church tower.",
+      "referenceSearch": ["Ottery St Mary midnight barrel", "Ottery St Mary square Bonfire Night"]
+    },
+    {
+      "title": "Barrels and gloves",
+      "kind": "detail",
+      "description": "A field-guide still life on empty paper: two wooden tar barrels, a pair of thick leather gloves, a bucket of water, a sack apron, a small flame badge and a coil of rope. Neatly arranged with arrows only (no lettering). Vermilion flame badge.",
+      "famousFor": "Tar-coated barrels of increasing size are the heart of the custom.",
+      "alt": "A tidy illustration of tar barrels, thick gloves, a water bucket, an apron, a flame badge and a rope.",
+      "referenceSearch": ["tar barrel", "leather gloves"]
+    }
+  ]
+}

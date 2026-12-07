@@ -1,0 +1,37 @@
+{
+  "slug": "finger-jousting",
+  "scenes": [
+    {
+      "title": "Hands locked, fingers raised",
+      "kind": "hero",
+      "description": "A cosy tournament hall with a small raised platform and bunting. Pip and Dot stand facing each other, right hands locked in an arm-wrestling grip, index fingers poised like lances, wide grins. Moss as referee with a whistle and raised hand signal, Bram and a lively crowd cheer. A vermilion flag stands on the table.",
+      "famousFor": "Two players with locked hands and lance-like fingers is the unmistakable image of finger jousting.",
+      "alt": "Cartoon players with hands locked and index fingers raised like lances, a referee beside them and a cheering crowd.",
+      "referenceSearch": ["finger jousting", "World Finger Jousting Federation"]
+    },
+    {
+      "title": "The poke",
+      "kind": "action",
+      "description": "A close view of two locked hands and two extended index fingers, one poking the other's shoulder as the target recoils with a yelp-shape drawn as a star burst. Both players lean in with tiny determined faces. The poking finger has a vermilion nail.",
+      "famousFor": "A quick poke on the opponent while dodging theirs is the winning move.",
+      "alt": "Cartoon locked hands and two index fingers, one poking the opponent's shoulder as they jerk back.",
+      "referenceSearch": ["finger jousting match", "finger jousting poke"]
+    },
+    {
+      "title": "Joust at the World Alternative Games",
+      "kind": "moment",
+      "description": "A Welsh village hall with a banner without text and flags. Several jousting pairs at small tables, referees with hand signals, crowd with pints and phones. Dot raises her free arm in triumph while Bram watches with moustache twitching. Strings of bunting in vermilion.",
+      "famousFor": "The World Alternative Games in Wales host the quirky championship with formal rules and hand signals.",
+      "alt": "Cartoon village hall full of finger-jousting pairs with referees giving hand signals and a crowd cheering.",
+      "referenceSearch": ["World Alternative Games Llanwrtyd Wells", "finger jousting championship"]
+    },
+    {
+      "title": "Careful with the nails",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a small nail clipper and file, a tiny pair of cartoon lances as a joke, a referee's whistle, a score card with simple tally marks and a ribbon. The ribbon is vermilion. No people, no text.",
+      "famousFor": "Trimmed nails and polite sportsmanship are part of the federation's rulebook.",
+      "alt": "Neat illustration of a nail clipper and file, a whistle, a tally card and a vermilion ribbon.",
+      "referenceSearch": ["nail clipper", "referee whistle"]
+    }
+  ]
+}

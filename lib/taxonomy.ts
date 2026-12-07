@@ -1,0 +1,212 @@
+import { t } from "./i18n.ts";
+/**
+ * Facets used to group sports. Descriptions double as intro copy on facet pages,
+ * so they are written as direct answers.
+ */
+type Category = { label: string; heading: string; hue: number; description: string };
+
+/** `hue` is an OKLCH hue used for the category's accent colour and generated artwork. */
+export const categories = {
+  "ball-games": {
+    label: t("Ball Games"),
+    heading: "Unusual Ball Games",
+    hue: 175,
+    description:
+      "The unusual ball games here reinvent how a ball is played: kicked over a net like volleyball, so large that three teams share it at once, or chased on broomsticks.",
+  },
+  "stick-and-ball": {
+    label: t("Stick & Ball"),
+    heading: "Unusual Stick & Ball Sports",
+    hue: 145,
+    description:
+      "Stick and ball sports use a hand-held implement to move a ball toward a goal. Many are centuries older than modern hockey and survive as fiercely local traditions.",
+  },
+  "folk-football": {
+    label: t("Folk & Mass Football"),
+    heading: "Folk Football & Mass Ball Games",
+    hue: 95,
+    description:
+      "Folk football games are the rough, medieval ancestors of modern football: whole towns chasing a ball, a barrel or a leather hood through streets and fields, often with few written rules.",
+  },
+  "combat-and-contact": {
+    label: t("Combat & Contact"),
+    heading: "Unusual Combat & Wrestling Sports",
+    hue: 25,
+    description:
+      "Combat and contact sports test strength, timing and nerve in direct physical contests, from toe wrestling and shin kicking to raiding games and hybrids that mix fighting with strategy.",
+  },
+  water: {
+    label: t("Water"),
+    heading: "Unusual Water Sports",
+    hue: 230,
+    description:
+      "Unusual water sports are played in, on or under water: hockey and rugby on the pool floor, snorkelling through peat bogs, and boats built from beer cans or giant pumpkins.",
+  },
+  wheels: {
+    label: t("Wheels & Unicycles"),
+    heading: "Unusual Sports on Wheels",
+    hue: 260,
+    description:
+      "Sports on wheels swap feet for bikes, unicycles, skates or motor vehicles: football played on fixed-gear bicycles, hockey on unicycles and polo on three-wheeled taxis.",
+  },
+  equestrian: {
+    label: t("Equestrian"),
+    heading: "Unusual Equestrian Sports",
+    hue: 45,
+    description:
+      "Equestrian sports pair rider and horse. Beyond racing and polo, the steppe and mountain traditions are among the oldest and roughest team games on earth.",
+  },
+  "animal-sports": {
+    label: t("Animal Sports"),
+    heading: "Unusual Animal Sports & Races",
+    hue: 70,
+    description:
+      "Animal sports range from snail and cockroach races to camel wrestling and dog surfing. Some are gentle fundraisers, others are controversial or banned over animal welfare.",
+  },
+  racing: {
+    label: t("Races & Regattas"),
+    heading: "Unusual Races & Regattas",
+    hue: 200,
+    description:
+      "Unusual races turn almost anything into a contest of speed: beds, bathtubs, outhouses, sacks, wheelbarrows and home-made boats, usually for charity and always with spectators.",
+  },
+  throwing: {
+    label: t("Throwing & Target"),
+    heading: "Unusual Throwing & Target Sports",
+    hue: 300,
+    description:
+      "Throwing and target sports reward distance or accuracy with odd projectiles: haggis, black pudding, tuna, axes, peas or road bowls, usually rooted in a local tradition.",
+  },
+  "strength-and-endurance": {
+    label: t("Strength & Endurance"),
+    heading: "Unusual Strength & Endurance Sports",
+    hue: 15,
+    description:
+      "Strength and endurance sports push bodies through strange tests: carrying a spouse or a sack of coal, racing horses on foot, or building human towers ten storeys high.",
+  },
+  extreme: {
+    label: t("Extreme & Daredevil"),
+    heading: "Extreme & Daredevil Sports",
+    hue: 5,
+    description:
+      "Extreme sports on this list carry real risk: diving from towers with vines tied to the ankles, sledging down active volcanoes, or ironing clothes on a mountain ledge.",
+  },
+  "contests-and-challenges": {
+    label: t("Contests & Challenges"),
+    heading: "Unusual Contests & Challenges",
+    hue: 330,
+    description:
+      "Contests and challenges crown champions for things few people train for: pulling faces, growing beards, eating pies, charming worms or playing rock-paper-scissors.",
+  },
+  "festivals-and-games": {
+    label: t("Festivals & Multi-Sport Games"),
+    heading: "Unusual Festivals & Alternative Games",
+    hue: 280,
+    description:
+      "Alternative games and festivals bundle many unusual events into one day or week, from the 17th-century Cotswold Olimpicks to modern mud, wheelbarrow and redneck games.",
+  },
+  olympic: {
+    label: t("Olympic & Paralympic"),
+    heading: "Lesser-Known Olympic & Paralympic Sports",
+    hue: 120,
+    description:
+      "Lesser-known Olympic and Paralympic sports are real medal events that most spectators only meet every few years: sliding down an ice track headfirst, rolling leather balls at a jack, or skiing and shooting in the same race.",
+  },
+  events: {
+    label: t("Novelty Events & Charity Races"),
+    heading: "Novelty Events & Charity Races",
+    hue: 60,
+    description:
+      "These are festival events, village traditions and charity races, not sports with fixed rules or a governing body. Most are run by a local club or council once a year, and the rules are often set on the day. We list them separately so you can tell them apart from real sports. Because they happen in one place, reliable details (dates, prizes, whether they still run) change often. Check the organiser before you go.",
+  },
+  hybrid: {
+    label: t("Hybrid"),
+    heading: "Unusual Hybrid Sports",
+    hue: 320,
+    description:
+      "Hybrid sports deliberately combine two disciplines, or reinvent a familiar game with new equipment, producing contests that reward unusual combinations of skills.",
+  },
+} as const satisfies Record<string, Category>;
+
+/** A sport's region is its heartland today, which can differ from its country of origin. */
+export const regions = {
+  asia: {
+    label: t("Asia"),
+    description:
+      "Asia is home to some of the oldest unusual sports still played today, from Southeast Asian kick volleyball to South Asian raiding games and Central Asian horseback contests.",
+  },
+  europe: {
+    label: t("Europe"),
+    description:
+      "Europe's rare sports range from prehistoric Gaelic field games to modern inventions born in art galleries and Spanish holiday resorts.",
+  },
+  americas: {
+    label: t("Americas"),
+    description:
+      "The Americas have produced unusual sports designed for inclusion and cooperation, alongside imported games that took on new life far from home.",
+  },
+  oceania: {
+    label: t("Oceania"),
+    description:
+      "Oceania's lesser-known sports often thrive in clubs and schools first, growing into international competitions with surprisingly strong national teams.",
+  },
+  africa: {
+    label: t("Africa"),
+    description:
+      "Africa's unusual contests include community traditions and modern competitions that have drawn international attention.",
+  },
+  worldwide: {
+    label: t("Worldwide"),
+    description:
+      "Some unusual sports have no single heartland: they are played at parties, schools, fairs and championships all over the world.",
+  },
+} as const;
+
+export const difficulties = {
+  beginner: {
+    label: t("Beginner"),
+    description:
+      "Beginner-friendly sports can be tried in a single session with minimal fitness, little equipment and no specialist skills.",
+  },
+  intermediate: {
+    label: t("Intermediate"),
+    description:
+      "Intermediate sports are easy to start but need weeks of practice for basic competence, usually because of a technical skill or fitness demand.",
+  },
+  advanced: {
+    label: t("Advanced"),
+    description:
+      "Advanced sports demand rare skills, high fitness or specialist equipment, and often years of training before competitive play.",
+  },
+} as const;
+
+export type CategoryId = keyof typeof categories;
+export type RegionId = keyof typeof regions;
+export type DifficultyId = keyof typeof difficulties;
+
+export const keysOf = <T extends object>(o: T) => Object.keys(o) as [keyof T & string, ...(keyof T & string)[]];
+
+/** Facet routing + H1 wording in one place, shared by facet pages, /explore, the sitemap and llms.txt. */
+export const facets = {
+  category: {
+    path: "categories",
+    title: "Categories",
+    items: categories as Record<string, { label: string; description: string }>,
+    heading: (label: string) =>
+      Object.values(categories).find((c) => c.label === label)?.heading ?? `Unusual ${label} Sports`,
+  },
+  region: {
+    path: "regions",
+    title: "Regions",
+    items: regions as Record<string, { label: string; description: string }>,
+    heading: (label: string) => `Unusual Sports from ${label}`,
+  },
+  difficulty: {
+    path: "difficulty",
+    title: "Difficulty levels",
+    items: difficulties as Record<string, { label: string; description: string }>,
+    heading: (label: string) => (label === "Beginner" ? "Beginner-Friendly Unusual Sports" : `${label} Unusual Sports`),
+  },
+} as const;
+
+export type FacetKey = keyof typeof facets;

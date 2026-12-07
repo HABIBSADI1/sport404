@@ -1,0 +1,37 @@
+{
+  "slug": "pooh-sticks",
+  "scenes": [
+    {
+      "title": "Leaning over the bridge",
+      "kind": "hero",
+      "description": "A small wooden footbridge over a clear, gently flowing stream in a green wood. Pip, Dot, Moss and Bram lean over the upstream rail, each dropping a stick, while a few tiny spectators watch from the bank. Fallen leaves float on the water and sunlight filters through the trees. A vermilion stick is the key colour.",
+      "famousFor": "A row of players leaning over a footbridge and dropping sticks into the stream is the classic Poohsticks scene.",
+      "alt": "Cartoon characters lean over a wooden footbridge dropping sticks into a flowing stream in a wood.",
+      "referenceSearch": ["Poohsticks Bridge Ashdown Forest", "World Poohsticks Championships"]
+    },
+    {
+      "title": "The drop",
+      "kind": "action",
+      "description": "Close view of small hands letting go of several sticks above the water, the sticks mid-fall with dotted lines, ripples at the surface and the opposite rail of the bridge ahead. A vermilion stick leads the pack. Pip's beanie peeks into the frame.",
+      "famousFor": "The moment all sticks are dropped at once and the race begins is the whole game.",
+      "alt": "Cartoon hands release several sticks above a stream, with a dotted path showing them falling toward the water.",
+      "referenceSearch": ["Poohsticks game", "playing Poohsticks bridge"]
+    },
+    {
+      "title": "Whose stick comes first?",
+      "kind": "moment",
+      "description": "The other side of the bridge: Pip and Dot lean over the downstream rail, pointing and gasping as a vermilion stick emerges first from under the arch, ripples spreading. Moss on the bank holds a flag. Ferns and a fallen log frame the stream.",
+      "famousFor": "The moment a stick appears from under the bridge, and the shout that follows, is the game's heart.",
+      "alt": "Cartoon characters lean over the downstream side of a bridge pointing at a stick emerging first from under it.",
+      "referenceSearch": ["World Poohsticks Championships Days Lock Oxfordshire", "Poohsticks Bridge"]
+    },
+    {
+      "title": "Stick collection",
+      "kind": "detail",
+      "description": "A field-guide still life on empty paper: a bundle of different natural sticks, a willow twig, a small leaf boat, a stopwatch and a ribbon rosette. Neatly arranged with arrows only (no lettering). Vermilion rosette.",
+      "famousFor": "A good natural stick is the only equipment the game requires.",
+      "alt": "A tidy illustration of several natural sticks, a willow twig, a leaf boat, a stopwatch and a rosette.",
+      "referenceSearch": ["willow stick", "wooden footbridge stream"]
+    }
+  ]
+}

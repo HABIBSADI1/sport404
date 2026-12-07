@@ -1,0 +1,37 @@
+{
+  "slug": "man-versus-horse-marathon",
+  "scenes": [
+    {
+      "title": "Runners and riders on the moor",
+      "kind": "hero",
+      "description": "Wide Welsh hill landscape of heather and bog with a winding track. Pip, Dot and Moss run in muddy trainers while a horse and rider trot past on the path, sheep scattered on the slope, a stone farm in the valley. A small vermilion flag marks the route. The runners are visibly keeping pace with the horse.",
+      "famousFor": "Humans and horses racing the same rugged hill course is the whole joke and thrill of the day.",
+      "alt": "Cartoon runners and a horse with a rider share a muddy moorland track in the Welsh hills.",
+      "referenceSearch": ["Man versus Horse Marathon Llanwrtyd Wells", "Llanwrtyd Wells race"]
+    },
+    {
+      "title": "Splashing the river",
+      "kind": "action",
+      "description": "A river crossing: Pip and Dot wade thigh-deep through a brown stream, arms raised, water splashing, while Bram on a patient horse crosses alongside. Stepping stones and a bank of ferns frame the shot. The rider's jacket is vermilion.",
+      "famousFor": "River crossings and bogs are where runners can make up ground on the horses.",
+      "alt": "Cartoon runners wade through a river as a rider on a horse crosses beside them.",
+      "referenceSearch": ["Man versus Horse Marathon river crossing", "Man v Horse Wales"]
+    },
+    {
+      "title": "Start outside the pub",
+      "kind": "moment",
+      "description": "A Welsh town street outside a stone pub: a crowd of tiny spectators, a starting line chalked across the road, Moss with a starting flag raised, runners crouched ready, and a horse with a rider waiting behind a rope. A small pint glass signboard drawn as a symbol only. Vermilion starting flag.",
+      "famousFor": "A pub debate over whether a man could beat a horse started the race, and it still sets off from there.",
+      "alt": "Cartoon runners line up outside a village pub with a horse and rider behind a rope as a starter raises a flag.",
+      "referenceSearch": ["Neuadd Arms Llanwrtyd Wells", "Man versus Horse start Llanwrtyd"]
+    },
+    {
+      "title": "Race essentials",
+      "kind": "detail",
+      "description": "A field-guide still life on empty paper: trail shoes with deep tread, a horseshoe, a numbered relay wristband, a water bottle, a stopwatch and a finish rosette. Neatly arranged with arrows only (no lettering). Vermilion wristband.",
+      "famousFor": "Trail shoes and a horseshoe sum up the two species racing each other.",
+      "alt": "A tidy illustration of trail shoes, a horseshoe, a wristband, a water bottle, a stopwatch and a rosette.",
+      "referenceSearch": ["trail running shoes mud", "horseshoe"]
+    }
+  ]
+}

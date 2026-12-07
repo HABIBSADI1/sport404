@@ -1,0 +1,37 @@
+{
+  "slug": "hammer-throw",
+  "scenes": [
+    {
+      "title": "Spinning inside the cage",
+      "kind": "hero",
+      "description": "Wide view of a throwing circle inside a tall netted cage open to the front. Bram spins in the circle with a ball on a wire swinging round him, while Pip and Dot watch from outside the netting. An empty green field with a fan-shaped landing sector marked in vermilion lines stretches ahead. A few spectators wait on the grass.",
+      "famousFor": "The thrower spinning in a cage is the defining picture of the hammer throw.",
+      "alt": "A cartoon thrower spins inside a tall netted cage with a ball on a wire as friends watch from outside.",
+      "referenceSearch": ["Hammer throw Olympic Games", "Hammer throw cage"]
+    },
+    {
+      "title": "The release",
+      "kind": "action",
+      "description": "Close view of Dot at the release, arms extended, hammer leaving her hands on a diagonal, body leaning back and turned on one foot. The wire trails a curve of motion lines. Pip covers his eyes behind a small net panel.",
+      "famousFor": "The release, where the hammer leaves the hand upward and forward, is the moment of the throw.",
+      "alt": "A cartoon thrower releases a hammer on a wire with arms extended while a friend watches behind a net panel.",
+      "referenceSearch": ["Hammer throw release", "Hammer throw technique"]
+    },
+    {
+      "title": "Landing in the sector",
+      "kind": "moment",
+      "description": "A wide green field with a fan-shaped sector marked in vermilion lines. A hammer ball is buried in the turf near the far arc while Moss holds a measuring tape end and Pip holds the tape at the circle. Bram raises both fists in the cage behind. Tiny flag markers show distances with no numbers.",
+      "famousFor": "The measured landing in the narrow sector decides the competition.",
+      "alt": "Cartoon officials measure a hammer ball sunk in turf within a fan-shaped sector while a thrower celebrates.",
+      "referenceSearch": ["Hammer throw sector measuring", "Hammer throw landing"]
+    },
+    {
+      "title": "The hammer kit",
+      "kind": "detail",
+      "description": "A field-guide style still life on empty paper: a ball-and-wire hammer with handle, a pair of taped gloves, smooth-soled throwing shoes, a measuring tape and a small chalk bucket. Neatly arranged with arrows only and no lettering.",
+      "famousFor": "The ball, wire and handle are drawn from simple, recognisable shapes.",
+      "alt": "A neat illustration of a hammer with a wire and handle, gloves, throwing shoes, a tape measure and a chalk bucket.",
+      "referenceSearch": ["Hammer throw implement", "Hammer throw gloves"]
+    }
+  ]
+}

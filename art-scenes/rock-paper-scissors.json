@@ -1,0 +1,37 @@
+{
+  "slug": "rock-paper-scissors",
+  "scenes": [
+    {
+      "title": "The three-way showdown",
+      "kind": "hero",
+      "description": "Wide view of a championship hall with a small raised table and two chairs. Pip and Dot sit facing each other throwing hands in the air, one with a fist, one with two fingers out, while Moss stands as a referee holding an arm up, and a crowd of bean-shaped spectators on bleachers cheer. A trophy sits on a side table. Vermilion beanie is the key colour.",
+      "famousFor": "Two players throwing hands in a tense head-to-head, with a crowd watching, is how the game became a serious contest.",
+      "alt": "Two cartoon players throw hand shapes across a table while a referee and cheering crowd watch.",
+      "referenceSearch": ["rock paper scissors championship", "rock paper scissors"]
+    },
+    {
+      "title": "The throw",
+      "kind": "action",
+      "description": "Tight close-up of two big cartoon hands meeting above a table: one fist and one flat hand, frozen at the same moment, motion lines around them, Pip and Dot's faces as small dots with wide eyes behind. Three small arc lines indicate the count. Vermilion sleeve is the key colour.",
+      "famousFor": "Two hands thrown at the same instant on the count of three is the whole game.",
+      "alt": "Two cartoon hands thrown together above a table, one a fist and one an open palm.",
+      "referenceSearch": ["rock paper scissors hand gestures", "rock paper scissors game"]
+    },
+    {
+      "title": "Settling it the quick way",
+      "kind": "moment",
+      "description": "Two quiet auction-house figures, Moss and Bram in suits, face each other across a polished table with two framed paintings on easels behind them, each throwing a hand shape. A small gavel and a few watching staff in the background. Vermilion frame on one painting is the key colour.",
+      "famousFor": "A famous art sale was once decided by letting two rival auction houses play this hand game.",
+      "alt": "Two cartoon businesspeople throw hand shapes across a table between paintings on easels.",
+      "referenceSearch": ["auction house gavel", "rock paper scissors"]
+    },
+    {
+      "title": "The three shapes",
+      "kind": "detail",
+      "description": "A tidy still life on empty paper: a smooth round stone, a pair of open scissors and a folded sheet of paper arranged in a triangle with curved arrows chasing each other between them. No characters, no text. Vermilion arrows are the key colour.",
+      "famousFor": "The stone, scissors and paper cycle is the simple rule that everyone knows.",
+      "alt": "Neat illustration of a stone, scissors and paper in a triangle linked by curved arrows.",
+      "referenceSearch": ["rock paper scissors icons", "scissors"]
+    }
+  ]
+}

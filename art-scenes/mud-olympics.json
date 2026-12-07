@@ -1,0 +1,37 @@
+{
+  "slug": "mud-olympics",
+  "scenes": [
+    {
+      "title": "Football in the Elbe mud",
+      "kind": "hero",
+      "description": "Wide view of tidal mud flats under a big grey-blue sky with a long dike and a distant ship. Two mud-covered teams, including Pip, Dot and Bram, wade knee-deep in mud chasing a ball, arms flailing, mud splashing. Tiny spectators stand on the dike and a flag flutters. The ball is vermilion.",
+      "famousFor": "Adult teams sinking to their knees chasing a ball across the Elbe mud flats is the picture of the Wattolympiade.",
+      "alt": "Cartoon mud-covered teams wade knee-deep across tidal mud flats chasing a football as spectators watch from a dike.",
+      "referenceSearch": ["Wattolympiade Brunsbüttel", "Mud Olympics Brunsbüttel"]
+    },
+    {
+      "title": "The wriggling eel relay",
+      "kind": "action",
+      "description": "Close view of a relay hand-off in the mud: Moss with a long squirming rubber tube baton, wobbling and mud-splattered, handing it to Pip who struggles to hold it. Mud sprays up around them. The baton is vermilion.",
+      "famousFor": "The eel relay, with its wriggling baton, is the best-known oddity of the games.",
+      "alt": "A cartoon runner hands a wriggling rubber tube baton to a teammate in knee-deep mud.",
+      "referenceSearch": ["Wattolympiade Aalstaffel", "Wattolympiade eel relay"]
+    },
+    {
+      "title": "Mud sledge dash",
+      "kind": "moment",
+      "description": "A mud sledge race: a team of four crouched on a flat sledge sliding across glistening mud, arms paddling, mud fountaining from the sides, while rivals tumble past. A dike with flags and cheering tiny spectators behind. The sledge is vermilion.",
+      "famousFor": "Teams sledging across the shining mud flats is the festival's playful finale.",
+      "alt": "A cartoon team on a flat sledge slides over shining mud flats as rival teams tumble and spectators cheer.",
+      "referenceSearch": ["Wattolympiade Schlickschlitten", "Wattolympiade Elbe Brunsbüttel"]
+    },
+    {
+      "title": "Mud games kit",
+      "kind": "detail",
+      "description": "A field-guide still life on empty paper: a muddy football, a mud sledge, a rubber tube eel baton, a rubber boot, a bucket and a medal on ribbon. Neatly arranged with arrows only (no lettering). Vermilion medal ribbon.",
+      "famousFor": "A football, a mud sledge and a rubber eel are the gear of the games.",
+      "alt": "A tidy illustration of a muddy football, a sledge, a tube eel, a boot, a bucket and a medal.",
+      "referenceSearch": ["mud flats football Wadden Sea", "rubber tube eel baton"]
+    }
+  ]
+}

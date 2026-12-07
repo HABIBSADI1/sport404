@@ -1,0 +1,8 @@
+.next
+node_modules
+pnpm-lock.yaml
+public/art
+content
+art-refs
+art-candidates
+.cache

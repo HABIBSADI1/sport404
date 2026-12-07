@@ -1,0 +1,37 @@
+{
+  "slug": "fencing",
+  "scenes": [
+    {
+      "title": "The duel on the piste",
+      "kind": "hero",
+      "description": "Wide view of a long narrow metal strip in a hall. Pip and Dot in white jackets and mesh masks lunge at each other with thin blades, wires trailing to a scoring box with one lit lamp. A referee, Moss, stands at the side and a small crowd watches from rows of seats. Vermilion lamp is the key colour.",
+      "famousFor": "Two masked fencers lunging along the strip is the image everyone associates with the sport.",
+      "alt": "Two cartoon fencers in white and masks lunging at each other along a narrow strip while a referee watches.",
+      "referenceSearch": ["fencing bout piste", "Olympic fencing match"]
+    },
+    {
+      "title": "The lunge",
+      "kind": "action",
+      "description": "Close view of Dot in full lunge with arm stretched and back leg straight, the blade bent slightly where it touches Bram's jacket as he parries. A tiny flash marks the hit.",
+      "famousFor": "The lunge and parry-riposte are the basic exchange of every bout.",
+      "alt": "A cartoon fencer in a deep lunge touching an opponent's jacket with a bent blade as he tries to parry.",
+      "referenceSearch": ["fencing lunge", "fencing parry riposte"]
+    },
+    {
+      "title": "The salute",
+      "kind": "moment",
+      "description": "Pip and Moss stand a few steps apart, blades raised in front of their faces in the ritual salute, masks tucked under their arms and a referee between them. The scoring box glows softly behind. The crowd is quiet.",
+      "famousFor": "The salute before a bout shows the tradition and respect at the heart of the sport.",
+      "alt": "Two cartoon fencers raise their blades in salute before a bout while a referee stands between them.",
+      "referenceSearch": ["fencing salute", "fencing referee bout start"]
+    },
+    {
+      "title": "The fencer's kit",
+      "kind": "detail",
+      "description": "A field-guide style still life on empty paper: a foil, an epee and a sabre with different guards, a mesh mask, a glove and a body cord. Neatly arranged with small hand-drawn arrows only (no lettering).",
+      "famousFor": "The three weapons, foil, epee and sabre, are the sport's defining equipment.",
+      "alt": "A neat illustration of three different fencing blades, a mask, a glove and a body cord laid out on paper.",
+      "referenceSearch": ["foil epee sabre", "fencing mask glove"]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "dunny-derby",
+  "scenes": [
+    {
+      "title": "Thrones on wheels in Winton",
+      "kind": "hero",
+      "description": "A dusty outback main street with a long low verandah pub and bright blue sky. Four decorated outdoor toilet cubicles on wheels race along, each with a rider on the throne waving and teammates pushing and pulling: Pip, Dot, Moss and Bram in costume. Cheering crowds under hats. One cubicle is vermilion.",
+      "famousFor": "A race of decorated outdoor toilets on wheels down an outback street is the unmistakable image of the Dunny Derby.",
+      "alt": "Cartoon decorated outhouses on wheels racing down an outback street with riders on the seat, pushers and cheering crowds.",
+      "referenceSearch": ["Winton Dunny Derby", "Outback Festival Winton Queensland"]
+    },
+    {
+      "title": "Empty the bucket",
+      "kind": "action",
+      "description": "Close view of an obstacle station: Bram upends a small bucket beside the cubicle while Moss hands a toilet roll to Dot, who clutches a toilet brush, the rider Pip perched on the seat, arms in the air. A cloud of red dust and a station flag marked with a symbol. The roll and brush are vermilion.",
+      "famousFor": "Collecting a toilet roll and brush and emptying the bucket are the obstacles that make the course funny.",
+      "alt": "Cartoon team handling a toilet roll, brush and bucket beside an outhouse on wheels while a rider sits on the seat.",
+      "referenceSearch": ["dunny derby obstacle", "dunny race Winton"]
+    },
+    {
+      "title": "Best-dressed dunny",
+      "kind": "moment",
+      "description": "A festival ground with a row of lavishly decorated cubicles lined up for judging, with flags, flowers and a painted kangaroo, a judge with a clipboard and big hat. Dot holds a ribbon over the winner while the team in fancy dress grins. A vermilion bunting line crosses the scene. No text.",
+      "famousFor": "A prize for presentation as well as speed makes the dunnies as famous for their costumes as their speed.",
+      "alt": "Cartoon row of decorated outhouses on wheels being judged by a hat-wearing judge while a team holds up a winner's ribbon.",
+      "referenceSearch": ["decorated dunny Winton", "Winton Outback Festival parade"]
+    },
+    {
+      "title": "Throne, roll and brush",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a small wheeled outdoor toilet cubicle with a door and a seat, a toilet roll, a long-handled brush, a bucket, a wide-brimmed hat and a water bottle. The cubicle door is vermilion. No people, no text.",
+      "famousFor": "The home-built wheeled cubicle and its props are the strange machine behind the Dunny Derby.",
+      "alt": "Neat illustration of a small wheeled outhouse with a vermilion door, a toilet roll, a brush, a bucket, a hat and a water bottle.",
+      "referenceSearch": ["outback dunny outhouse", "outhouse race wheels"]
+    }
+  ]
+}

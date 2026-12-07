@@ -1,0 +1,37 @@
+{
+  "slug": "dwarf-throwing",
+  "scenes": [
+    {
+      "title": "An empty bar after the ban",
+      "kind": "hero",
+      "description": "An empty pub interior drawn from the doorway: a bar counter with stools, a pile of padded floor mats stacked in a corner, and a vermilion circle with a diagonal slash symbol hung on the wall where an event once ran. A tiny lamp and a closed door. No people, no figures, no text.",
+      "famousFor": "The stunt now survives mostly as a banned relic, which is why the empty bar with a prohibition symbol tells the story.",
+      "alt": "An empty pub interior with a bar, stools, stacked mats and a vermilion prohibition symbol on the wall.",
+      "referenceSearch": ["empty pub interior", "prohibition sign no symbol"]
+    },
+    {
+      "title": "Dignity on the march",
+      "kind": "action",
+      "description": "A street scene of fully clothed cartoon protesters walking together in a line holding up blank signs with a simple heart symbol and an upright figure icon, ranging in height and age, Pip, Dot, Moss and Bram among them. Plain buildings, lamp posts. The heart on the lead sign is vermilion.",
+      "famousFor": "Campaigns by Little People of America argued the stunt was degrading and won bans in several places.",
+      "alt": "Cartoon marchers in everyday clothes carrying blank signs with heart symbols down a plain street.",
+      "referenceSearch": ["peaceful protest march signs", "Little People of America"]
+    },
+    {
+      "title": "The court rules",
+      "kind": "moment",
+      "description": "A grand courthouse exterior with columns and steps, a large pair of scales above the door, and a gavel resting on a block in the foreground. A few people in coats stand in silhouette on the steps. A vermilion ribbon-wrapped document with a seal rests beside the gavel. No text, no numbers.",
+      "famousFor": "France's highest court and a United Nations committee upheld bans on the grounds of human dignity.",
+      "alt": "Illustration of a columned courthouse with scales above the door, a gavel and a vermilion sealed document in front.",
+      "referenceSearch": ["Conseil d'État Paris building", "Palais des Nations Geneva"]
+    },
+    {
+      "title": "The case file",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a stack of legal papers tied with a vermilion ribbon, a gavel, a pair of scales, a rubber stamp and a pen. No people, no text on the papers, no harness or padding shown.",
+      "famousFor": "Legal papers and a gavel represent the court cases that decided the stunt's fate.",
+      "alt": "Neat illustration of tied legal papers with a vermilion ribbon, a gavel, scales, a stamp and a pen.",
+      "referenceSearch": ["gavel legal documents", "scales of justice"]
+    }
+  ]
+}

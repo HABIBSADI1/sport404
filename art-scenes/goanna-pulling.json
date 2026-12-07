@@ -1,0 +1,37 @@
+{
+  "slug": "goanna-pulling",
+  "scenes": [
+    {
+      "title": "Crouch and pull at Wooli",
+      "kind": "hero",
+      "description": "A grassy coastal park with gum trees, a surf-lifesaving-style banner without text and bunting. In the middle Bram and Pip crouch on all fours facing each other, a wide leather strap looped around both their necks, straining backwards in a friendly tug. A referee Moss kneels beside, a crowd of beachgoers cheers. The strap is vermilion.",
+      "famousFor": "Two competitors crouched on all fours, strapped together, pulling backwards is the unmistakable image of goanna pulling.",
+      "alt": "Cartoon pair crouched on all fours on grass joined by a wide strap, pulling backwards while a referee and crowd watch.",
+      "referenceSearch": ["Wooli beach", "tug of war contest"]
+    },
+    {
+      "title": "Heave and drag",
+      "kind": "action",
+      "description": "Close view of two crouching contestants, Dot and Bram, nose to nose, a wide padded strap around their necks, knees dug into the grass, Dot hauling Bram a hand's breadth across a painted centre line, grass flying in simple tufts. Both wear cheerful grimaces. The strap is vermilion.",
+      "famousFor": "The first to drag the opponent over the centre line wins the pull.",
+      "alt": "Two cartoon contestants on all fours linked by a strap, one dragging the other across a centre line in a flurry of grass.",
+      "referenceSearch": ["goanna pulling strap", "goanna pull contest"]
+    },
+    {
+      "title": "Fundraiser championship day",
+      "kind": "moment",
+      "description": "A village sports day on the October long weekend: weight divisions marked by simple signs without text, kids pulling in a junior bout on the grass, families on picnic blankets, a barbecue, a volunteer rural fire truck and a charity bucket on a table. Bunting fills the sky in vermilion.",
+      "famousFor": "The championships raise money for local volunteer services and combine strength contests with a community day.",
+      "alt": "Cartoon community sports day with bouts on the grass, families on picnic blankets, a fire truck and a charity bucket.",
+      "referenceSearch": ["Wooli beach", "village sports day Australia"]
+    },
+    {
+      "title": "Strap and trophy",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a heavy leather strap joined in a loop, a pair of knee pads, a tape measure, a small trophy and a charity bucket. The strap is vermilion. No people, no text.",
+      "famousFor": "The heavy leather loop is the only prop in the game.",
+      "alt": "Neat illustration of a vermilion leather strap loop, knee pads, a tape measure, a small trophy and a charity bucket.",
+      "referenceSearch": ["leather strap loop", "goanna pulling"]
+    }
+  ]
+}

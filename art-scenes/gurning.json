@@ -1,0 +1,37 @@
+{
+  "slug": "gurning",
+  "scenes": [
+    {
+      "title": "Gurning stage at the crab fair",
+      "kind": "hero",
+      "description": "Wide village-fair view: a small wooden stage with a bunting banner without text, a row of Pip, Dot, Bram and Moss each with a head through a horse collar, pulling comical faces, while a judge with a clipboard looks on. A crowd of spectators in coats laughs below. Vermilion is the collar leather trim.",
+      "famousFor": "Faces framed in a horse collar on a village stage are the image of the World Gurning Championship.",
+      "alt": "Cartoon contestants pulling silly faces through horse collars on a village stage while a crowd laughs.",
+      "referenceSearch": ["Egremont Crab Fair gurning", "World Gurning Championship"]
+    },
+    {
+      "title": "Pulling the face",
+      "kind": "action",
+      "description": "Close view of Bram, round face framed by a big vermilion horse collar, jaw jutting, lower lip curled over his nose, eyes crossed as tiny dots. Dot beside him claps and gasps. Simple stage backdrop. The collar is the key colour.",
+      "famousFor": "The most startling face through the braffin wins the title.",
+      "alt": "A cartoon man pulling an extreme face through a vermilion horse collar while a woman gasps beside him.",
+      "referenceSearch": ["gurning braffin", "gurning champion Egremont"]
+    },
+    {
+      "title": "Crowd judges the winner",
+      "kind": "moment",
+      "description": "Stage scene: the judge raises the hand of a delighted Pip, who wears the horse collar like a medal. Crowd of Moss, Dot and spectators cheer with open mouths, flags and a few apples in the air. Vermilion collar is the key colour.",
+      "famousFor": "The roaring crowd choosing the champion is the festival's climax.",
+      "alt": "A cartoon judge raises the hand of a smiling winner wearing a horse collar as a crowd cheers.",
+      "referenceSearch": ["Egremont Crab Fair", "World Gurning Championship Egremont"]
+    },
+    {
+      "title": "The braffin and the apples",
+      "kind": "detail",
+      "description": "Still life on empty paper: a horse collar, a crab apple with leaf, a small stool, a trophy cup, a hand mirror and a stage microphone. Neat arrangement with arrows only. Vermilion is the collar.",
+      "famousFor": "The horse collar, or braffin, is the contest's signature prop.",
+      "alt": "A neat illustration of a horse collar, crab apple, mirror, trophy cup and stool.",
+      "referenceSearch": ["horse collar braffin", "crab apple fair Egremont"]
+    }
+  ]
+}

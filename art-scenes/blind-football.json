@@ -1,0 +1,49 @@
+{
+  "slug": "blind-football",
+  "scenes": [
+    {
+      "title": "Playing by sound",
+      "kind": "hero",
+      "description": "Wide view of a small walled pitch with low boards along the sides. Pip and Dot, both wearing black eye masks, chase a ball with little sound waves drawn around it, while Moss in a goalkeeper top crouches at the goal. Bram stands behind the far goal as a guide, cupping his hands to call. A quiet crowd with fingers on lips sits behind the boards. Vermilion ball is the key colour.",
+      "famousFor": "The masked outfield players chasing a rattling ball on a boarded pitch is the image most associated with the sport.",
+      "alt": "Cartoon blind footballers in eyeshades and padded headguards chase a ringing ball on a boarded pitch as the sighted goalkeeper waits and a guide calls from behind the goal.",
+      "referenceSearch": [
+        "blind football match",
+        "Paralympic football 5-a-side"
+      ]
+    },
+    {
+      "title": "Voy!",
+      "kind": "action",
+      "description": "Close view of two masked players, Pip and Dot, running at the same ball from opposite sides, each with one hand raised and sound lines drawn near their mouths. Their feet are mid-stride and the ball sits between them. Low boards frame the bottom of the picture.",
+      "famousFor": "The voy call before a challenge is the sport's signature safety habit and one of its most distinctive sounds.",
+      "alt": "Two cartoon blind footballers from opposite teams close in on a ringing ball with hands raised, calling out as they go.",
+      "referenceSearch": [
+        "blind football tackle",
+        "blind football players"
+      ]
+    },
+    {
+      "title": "Silence, then the roar",
+      "kind": "moment",
+      "description": "A goal has just gone in. Bram the guide behind the net throws both arms up, Moss the goalkeeper lies stretched on the ground, and Pip celebrates with his mask pushed up on his forehead. The crowd behind the boards, quiet until now, bursts into raised arms and waving scarves with no lettering.",
+      "famousFor": "The crowd stays silent during play and may cheer only after a goal, so the roar that follows is part of the spectacle.",
+      "alt": "A cartoon striker celebrates a goal as the guide cheers behind the net and the crowd erupts in cheering.",
+      "referenceSearch": [
+        "blind football goal celebration",
+        "blind football crowd"
+      ]
+    },
+    {
+      "title": "The kit",
+      "kind": "detail",
+      "description": "A field-guide style plate on empty paper: a football with small bells shown as little circles and sound lines, a black eye mask, a soft headguard, a pair of shin pads, a whistle and a small boundary board section. Neatly arranged with simple arrows only and no lettering.",
+      "famousFor": "The noisy ball and the eye masks are the two pieces of equipment that make the sport work.",
+      "alt": "A tidy illustration of a ball with bells, an eyeshade, a padded headguard, shin pads, a whistle and a section of side board.",
+      "referenceSearch": [
+        "blind football ball",
+        "blind football eye mask"
+      ]
+    }
+  ]
+}

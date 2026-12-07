@@ -1,0 +1,37 @@
+{
+  "slug": "ski-mountaineering",
+  "scenes": [
+    {
+      "title": "Climbing toward the ridge on skins",
+      "kind": "hero",
+      "description": "Wide view of a bright, snowy mountain slope with a zigzag uphill track. Pip, Dot and Moss climb in a line on narrow skis, each leaning forward on poles, with grey grip strips visible under their skis. Bram waits at the top beside a simple gate flag. Rocky peaks and a blue sky behind. Plain race suits and helmets with no logos.",
+      "famousFor": "The uphill skin climb on a snowy Alpine slope is the heart of ski mountaineering.",
+      "alt": "Cartoon skiers climb a snowy mountain slope in a line on skis with grip skins, using poles, while a gate flag marks the top.",
+      "referenceSearch": ["ski mountaineering race", "skimo race Alps"]
+    },
+    {
+      "title": "The quick change at the top",
+      "kind": "action",
+      "description": "Close view at the summit of a short climb: Pip crouches in the snow, ripping a grey skin from the bottom of a ski with a big cartoon yank, while Dot clips skis on to her pack and starts up a steep foot section. A small stopwatch cloud and sparks of effort show how fast the change is. Snow, rocks and a single flag.",
+      "famousFor": "The fast skin-removing transition at the top decides many races.",
+      "alt": "A cartoon skier crouches at a summit pulling a grip skin off a ski while a teammate straps skis to a pack for the foot climb.",
+      "referenceSearch": ["ski mountaineering transition", "skimo skins removal"]
+    },
+    {
+      "title": "Boot-packing up the steep step",
+      "kind": "moment",
+      "description": "A steep snowy step where Moss and Dot climb on foot with skis carried across their backpacks, lifting their boots high, one hand on the slope. Bram skis down a gate course beside them, turning around a flag. A tiny crowd with flags and cowbells stands along a rope at the side. Mountain village in the distance.",
+      "famousFor": "Carrying skis up a steep step while others ski down gates shows the sport mix of climbing and skiing.",
+      "alt": "Cartoon skiers climb a steep snowy step on foot carrying skis on their backs while another skis down past gates.",
+      "referenceSearch": ["ski mountaineering boot packing", "skimo bootpack"]
+    },
+    {
+      "title": "The skimo kit",
+      "kind": "detail",
+      "description": "A field-guide style still life on empty paper: a pair of narrow touring skis, a roll of grey climbing skins, a light touring boot, a helmet, a pair of poles and a small pack. Neatly arranged with simple arrows in place of labels and no lettering.",
+      "famousFor": "Light skis, skins and walk-mode boots are the kit that lets racers climb and ski.",
+      "alt": "A neat illustration of narrow skis, rolled skins, a touring boot, helmet, poles and a small pack arranged on paper.",
+      "referenceSearch": ["climbing skins skis", "ski touring equipment"]
+    }
+  ]
+}

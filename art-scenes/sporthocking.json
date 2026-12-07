@@ -1,0 +1,37 @@
+{
+  "slug": "sporthocking",
+  "scenes": [
+    {
+      "title": "Stool tricks in the skate park",
+      "kind": "hero",
+      "description": "Wide concrete skate plaza with ramps and a low wall. Pip, Dot and Moss practise tricks with plastic stools: one spinning a stool on a foot, one sliding on a stool along a ledge, one juggling. Bram watches from a bench. Pip's vermilion beanie and vermilion stools are the key colour.",
+      "famousFor": "A stool being spun, kicked and slid in a skate-park setting shows how the sport borrows from skateboarding.",
+      "alt": "Cartoon players spin, slide and juggle plastic stools around a skate park.",
+      "referenceSearch": ["Sporthocking", "Sporthocker stool trick"]
+    },
+    {
+      "title": "The drop-seat landing",
+      "kind": "action",
+      "description": "Close view of Dot in mid-air above a vermilion stool, knees tucked, ponytail flying, with the stool spinning under her and wrist guards on her hands, about to land seated on it. Motion lines around the spin.",
+      "famousFor": "Dropping onto a spinning stool to finish a trick is the signature of the sport.",
+      "alt": "A cartoon girl drops from mid-air onto a spinning stool wearing wrist guards.",
+      "referenceSearch": ["Sporthocking trick", "stool trick sport"]
+    },
+    {
+      "title": "Made by design students",
+      "kind": "moment",
+      "description": "A small design studio in Kiel with big windows: Moss and Pip bent over a workbench with a prototype plastic stool, sketches of arrows and curves pinned to the wall, a stool being dropped to test its toughness. Stacked stools on a shelf. Vermilion stool is the key colour.",
+      "famousFor": "A shock-proof stool designed by students in Kiel gave rise to a freestyle sport.",
+      "alt": "Cartoon designers examine a plastic stool prototype in a studio with sketches on the wall.",
+      "referenceSearch": ["Kiel Germany design studio", "plastic stool"]
+    },
+    {
+      "title": "The stool and the guards",
+      "kind": "detail",
+      "description": "A tidy still life on empty paper: a tough plastic stool with three legs, a pair of wrist guards, a pair of flat-soled shoes and a little ribbon medal. No people, no text, small arrows. Vermilion stool is the key colour.",
+      "famousFor": "The shock-proof plastic stool is the only real equipment of the sport.",
+      "alt": "Neat illustration of a plastic stool, wrist guards, flat shoes and a medal.",
+      "referenceSearch": ["plastic stool", "wrist guards"]
+    }
+  ]
+}

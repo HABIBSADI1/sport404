@@ -1,0 +1,37 @@
+{
+  "slug": "snail-racing",
+  "scenes": [
+    {
+      "title": "Racing on the damp cloth",
+      "kind": "hero",
+      "description": "Wide village hall or tent with a long table, in the middle of which a round damp cloth rings with a drawn circle, a dozen tiny garden snails with numbered shell dots inching outwards. Pip, Dot, Bram and Moss lean over the table with chins on hands. Crowds and bunting behind. Vermilion shell dots and Pip's beanie are the key colour.",
+      "famousFor": "A crowd leaning over a table watching snails creep to the edge of a circle is the comedy of this contest.",
+      "alt": "Cartoon spectators lean over a table where tiny snails creep across a round damp cloth.",
+      "referenceSearch": ["World Snail Racing Championships Congham", "snail racing"]
+    },
+    {
+      "title": "Encouraging the champion",
+      "kind": "action",
+      "description": "Close view of Dot holding her chin on the table beside a single snail, one finger lifting to make a coaxing gesture, tiny trails behind the snail across the cloth, big close-up of the snail's wavy trail. Vermilion shell is the key colour.",
+      "famousFor": "The slow, patient coaxing of a single snail is the heart of the contest.",
+      "alt": "A cartoon girl coaxes a tiny snail across a damp cloth with a wavy trail behind it.",
+      "referenceSearch": ["garden snail race", "snail race cloth circle"]
+    },
+    {
+      "title": "Touching the edge",
+      "kind": "moment",
+      "description": "The winning moment: a single snail with a vermilion shell dot reaching the outer ring of the cloth while onlookers throw arms up, Bram holds a tiny stopwatch and a small trophy shaped like a lettuce leaf sits ready. Bunting of plain triangles behind. Vermilion shell is the key colour.",
+      "famousFor": "The first snail to touch the edge wins a minute of cheering for a very small champion.",
+      "alt": "A tiny snail reaches the edge of a cloth circle as cartoon onlookers cheer with a stopwatch.",
+      "referenceSearch": ["snail racing winner", "Congham Norfolk snail"]
+    },
+    {
+      "title": "Racer's table",
+      "kind": "detail",
+      "description": "A tidy still life on empty paper: a round damp cloth with a ring drawn on it, three small snails with painted shell dots, a lettuce leaf, a small spray bottle and a tiny trophy. No people, no text, small arrows. Vermilion shell dots are the key colour.",
+      "famousFor": "A damp cloth and a lettuce leaf are the whole racetrack and the training diet.",
+      "alt": "Neat illustration of a damp circular cloth, tiny snails, a lettuce leaf, a spray bottle and a trophy.",
+      "referenceSearch": ["garden snail", "lettuce leaf"]
+    }
+  ]
+}

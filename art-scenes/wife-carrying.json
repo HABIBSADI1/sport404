@@ -1,0 +1,37 @@
+{
+  "slug": "wife-carrying",
+  "scenes": [
+    {
+      "title": "Dash with a partner on the back",
+      "kind": "hero",
+      "description": "Wide view of a lakeside track in Finland: Bram runs with Dot slung upside down on his back, her legs round his shoulders, a vermilion helmet on her head, over a dry hurdle, with a water pit and a second hurdle ahead. Spectators with flags in clothes line the track, pine trees behind. Vermilion helmet.",
+      "famousFor": "The upside-down carry through hurdles and a water pit is the signature sight of Sonkajärvi.",
+      "alt": "A cartoon runner carries a partner upside down on his back over a hurdle toward a water pit on a lakeside track.",
+      "referenceSearch": ["wife carrying", "wife carrying world championships"]
+    },
+    {
+      "title": "Into the water pit",
+      "kind": "action",
+      "description": "Close view of Bram splashing through a metre-deep water pit with Dot on his back, waves flying, her helmet visible, legs tight round his neck, Pip cheering at the water's edge. Blue water; vermilion helmet.",
+      "famousFor": "The water pit is where the dash turns into a splashing struggle.",
+      "alt": "A cartoon runner wades through a water pit with a partner carried on his back and water splashing.",
+      "referenceSearch": ["wife carrying water pit", "Sonkajärvi Eukonkanto"]
+    },
+    {
+      "title": "Costumes at the start",
+      "kind": "moment",
+      "description": "The start area in the pine woods: pairs line up in silly costumes, one in a tutu-like skirt, one with antlers, one with wings, Moss with a big stopwatch, flags and a banner as plain stripes, a barrel of drinks as the prize, shown as a barrel of bubbles. Vermilion helmet and barrel.",
+      "famousFor": "The costume parade at the start adds festival fun to the serious race.",
+      "alt": "Cartoon pairs in funny costumes line up at the start of a track in pine woods.",
+      "referenceSearch": ["Sonkajarvi wife carrying", "wife carrying Finland"]
+    },
+    {
+      "title": "Helmet, shoes and barrel",
+      "kind": "detail",
+      "description": "Still life on empty paper: a helmet, a pair of running shoes, a weighted backpack, a barrel with a small beer-mug symbol and a stopwatch. Arrows only for labels. Vermilion helmet is the key colour.",
+      "famousFor": "The helmet and the prize barrel sum up the sport's unique rules.",
+      "alt": "A tidy illustration of a helmet, shoes, a backpack, a barrel and a stopwatch on plain paper.",
+      "referenceSearch": ["wife carrying", "helmet"]
+    }
+  ]
+}

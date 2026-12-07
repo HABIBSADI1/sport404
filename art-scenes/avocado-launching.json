@@ -1,0 +1,37 @@
+{
+  "slug": "avocado-launching",
+  "scenes": [
+    {
+      "title": "Catapults in the arena",
+      "kind": "hero",
+      "description": "Wide view of a dusty rodeo-style arena with a fence and a few stands. Pip, Dot and Moss crew a homemade wooden catapult mid-launch, an avocado arcing through the air, while Bram's team winds a trebuchet nearby. At the far end sit round metal cattle tanks as targets. Small spectators lean on the rail. Vermilion is the flying avocado and the catapult arm.",
+      "famousFor": "Homemade siege engines hurling avocados at cattle tanks is the quirky heartland-meets-fruit picture of the championship.",
+      "alt": "Cartoon teams fire avocados from a catapult and trebuchet across a dusty arena towards round cattle-tank targets.",
+      "referenceSearch": ["National Avocado Launching Championship", "North Platte Nebraska arena", "catapult launch"]
+    },
+    {
+      "title": "Release the arm",
+      "kind": "action",
+      "description": "Tight view of Dot and Pip pulling the release on a wooden catapult: the long arm swings up, an avocado leaves the cup in a small arc of motion lines, and Pip, wide-eyed, covers one ear. Moss stands behind with a hand on the frame. A dusty arena floor and a distant tank target. Vermilion is the avocado and arm.",
+      "famousFor": "The snap of the arm sending an avocado soaring is the decisive instant of every launch.",
+      "alt": "Cartoon teammates release a catapult as an avocado flies out in an arc while a child covers an ear.",
+      "referenceSearch": ["catapult wooden homemade", "trebuchet launch"]
+    },
+    {
+      "title": "Splash in the cattle tank",
+      "kind": "moment",
+      "description": "An avocado lands in a round metal cattle tank with a big splash, the target tiers drawn as concentric circles on the tank side; Bram and Moss watch from behind a safety rail with raised fists, Pip leaps. A small trophy cup sits on a hay bale. Vermilion is the avocado and splash lines.",
+      "famousFor": "A last-avocado hit on the most valuable target decided the title and shows how much the town loves the stunt.",
+      "alt": "A cartoon avocado splashes into a cattle tank while cheering teammates raise their fists behind a rail.",
+      "referenceSearch": ["cattle tank", "rodeo arena hay bales"]
+    },
+    {
+      "title": "Launcher and avocado kit",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a small wooden catapult, a tiny trebuchet with a counterweight, a stretchy elastic launcher, three avocados in a row, a safety helmet and a coil of rope, arranged neatly with small arrows and no lettering. Vermilion is the avocados.",
+      "famousFor": "Three avocados and a homemade launcher are everything a team needs to enter.",
+      "alt": "A neat illustration of a catapult, trebuchet, elastic launcher, three avocados and a helmet on plain paper.",
+      "referenceSearch": ["avocado", "catapult wooden model"]
+    }
+  ]
+}

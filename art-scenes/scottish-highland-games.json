@@ -1,0 +1,37 @@
+{
+  "slug": "scottish-highland-games",
+  "scenes": [
+    {
+      "title": "Games day on the green",
+      "kind": "hero",
+      "description": "Wide Scottish field with misty hills, a grandstand tent and a ring of rope. Bram in a kilt tosses a caber while Pip and Moss watch, Dot spins a hammer in the distance, a line of pipers marches by, and spectators sit on the grass. Pip's vermilion beanie and the vermilion pipe-band plaid are the key colour.",
+      "famousFor": "A field of tossing, throwing and piping under misty hills is the picture of the Highland Games.",
+      "alt": "Cartoon Highland games with a caber toss, a hammer thrower and pipers on a green field.",
+      "referenceSearch": ["Highland games caber toss", "Highland games Scotland field"]
+    },
+    {
+      "title": "Turning the caber",
+      "kind": "action",
+      "description": "Close view of Bram in a kilt, face scrunched, hands cupped under a tall tree-trunk caber that is mid-flip end over end in the air, turf flying. Dot and Pip crouch with a judge's flag. Hills behind. Vermilion kilt is the key colour.",
+      "famousFor": "A huge log turning end over end in the air is the symbol of the games.",
+      "alt": "A cartoon strongman in a kilt tosses a tall log that flips end over end in the air.",
+      "referenceSearch": ["caber toss", "caber turning Highland games"]
+    },
+    {
+      "title": "Pipes and drums",
+      "kind": "moment",
+      "description": "A pipe band marches across the field: five bean-shaped pipers in kilts and tall hats with bagpipes, a big bass drummer, flags on poles with only plain stripes, the crowd clapping on hay bales and a stone castle behind. Vermilion tartan is the key colour.",
+      "famousFor": "A pipe band marching onto the field is the soundtrack and spectacle of every gathering.",
+      "alt": "A cartoon pipe band in kilts marches across a green field with bagpipes and a drum.",
+      "referenceSearch": ["pipe band Highland games", "Highland games Braemar"]
+    },
+    {
+      "title": "Heavy events kit",
+      "kind": "detail",
+      "description": "A tidy still life on empty paper: a tall caber log, a round stone, a long-handled hammer with a heavy ball, a weight with a ring, a pitchfork with a bundled sheaf and a small tartan sash. No people, no text, small arrows. Vermilion sash is the key colour.",
+      "famousFor": "The caber, stone, hammer and weights are the classic heavy events.",
+      "alt": "Neat illustration of a caber, stone, hammer, weight, pitchfork and a tartan sash.",
+      "referenceSearch": ["Highland games heavy events equipment", "Scottish hammer throw"]
+    }
+  ]
+}

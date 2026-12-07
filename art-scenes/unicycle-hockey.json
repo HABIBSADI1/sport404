@@ -1,0 +1,37 @@
+{
+  "slug": "unicycle-hockey",
+  "scenes": [
+    {
+      "title": "Hall hockey on one wheel",
+      "kind": "hero",
+      "description": "Wide view of a sports hall: two teams of five riders on unicycles in different shirts chase a small ball with sticks around a boarded rink, a goal at each end. Pip, Dot, Moss and Bram in the mix, a few spectators on benches. Vermilion ball.",
+      "famousFor": "Riders pushing a ball with hockey sticks without ever touching a foot to the floor is the sport's image.",
+      "alt": "Cartoon unicycle riders with hockey sticks chase a ball inside a boarded sports hall.",
+      "referenceSearch": ["unicycle hockey", "Einradhockey Spiel"]
+    },
+    {
+      "title": "Shoot from the wheel",
+      "kind": "action",
+      "description": "Close view of Dot leaning forward on a unicycle and swinging a stick at a small ball with a goal in front, wheel at a lean, ponytail flying, an opponent stretching their stick to block. Vermilion ball.",
+      "famousFor": "Balancing on one wheel while shooting is the central skill.",
+      "alt": "A cartoon rider leans on a unicycle to shoot a small ball into a goal with a hockey stick.",
+      "referenceSearch": ["unicycle hockey shot", "unicycle hockey goal"]
+    },
+    {
+      "title": "The penalty line",
+      "kind": "moment",
+      "description": "A penalty moment: a shooter Moss lines up on the marked line, a goal with no goalkeeper ahead, the other riders watching in a row behind a line, a referee with a whistle and a drawn small arrow on the floor. Vermilion ball.",
+      "famousFor": "The 6.5 m penalty shot with no goalkeeper adds a quiet tension to the game.",
+      "alt": "A cartoon rider lines up a penalty shot at an empty goal while other riders and a referee watch.",
+      "referenceSearch": ["unicycle hockey Germany", "unicycle hockey penalty"]
+    },
+    {
+      "title": "Stick, ball and unicycle",
+      "kind": "detail",
+      "description": "Still life on empty paper: a unicycle, two hockey sticks, a tennis ball, a team shirt, and a small goal. Neat, arrows only for labels. Vermilion ball is the key colour.",
+      "famousFor": "The ordinary hockey stick and a tennis ball are the simple kit.",
+      "alt": "A tidy illustration of a unicycle, two sticks, a ball, a shirt and a small goal on plain paper.",
+      "referenceSearch": ["floorball stick", "unicycle"]
+    }
+  ]
+}

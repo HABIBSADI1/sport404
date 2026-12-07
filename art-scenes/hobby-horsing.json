@@ -1,0 +1,37 @@
+{
+  "slug": "hobby-horsing",
+  "scenes": [
+    {
+      "title": "The arena course",
+      "kind": "hero",
+      "description": "Wide view of an indoor sports hall. Pip, Dot and a friend gallop with stick horses with sewn heads between brightly coloured jumps. A judge sits at a small table, fans watch from folding chairs. A vermilion hobby horse leads the group.",
+      "famousFor": "Riders galloping with a stick horse between jumps is the sport's signature image.",
+      "alt": "Cartoon riders galloping with stick horses over jumps in a sports hall.",
+      "referenceSearch": ["hobby horsing", "Finnish Hobbyhorse Championships"]
+    },
+    {
+      "title": "The big jump",
+      "kind": "action",
+      "description": "Close view of Dot mid-leap over a tall fence with a stick horse between her legs, ponytail flying, tail ribbon streaming. Judges lean in and spectators gasp. Vermilion is the horse's bridle.",
+      "famousFor": "The high jump is the dramatic instant of show jumping with stick horses.",
+      "alt": "A cartoon girl leaping a fence astride a stick horse.",
+      "referenceSearch": ["hobby horse jumping", "hobbyhorse competition"]
+    },
+    {
+      "title": "Dressage display",
+      "kind": "moment",
+      "description": "A small arena with sand floor and low rails. Pip performs a dressage figure with a plaited stick horse, hands neat on the reins, while Moss holds a tiny rosette. A judge peeks over a clipboard. Vermilion is the rosette.",
+      "famousFor": "The calm dressage displays show the artistry hobby horsing riders bring.",
+      "alt": "A cartoon rider performing a dressage figure with a stick horse in front of a judge.",
+      "referenceSearch": ["hobby horsing dressage", "Seinäjoki hobbyhorse"]
+    },
+    {
+      "title": "Sewing the horse",
+      "kind": "detail",
+      "description": "Still life on empty paper: a hand-sewn hobby horse with a button eye and yarn mane, a tiny bridle, a rosette, a pair of trainers, a sewing kit and a low jump pole. Arrows only. Vermilion is the bridle.",
+      "famousFor": "The home-sewn hobby horse is the heart of the sport.",
+      "alt": "A neat illustration of a hand-sewn stick horse with a bridle, rosette, sewing kit and trainers.",
+      "referenceSearch": ["hobby horse", "hobbyhorse"]
+    }
+  ]
+}

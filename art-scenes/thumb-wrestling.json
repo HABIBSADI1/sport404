@@ -1,0 +1,37 @@
+{
+  "slug": "thumb-wrestling",
+  "scenes": [
+    {
+      "title": "Thumb war at the table",
+      "kind": "hero",
+      "description": "Wide classroom or tournament hall with a small wooden ring on a table between Pip and Dot, who lock fingers and grin, thumbs wiggling above the ring, while Moss referees and a crowd of children and adults on chairs lean in. A trophy sits beside them. Vermilion beanie and ring are the key colour.",
+      "famousFor": "Two players locking fingers and wiggling thumbs in a small ring is the pastime's charm.",
+      "alt": "Two cartoon players lock fingers over a small ring on a table while a referee and crowd lean in.",
+      "referenceSearch": ["thumb wrestling", "World Thumb Wrestling Championships"]
+    },
+    {
+      "title": "One, two, three, four, I declare a thumb war",
+      "kind": "action",
+      "description": "Tight close-up of two big cartoon hands with interlocked fingers and two thumbs in a tussle, one thumb pressing the other down, motion lines and four small tally dots counting above. Pip and Dot's tiny faces peek behind. Vermilion sleeve is the key colour.",
+      "famousFor": "A thumb pinning the other down for a count of four is the winning moment.",
+      "alt": "Two cartoon hands with interlocked fingers and thumbs tussling as a count of four dots floats above.",
+      "referenceSearch": ["thumb wrestling hands", "thumb war"]
+    },
+    {
+      "title": "The champion's ring",
+      "kind": "moment",
+      "description": "A small stage with a wooden thumb-wrestling ring on a table, Bram, with raised arm, declared winner by Moss, a banner of plain stripes behind and a crowd clapping, a small trophy shaped like a thumb. Vermilion trophy is the key colour.",
+      "famousFor": "A world championship in a wooden ring turns a playground game into a real contest.",
+      "alt": "A cartoon winner raises an arm beside a thumb wrestling ring on a table as a crowd claps.",
+      "referenceSearch": ["World Thumb Wrestling Championship", "thumb wrestling ring"]
+    },
+    {
+      "title": "The wooden ring",
+      "kind": "detail",
+      "description": "A tidy still life on empty paper: a small round wooden thumb wrestling ring, a pair of big cartoon hands interlocked on its edge with only thumbs showing, a stopwatch and a ribbon rosette. No faces, no text, small arrows. Vermilion rosette is the key colour.",
+      "famousFor": "A small wooden ring is the one piece of formal equipment for this hand game.",
+      "alt": "Neat illustration of a small wooden ring, two locked hands, a stopwatch and a rosette.",
+      "referenceSearch": ["wooden ring game", "thumb wrestling"]
+    }
+  ]
+}

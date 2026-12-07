@@ -1,0 +1,37 @@
+{
+  "slug": "jaffa-race",
+  "scenes": [
+    {
+      "title": "Giant Jaffas down Baldwin Street",
+      "kind": "hero",
+      "description": "Wide view of a very steep street with rows of small houses, bunting and a crowd at the bottom. Hundreds of giant round orange-red sweets tumble down the slope like a rolling river. Pip, Dot and Bram watch from the pavement. Vermilion is the jaffas.",
+      "famousFor": "Thousands of giant sweets tumbling down the steepest street is the iconic image.",
+      "alt": "Cartoon giant sweets rolling down a very steep street while spectators watch.",
+      "referenceSearch": ["Baldwin Street Dunedin", "Jaffa Race Dunedin"]
+    },
+    {
+      "title": "The release",
+      "kind": "action",
+      "description": "Top of the hill: Moss tips a net of numbered jaffas out of a big bin over the edge of the street while volunteers in bibs steady it. Pip points downhill. Vermilion is the bin lip.",
+      "famousFor": "Releasing the sweets at the top starts the race.",
+      "alt": "A cartoon volunteer tipping a bin of jaffas down a steep street.",
+      "referenceSearch": ["Jaffa Race Baldwin Street", "Dunedin Cadbury carnival"]
+    },
+    {
+      "title": "Finish line scramble",
+      "kind": "moment",
+      "description": "Bottom of the street: a finish arch and a net catching the first jaffas, kids pointing, Dot holding a ticket aloft. Pip and Bram with a prize basket. Vermilion is the first jaffa.",
+      "famousFor": "The first jaffas home win prizes for their sponsors.",
+      "alt": "Cartoon children cheering at a finish arch as jaffas roll in.",
+      "referenceSearch": ["Jaffa Race finish", "Baldwin Street Dunedin"]
+    },
+    {
+      "title": "Sweet kit",
+      "kind": "detail",
+      "description": "Still life on empty paper: a pile of giant jaffas, a ticket stub, a paper bib, a bucket, a finish flag and a prize ribbon. Arrows only. Vermilion is the jaffa.",
+      "famousFor": "The numbered jaffas are the race's stars.",
+      "alt": "A neat illustration of giant jaffas, ticket stub, bib, bucket and ribbon.",
+      "referenceSearch": ["Jaffa Race", "Baldwin Street"]
+    }
+  ]
+}

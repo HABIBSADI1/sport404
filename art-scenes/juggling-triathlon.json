@@ -1,0 +1,37 @@
+{
+  "slug": "juggling-triathlon",
+  "scenes": [
+    {
+      "title": "Swim, ride, run",
+      "kind": "hero",
+      "description": "Wide view of a triathlon course: a lake with swimming buoys, a road with a unicycle rider, a running trail, tied together by a dotted line. Pip appears three times, swimming on his back with balls in the air, unicycling with balls, and running with balls. Vermilion is the balls.",
+      "famousFor": "Swuggling, unijuggling and joggling in a row defines the challenge.",
+      "alt": "Cartoon athlete shown swimming, unicycling and running while juggling balls.",
+      "referenceSearch": ["joggling", "juggling unicycle"]
+    },
+    {
+      "title": "Swuggling in the lake",
+      "kind": "action",
+      "description": "Close view of Pip floating on his back in a lake, one arm raised, juggling three balls in an arc, a swim cap, buoys nearby and Dot in a kayak watching. Vermilion is the swim cap.",
+      "famousFor": "Juggling while swimming is the most difficult leg.",
+      "alt": "A cartoon swimmer on his back juggling balls above water.",
+      "referenceSearch": ["swimming juggling", "joggling"]
+    },
+    {
+      "title": "Joggling finish",
+      "kind": "moment",
+      "description": "Finish line scene with a banner without text, Pip crossing with three balls in the air, Moss and Bram cheering and the crowd waving flags. Vermilion is the finishing tape.",
+      "famousFor": "The joggling finish is the climax of a unique record attempt.",
+      "alt": "A cartoon runner crossing a finish line while juggling balls.",
+      "referenceSearch": ["IJA World Joggling Championships", "joggling"]
+    },
+    {
+      "title": "Triathlon juggler's kit",
+      "kind": "detail",
+      "description": "Still life on empty paper: juggling balls, a unicycle, a swim cap, running shoes, a stopwatch and goggles. Arrows only. Vermilion is the unicycle seat.",
+      "famousFor": "Juggling balls plus a unicycle capture the combination.",
+      "alt": "A neat illustration of juggling balls, unicycle, swim cap and running shoes.",
+      "referenceSearch": ["unicycle", "juggling balls"]
+    }
+  ]
+}

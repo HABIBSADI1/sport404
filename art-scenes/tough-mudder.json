@@ -1,0 +1,37 @@
+{
+  "slug": "tough-mudder",
+  "scenes": [
+    {
+      "title": "Mud and walls",
+      "kind": "hero",
+      "description": "Wide view of a muddy hillside course: a team of four, Pip, Dot, Moss and Bram, push and pull each other over a tall wooden wall, with a mud pit and a tunnel in front. A few spectators and a banner shown as plain stripes fly on poles. Everyone is mud-splattered; Pip's vermilion beanie and the wall's top rail are the vermilion accent.",
+      "famousFor": "Teams helping each other over high muddy walls is the heart of the event.",
+      "alt": "Cartoon teammates lift each other over a tall muddy wall on an obstacle course while spectators watch.",
+      "referenceSearch": ["Tough Mudder obstacle wall", "Tough Mudder mud course"]
+    },
+    {
+      "title": "Over the wall",
+      "kind": "action",
+      "description": "Close view: Bram, kneeling at the base of a steep wall, cups his hands as a step while Dot is hauled up by Moss reaching down from the top, Pip pushing from behind. Mud splashes and big grippy shoes are drawn clearly. Vermilion headband tied on Dot's head is the key colour.",
+      "famousFor": "Boosting a teammate over a wall shows the team spirit that sets the event apart.",
+      "alt": "Cartoon teammates form a human ladder to haul a friend over a tall wooden wall.",
+      "referenceSearch": ["Tough Mudder teamwork", "obstacle course wall climb"]
+    },
+    {
+      "title": "Dangling wires in the mud",
+      "kind": "moment",
+      "description": "A muddy field with a bank of long hanging wires drawn as thin dangling lines over a puddle, tiny lightning-bolt symbols above them, and Pip dashing through with hunched shoulders and a grin, arms up. Dot and Bram wait their turn behind a rope, spectators cheer. Vermilion headband on Pip is the key colour.",
+      "famousFor": "Running through hanging electric wires is the signature obstacle of the course.",
+      "alt": "A cartoon runner dashes through dangling wires over a muddy puddle with lightning-bolt symbols above.",
+      "referenceSearch": ["Tough Mudder electroshock therapy", "Tough Mudder obstacle"]
+    },
+    {
+      "title": "The finisher's headband",
+      "kind": "detail",
+      "description": "Still life on empty paper: a vermilion finisher headband, a pair of muddy grippy trail shoes, a pair of gloves, a close-fitting shirt, a water bottle and a small cone-shaped mud clump. Neatly arranged; labels shown as simple arrows only, no lettering.",
+      "famousFor": "The headband handed to every finisher is the event's trademark.",
+      "alt": "A neat illustration of a headband, muddy trail shoes, gloves, a shirt and a water bottle on plain paper.",
+      "referenceSearch": ["Tough Mudder headband", "trail running shoes mud"]
+    }
+  ]
+}

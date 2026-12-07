@@ -1,0 +1,37 @@
+{
+  "slug": "luge",
+  "scenes": [
+    {
+      "title": "Feet first through the ice",
+      "kind": "hero",
+      "description": "Wide view of an ice track curving through a snowy mountain valley. Dot lies on her back, feet first, on a small sled with a vermilion helmet, speeding past, with Pip and Moss watching from behind a barrier. Banked ice walls and evergreens frame the scene.",
+      "famousFor": "Lying flat on the back, feet first, at over 100 km/h is the image that defines luge.",
+      "alt": "A cartoon rider lies on her back on a small sled sliding feet first through a curve in an ice track.",
+      "referenceSearch": ["luge track curve", "luge sled ice track"]
+    },
+    {
+      "title": "Grab and pull",
+      "kind": "action",
+      "description": "Close view at the start handles: Pip sits on the sled gripping the two handles, spiked gloves clawing at the ice, leaning forward to pull away. Track walls and a start gate box in the scene, with speed lines behind.",
+      "famousFor": "The seated start, pulling on handles with spiked gloves, is where each run is launched.",
+      "alt": "A cartoon athlete sits on a sled and pulls on start handles with spiked gloves at the top of an ice track.",
+      "referenceSearch": ["luge start handles", "luge start pulling"]
+    },
+    {
+      "title": "Doubles in a stack",
+      "kind": "moment",
+      "description": "Two riders, Bram below and Dot above, lying one on top of the other on a doubles sled gliding through a curve in smooth sync. Pip and Moss cheer from the sidelines. Plain ice walls and a pine tree.",
+      "famousFor": "The stacked riders of luge doubles are one of winter sport most distinctive sights.",
+      "alt": "Two cartoon riders lie one on top of the other on a doubles sled as they glide through a curve.",
+      "referenceSearch": ["luge doubles", "doubles luge sled"]
+    },
+    {
+      "title": "Sled, runners and helmet",
+      "kind": "detail",
+      "description": "Field-guide still life on empty paper: a luge sled with steel runners, a helmet with visor, spiked gloves and padded shoes laid out neatly with arrows only, no lettering.",
+      "famousFor": "The steel-runner sled and steering by calf pressure are what set luge apart from other sliding sports.",
+      "alt": "An illustration of a luge sled with steel runners, a visor helmet, spiked gloves and shoes laid out neatly.",
+      "referenceSearch": ["luge sled", "luge helmet equipment"]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "horseback-boxing",
+  "scenes": [
+    {
+      "title": "Riders in the paddock",
+      "kind": "hero",
+      "description": "Wide view of a vintage riding paddock with a fence, a flag and a hay bale. Two calm horses stand side by side; riders Pip and Bram, in padded gloves, spar gently from the saddle with raised fists. A few clothed spectators lean on the rail. Vermilion is one pair of gloves.",
+      "famousFor": "Boxing gloves on horseback is the quirky heart of the old novelty sport.",
+      "alt": "Cartoon riders in boxing gloves sparring on two calm horses in a paddock.",
+      "referenceSearch": ["horseback boxing 1922", "mounted boxing cavalry"]
+    },
+    {
+      "title": "Back to back on one horse",
+      "kind": "action",
+      "description": "Close view of Moss and Dot sitting back to back on a single calm horse, both in boxing gloves, swinging gently and tipping sideways. The horse stands unbothered. Vermilion is the saddle blanket.",
+      "famousFor": "One 1922 format placed two riders back to back on a single horse.",
+      "alt": "Two cartoon riders in boxing gloves sitting back to back on one horse.",
+      "referenceSearch": ["horseback boxing 1922", "back to back horse boxing"]
+    },
+    {
+      "title": "Cavalry troop and spectators",
+      "kind": "moment",
+      "description": "A cavalry-style practice yard with tents and flags. A troop of riders in plain uniforms hold gloves aloft beside their horses. Pip salutes. A bugle and a banner without text. Vermilion is a flag.",
+      "famousFor": "US cavalry troops reportedly trained for mounted boxing contests in the 1920s.",
+      "alt": "Cartoon cavalry troop riders holding boxing gloves aloft in a yard with flags and tents.",
+      "referenceSearch": ["US Army cavalry 1922 boxing", "Troop F cavalry horse boxing"]
+    },
+    {
+      "title": "Gloves and saddle",
+      "kind": "detail",
+      "description": "Still life on empty paper: a pair of boxing gloves, a leather saddle, a pair of stirrups, a riding hat, reins and a horse brush. Arrows only. Vermilion is the gloves.",
+      "famousFor": "Gloves and saddle are the sport's two defining props.",
+      "alt": "A neat illustration of boxing gloves, a saddle, stirrups, riding hat and brush.",
+      "referenceSearch": ["boxing gloves", "cavalry saddle"]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "volata",
+  "scenes": [
+    {
+      "title": "A match in the old stadium",
+      "kind": "hero",
+      "description": "Wide view of a sunlit pitch with two teams of eight in two colours, running with a round ball and passing with both hands and feet, goals at each end, a half-way line and two semi-oval areas drawn in the grass. Old stone stands with a few spectators in period clothes. Vermilion ball.",
+      "famousFor": "A forgotten ball game with hands and feet, invented as a rival to football, is the story of Volata.",
+      "alt": "Cartoon teams of eight pass a ball by hand and foot on an old pitch watched by spectators in period clothes.",
+      "referenceSearch": ["Volata sport Italy", "Volata fascist Italy game"]
+    },
+    {
+      "title": "Three seconds with the ball",
+      "kind": "action",
+      "description": "Close view of Pip catching the ball in both hands and about to kick, a small stopwatch-like circle symbol with three dots shown above him, a defender lunging. Grass and a goal behind. Vermilion ball.",
+      "famousFor": "Holding the ball for only three seconds forces fast, decisive play.",
+      "alt": "A cartoon player catches a ball with both hands while a small circle with three dots floats above, a defender lunging.",
+      "referenceSearch": ["handball 1930s", "Volata ball game"]
+    },
+    {
+      "title": "A federation and hundred clubs",
+      "kind": "moment",
+      "description": "A town square with a billboard-style banner of plain stripes and a long table with a trophy, a rolled-up rulebook and a flag, Moss presenting a ball to Dot, a line of young players waiting in neat rows. Old stone buildings. Vermilion ball and flag.",
+      "famousFor": "A short-lived federation and over a hundred clubs show how strongly the game was promoted before it disappeared.",
+      "alt": "Cartoon players in neat rows receive a ball from an official in a town square with banners.",
+      "referenceSearch": ["Italian sport 1930s", "Italian piazza 1930s"]
+    },
+    {
+      "title": "Ball, goal and pitch plan",
+      "kind": "detail",
+      "description": "Still life on empty paper: a round leather ball, a small goal with a net, a whistle, a rolled-up pitch plan with a half-way line and two semi-oval areas drawn as lines, and a stopwatch. Arrows only. Vermilion ball is the key colour.",
+      "famousFor": "The marked pitch with two semi-oval areas and a leather ball sum up the game.",
+      "alt": "A tidy illustration of a leather ball, small goal, whistle and pitch plan on plain paper.",
+      "referenceSearch": ["leather football 1930s", "handball goal"]
+    }
+  ]
+}

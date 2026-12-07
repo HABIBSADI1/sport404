@@ -1,0 +1,37 @@
+{
+  "slug": "irish-road-bowling",
+  "scenes": [
+    {
+      "title": "Bowling along the lane",
+      "kind": "hero",
+      "description": "Wide view of a winding country road with hedges, a stone wall and rolling hills. A bowler Bram swings an arm back to throw an iron ball while a crowd of spectators follows along the verge, with a road shower Pip holding a hand up. Vermilion is the bowl.",
+      "famousFor": "Following the bowl along a country lane is the sport's signature scene.",
+      "alt": "Cartoon bowler throwing an iron ball on a country lane with a crowd following.",
+      "referenceSearch": ["Irish road bowling", "road bowling Armagh"]
+    },
+    {
+      "title": "The throw",
+      "kind": "action",
+      "description": "Close view of Moss in a run-up, one arm sweeping behind him, the bowl at his hip, a tuft of grass on the road ahead. Dot crouches with a chalk stick, ready to mark the stop. Vermilion is the bowl.",
+      "famousFor": "The big run-up and release is the decisive instant.",
+      "alt": "A cartoon man in a run-up about to throw an iron ball while a girl crouches ready to chalk the road.",
+      "referenceSearch": ["road bowling Cork", "Irish road bowling throw"]
+    },
+    {
+      "title": "Final stretch and cheer",
+      "kind": "moment",
+      "description": "Lane scene: the bowl rolling to a stop near a finishing post as the crowd waves hats and flags, Pip chalking the stop mark. Vermilion is a flag.",
+      "famousFor": "The roadside crowd cheering the final throws is the sport's atmosphere.",
+      "alt": "A cartoon crowd along a road cheering as an iron ball nears a finishing post.",
+      "referenceSearch": ["Irish road bowling", "road bowling Ballinagree"]
+    },
+    {
+      "title": "Bowls and chalk",
+      "kind": "detail",
+      "description": "Still life on empty paper: an iron bowl, a stick of chalk, a tuft of grass, a flat cap, a measuring tape and a small flag. Arrows only. Vermilion is the flag.",
+      "famousFor": "The iron bowl and the chalk mark are the sport's tools.",
+      "alt": "A neat illustration of an iron bowl, chalk, tuft of grass, flat cap and tape.",
+      "referenceSearch": ["road bowling bowl", "Irish road bowling"]
+    }
+  ]
+}

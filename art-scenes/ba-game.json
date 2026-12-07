@@ -1,0 +1,37 @@
+{
+  "slug": "ba-game",
+  "scenes": [
+    {
+      "title": "The scrum on Kirkwall's street",
+      "kind": "hero",
+      "description": "Wide view of a narrow old stone high street with boarded shop fronts and a red-brown cathedral tower at one end. A huge heaving cartoon scrum of bean-shaped players fills the road with steam rising, a few arms raised, and a small round leather ball lost somewhere in the middle. Spectators on windowsills and pavements. Vermilion is the ball and a few hats.",
+      "famousFor": "A vast steaming scrum surging through a boarded-up street is the signature look of Orkney's Christmas Ba' game.",
+      "alt": "A huge cartoon scrum of players fills a narrow stone street lined with boarded shop fronts and a cathedral at the end.",
+      "referenceSearch": ["Kirkwall Ba' Game", "Kirkwall Ba Game Christmas Day", "St Magnus Cathedral Kirkwall"]
+    },
+    {
+      "title": "Thrown up at one o'clock",
+      "kind": "action",
+      "description": "Close view in front of the cathedral: a tall figure on a stone plinth holds the cork-filled ball above his head as a dense crowd below crouches and reaches up with outstretched arms, Bram at the front on tiptoe. The cathedral wall rises behind. Vermilion is the ball.",
+      "famousFor": "The ball thrown up from the Kirk Green at the stroke of the cathedral bell opens every game.",
+      "alt": "A cartoon figure holds a leather ball high above a crowd of reaching hands in front of a stone cathedral.",
+      "referenceSearch": ["Kirkwall Ba Game throw up", "Kirk Green Kirkwall"]
+    },
+    {
+      "title": "To the harbour or the corner",
+      "kind": "moment",
+      "description": "Split view at the harbour edge: a few muddy Doonies flinging the ball into the water basin, a splash and the ball floating, while up the street a lone Uppie touches a stone corner wall in triumph. Boats at a quay and a few tiny fans clapping. Vermilion is the ball and a scarf.",
+      "famousFor": "Reaching the harbour or the street corner ends a game that can take minutes or most of the afternoon.",
+      "alt": "A cartoon leather ball splashes into a harbour basin while a lone player touches a stone corner wall in the background.",
+      "referenceSearch": ["Kirkwall harbour", "Kirkwall Ba harbour goal"]
+    },
+    {
+      "title": "The hand-stitched ba'",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a round leather ball stitched in panels, a small sack of cork dust, a needle and thread, a pair of stout boots, a wooden plank like the ones used on shop windows and a tiny cathedral silhouette, with small arrows and no lettering. Vermilion is the ball.",
+      "famousFor": "The cork-packed leather ball, made fresh for each game, is the object the whole town fights over.",
+      "alt": "A neat illustration of a stitched leather ball, a cork dust sack, needle and thread, boots and a plank on plain paper.",
+      "referenceSearch": ["Kirkwall Ba ball", "leather ball hand stitched"]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "monster-truck-rally",
+  "scenes": [
+    {
+      "title": "Giants in the stadium",
+      "kind": "hero",
+      "description": "Wide stadium floor of packed dirt with a ramp and a row of old crushed cars. Two cartoon monster trucks with enormous tyres race side by side in a cloud of dust, crowd stands behind full of tiny spectators, floodlights on poles. Pip and Dot stand on a viewing platform with ear defenders. The lead truck is vermilion.",
+      "famousFor": "Gigantic trucks charging across a stadium floor over a line of cars is the signature look of the show.",
+      "alt": "Cartoon monster trucks with giant tyres race across a dirt stadium floor as the crowd cheers.",
+      "referenceSearch": ["monster truck rally stadium", "Monster Jam"]
+    },
+    {
+      "title": "Crushing the cars",
+      "kind": "action",
+      "description": "Close side view of a monster truck climbing over a row of old cars, which crumple under its tyres, dust and bits of fender flying. A small driver face shows in the cab. Bram stands behind a barrier holding his ears. The truck is vermilion.",
+      "famousFor": "Crushing a row of old cars under huge tyres is where monster trucks began.",
+      "alt": "A cartoon monster truck drives over a line of flattened cars as dust and debris fly.",
+      "referenceSearch": ["monster truck car crush", "Bigfoot monster truck"]
+    },
+    {
+      "title": "The big backflip",
+      "kind": "moment",
+      "description": "Freestyle finale: a monster truck mid-flip high above a dirt ramp, tyres pointing upward, silhouetted against the stadium lights, while crowd silhouettes raise cheering arms below. Moss, with round glasses, watches from the edge with a stopwatch. The truck body is vermilion.",
+      "famousFor": "The freestyle backflip is the stunt that brings the whole stadium to its feet.",
+      "alt": "A cartoon monster truck flips high in the air above a dirt ramp as the stadium crowd cheers.",
+      "referenceSearch": ["monster truck backflip", "monster truck freestyle"]
+    },
+    {
+      "title": "Truck anatomy",
+      "kind": "detail",
+      "description": "A field-guide still life on empty paper: a side-view monster truck outline, a single huge tyre, a tube frame chassis drawing, a helmet and fire suit, a remote kill switch and a checkered flag. Neatly arranged with arrows only (no lettering). Vermilion truck body.",
+      "famousFor": "Tall tyres and a tube frame are what make a monster truck unlike any other vehicle.",
+      "alt": "A tidy illustration of a monster truck, a huge tyre, a chassis frame, a helmet, a kill switch and a flag.",
+      "referenceSearch": ["monster truck tyre", "monster truck chassis"]
+    }
+  ]
+}

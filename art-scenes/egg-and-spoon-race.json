@@ -1,0 +1,37 @@
+{
+  "slug": "egg-and-spoon-race",
+  "scenes": [
+    {
+      "title": "Sports day sprint",
+      "kind": "hero",
+      "description": "A school sports day field with white lane lines, bunting and a finish tape. Pip, Dot, Moss and Bram race side by side, each with one arm out holding a spoon with an egg wobbling on top, eyes fixed on it, tongues out. Parents and children on picnic blankets cheer. Pip's spoon egg is vermilion.",
+      "famousFor": "Wobbling runners with eggs on spoons on a school sports day are the very picture of the race.",
+      "alt": "Cartoon runners racing across a school field with eggs balanced on spoons while parents cheer from picnic blankets.",
+      "referenceSearch": ["egg and spoon race sports day", "egg and spoon race school"]
+    },
+    {
+      "title": "The wobble",
+      "kind": "action",
+      "description": "Close view of Dot sprinting with a spoon held out, the egg tipping on its edge, her other hand frozen in alarm. Motion lines show the wobble; speed lines trail behind. Behind her a runner has dropped an egg that splats with simple lines. The egg on Dot's spoon is vermilion.",
+      "famousFor": "The nerve-wracking wobble of an egg on a spoon, mid-sprint, is what makes the race.",
+      "alt": "A cartoon runner sprinting with an egg tipping on a spoon while a rival behind has just dropped theirs.",
+      "referenceSearch": ["egg and spoon race wobble", "egg and spoon race runner"]
+    },
+    {
+      "title": "Victorian jubilee fete",
+      "kind": "moment",
+      "description": "A village green in 1897 style with bunting, a long picnic table and a banner without text. Men in boaters and women in long skirts hold spoons with eggs and race along a rope lane, Bram with moustache leading. Children cheer. Flags are vermilion and plain.",
+      "famousFor": "Village celebrations for Queen Victoria's Diamond Jubilee were an early home of the egg and spoon race.",
+      "alt": "Cartoon Victorian villagers in boaters and long skirts racing with eggs on spoons on a bunting-decked green.",
+      "referenceSearch": ["Victorian village fete games", "Diamond Jubilee 1897 village celebration"]
+    },
+    {
+      "title": "Spoon and egg",
+      "kind": "detail",
+      "description": "Tidy still life on empty paper: a tablespoon, a boiled egg in an egg cup, a wooden egg, a potato, a lemon, a whistle and a finish ribbon. The egg is vermilion. No people, no text.",
+      "famousFor": "A spoon, an egg and a few stand-ins are all the equipment the race needs.",
+      "alt": "Neat illustration of a spoon, a vermilion egg in an egg cup, a wooden egg, a potato, a lemon, a whistle and a ribbon.",
+      "referenceSearch": ["egg and spoon", "egg cup spoon"]
+    }
+  ]
+}

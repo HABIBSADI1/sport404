@@ -1,0 +1,254 @@
+# Sport names (use the slug as the folder name under art-refs/)
+
+## animal-sports (15)
+
+Camel Wrestling	camel-wrestling	(sensitive: no photos needed)
+Cane Toad Racing	cane-toad-racing
+Canine Freestyle	canine-freestyle
+Cow Racing	cow-racing
+Elephant Polo and Elephant Soccer	elephant-polo-and-soccer
+Hamster Racing	hamster-racing
+Kaninhop	kaninhop
+Lizard Racing	lizard-racing
+Makepung	makepung
+Ostrich Racing	ostrich-racing
+Pig Racing	pig-racing
+Scotland Island 500	scotland-island-500
+Sheep Racing	sheep-racing
+Snail Racing	snail-racing
+Yabbie Racing	yabbie-racing
+
+## ball-games (9)
+
+Faceball	faceball
+Hoover Ball	hoover-ball
+Kin-Ball	kin-ball
+Lingerie Football	lingerie-football	(sensitive: no photos needed)
+Naked Rugby	naked-rugby	(sensitive: no photos needed)
+Quidditch (Quadball)	quidditch
+Sepak Takraw	sepak-takraw
+Three-Sided Football	three-sided-football
+Two-Handed Tennis	two-handed-tennis
+
+## combat-and-contact (9)
+
+Bo-taoshi	botaoshi
+Carjitsu	carjitsu
+Finger Wrestling	finger-wrestling
+Kabaddi	kabaddi
+Kibasen	kibasen
+Mud Wrestling	mud-wrestling
+Pillow Fighting	pillow-fighting
+Shin Kicking	shin-kicking
+Toe Wrestling	toe-wrestling
+
+## contests-and-challenges (29)
+
+Balloon Keep-Up	balloon-sports
+Beer Crate Running	beer-crate-running
+Beer Sculling	beer-sculling
+Birdman Rally	birdman-rally
+Camel Jumping	camel-jumping
+Car Curling	car-curling
+Conkers	conker-smashing
+Dwarf Throwing	dwarf-throwing	(sensitive: no photos needed)
+Ferret Legging	ferret-legging	(sensitive: no photos needed)
+Finger Jousting	finger-jousting
+Greasy Pole	greasy-pole
+Gurning	gurning
+Hairiest Back Contests	hairiest-back
+Hide and Seek	hide-and-seek
+Hot Dog Eating	hot-dog-eating
+Kissing Competitions	kissing-competitions
+Marbles	marbles
+Memory Sports	memory-sports
+Mr Ugly	mr-ugly
+Pea Shooting	pea-shooting
+Pie Eating	pie-eating
+Redneck Skeet	redneck-skeet
+Rock Paper Scissors	rock-paper-scissors
+Sheep Counting	sheep-counting
+Sign Spinning	sign-spinning
+Stinging Nettle Eating	stinging-nettle-eating
+Thumb Wrestling	thumb-wrestling
+World Beard and Moustache Championships	beard-and-moustache-championships
+Worm Charming	worm-charming
+
+## equestrian (5)
+
+Ban'ei	banei
+Buzkashi	buzkashi
+Goose Pulling	goose-pulling	(sensitive: no photos needed)
+Hobby Horsing	hobby-horsing
+Horseback Boxing	horseback-boxing
+
+## extreme (8)
+
+Extreme Ironing	extreme-ironing
+Land Diving	land-diving
+Parkour	parkour
+Sporthocking	sporthocking
+Tombstoning	tombstoning
+Ultimate Tazer Ball	ultimate-tazer-ball
+Volcano Boarding	volcano-surfing
+Zorbing	zorbing
+
+## festivals-and-games (19)
+
+Baby Olympics	baby-olympics
+Castells	castells
+Cotswold Olimpicks	cotswold-olimpicks
+Egg Rolling	egg-rolling
+Hemp Olympics	hemp-olympics
+Mud Olympics	mud-olympics
+New Zealand Rural Games	rural-games
+Nude Beach Olympics	nude-beach-olympics	(sensitive: no photos needed)
+Nude Olympics (Australia)	nude-olympics	(sensitive: no photos needed)
+Nude Sports	nude-sports	(sensitive: no photos needed)
+Ottery St Mary Tar Barrels	ottery-tar-barrels
+Real Ale Wobble	real-ale-wobble
+Redneck Games	redneck-games
+Running of the Bulls	running-of-the-bulls	(sensitive: no photos needed)
+Running of the Nudes	running-of-the-nudes	(sensitive: no photos needed)
+Running of the Reindeer	running-of-the-reindeer
+Scottish Highland Games	scottish-highland-games
+Wheelbarrow Olympics	wheelbarrow-olympics
+World Alternative Games	alternative-games
+
+## folk-football (9)
+
+Calcio Fiorentino	calcio-fiorentino
+Cornish Hurling	cornish-hurling
+Eton Wall Game	eton-wall-game
+Fireball Soccer	fireball-soccer
+Hare Pie Scramble and Bottle Kicking	bottle-kicking
+Haxey Hood	haxey-hood
+Kirkwall Ba' Game	ba-game
+Royal Shrovetide Football	royal-shrovetide-football
+Uppies and Downies	uppies-and-downies
+
+## hybrid (7)
+
+Bossaball	bossaball
+Chess Boxing	chess-boxing
+Jolleyball	jolleyball
+Juggling Triathlon	juggling-triathlon
+Mini-Golf Billiards	mini-golf-billiards
+Vertical Soccer	vertical-soccer
+Volata	volata
+
+## olympic (30)
+
+Artistic Swimming	artistic-swimming
+Basque Pelota	basque-pelota
+Biathlon	biathlon
+Blind Football	blind-football
+BMX Freestyle	bmx-freestyle
+Boccia	boccia
+Breaking	breaking
+Canoe Slalom	canoe-slalom
+Curling	curling
+Fencing	fencing
+Goalball	goalball
+Hammer Throw	hammer-throw
+Luge	luge
+Modern Pentathlon	modern-pentathlon
+Nordic Combined	nordic-combined
+Race Walking	race-walking
+Rhythmic Gymnastics	rhythmic-gymnastics
+Rope Climbing	rope-climbing
+Short Track Speed Skating	short-track-speed-skating
+Sitting Volleyball	sitting-volleyball
+Skeleton	skeleton
+Ski Mountaineering	ski-mountaineering
+Sledge Hockey (Para Ice Hockey)	sledge-hockey
+Snowboard Cross	snowboard-cross
+Sport Climbing	sport-climbing
+Steeplechase	steeplechase
+Trampoline Gymnastics	trampoline-gymnastics
+Tug of War	tug-of-war
+Wheelchair Fencing	wheelchair-fencing
+Wheelchair Rugby	wheelchair-rugby
+
+## racing (6)
+
+Baby Crawling Races	crawling-races
+Beer Mile	beer-mile
+Cheese Rolling	cheese-rolling
+JumpRopeSprint	jump-rope-sprint
+Man versus Horse Marathon	man-versus-horse-marathon
+Snow Blower Racing	snow-blower-racing
+
+## stick-and-ball (2)
+
+Hurling	hurling
+Rossall Hockey	rossall-hockey
+
+## strength-and-endurance (5)
+
+Coal Carrying	coal-carrying
+Goanna Pulling	goanna-pulling
+Tough Mudder	tough-mudder
+Wife Carrying	wife-carrying
+Wood Chopping	wood-chopping
+
+## throwing (10)
+
+Avocado Launching	avocado-launching
+Axe Throwing	axe-throwing
+Beer Pong	beer-pong
+Black Pudding Throwing	black-pudding-throwing
+Clog Cobbing	clog-cobbing
+Haggis Hurling	haggis-hurling
+Irish Road Bowling	irish-road-bowling
+Moonrock Throwing	moonrock-throwing
+Stone Skipping	stone-skipping
+Tuna Toss	tuna-toss
+
+## water (9)
+
+Bog Snorkelling	bog-snorkelling
+Chicken Fight	chicken-fight
+Dog Surfing	dog-surfing
+Polish Dragon Boat Racing	polish-dragon-boat-racing
+SUP Jousting	sup-jousting
+Underwater Cycling	underwater-cycling
+Underwater Football	underwater-football
+Underwater Hockey	underwater-hockey
+Underwater Rugby	underwater-rugby
+
+## wheels (8)
+
+Cycle-ball	cycleball
+Limbo Skating	limbo-skating
+Monster Truck Rallies	monster-truck-rally
+Tuk-tuk Polo	tuk-tuk-polo
+Unicycle Basketball	unicycle-basketball
+Unicycle Football	unicycle-football
+Unicycle Hockey	unicycle-hockey
+Unicycle Polo	unicycle-polo
+
+## events (22)
+
+Apple Race	apple-race
+Bathtub Racing	bathtubbing
+Bed Racing	bed-racing
+Beer Can Regatta	beer-can-regatta
+Cockroach Racing	cockroach-racing
+Duck Racing	duck-racing
+Dunny Derby	dunny-derby
+Egg and Spoon Race	egg-and-spoon-race
+Giant Pumpkin Kayaking	giant-pumpkin-kayaking
+Henley-on-Todd Regatta	henley-on-todd-regatta
+Hop Pocket Race	hop-pocket-race
+Jaffa Race	jaffa-race
+Milk Carton Regatta	milk-carton-regatta
+Orange Race	orange-race
+Outhouse Racing	outhouse-racing
+Poohsticks	pooh-sticks
+Raft Racing	raft-racing
+Sack Race	sack-race
+Straw Race	straw-race
+Three-Legged Race	three-legged-race
+Wheelbarrow Race	wheelbarrow-race
+Woolsack Race	woolsack-race

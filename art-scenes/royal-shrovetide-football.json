@@ -1,0 +1,37 @@
+{
+  "slug": "royal-shrovetide-football",
+  "scenes": [
+    {
+      "title": "The great hug in the street",
+      "kind": "hero",
+      "description": "A narrow Derbyshire town street with shopfronts boarded up and a stone church spire behind. A huge packed scrum of bean-shaped players surges together with steam rising from the bundle, arms up, the ball somewhere inside. Pip, Dot and Bram are in the thick of it, spectators lean from upstairs windows. Vermilion ball is the key colour.",
+      "famousFor": "The vast steaming scrum, or hug, moving through boarded-up streets is the image of this two-day town game.",
+      "alt": "A huge cartoon scrum steams in a narrow town street lined with boarded shopfronts.",
+      "referenceSearch": ["Ashbourne Shrovetide football", "Royal Shrovetide Football"]
+    },
+    {
+      "title": "Splashing in the brook",
+      "kind": "action",
+      "description": "Players wade through a shallow stream at the town edge, water splashing, Dot clutching the ball above her head while Pip and Bram grab at her, brook banks with bare trees and a stone bridge behind. Vermilion ball is the key colour.",
+      "famousFor": "The Henmore Brook often becomes a battlefield, with the ball carried straight through the water.",
+      "alt": "Cartoon players wade through a stream, one holding the ball high while others grab at her.",
+      "referenceSearch": ["Shrovetide football brook", "Ashbourne Shrovetide football river"]
+    },
+    {
+      "title": "Turned up at the Shaw Croft",
+      "kind": "moment",
+      "description": "A car park crowd gathered around a stone plinth: Bram, wearing a sash, holds the painted ball high above his head to throw it up, while Pip and Moss and a huge crowd surround him, hands raised. Stone church tower behind. Vermilion ball is the key colour.",
+      "famousFor": "The ceremonial throwing up of the hand-painted ball at 2pm starts the game each Shrove Tuesday.",
+      "alt": "A cartoon man holds a painted ball high above a surrounding crowd beside a stone plinth.",
+      "referenceSearch": ["Shrovetide football turning up", "Ashbourne Derbyshire"]
+    },
+    {
+      "title": "The painted ball and millstone",
+      "kind": "detail",
+      "description": "A tidy still life on empty paper: a large hand-painted cork ball with a simple pattern, a round millstone set into a short stone goal post, and a small boarded plank. No characters, no text, small arrows. Vermilion ball pattern is the key colour.",
+      "famousFor": "The hand-painted cork ball and the millstone goals are the tradition's famous objects.",
+      "alt": "Neat illustration of a painted ball, a round millstone goal and a wooden board.",
+      "referenceSearch": ["Shrovetide football ball", "millstone"]
+    }
+  ]
+}

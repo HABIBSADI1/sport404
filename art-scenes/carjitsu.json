@@ -1,0 +1,37 @@
+{
+  "slug": "carjitsu",
+  "scenes": [
+    {
+      "title": "A grapple in the front seats",
+      "kind": "hero",
+      "description": "Side cutaway of a small hatchback with the roof drawn transparent. Pip and Bram, in simple grappling clothes, are tangled across the two front seats, Bram pinned against the door, Pip hugging an arm. Two spectators and a referee Moss with round glasses crouch outside the open windows. Plain road edge and a tree behind. The car body is vermilion.",
+      "famousFor": "Two jiu-jitsu fighters wrestling inside a parked car is the odd image that defines the sport.",
+      "alt": "Cartoon cutaway of a small car with two grapplers tangled across the front seats while a referee and spectators watch through the windows.",
+      "referenceSearch": ["car interior grappling", "Brazilian jiu-jitsu match"]
+    },
+    {
+      "title": "The seatbelt choke",
+      "kind": "action",
+      "description": "Tight view inside the cab: Dot hooks the seatbelt strap across Bram's shoulder from the passenger seat, one foot braced on the dashboard, the other knee on the headrest. Bram taps the door with one big hand. The steering wheel and gear stick are drawn clearly. The seatbelt strap is vermilion.",
+      "famousFor": "Using the seatbelt and headrest as grappling tools is what makes carjitsu different from mat jiu-jitsu.",
+      "alt": "Cartoon grappler using a vermilion seatbelt against an opponent in a car while the opponent taps the door in surrender.",
+      "referenceSearch": ["seat belt car interior", "jiu-jitsu choke submission"]
+    },
+    {
+      "title": "Round starts in the driver's seat",
+      "kind": "moment",
+      "description": "A car parked on an open lot with all doors open. Pip sits behind the wheel and Moss in the passenger seat, both gripping the dash and ready to start. Bram as referee stands at the open door with one raised hand, a small crowd of bean-shaped spectators and a few phone cameras behind a rope. A vermilion flag on a pole by the car.",
+      "famousFor": "Each fighter starts a round in the driver's seat, a fair-start ritual unique to the sport.",
+      "alt": "Two cartoon fighters sit ready in a car's front seats while a referee raises a hand and spectators watch behind a rope.",
+      "referenceSearch": ["Toyota Prius car", "jiu-jitsu tournament referee"]
+    },
+    {
+      "title": "The arena is a car",
+      "kind": "detail",
+      "description": "A neat still life on empty paper: a small hatchback seen from the side, its front doors open, beside a folded martial arts belt, a coiled seatbelt strap, a headrest, a pair of wrist wraps and a mouth guard. The belt is vermilion. No characters, no text.",
+      "famousFor": "The ordinary family car turned into a fighting arena is the sport's signature prop.",
+      "alt": "Neat illustration of a small car with open doors, a vermilion belt, a seatbelt, a headrest, wrist wraps and a mouth guard.",
+      "referenceSearch": ["car front seats interior", "jiu-jitsu gi belt"]
+    }
+  ]
+}

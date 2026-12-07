@@ -1,0 +1,37 @@
+{
+  "slug": "greasy-pole",
+  "scenes": [
+    {
+      "title": "Walking the pole over the harbour",
+      "kind": "hero",
+      "description": "Wide view of a harbour in summer. A long horizontal beam sticks out from a wooden platform over blue-grey water, with a vermilion flag on its far end. Pip balances on the pole with arms out, Dot has just splashed in below, and boats and a cheering clothed crowd line the quay. Vermilion is the flag.",
+      "famousFor": "Walkers wobbling along a greased pole before dropping into the sea is the contest's best-known image.",
+      "alt": "Cartoon swimmers balancing and falling from a greased pole over a harbour, with a vermilion flag at the far end and spectators cheering.",
+      "referenceSearch": ["Gloucester greasy pole", "greasy pole Malta il-Gostra"]
+    },
+    {
+      "title": "The big splash",
+      "kind": "action",
+      "description": "Close view of Moss mid-fall, legs kicking, tumbling off the pole as a big flat splash arcs up from the water. Pip rides a nearby small rowing boat with a boat hook, laughing. A drip of grease runs down the beam. Vermilion is the fallen flag floating near the splash.",
+      "famousFor": "Nearly every attempt ends in a splash, which is why the crowd loves it.",
+      "alt": "A cartoon man tumbling off a greasy pole into a big splash while a friend in a rowing boat laughs.",
+      "referenceSearch": ["greasy pole splash", "greasy pole contest Gloucester Massachusetts"]
+    },
+    {
+      "title": "Upright pole climb for prizes",
+      "kind": "moment",
+      "description": "Open ground with a tall upright pole shining with grease, topped by a ring of vermilion-wrapped prizes and a flag. A human pyramid of Pip, Bram, Dot and Moss stacks up the pole, each standing on shoulders. Cheering crowd silhouettes around, bunting overhead. Vermilion is the prize bundle.",
+      "famousFor": "In Indonesia teams build human towers to climb a greased pole for hanging prizes on Independence Day.",
+      "alt": "Cartoon teammates form a human tower up a greasy upright pole towards a ring of prizes with a flag.",
+      "referenceSearch": ["Panjat Pinang Indonesia", "Panjat pinang 17 Agustus"]
+    },
+    {
+      "title": "Grease and prizes",
+      "kind": "detail",
+      "description": "Still life on empty paper: a wooden pole segment with a bucket of grease and a brush, a small flag, a bundle of prizes tied with string, a lifebuoy, a towel and a pair of old shorts. Neat arrangement with arrows only. Vermilion is the flag.",
+      "famousFor": "The grease and the flag at the end of the pole define the contest.",
+      "alt": "A neat illustration of a greased pole section, grease bucket, flag, lifebuoy, towel and prize bundle.",
+      "referenceSearch": ["greasy pole", "greased pole flag"]
+    }
+  ]
+}

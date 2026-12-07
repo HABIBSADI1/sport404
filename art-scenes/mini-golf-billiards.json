@@ -1,0 +1,37 @@
+{
+  "slug": "mini-golf-billiards",
+  "scenes": [
+    {
+      "title": "A course of tables",
+      "kind": "hero",
+      "description": "Wide indoor hall with a row of green felt tables, each with its own obstacle: a ramp, a diamond block, a hurdle. Pip, Dot and Moss take turns with long cues, tiny spectators sit on benches, and a scoreboard hangs on the wall (symbols only). A vermilion ball sits on the front table.",
+      "famousFor": "A line of tables each with its own obstacle is the look of a Pit-Pat course.",
+      "alt": "Cartoon players with cues stand at a row of green tables each fitted with a different obstacle.",
+      "referenceSearch": ["Pit-Pat mini golf billiards", "Hindernis-Billard"]
+    },
+    {
+      "title": "Over the ramp",
+      "kind": "action",
+      "description": "Close view of a table with an inclined ramp: Dot leans over with her ponytail swinging, cue tip about to strike a vermilion ball that will roll up the ramp toward a hole. A dotted line shows the planned path. Pip peeks over the cushion.",
+      "famousFor": "Steering a ball over a ramp with a cue is the key skill of the game.",
+      "alt": "A cartoon player aims a cue at a ball heading for a ramp on a table with a hole beyond it.",
+      "referenceSearch": ["Pit-Pat table obstacle", "crazy snooker table"]
+    },
+    {
+      "title": "Knock down the pins",
+      "kind": "moment",
+      "description": "The last table of the round: three small pins stand at the far end and Bram, with his bushy moustache, strikes the ball, which is just about to scatter them. Pip and Moss crowd in, arms raised in anticipation. The ball is vermilion.",
+      "famousFor": "The final table asks for three pins to be knocked down instead of one hole, a finale to the round.",
+      "alt": "A cartoon player with a cue sends a ball toward three pins on a table as friends watch eagerly.",
+      "referenceSearch": ["Pit-Pat final table pins", "Pit-Pat Switzerland tournament"]
+    },
+    {
+      "title": "Table-golf kit",
+      "kind": "detail",
+      "description": "A field-guide still life on empty paper: a cue, four hard rubber balls in different colours, a small ramp obstacle, a diamond block, a pin and a score card. Neatly arranged with arrows only (no lettering). Vermilion ball.",
+      "famousFor": "Hard rubber balls and a cue are the equipment that turns a table into a golf hole.",
+      "alt": "A tidy illustration of a cue, four coloured balls, a ramp, a diamond block, a pin and a score card.",
+      "referenceSearch": ["billiard cue and balls", "miniature golf obstacle"]
+    }
+  ]
+}

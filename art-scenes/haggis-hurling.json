@@ -1,0 +1,37 @@
+{
+  "slug": "haggis-hurling",
+  "scenes": [
+    {
+      "title": "The haggis throw",
+      "kind": "hero",
+      "description": "Wide view of a Highland games field with green grass, a distant tent and a small raised wooden platform. Bram in a kilt winds up to throw a round haggis over his shoulder, Pip and Dot watch with a measuring tape and a flag marking the landing area. A few clothed spectators sit on bales. A vermilion pennant flaps on the platform.",
+      "famousFor": "Hurling a haggis from a raised platform at a Highland games is the sport's whole spectacle.",
+      "alt": "A cartoon man in a kilt throws a haggis from a wooden platform at a Highland games field while friends watch with a measuring tape.",
+      "referenceSearch": ["haggis hurling", "Milngavie Highland Games"]
+    },
+    {
+      "title": "Mid-air haggis",
+      "kind": "action",
+      "description": "Close view of a plump haggis tumbling through the sky, trailing a small arc line, with Bram's follow-through pose below on the platform and Dot shielding her eyes. A tape measure and a flag in the grass in the distance. Vermilion is the haggis.",
+      "famousFor": "The mid-air haggis, which must land intact, is the decisive instant.",
+      "alt": "A cartoon haggis flying through the air in an arc above a kilted thrower and a watching woman.",
+      "referenceSearch": ["haggis hurling throw", "haggis hurling Perth Ontario"]
+    },
+    {
+      "title": "Inspecting the landing",
+      "kind": "moment",
+      "description": "Field scene: Moss in glasses and Pip kneel over a haggis lying in the grass, one pointing to an uncracked skin while Dot measures with a tape. A tiny judge holds a flag. The haggis is whole, with a vermilion ribbon. Crowd cheers in the distance.",
+      "famousFor": "A haggis that splits is disqualified, so the inspection after landing is the sport's tense moment.",
+      "alt": "Cartoon officials inspecting a whole haggis in the grass with a measuring tape.",
+      "referenceSearch": ["haggis hurling measuring", "haggis hurling Highland games"]
+    },
+    {
+      "title": "Highland kit",
+      "kind": "detail",
+      "description": "Still life on empty paper: a haggis with string ties, a folded tartan kilt, a measuring tape, a bagpipe, a thistle and a small stand. Neat field-guide arrangement with arrows only. Vermilion is the haggis ribbon.",
+      "famousFor": "The haggis and the kilt are Scotland's most recognisable symbols in this event.",
+      "alt": "A neat illustration of a haggis, tartan kilt, bagpipes, tape measure and thistle.",
+      "referenceSearch": ["haggis", "Highland games kilt bagpipe"]
+    }
+  ]
+}

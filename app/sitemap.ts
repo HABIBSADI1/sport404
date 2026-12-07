@@ -1,0 +1,45 @@
+import type { MetadataRoute } from "next";
+import { getAllPosts, getAllSports, getSportsBy } from "@/lib/content";
+import { absoluteUrl } from "@/lib/site";
+import { facets, type FacetKey } from "@/lib/taxonomy";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const sports = getAllSports();
+  const posts = getAllPosts();
+  const latest = [...sports, ...posts]
+    .map((d) => d.updated)
+    .sort()
+    .at(-1);
+
+  const staticPages = [
+    "/",
+    "/sports",
+    "/explore",
+    "/blog",
+    "/about",
+    "/contact",
+    "/privacy",
+    "/terms",
+    "/site-map",
+  ].map((path) => ({
+    url: absoluteUrl(path),
+    lastModified: ["/", "/sports", "/explore", "/blog"].includes(path) ? latest : undefined,
+    priority: path === "/" ? 1 : 0.6,
+  }));
+
+  // Only facets with content are listed; empty ones are noindex.
+  const facetPages = (Object.keys(facets) as FacetKey[]).flatMap((key) =>
+    Object.keys(facets[key].items)
+      .filter((id) => getSportsBy(key, id).length > 0)
+      .map((id) => ({ url: absoluteUrl(`/${facets[key].path}/${id}`), lastModified: latest, priority: 0.7 })),
+  );
+
+  return [
+    ...staticPages,
+    ...sports.map((s) => ({ url: absoluteUrl(`/sports/${s.slug}`), lastModified: s.updated, priority: 0.9 })),
+    ...posts.map((p) => ({ url: absoluteUrl(`/blog/${p.slug}`), lastModified: p.updated, priority: 0.7 })),
+    ...facetPages,
+  ];
+}
+
+export const dynamic = "force-static";

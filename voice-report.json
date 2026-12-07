@@ -1,0 +1,3368 @@
+[
+  {
+    "slug": "giant-pumpkin-kayaking",
+    "words": 1548,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 1,
+    "adverbs": 17,
+    "whStart": 0,
+    "passive": 3,
+    "burst": 0.41735558946617063,
+    "dupSentences": 0,
+    "score": 11.319978040908273,
+    "flags": [
+      "contrast x1",
+      "adverbs 11/1k",
+      "flat rhythm 0.42"
+    ]
+  },
+  {
+    "slug": "nude-sports",
+    "words": 1603,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 2,
+    "binary": 0,
+    "adverbs": 20,
+    "whStart": 2,
+    "passive": 9,
+    "burst": 0.40302335493410946,
+    "dupSentences": 0,
+    "score": 11.276515846513277,
+    "flags": [
+      "dashes x2",
+      "adverbs 12/1k",
+      "flat rhythm 0.40"
+    ]
+  },
+  {
+    "slug": "monster-truck-rally",
+    "words": 1632,
+    "slop": 1,
+    "slopHits": [
+      "showcase"
+    ],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 18,
+    "whStart": 0,
+    "passive": 6,
+    "burst": 0.4327325444952799,
+    "dupSentences": 0,
+    "score": 11.024785194976866,
+    "flags": [
+      "adverbs 11/1k",
+      "flat rhythm 0.43"
+    ]
+  },
+  {
+    "slug": "naked-rugby",
+    "words": 1658,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 3,
+    "binary": 0,
+    "adverbs": 18,
+    "whStart": 1,
+    "passive": 7,
+    "burst": 0.41944650500560704,
+    "dupSentences": 0,
+    "score": 10.826134926005473,
+    "flags": [
+      "dashes x3",
+      "adverbs 11/1k",
+      "flat rhythm 0.42"
+    ]
+  },
+  {
+    "slug": "volata",
+    "words": 1576,
+    "slop": 1,
+    "slopHits": [
+      "showcase"
+    ],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 9,
+    "whStart": 0,
+    "passive": 11,
+    "burst": 0.43262015070980586,
+    "dupSentences": 0,
+    "score": 10.653553299492387,
+    "flags": [
+      "flat rhythm 0.43"
+    ]
+  },
+  {
+    "slug": "rock-paper-scissors",
+    "words": 1589,
+    "slop": 1,
+    "slopHits": [
+      "truly"
+    ],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 19,
+    "whStart": 0,
+    "passive": 2,
+    "burst": 0.44389080387031754,
+    "dupSentences": 0,
+    "score": 10.467662974111677,
+    "flags": [
+      "adverbs 12/1k",
+      "flat rhythm 0.44"
+    ]
+  },
+  {
+    "slug": "nude-olympics",
+    "words": 1649,
+    "slop": 1,
+    "slopHits": [
+      "serves as"
+    ],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 11,
+    "whStart": 0,
+    "passive": 9,
+    "burst": 0.3594446313691128,
+    "dupSentences": 0,
+    "score": 10.341216899130785,
+    "flags": [
+      "flat rhythm 0.36"
+    ]
+  },
+  {
+    "slug": "lizard-racing",
+    "words": 1588,
+    "slop": 1,
+    "slopHits": [
+      "iconic"
+    ],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 15,
+    "whStart": 0,
+    "passive": 4,
+    "burst": 0.37819460192234916,
+    "dupSentences": 0,
+    "score": 10.136268930559442,
+    "flags": [
+      "adverbs 9/1k",
+      "flat rhythm 0.38"
+    ]
+  },
+  {
+    "slug": "hairiest-back",
+    "words": 1493,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 21,
+    "whStart": 1,
+    "passive": 5,
+    "burst": 0.44460730790425884,
+    "dupSentences": 0,
+    "score": 9.970597832620605,
+    "flags": [
+      "adverbs 14/1k",
+      "flat rhythm 0.44"
+    ]
+  },
+  {
+    "slug": "redneck-skeet",
+    "words": 1491,
+    "slop": 1,
+    "slopHits": [
+      "foster"
+    ],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 11,
+    "whStart": 1,
+    "passive": 6,
+    "burst": 0.4106879223657386,
+    "dupSentences": 0,
+    "score": 9.887771070869663,
+    "flags": [
+      "flat rhythm 0.41"
+    ]
+  },
+  {
+    "slug": "sheep-counting",
+    "words": 1440,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 16,
+    "whStart": 0,
+    "passive": 7,
+    "burst": 0.46477066062232103,
+    "dupSentences": 0,
+    "score": 9.475855602437882,
+    "flags": [
+      "adverbs 11/1k",
+      "flat rhythm 0.46"
+    ]
+  },
+  {
+    "slug": "milk-carton-regatta",
+    "words": 1458,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 1,
+    "adverbs": 7,
+    "whStart": 3,
+    "passive": 3,
+    "burst": 0.4182654990795855,
+    "dupSentences": 0,
+    "score": 9.323257364161723,
+    "flags": [
+      "contrast x1",
+      "flat rhythm 0.42"
+    ]
+  },
+  {
+    "slug": "running-of-the-bulls",
+    "words": 1659,
+    "slop": 1,
+    "slopHits": [
+      "showcase"
+    ],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 8,
+    "whStart": 0,
+    "passive": 7,
+    "burst": 0.36572447132527985,
+    "dupSentences": 0,
+    "score": 9.29414100040911,
+    "flags": [
+      "flat rhythm 0.37"
+    ]
+  },
+  {
+    "slug": "mini-golf-billiards",
+    "words": 1622,
+    "slop": 1,
+    "slopHits": [
+      "landscape"
+    ],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 11,
+    "whStart": 0,
+    "passive": 4,
+    "burst": 0.46587992996673266,
+    "dupSentences": 0,
+    "score": 9.201760112182974,
+    "flags": [
+      "flat rhythm 0.47"
+    ]
+  },
+  {
+    "slug": "beer-sculling",
+    "words": 1641,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 22,
+    "whStart": 0,
+    "passive": 3,
+    "burst": 0.37427123199261547,
+    "dupSentences": 0,
+    "score": 9.19171139157483,
+    "flags": [
+      "adverbs 13/1k",
+      "flat rhythm 0.37"
+    ]
+  },
+  {
+    "slug": "chicken-fight",
+    "words": 1492,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 22,
+    "whStart": 0,
+    "passive": 1,
+    "burst": 0.43722752534471204,
+    "dupSentences": 0,
+    "score": 9.142375497603378,
+    "flags": [
+      "adverbs 15/1k",
+      "flat rhythm 0.44"
+    ]
+  },
+  {
+    "slug": "redneck-games",
+    "words": 1493,
+    "slop": 1,
+    "slopHits": [
+      "dive into"
+    ],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 6,
+    "whStart": 1,
+    "passive": 8,
+    "burst": 0.424541645400913,
+    "dupSentences": 0,
+    "score": 9.11736250651187,
+    "flags": [
+      "flat rhythm 0.42"
+    ]
+  },
+  {
+    "slug": "vertical-soccer",
+    "words": 1594,
+    "slop": 1,
+    "slopHits": [
+      "showcases"
+    ],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 7,
+    "whStart": 0,
+    "passive": 6,
+    "burst": 0.4445301654593683,
+    "dupSentences": 0,
+    "score": 9.002284206801146,
+    "flags": [
+      "flat rhythm 0.44"
+    ]
+  },
+  {
+    "slug": "moonrock-throwing",
+    "words": 1458,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 1,
+    "binary": 0,
+    "adverbs": 14,
+    "whStart": 1,
+    "passive": 5,
+    "burst": 0.4320171347740148,
+    "dupSentences": 0,
+    "score": 8.999432894494625,
+    "flags": [
+      "dashes x1",
+      "adverbs 10/1k",
+      "flat rhythm 0.43"
+    ]
+  },
+  {
+    "slug": "underwater-cycling",
+    "words": 1714,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 14,
+    "whStart": 0,
+    "passive": 9,
+    "burst": 0.3515700536494183,
+    "dupSentences": 0,
+    "score": 8.944898223778036,
+    "flags": [
+      "flat rhythm 0.35"
+    ]
+  },
+  {
+    "slug": "rossall-hockey",
+    "words": 1652,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 14,
+    "whStart": 2,
+    "passive": 8,
+    "burst": 0.43715080515341737,
+    "dupSentences": 0,
+    "score": 8.776078269257269,
+    "flags": [
+      "flat rhythm 0.44"
+    ]
+  },
+  {
+    "slug": "calcio-fiorentino",
+    "words": 1998,
+    "slop": 1,
+    "slopHits": [
+      "stands as"
+    ],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 6,
+    "whStart": 1,
+    "passive": 9,
+    "burst": 0.40162343525279853,
+    "dupSentences": 0,
+    "score": 8.765706883353943,
+    "flags": [
+      "flat rhythm 0.40"
+    ]
+  },
+  {
+    "slug": "baby-olympics",
+    "words": 1425,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 12,
+    "whStart": 1,
+    "passive": 7,
+    "burst": 0.41792581674753415,
+    "dupSentences": 0,
+    "score": 8.51433461703038,
+    "flags": [
+      "flat rhythm 0.42"
+    ]
+  },
+  {
+    "slug": "camel-jumping",
+    "words": 1542,
+    "slop": 1,
+    "slopHits": [
+      "serves as"
+    ],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 10,
+    "whStart": 0,
+    "passive": 1,
+    "burst": 0.44728468468471755,
+    "dupSentences": 0,
+    "score": 8.408608348945572,
+    "flags": [
+      "flat rhythm 0.45"
+    ]
+  },
+  {
+    "slug": "shin-kicking",
+    "words": 1619,
+    "slop": 1,
+    "slopHits": [
+      "in today's"
+    ],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 6,
+    "whStart": 0,
+    "passive": 5,
+    "burst": 0.3914881870914659,
+    "dupSentences": 0,
+    "score": 8.37169408725925,
+    "flags": [
+      "flat rhythm 0.39"
+    ]
+  },
+  {
+    "slug": "orange-race",
+    "words": 1562,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 11,
+    "whStart": 0,
+    "passive": 8,
+    "burst": 0.4154470943557329,
+    "dupSentences": 0,
+    "score": 8.298637352570708,
+    "flags": [
+      "flat rhythm 0.42"
+    ]
+  },
+  {
+    "slug": "car-curling",
+    "words": 1463,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 12,
+    "whStart": 0,
+    "passive": 6,
+    "burst": 0.42387988745453997,
+    "dupSentences": 0,
+    "score": 8.272569535727431,
+    "flags": [
+      "flat rhythm 0.42"
+    ]
+  },
+  {
+    "slug": "polish-dragon-boat-racing",
+    "words": 1432,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 14,
+    "whStart": 0,
+    "passive": 4,
+    "burst": 0.35676595065550043,
+    "dupSentences": 0,
+    "score": 8.21122638999734,
+    "flags": [
+      "adverbs 10/1k",
+      "flat rhythm 0.36"
+    ]
+  },
+  {
+    "slug": "finger-wrestling",
+    "words": 1553,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 16,
+    "whStart": 2,
+    "passive": 3,
+    "burst": 0.4105332007546854,
+    "dupSentences": 0,
+    "score": 8.140095703445576,
+    "flags": [
+      "adverbs 10/1k",
+      "flat rhythm 0.41"
+    ]
+  },
+  {
+    "slug": "running-of-the-nudes",
+    "words": 1544,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 13,
+    "whStart": 1,
+    "passive": 5,
+    "burst": 0.36901378368878335,
+    "dupSentences": 0,
+    "score": 7.997039230199852,
+    "flags": [
+      "flat rhythm 0.37"
+    ]
+  },
+  {
+    "slug": "tuk-tuk-polo",
+    "words": 1519,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 10,
+    "whStart": 1,
+    "passive": 7,
+    "burst": 0.43321724056196004,
+    "dupSentences": 0,
+    "score": 7.944426157559798,
+    "flags": [
+      "flat rhythm 0.43"
+    ]
+  },
+  {
+    "slug": "mr-ugly",
+    "words": 1469,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 11,
+    "whStart": 0,
+    "passive": 6,
+    "burst": 0.3832309402373862,
+    "dupSentences": 0,
+    "score": 7.92460047327304,
+    "flags": [
+      "flat rhythm 0.38"
+    ]
+  },
+  {
+    "slug": "pie-eating",
+    "words": 1498,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 11,
+    "whStart": 0,
+    "passive": 6,
+    "burst": 0.4079662038263535,
+    "dupSentences": 0,
+    "score": 7.893491187714812,
+    "flags": [
+      "flat rhythm 0.41"
+    ]
+  },
+  {
+    "slug": "horseback-boxing",
+    "words": 1383,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 13,
+    "whStart": 1,
+    "passive": 3,
+    "burst": 0.4217226679838839,
+    "dupSentences": 0,
+    "score": 7.892778799832811,
+    "flags": [
+      "adverbs 9/1k",
+      "flat rhythm 0.42"
+    ]
+  },
+  {
+    "slug": "worm-charming",
+    "words": 1554,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 8,
+    "whStart": 0,
+    "passive": 9,
+    "burst": 0.37968714482523375,
+    "dupSentences": 0,
+    "score": 7.884676414796896,
+    "flags": [
+      "flat rhythm 0.38"
+    ]
+  },
+  {
+    "slug": "wood-chopping",
+    "words": 1562,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 16,
+    "whStart": 0,
+    "passive": 2,
+    "burst": 0.37792972634198063,
+    "dupSentences": 0,
+    "score": 7.8689714041826715,
+    "flags": [
+      "adverbs 10/1k",
+      "flat rhythm 0.38"
+    ]
+  },
+  {
+    "slug": "beer-crate-running",
+    "words": 1482,
+    "slop": 1,
+    "slopHits": [
+      "dive into"
+    ],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 6,
+    "whStart": 0,
+    "passive": 2,
+    "burst": 0.454952977895751,
+    "dupSentences": 0,
+    "score": 7.85585677924119,
+    "flags": [
+      "flat rhythm 0.45"
+    ]
+  },
+  {
+    "slug": "pooh-sticks",
+    "words": 1510,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 13,
+    "whStart": 0,
+    "passive": 4,
+    "burst": 0.38282170244433783,
+    "dupSentences": 0,
+    "score": 7.810933644981171,
+    "flags": [
+      "flat rhythm 0.38"
+    ]
+  },
+  {
+    "slug": "dunny-derby",
+    "words": 1507,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 12,
+    "whStart": 0,
+    "passive": 4,
+    "burst": 0.398972811561785,
+    "dupSentences": 0,
+    "score": 7.693241065503839,
+    "flags": [
+      "flat rhythm 0.40"
+    ]
+  },
+  {
+    "slug": "camel-wrestling",
+    "words": 1583,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 12,
+    "whStart": 1,
+    "passive": 5,
+    "burst": 0.3916170781676462,
+    "dupSentences": 0,
+    "score": 7.689638455097034,
+    "flags": [
+      "flat rhythm 0.39"
+    ]
+  },
+  {
+    "slug": "crawling-races",
+    "words": 1594,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 14,
+    "whStart": 0,
+    "passive": 3,
+    "burst": 0.36598052135232967,
+    "dupSentences": 0,
+    "score": 7.633527689620391,
+    "flags": [
+      "flat rhythm 0.37"
+    ]
+  },
+  {
+    "slug": "cotswold-olimpicks",
+    "words": 1685,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 8,
+    "whStart": 1,
+    "passive": 9,
+    "burst": 0.38715882402664376,
+    "dupSentences": 0,
+    "score": 7.628046039025268,
+    "flags": [
+      "flat rhythm 0.39"
+    ]
+  },
+  {
+    "slug": "land-diving",
+    "words": 1698,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 15,
+    "whStart": 0,
+    "passive": 3,
+    "burst": 0.3541134373893398,
+    "dupSentences": 0,
+    "score": 7.618798057198819,
+    "flags": [
+      "flat rhythm 0.35"
+    ]
+  },
+  {
+    "slug": "raft-racing",
+    "words": 1591,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 9,
+    "whStart": 2,
+    "passive": 7,
+    "burst": 0.4187489207118814,
+    "dupSentences": 0,
+    "score": 7.6140015984977225,
+    "flags": [
+      "flat rhythm 0.42"
+    ]
+  },
+  {
+    "slug": "ultimate-tazer-ball",
+    "words": 1730,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 6,
+    "whStart": 0,
+    "passive": 11,
+    "burst": 0.431339669560654,
+    "dupSentences": 0,
+    "score": 7.5736517817442675,
+    "flags": [
+      "flat rhythm 0.43"
+    ]
+  },
+  {
+    "slug": "toe-wrestling",
+    "words": 1618,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 12,
+    "whStart": 2,
+    "passive": 5,
+    "burst": 0.42601148807926575,
+    "dupSentences": 0,
+    "score": 7.559144408018488,
+    "flags": [
+      "flat rhythm 0.43"
+    ]
+  },
+  {
+    "slug": "goose-pulling",
+    "words": 1597,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 9,
+    "whStart": 1,
+    "passive": 7,
+    "burst": 0.36648305595982056,
+    "dupSentences": 0,
+    "score": 7.506429205923898,
+    "flags": [
+      "flat rhythm 0.37"
+    ]
+  },
+  {
+    "slug": "cane-toad-racing",
+    "words": 1770,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 15,
+    "whStart": 2,
+    "passive": 3,
+    "burst": 0.4038853773480459,
+    "dupSentences": 0,
+    "score": 7.4990160604329335,
+    "flags": [
+      "flat rhythm 0.40"
+    ]
+  },
+  {
+    "slug": "hamster-racing",
+    "words": 1600,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 12,
+    "whStart": 1,
+    "passive": 4,
+    "burst": 0.38554142125068747,
+    "dupSentences": 0,
+    "score": 7.4638554216867465,
+    "flags": [
+      "flat rhythm 0.39"
+    ]
+  },
+  {
+    "slug": "stone-skipping",
+    "words": 1566,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 12,
+    "whStart": 1,
+    "passive": 4,
+    "burst": 0.41993416970514513,
+    "dupSentences": 0,
+    "score": 7.463369325438291,
+    "flags": [
+      "flat rhythm 0.42"
+    ]
+  },
+  {
+    "slug": "duck-racing",
+    "words": 1701,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 11,
+    "whStart": 0,
+    "passive": 6,
+    "burst": 0.3840619454844713,
+    "dupSentences": 0,
+    "score": 7.459942574274297,
+    "flags": [
+      "flat rhythm 0.38"
+    ]
+  },
+  {
+    "slug": "eton-wall-game",
+    "words": 1764,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 10,
+    "whStart": 0,
+    "passive": 7,
+    "burst": 0.3966006911359436,
+    "dupSentences": 0,
+    "score": 7.445200302343159,
+    "flags": [
+      "flat rhythm 0.40"
+    ]
+  },
+  {
+    "slug": "dog-surfing",
+    "words": 1640,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 13,
+    "whStart": 0,
+    "passive": 3,
+    "burst": 0.36419623584911454,
+    "dupSentences": 0,
+    "score": 7.3481587757054045,
+    "flags": [
+      "flat rhythm 0.36"
+    ]
+  },
+  {
+    "slug": "birdman-rally",
+    "words": 1628,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 7,
+    "whStart": 1,
+    "passive": 8,
+    "burst": 0.4150734611882383,
+    "dupSentences": 0,
+    "score": 7.293716549530503,
+    "flags": [
+      "flat rhythm 0.42"
+    ]
+  },
+  {
+    "slug": "makepung",
+    "words": 1616,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 7,
+    "whStart": 0,
+    "passive": 8,
+    "burst": 0.434223679108561,
+    "dupSentences": 0,
+    "score": 7.28297484920906,
+    "flags": [
+      "flat rhythm 0.43"
+    ]
+  },
+  {
+    "slug": "cow-racing",
+    "words": 1507,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 10,
+    "whStart": 0,
+    "passive": 4,
+    "burst": 0.3155629475015712,
+    "dupSentences": 0,
+    "score": 7.211900022119,
+    "flags": [
+      "flat rhythm 0.32"
+    ]
+  },
+  {
+    "slug": "fireball-soccer",
+    "words": 1591,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 13,
+    "whStart": 2,
+    "passive": 2,
+    "burst": 0.42678042271367245,
+    "dupSentences": 0,
+    "score": 7.211458764493365,
+    "flags": [
+      "flat rhythm 0.43"
+    ]
+  },
+  {
+    "slug": "banei",
+    "words": 1808,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 15,
+    "whStart": 2,
+    "passive": 2,
+    "burst": 0.3913393128602011,
+    "dupSentences": 0,
+    "score": 7.200269334359369,
+    "flags": [
+      "flat rhythm 0.39"
+    ]
+  },
+  {
+    "slug": "rural-games",
+    "words": 1494,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 10,
+    "whStart": 1,
+    "passive": 4,
+    "burst": 0.3476403105401042,
+    "dupSentences": 0,
+    "score": 7.195002231146809,
+    "flags": [
+      "flat rhythm 0.35"
+    ]
+  },
+  {
+    "slug": "unicycle-basketball",
+    "words": 1836,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 15,
+    "whStart": 1,
+    "passive": 2,
+    "burst": 0.3778653407855306,
+    "dupSentences": 0,
+    "score": 7.193899782135077,
+    "flags": [
+      "flat rhythm 0.38"
+    ]
+  },
+  {
+    "slug": "unicycle-polo",
+    "words": 1600,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 14,
+    "whStart": 1,
+    "passive": 1,
+    "burst": 0.44952249989695897,
+    "dupSentences": 0,
+    "score": 7.1764069264069255,
+    "flags": [
+      "flat rhythm 0.45"
+    ]
+  },
+  {
+    "slug": "snail-racing",
+    "words": 1617,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 11,
+    "whStart": 0,
+    "passive": 4,
+    "burst": 0.3591942978411581,
+    "dupSentences": 0,
+    "score": 7.166450100639507,
+    "flags": [
+      "flat rhythm 0.36"
+    ]
+  },
+  {
+    "slug": "ostrich-racing",
+    "words": 1637,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 12,
+    "whStart": 0,
+    "passive": 3,
+    "burst": 0.42376584473580275,
+    "dupSentences": 0,
+    "score": 7.149376549642459,
+    "flags": [
+      "flat rhythm 0.42"
+    ]
+  },
+  {
+    "slug": "gurning",
+    "words": 1515,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 11,
+    "whStart": 1,
+    "passive": 3,
+    "burst": 0.404701804784499,
+    "dupSentences": 0,
+    "score": 7.14313359046748,
+    "flags": [
+      "flat rhythm 0.40"
+    ]
+  },
+  {
+    "slug": "cycleball",
+    "words": 1656,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 12,
+    "whStart": 0,
+    "passive": 3,
+    "burst": 0.3645943680605793,
+    "dupSentences": 0,
+    "score": 7.138350503463128,
+    "flags": [
+      "flat rhythm 0.36"
+    ]
+  },
+  {
+    "slug": "black-pudding-throwing",
+    "words": 1512,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 11,
+    "whStart": 1,
+    "passive": 3,
+    "burst": 0.4476134000411788,
+    "dupSentences": 0,
+    "score": 7.122718510315409,
+    "flags": [
+      "flat rhythm 0.45"
+    ]
+  },
+  {
+    "slug": "ferret-legging",
+    "words": 1563,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 11,
+    "whStart": 3,
+    "passive": 3,
+    "burst": 0.4769025589406246,
+    "dupSentences": 0,
+    "score": 7.060201687840844,
+    "flags": [
+      "flat rhythm 0.48"
+    ]
+  },
+  {
+    "slug": "haxey-hood",
+    "words": 1873,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 10,
+    "whStart": 0,
+    "passive": 6,
+    "burst": 0.4177327050731772,
+    "dupSentences": 0,
+    "score": 7.042833993686834,
+    "flags": [
+      "flat rhythm 0.42"
+    ]
+  },
+  {
+    "slug": "carjitsu",
+    "words": 1478,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 10,
+    "whStart": 1,
+    "passive": 3,
+    "burst": 0.45957936870882443,
+    "dupSentences": 0,
+    "score": 7.005299954894001,
+    "flags": [
+      "flat rhythm 0.46"
+    ]
+  },
+  {
+    "slug": "uppies-and-downies",
+    "words": 1656,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 7,
+    "whStart": 0,
+    "passive": 7,
+    "burst": 0.3897595026578329,
+    "dupSentences": 0,
+    "score": 6.99992680427463,
+    "flags": [
+      "flat rhythm 0.39"
+    ]
+  },
+  {
+    "slug": "royal-shrovetide-football",
+    "words": 1923,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 9,
+    "whStart": 1,
+    "passive": 7,
+    "burst": 0.4131755546831681,
+    "dupSentences": 0,
+    "score": 6.974203816637514,
+    "flags": [
+      "flat rhythm 0.41"
+    ]
+  },
+  {
+    "slug": "avocado-launching",
+    "words": 1661,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 5,
+    "whStart": 0,
+    "passive": 9,
+    "burst": 0.4437558740690647,
+    "dupSentences": 0,
+    "score": 6.959933338568524,
+    "flags": [
+      "flat rhythm 0.44"
+    ]
+  },
+  {
+    "slug": "finger-jousting",
+    "words": 1479,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 8,
+    "whStart": 0,
+    "passive": 5,
+    "burst": 0.47455950551493514,
+    "dupSentences": 0,
+    "score": 6.939383694961789,
+    "flags": [
+      "flat rhythm 0.47"
+    ]
+  },
+  {
+    "slug": "zorbing",
+    "words": 1572,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 8,
+    "whStart": 1,
+    "passive": 5,
+    "burst": 0.3867254508087322,
+    "dupSentences": 0,
+    "score": 6.9309207426255774,
+    "flags": [
+      "flat rhythm 0.39"
+    ]
+  },
+  {
+    "slug": "jump-rope-sprint",
+    "words": 1461,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 7,
+    "whStart": 0,
+    "passive": 5,
+    "burst": 0.45028295351346315,
+    "dupSentences": 0,
+    "score": 6.895780924528357,
+    "flags": [
+      "flat rhythm 0.45"
+    ]
+  },
+  {
+    "slug": "beard-and-moustache-championships",
+    "words": 1671,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 9,
+    "whStart": 0,
+    "passive": 5,
+    "burst": 0.4568738692883515,
+    "dupSentences": 0,
+    "score": 6.882288658184374,
+    "flags": [
+      "flat rhythm 0.46"
+    ]
+  },
+  {
+    "slug": "goanna-pulling",
+    "words": 1459,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 9,
+    "whStart": 0,
+    "passive": 3,
+    "burst": 0.38811939557019814,
+    "dupSentences": 0,
+    "score": 6.835423657904808,
+    "flags": [
+      "flat rhythm 0.39"
+    ]
+  },
+  {
+    "slug": "unicycle-hockey",
+    "words": 1874,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 11,
+    "whStart": 1,
+    "passive": 4,
+    "burst": 0.41425527092282377,
+    "dupSentences": 0,
+    "score": 6.80766290484949,
+    "flags": [
+      "flat rhythm 0.41"
+    ]
+  },
+  {
+    "slug": "extreme-ironing",
+    "words": 1579,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 11,
+    "whStart": 0,
+    "passive": 2,
+    "burst": 0.4027641313906121,
+    "dupSentences": 0,
+    "score": 6.798335293585453,
+    "flags": [
+      "flat rhythm 0.40"
+    ]
+  },
+  {
+    "slug": "tombstoning",
+    "words": 1587,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 12,
+    "whStart": 0,
+    "passive": 1,
+    "burst": 0.35334493699178526,
+    "dupSentences": 0,
+    "score": 6.773643447951313,
+    "flags": [
+      "flat rhythm 0.35"
+    ]
+  },
+  {
+    "slug": "sheep-racing",
+    "words": 1637,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 5,
+    "whStart": 1,
+    "passive": 7,
+    "burst": 0.40020573854227065,
+    "dupSentences": 0,
+    "score": 6.7254396551296,
+    "flags": [
+      "flat rhythm 0.40"
+    ]
+  },
+  {
+    "slug": "egg-and-spoon-race",
+    "words": 1632,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 11,
+    "whStart": 1,
+    "passive": 2,
+    "burst": 0.3656642285746463,
+    "dupSentences": 0,
+    "score": 6.722922502334267,
+    "flags": [
+      "flat rhythm 0.37"
+    ]
+  },
+  {
+    "slug": "apple-race",
+    "words": 1602,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 8,
+    "whStart": 0,
+    "passive": 4,
+    "burst": 0.4389361604198241,
+    "dupSentences": 0,
+    "score": 6.664585934248856,
+    "flags": [
+      "flat rhythm 0.44"
+    ]
+  },
+  {
+    "slug": "wheelbarrow-race",
+    "words": 1524,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 10,
+    "whStart": 0,
+    "passive": 2,
+    "burst": 0.41025342935471,
+    "dupSentences": 0,
+    "score": 6.663417072865892,
+    "flags": [
+      "flat rhythm 0.41"
+    ]
+  },
+  {
+    "slug": "hobby-horsing",
+    "words": 1529,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 10,
+    "whStart": 1,
+    "passive": 2,
+    "burst": 0.402689159932334,
+    "dupSentences": 0,
+    "score": 6.650662357814284,
+    "flags": [
+      "flat rhythm 0.40"
+    ]
+  },
+  {
+    "slug": "cornish-hurling",
+    "words": 2038,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 10,
+    "whStart": 0,
+    "passive": 5,
+    "burst": 0.37216993142267446,
+    "dupSentences": 0,
+    "score": 6.635590448151783,
+    "flags": [
+      "flat rhythm 0.37"
+    ]
+  },
+  {
+    "slug": "unicycle-football",
+    "words": 1718,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 5,
+    "whStart": 0,
+    "passive": 7,
+    "burst": 0.3089064109706038,
+    "dupSentences": 0,
+    "score": 6.617179118445982,
+    "flags": [
+      "flat rhythm 0.31"
+    ]
+  },
+  {
+    "slug": "sporthocking",
+    "words": 1428,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 6,
+    "whStart": 0,
+    "passive": 5,
+    "burst": 0.4587962527333647,
+    "dupSentences": 0,
+    "score": 6.60537950119807,
+    "flags": [
+      "flat rhythm 0.46"
+    ]
+  },
+  {
+    "slug": "scottish-highland-games",
+    "words": 1709,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 11,
+    "whStart": 0,
+    "passive": 2,
+    "burst": 0.38374270640765296,
+    "dupSentences": 0,
+    "score": 6.600049648030923,
+    "flags": [
+      "flat rhythm 0.38"
+    ]
+  },
+  {
+    "slug": "memory-sports",
+    "words": 1548,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 10,
+    "whStart": 2,
+    "passive": 2,
+    "burst": 0.4247677227791566,
+    "dupSentences": 0,
+    "score": 6.597760551248923,
+    "flags": [
+      "flat rhythm 0.42"
+    ]
+  },
+  {
+    "slug": "pig-racing",
+    "words": 1667,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 6,
+    "whStart": 0,
+    "passive": 6,
+    "burst": 0.4257068931123078,
+    "dupSentences": 0,
+    "score": 6.5790703928179886,
+    "flags": [
+      "flat rhythm 0.43"
+    ]
+  },
+  {
+    "slug": "man-versus-horse-marathon",
+    "words": 1539,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 4,
+    "whStart": 1,
+    "passive": 7,
+    "burst": 0.43106283895384584,
+    "dupSentences": 0,
+    "score": 6.553110427414661,
+    "flags": [
+      "flat rhythm 0.43"
+    ]
+  },
+  {
+    "slug": "nordic-combined",
+    "words": 1582,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 7,
+    "whStart": 0,
+    "passive": 5,
+    "burst": 0.42844088424207394,
+    "dupSentences": 0,
+    "score": 6.538756040921358,
+    "flags": [
+      "flat rhythm 0.43"
+    ]
+  },
+  {
+    "slug": "two-handed-tennis",
+    "words": 1607,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 10,
+    "whStart": 0,
+    "passive": 2,
+    "burst": 0.3735419437213205,
+    "dupSentences": 0,
+    "score": 6.5340285675457235,
+    "flags": [
+      "flat rhythm 0.37"
+    ]
+  },
+  {
+    "slug": "irish-road-bowling",
+    "words": 1660,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 6,
+    "whStart": 2,
+    "passive": 6,
+    "burst": 0.34039609590123804,
+    "dupSentences": 0,
+    "score": 6.523500595789752,
+    "flags": [
+      "flat rhythm 0.34"
+    ]
+  },
+  {
+    "slug": "botaoshi",
+    "words": 1648,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 8,
+    "whStart": 0,
+    "passive": 4,
+    "burst": 0.43830662281429816,
+    "dupSentences": 0,
+    "score": 6.516999381840661,
+    "flags": [
+      "flat rhythm 0.44"
+    ]
+  },
+  {
+    "slug": "snow-blower-racing",
+    "words": 1488,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 10,
+    "whStart": 0,
+    "passive": 1,
+    "burst": 0.3688677510113272,
+    "dupSentences": 0,
+    "score": 6.510413639445897,
+    "flags": [
+      "flat rhythm 0.37"
+    ]
+  },
+  {
+    "slug": "beer-mile",
+    "words": 1509,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 8,
+    "whStart": 0,
+    "passive": 3,
+    "burst": 0.44047906208545207,
+    "dupSentences": 0,
+    "score": 6.50791547014211,
+    "flags": [
+      "flat rhythm 0.44"
+    ]
+  },
+  {
+    "slug": "conker-smashing",
+    "words": 1668,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 6,
+    "whStart": 1,
+    "passive": 6,
+    "burst": 0.49715401745538285,
+    "dupSentences": 0,
+    "score": 6.4756365120669415,
+    "flags": [
+      "flat rhythm 0.50"
+    ]
+  },
+  {
+    "slug": "sitting-volleyball",
+    "words": 1512,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 4,
+    "whStart": 0,
+    "passive": 7,
+    "burst": 0.4201279671724481,
+    "dupSentences": 0,
+    "score": 6.454867923032717,
+    "flags": [
+      "flat rhythm 0.42"
+    ]
+  },
+  {
+    "slug": "tuna-toss",
+    "words": 1511,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 10,
+    "whStart": 0,
+    "passive": 1,
+    "burst": 0.41261201303864437,
+    "dupSentences": 0,
+    "score": 6.447008417521842,
+    "flags": [
+      "flat rhythm 0.41"
+    ]
+  },
+  {
+    "slug": "kissing-competitions",
+    "words": 1561,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 6,
+    "whStart": 0,
+    "passive": 5,
+    "burst": 0.4412789969947489,
+    "dupSentences": 0,
+    "score": 6.444020678455969,
+    "flags": [
+      "flat rhythm 0.44"
+    ]
+  },
+  {
+    "slug": "pea-shooting",
+    "words": 1616,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 2,
+    "whStart": 0,
+    "passive": 9,
+    "burst": 0.4579172391517636,
+    "dupSentences": 0,
+    "score": 6.4350131642377715,
+    "flags": [
+      "flat rhythm 0.46"
+    ]
+  },
+  {
+    "slug": "ottery-tar-barrels",
+    "words": 1458,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 7,
+    "whStart": 2,
+    "passive": 3,
+    "burst": 0.3419644090371787,
+    "dupSentences": 0,
+    "score": 6.411176608707473,
+    "flags": [
+      "flat rhythm 0.34"
+    ]
+  },
+  {
+    "slug": "faceball",
+    "words": 1621,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 6,
+    "whStart": 1,
+    "passive": 5,
+    "burst": 0.41637163766194646,
+    "dupSentences": 0,
+    "score": 6.410276880647386,
+    "flags": [
+      "flat rhythm 0.42"
+    ]
+  },
+  {
+    "slug": "nude-beach-olympics",
+    "words": 1442,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 7,
+    "whStart": 0,
+    "passive": 3,
+    "burst": 0.37161019335113665,
+    "dupSentences": 0,
+    "score": 6.407596661556805,
+    "flags": [
+      "flat rhythm 0.37"
+    ]
+  },
+  {
+    "slug": "yabbie-racing",
+    "words": 1569,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 9,
+    "whStart": 0,
+    "passive": 2,
+    "burst": 0.4415717632289272,
+    "dupSentences": 0,
+    "score": 6.393973599944712,
+    "flags": [
+      "flat rhythm 0.44"
+    ]
+  },
+  {
+    "slug": "alternative-games",
+    "words": 1610,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 6,
+    "whStart": 1,
+    "passive": 5,
+    "burst": 0.35743345194503784,
+    "dupSentences": 0,
+    "score": 6.391661312201042,
+    "flags": [
+      "flat rhythm 0.36"
+    ]
+  },
+  {
+    "slug": "juggling-triathlon",
+    "words": 1534,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 11,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.3607016923859635,
+    "dupSentences": 0,
+    "score": 6.390265102129509,
+    "flags": [
+      "flat rhythm 0.36"
+    ]
+  },
+  {
+    "slug": "wheelchair-rugby",
+    "words": 1510,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 5,
+    "whStart": 0,
+    "passive": 6,
+    "burst": 0.3860756731271267,
+    "dupSentences": 0,
+    "score": 6.3803485040627494,
+    "flags": [
+      "flat rhythm 0.39"
+    ]
+  },
+  {
+    "slug": "balloon-sports",
+    "words": 1454,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 6,
+    "whStart": 0,
+    "passive": 4,
+    "burst": 0.37188694927536503,
+    "dupSentences": 0,
+    "score": 6.363170139419566,
+    "flags": [
+      "flat rhythm 0.37"
+    ]
+  },
+  {
+    "slug": "stinging-nettle-eating",
+    "words": 1564,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 10,
+    "whStart": 3,
+    "passive": 1,
+    "burst": 0.40323905544806243,
+    "dupSentences": 0,
+    "score": 6.3585600248004335,
+    "flags": [
+      "flat rhythm 0.40"
+    ]
+  },
+  {
+    "slug": "running-of-the-reindeer",
+    "words": 1502,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 7,
+    "whStart": 0,
+    "passive": 3,
+    "burst": 0.34861248782375354,
+    "dupSentences": 0,
+    "score": 6.332705022452027,
+    "flags": [
+      "flat rhythm 0.35"
+    ]
+  },
+  {
+    "slug": "hoover-ball",
+    "words": 1925,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 11,
+    "whStart": 0,
+    "passive": 2,
+    "burst": 0.36514237292167806,
+    "dupSentences": 0,
+    "score": 6.312925170068027,
+    "flags": [
+      "flat rhythm 0.37"
+    ]
+  },
+  {
+    "slug": "real-ale-wobble",
+    "words": 1461,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 8,
+    "whStart": 1,
+    "passive": 2,
+    "burst": 0.41298632371842653,
+    "dupSentences": 0,
+    "score": 6.301424334278543,
+    "flags": [
+      "flat rhythm 0.41"
+    ]
+  },
+  {
+    "slug": "scotland-island-500",
+    "words": 1508,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 8,
+    "whStart": 0,
+    "passive": 2,
+    "burst": 0.398516744677754,
+    "dupSentences": 0,
+    "score": 6.2746757098568535,
+    "flags": [
+      "flat rhythm 0.40"
+    ]
+  },
+  {
+    "slug": "marbles",
+    "words": 1680,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 8,
+    "whStart": 1,
+    "passive": 3,
+    "burst": 0.42467131702170324,
+    "dupSentences": 0,
+    "score": 6.261458890672374,
+    "flags": [
+      "flat rhythm 0.42"
+    ]
+  },
+  {
+    "slug": "kaninhop",
+    "words": 1542,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 5,
+    "whStart": 1,
+    "passive": 5,
+    "burst": 0.4455890053502769,
+    "dupSentences": 0,
+    "score": 6.2436380820237485,
+    "flags": [
+      "flat rhythm 0.45"
+    ]
+  },
+  {
+    "slug": "bmx-freestyle",
+    "words": 1621,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 8,
+    "whStart": 2,
+    "passive": 3,
+    "burst": 0.3626920127510355,
+    "dupSentences": 0,
+    "score": 6.233310350667102,
+    "flags": [
+      "flat rhythm 0.36"
+    ]
+  },
+  {
+    "slug": "beer-can-regatta",
+    "words": 1628,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 5,
+    "whStart": 0,
+    "passive": 5,
+    "burst": 0.3671519754787953,
+    "dupSentences": 0,
+    "score": 6.16011466011466,
+    "flags": [
+      "flat rhythm 0.37"
+    ]
+  },
+  {
+    "slug": "hop-pocket-race",
+    "words": 1525,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 4,
+    "whStart": 1,
+    "passive": 5,
+    "burst": 0.40273293739883775,
+    "dupSentences": 0,
+    "score": 6.140139724700838,
+    "flags": [
+      "flat rhythm 0.40"
+    ]
+  },
+  {
+    "slug": "bog-snorkelling",
+    "words": 1669,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 6,
+    "whStart": 0,
+    "passive": 4,
+    "burst": 0.43099657695849286,
+    "dupSentences": 0,
+    "score": 6.128554906851338,
+    "flags": [
+      "flat rhythm 0.43"
+    ]
+  },
+  {
+    "slug": "jaffa-race",
+    "words": 1475,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 5,
+    "whStart": 0,
+    "passive": 4,
+    "burst": 0.4138115374286332,
+    "dupSentences": 0,
+    "score": 6.117597823812513,
+    "flags": [
+      "flat rhythm 0.41"
+    ]
+  },
+  {
+    "slug": "three-legged-race",
+    "words": 1589,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 10,
+    "whStart": 2,
+    "passive": 0,
+    "burst": 0.41115454674085816,
+    "dupSentences": 0,
+    "score": 6.09775540172016,
+    "flags": [
+      "flat rhythm 0.41"
+    ]
+  },
+  {
+    "slug": "mud-olympics",
+    "words": 1497,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 4,
+    "whStart": 0,
+    "passive": 5,
+    "burst": 0.38743579107967807,
+    "dupSentences": 0,
+    "score": 6.095489506456018,
+    "flags": [
+      "flat rhythm 0.39"
+    ]
+  },
+  {
+    "slug": "underwater-football",
+    "words": 1875,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 9,
+    "whStart": 1,
+    "passive": 2,
+    "burst": 0.37869709267963025,
+    "dupSentences": 0,
+    "score": 6.070588235294117,
+    "flags": [
+      "flat rhythm 0.38"
+    ]
+  },
+  {
+    "slug": "pillow-fighting",
+    "words": 1634,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 8,
+    "whStart": 0,
+    "passive": 2,
+    "burst": 0.43115912906604353,
+    "dupSentences": 0,
+    "score": 6.057518858998065,
+    "flags": [
+      "flat rhythm 0.43"
+    ]
+  },
+  {
+    "slug": "straw-race",
+    "words": 1473,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 8,
+    "whStart": 0,
+    "passive": 1,
+    "burst": 0.40805434927800044,
+    "dupSentences": 0,
+    "score": 6.057277916069498,
+    "flags": [
+      "flat rhythm 0.41"
+    ]
+  },
+  {
+    "slug": "volcano-surfing",
+    "words": 1628,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 10,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.39906173330371614,
+    "dupSentences": 0,
+    "score": 6.047502047502047,
+    "flags": [
+      "flat rhythm 0.40"
+    ]
+  },
+  {
+    "slug": "bathtubbing",
+    "words": 1761,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 6,
+    "whStart": 1,
+    "passive": 4,
+    "burst": 0.4032959659220504,
+    "dupSentences": 0,
+    "score": 6.0148392209721,
+    "flags": [
+      "flat rhythm 0.40"
+    ]
+  },
+  {
+    "slug": "coal-carrying",
+    "words": 1556,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 8,
+    "whStart": 1,
+    "passive": 1,
+    "burst": 0.4320219488572854,
+    "dupSentences": 0,
+    "score": 5.973536318009325,
+    "flags": [
+      "flat rhythm 0.43"
+    ]
+  },
+  {
+    "slug": "axe-throwing",
+    "words": 1746,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 8,
+    "whStart": 1,
+    "passive": 2,
+    "burst": 0.4215401262381982,
+    "dupSentences": 0,
+    "score": 5.9354637616787835,
+    "flags": [
+      "flat rhythm 0.42"
+    ]
+  },
+  {
+    "slug": "greasy-pole",
+    "words": 1594,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 9,
+    "whStart": 1,
+    "passive": 0,
+    "burst": 0.4137408049289827,
+    "dupSentences": 0,
+    "score": 5.882057716436638,
+    "flags": [
+      "flat rhythm 0.41"
+    ]
+  },
+  {
+    "slug": "limbo-skating",
+    "words": 1648,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 8,
+    "whStart": 2,
+    "passive": 1,
+    "burst": 0.39911292556700473,
+    "dupSentences": 0,
+    "score": 5.859086832767965,
+    "flags": [
+      "flat rhythm 0.40"
+    ]
+  },
+  {
+    "slug": "hemp-olympics",
+    "words": 1470,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 7,
+    "whStart": 1,
+    "passive": 1,
+    "burst": 0.4123311464791518,
+    "dupSentences": 0,
+    "score": 5.834215167548502,
+    "flags": [
+      "flat rhythm 0.41"
+    ]
+  },
+  {
+    "slug": "clog-cobbing",
+    "words": 1475,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 7,
+    "whStart": 0,
+    "passive": 1,
+    "burst": 0.43464295681286164,
+    "dupSentences": 0,
+    "score": 5.822884759376489,
+    "flags": [
+      "flat rhythm 0.43"
+    ]
+  },
+  {
+    "slug": "jolleyball",
+    "words": 1725,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 8,
+    "whStart": 2,
+    "passive": 1,
+    "burst": 0.455506712964301,
+    "dupSentences": 0,
+    "score": 5.781187837453822,
+    "flags": [
+      "flat rhythm 0.46"
+    ]
+  },
+  {
+    "slug": "sign-spinning",
+    "words": 1443,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 7,
+    "whStart": 1,
+    "passive": 0,
+    "burst": 0.40867028340428263,
+    "dupSentences": 0,
+    "score": 5.617001617001617,
+    "flags": [
+      "flat rhythm 0.41"
+    ]
+  },
+  {
+    "slug": "outhouse-racing",
+    "words": 1712,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 7,
+    "whStart": 0,
+    "passive": 1,
+    "burst": 0.44781730337021397,
+    "dupSentences": 0,
+    "score": 5.598222466556716,
+    "flags": [
+      "flat rhythm 0.45"
+    ]
+  },
+  {
+    "slug": "canoe-slalom",
+    "words": 1683,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 4,
+    "whStart": 1,
+    "passive": 3,
+    "burst": 0.39169577904981223,
+    "dupSentences": 0,
+    "score": 5.380471380471381,
+    "flags": [
+      "flat rhythm 0.39"
+    ]
+  },
+  {
+    "slug": "sup-jousting",
+    "words": 1490,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 5,
+    "whStart": 1,
+    "passive": 0,
+    "burst": 0.4678174909199037,
+    "dupSentences": 0,
+    "score": 5.118568232662192,
+    "flags": [
+      "flat rhythm 0.47"
+    ]
+  },
+  {
+    "slug": "kabaddi",
+    "words": 1856,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 3,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.4957821259418706,
+    "dupSentences": 0,
+    "score": 4.538793103448276,
+    "flags": [
+      "flat rhythm 0.50"
+    ]
+  },
+  {
+    "slug": "mud-wrestling",
+    "words": 1495,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 16,
+    "whStart": 0,
+    "passive": 2,
+    "burst": 0.5198946902216884,
+    "dupSentences": 0,
+    "score": 4.061274206201743,
+    "flags": [
+      "adverbs 11/1k"
+    ]
+  },
+  {
+    "slug": "woolsack-race",
+    "words": 1540,
+    "slop": 1,
+    "slopHits": [
+      "in today's"
+    ],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5071671499230901,
+    "dupSentences": 0,
+    "score": 2,
+    "flags": []
+  },
+  {
+    "slug": "cheese-rolling",
+    "words": 1814,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 8,
+    "whStart": 0,
+    "passive": 3,
+    "burst": 0.5018701023463569,
+    "dupSentences": 0,
+    "score": 1.946238252743214,
+    "flags": []
+  },
+  {
+    "slug": "hurling",
+    "words": 2087,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 7,
+    "whStart": 1,
+    "passive": 0,
+    "burst": 0.5003650664306433,
+    "dupSentences": 0,
+    "score": 1.1180322632167385,
+    "flags": []
+  },
+  {
+    "slug": "lingerie-football",
+    "words": 1691,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 4,
+    "burst": 0.5036681385413717,
+    "dupSentences": 0,
+    "score": 0.7142857142857142,
+    "flags": []
+  },
+  {
+    "slug": "modern-pentathlon",
+    "words": 1663,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 2,
+    "burst": 0.6071037557167502,
+    "dupSentences": 0,
+    "score": 0.3669724770642202,
+    "flags": []
+  },
+  {
+    "slug": "dwarf-throwing",
+    "words": 1749,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 2,
+    "burst": 0.5407210419647694,
+    "dupSentences": 0,
+    "score": 0.35398230088495575,
+    "flags": []
+  },
+  {
+    "slug": "race-walking",
+    "words": 1679,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 2,
+    "burst": 0.5541985714058817,
+    "dupSentences": 0,
+    "score": 0.3389830508474576,
+    "flags": []
+  },
+  {
+    "slug": "sport-climbing",
+    "words": 1781,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 2,
+    "burst": 0.5935504715433987,
+    "dupSentences": 0,
+    "score": 0.3252032520325204,
+    "flags": []
+  },
+  {
+    "slug": "ba-game",
+    "words": 2113,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 2,
+    "burst": 0.5122544456866804,
+    "dupSentences": 0,
+    "score": 0.27972027972027974,
+    "flags": []
+  },
+  {
+    "slug": "rope-climbing",
+    "words": 1565,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 1,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5932349033758448,
+    "dupSentences": 0,
+    "score": 0.21299254526091585,
+    "flags": []
+  },
+  {
+    "slug": "snowboard-cross",
+    "words": 1639,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 1,
+    "burst": 0.5646764656268625,
+    "dupSentences": 0,
+    "score": 0.20833333333333331,
+    "flags": []
+  },
+  {
+    "slug": "sack-race",
+    "words": 1639,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 1,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5062568981353555,
+    "dupSentences": 0,
+    "score": 0.20337604230221681,
+    "flags": []
+  },
+  {
+    "slug": "boccia",
+    "words": 1608,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 1,
+    "burst": 0.5763059376810862,
+    "dupSentences": 0,
+    "score": 0.19607843137254902,
+    "flags": []
+  },
+  {
+    "slug": "elephant-polo-and-soccer",
+    "words": 1628,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 1,
+    "burst": 0.5327148350561017,
+    "dupSentences": 0,
+    "score": 0.19230769230769232,
+    "flags": []
+  },
+  {
+    "slug": "bottle-kicking",
+    "words": 1625,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 1,
+    "burst": 0.5074551795309726,
+    "dupSentences": 0,
+    "score": 0.18691588785046728,
+    "flags": []
+  },
+  {
+    "slug": "skeleton",
+    "words": 1551,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 1,
+    "burst": 0.5755883179029762,
+    "dupSentences": 0,
+    "score": 0.18691588785046728,
+    "flags": []
+  },
+  {
+    "slug": "haggis-hurling",
+    "words": 1646,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 1,
+    "burst": 0.500774650717448,
+    "dupSentences": 0,
+    "score": 0.18518518518518517,
+    "flags": []
+  },
+  {
+    "slug": "basque-pelota",
+    "words": 1636,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 1,
+    "burst": 0.5115571250212786,
+    "dupSentences": 0,
+    "score": 0.1834862385321101,
+    "flags": []
+  },
+  {
+    "slug": "goalball",
+    "words": 1598,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 1,
+    "burst": 0.5527510011540764,
+    "dupSentences": 0,
+    "score": 0.17543859649122806,
+    "flags": []
+  },
+  {
+    "slug": "underwater-hockey",
+    "words": 1745,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 1,
+    "burst": 0.5957219229180597,
+    "dupSentences": 0,
+    "score": 0.17391304347826086,
+    "flags": []
+  },
+  {
+    "slug": "tough-mudder",
+    "words": 1713,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 1,
+    "burst": 0.6308186982515432,
+    "dupSentences": 0,
+    "score": 0.1680672268907563,
+    "flags": []
+  },
+  {
+    "slug": "underwater-rugby",
+    "words": 1755,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 1,
+    "burst": 0.5150994106144875,
+    "dupSentences": 0,
+    "score": 0.16666666666666666,
+    "flags": []
+  },
+  {
+    "slug": "artistic-swimming",
+    "words": 1566,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.516021007371208,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "bed-racing",
+    "words": 1850,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5923327988817749,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "beer-pong",
+    "words": 1826,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.6063313376380974,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "biathlon",
+    "words": 1596,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.6402448057953443,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "blind-football",
+    "words": 1808,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.58399508024287,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "bossaball",
+    "words": 1600,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5871549506022623,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "breaking",
+    "words": 1615,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5690221636247702,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "buzkashi",
+    "words": 1867,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.6214181662561394,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "canine-freestyle",
+    "words": 1894,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5055939448087099,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "castells",
+    "words": 1782,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5161120765336632,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "chess-boxing",
+    "words": 1715,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.6133548888813872,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "cockroach-racing",
+    "words": 1645,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5071176906511216,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "curling",
+    "words": 1684,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.591667103394482,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "egg-rolling",
+    "words": 1585,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5997824595754637,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "fencing",
+    "words": 1910,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.580802687441258,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "hammer-throw",
+    "words": 1677,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5832453889938435,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "henley-on-todd-regatta",
+    "words": 1481,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5129014844954756,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "hide-and-seek",
+    "words": 1574,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5063248505306588,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "hot-dog-eating",
+    "words": 1502,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.6800588209853612,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "kibasen",
+    "words": 1566,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5105219180881054,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "kin-ball",
+    "words": 1690,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.6356731383540247,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "luge",
+    "words": 1577,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.587613454096591,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "parkour",
+    "words": 1744,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.511056520920143,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "quidditch",
+    "words": 2061,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5815702431310291,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "rhythmic-gymnastics",
+    "words": 1608,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5764715412463342,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "sepak-takraw",
+    "words": 1868,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.6173854697530452,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "short-track-speed-skating",
+    "words": 1530,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5580100990921685,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "ski-mountaineering",
+    "words": 1655,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5726469467931671,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "sledge-hockey",
+    "words": 1555,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5946690146356793,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "steeplechase",
+    "words": 1571,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5962150895094328,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "three-sided-football",
+    "words": 1711,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5886163845950619,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "thumb-wrestling",
+    "words": 1620,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5104278412002428,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "trampoline-gymnastics",
+    "words": 1641,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5674208256620166,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "tug-of-war",
+    "words": 1585,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.6023833251303153,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "wheelbarrow-olympics",
+    "words": 1426,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5329977534911499,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "wheelchair-fencing",
+    "words": 1599,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5608549951980975,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  },
+  {
+    "slug": "wife-carrying",
+    "words": 1813,
+    "slop": 0,
+    "slopHits": [],
+    "emDash": 0,
+    "binary": 0,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5783467883853771,
+    "dupSentences": 0,
+    "score": 0,
+    "flags": []
+  }
+]

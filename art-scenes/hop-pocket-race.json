@@ -1,0 +1,37 @@
+{
+  "slug": "hop-pocket-race",
+  "scenes": [
+    {
+      "title": "Hop pocket through town",
+      "kind": "hero",
+      "description": "Wide view of a market-town high street with timber-framed houses, bunting and a finish tape. Four runners in a team (Pip, Bram, Moss and Dot) hoist a long, fat sack onto their shoulders and run. Spectators cheer from the pavement. Vermilion is the sack stripe.",
+      "famousFor": "Four runners hauling a huge sack down the street is the race's lasting picture.",
+      "alt": "Cartoon runners hauling a huge sack through a market-town street between cheering spectators.",
+      "referenceSearch": ["Bromyard Hop Pocket", "Bromyard Hop Festival"]
+    },
+    {
+      "title": "The sack lift",
+      "kind": "action",
+      "description": "Close view of the four-person team heaving the sack up from the ground, backs bent, hands gripping the cloth, sweat drops. Moss counts with fingers. Vermilion is the strap around the sack.",
+      "famousFor": "Lifting and balancing the heavy pocket is the decisive action.",
+      "alt": "Cartoon teammates lifting a huge sack onto their shoulders.",
+      "referenceSearch": ["hop pocket race", "Bromyard hop"]
+    },
+    {
+      "title": "Hop harvest heritage",
+      "kind": "moment",
+      "description": "Hop field scene: tall poles with climbing vines, hops hanging in green clusters, a cart with sacks and a small oast house with a round roof in the distance. Pip in a flat cap and Dot with a basket pick hops. Vermilion is the oast cowl.",
+      "famousFor": "The race celebrates the hop-growing heritage of Herefordshire.",
+      "alt": "A cartoon hop field with tall vines, pickers and an oast house.",
+      "referenceSearch": ["hops field Herefordshire", "oast house"]
+    },
+    {
+      "title": "Hops and sack",
+      "kind": "detail",
+      "description": "Still life on empty paper: a tied hop pocket sack, a sprig of green hops, a pint glass, a pair of gloves, grippy shoes and a finish ribbon. Arrows only. Vermilion is the ribbon.",
+      "famousFor": "The hop pocket and hop cones are the festival's signature props.",
+      "alt": "A neat illustration of a hop sack, hop sprig, pint glass, gloves and shoes.",
+      "referenceSearch": ["hop pocket", "hop cones"]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "two-handed-tennis",
+  "scenes": [
+    {
+      "title": "A racket in each hand",
+      "kind": "hero",
+      "description": "Wide view of a tennis court with a net: Pip on the near side holds a racket in each hand, mid-lunge for a ball, while Moss opposite does the same. A tiny line judge chair and a few spectators on a fence. Ball in vermilion, rackets plain, court lines in the accent colour.",
+      "famousFor": "Hitting forehands on both sides with a racket in each hand is the whole joke and appeal.",
+      "alt": "Two cartoon players on a tennis court each hold a racket in both hands, rallying over a net.",
+      "referenceSearch": ["tennis court rally", "double racket tennis"]
+    },
+    {
+      "title": "Forehand on both sides",
+      "kind": "action",
+      "description": "Close view of Dot stretched across a court, one racket swinging out to the right hitting a ball, the other racket held back on the left ready, arms wide like wings, motion arcs in vermilion. A fence and net sketched faintly behind.",
+      "famousFor": "Never needing a backhand is the idea that gives the game its name.",
+      "alt": "A cartoon player swings two rackets wide, one racket hitting a ball and the other ready on the other side.",
+      "referenceSearch": ["two racket tennis", "tennis forehand"]
+    },
+    {
+      "title": "Doubles with four rackets each",
+      "kind": "moment",
+      "description": "Doubles court: Pip and Dot as one pair, Moss and Bram as the other, each with two rackets, tangled arms and a ball hanging in the air between them above the net, Bram's moustache comic and tiny. Spectators laugh from a bench. Vermilion ball is the key colour.",
+      "famousFor": "The comic tangle of eight rackets in a doubles rally shows the novelty of the format.",
+      "alt": "Four cartoon players, each with two rackets, scramble in a comic doubles rally over a net.",
+      "referenceSearch": ["tennis doubles", "Prof Tennis Don Mueller"]
+    },
+    {
+      "title": "Pair of rackets and balls",
+      "kind": "detail",
+      "description": "Still life on empty paper: two matching tennis rackets crossed, three tennis balls, a net post, a towel and a water bottle, neatly arranged. Arrows only for labels. Vermilion balls are the key colour.",
+      "famousFor": "A matched pair of rackets is the only kit that differs from ordinary tennis.",
+      "alt": "A tidy illustration of two crossed tennis rackets, balls, a towel and a bottle on plain paper.",
+      "referenceSearch": ["tennis racket pair", "tennis balls"]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "steeplechase",
+  "scenes": [
+    {
+      "title": "The water jump splash",
+      "kind": "hero",
+      "description": "Wide view of a running track bend with a barrier and a water pit. Pip, Dot and Moss approach in a bunch, Dot stepping on the barrier and splashing into the pit while Pip and Moss queue behind. Tiny cartoon spectators fill a stand beyond a low wall. Vermilion barrier is the key colour.",
+      "famousFor": "The splash into the water pit is the image everyone remembers from the steeplechase.",
+      "alt": "Cartoon runners queue at a barrier as one steps on it and splashes into a water pit on a running track.",
+      "referenceSearch": ["3000 metres steeplechase water jump", "Steeplechase Olympic Games"]
+    },
+    {
+      "title": "Clearing the barrier",
+      "kind": "action",
+      "description": "Close side view of Dot in mid-air over a solid barrier, trailing leg tucked, arms out for balance, with Pip a stride behind. Simple spiked shoes, a clear sky, an empty track lane in the background.",
+      "famousFor": "The leap over a heavy fixed barrier is the core skill of the event.",
+      "alt": "A cartoon runner leaps over a solid barrier with a friend a stride behind on a running track.",
+      "referenceSearch": ["Steeplechase barrier hurdle", "3000m steeplechase race"]
+    },
+    {
+      "title": "The final lap kick",
+      "kind": "moment",
+      "description": "The last bend of a track: Bram, Pip and Dot sprint side by side towards a finish line marked by a simple ribbon, with a wet footprint trail behind them from the water pit. A bell on a post rings with simple sound lines. Moss claps at the rail.",
+      "famousFor": "The bell lap and last-barrier sprint is where steeplechase races are decided.",
+      "alt": "Cartoon runners sprint side by side towards a ribbon finish line with wet footprints behind them and a bell ringing.",
+      "referenceSearch": ["Steeplechase final lap", "Steeplechase finish"]
+    },
+    {
+      "title": "The steeplechase kit",
+      "kind": "detail",
+      "description": "A field-guide style still life on empty paper: a solid barrier, a pair of spikes, a small shallow tub of water with ripples, a stopwatch and a small ribbon. Neatly arranged with arrows only and no lettering.",
+      "famousFor": "The heavy barrier and water pit are the signature props of the event.",
+      "alt": "A neat illustration of a solid barrier, running spikes, a tub of water, a stopwatch and a ribbon.",
+      "referenceSearch": ["Steeplechase barrier", "Running spikes shoe"]
+    }
+  ]
+}

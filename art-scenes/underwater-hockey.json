@@ -1,0 +1,49 @@
+{
+  "slug": "underwater-hockey",
+  "scenes": [
+    {
+      "title": "Pushing the puck on the pool floor",
+      "kind": "hero",
+      "description": "Wide cutaway of a pool: two teams of six in black and white caps, masks and fins, short sticks in gloved hands, crowd around a flat puck on the pool floor, bubbles rising, a goal trough at each end. Snorkels bob at the surface, referees on the deck. Blue water is the accent; the puck is vermilion.",
+      "famousFor": "A scrum of snorkellers pushing a lead puck along the pool floor is the picture everybody has of octopush.",
+      "alt": "Illustration of two teams in black and white water polo caps, masks and fins diving for a puck on the floor of a pool with short sticks",
+      "referenceSearch": [
+        "underwater hockey",
+        "octopush pool"
+      ]
+    },
+    {
+      "title": "The flick",
+      "kind": "action",
+      "description": "Close view: Dot, bent down on the pool floor in a mask and fins, flicks the vermilion puck sideways with a short stick, her ponytail drifting, an opponent's gloved hand reaching in. Bubbles rise and the floor tiles are drawn as simple lines.",
+      "famousFor": "A quick flick of the puck past a defender with a short stick is the key move.",
+      "alt": "Illustration of an underwater hockey player in a blue cap flicking the puck along the pool floor with a short stick past a white-cap opponent",
+      "referenceSearch": [
+        "underwater hockey puck",
+        "underwater hockey game"
+      ]
+    },
+    {
+      "title": "Surfacing for air",
+      "kind": "moment",
+      "description": "Half above, half below: three players burst up to take a breath through snorkels while a teammate stays down guarding the goal trough, the puck sitting alone in the middle of the floor. Pool lane ropes and deck on the side, Moss on the deck as referee with a raised arm.",
+      "famousFor": "The constant rotation between surface and pool floor, holding your breath for every move, defines the game.",
+      "alt": "Illustration of three blue-cap underwater hockey players breathing through snorkels at the surface while a teammate guards the goal tray and two white-cap opponents dive for the puck",
+      "referenceSearch": [
+        "underwater hockey surfacing",
+        "underwater hockey championship"
+      ]
+    },
+    {
+      "title": "Stick, puck and glove",
+      "kind": "detail",
+      "description": "Still life on empty paper: a short stick, a heavy plastic-coated puck, a padded glove, a mask, snorkel and fins, and a water polo cap with ear guards. Neatly arranged, arrows only for labels. Vermilion puck is the key colour.",
+      "famousFor": "The short stick and heavy puck are the equipment that gives the game its character.",
+      "alt": "Illustration of underwater hockey kit: a water polo cap, mask, snorkel, fins, a padded glove, a short stick and a puck",
+      "referenceSearch": [
+        "octopush stick puck",
+        "underwater hockey equipment"
+      ]
+    }
+  ]
+}

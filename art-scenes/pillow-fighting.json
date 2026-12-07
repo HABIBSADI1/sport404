@@ -1,0 +1,37 @@
+{
+  "slug": "pillow-fighting",
+  "scenes": [
+    {
+      "title": "Feathers in the ring",
+      "kind": "hero",
+      "description": "A boxing-style ring under bright lights with soft ropes. Pip and Dot, in pyjamas and helmets, swing big foam pillows at each other with white fluff flying, a referee in the corner and a crowd of tiny spectators cheering. A bell hangs at one corner. The pillows and corner pads are vermilion.",
+      "famousFor": "Two fighters swinging pillows in a ring with fluff flying is the playful image of organised pillow fighting.",
+      "alt": "Cartoon fighters in pyjamas swing foam pillows at each other in a ring while a referee and a crowd watch.",
+      "referenceSearch": ["Pillow Fight Championship", "Pillow Fight League Toronto"]
+    },
+    {
+      "title": "The 360 swing",
+      "kind": "action",
+      "description": "Close view of Dot spinning a full 360-degree turn with her pillow arcing in a big circle, her ponytail trailing, Moss ducking in surprise. Motion lines show the spin. A referee holds a hand up. The pillow is vermilion.",
+      "famousFor": "A full-circle swing that lands counts double in scoring, so it is the move everyone tries.",
+      "alt": "A cartoon character spins a full circle with a pillow arcing around as an opponent ducks.",
+      "referenceSearch": ["pillow fight championship swing", "pillow fight ring"]
+    },
+    {
+      "title": "The great pillow fight",
+      "kind": "moment",
+      "description": "A mass public pillow fight in a big park: hundreds of tiny cartoon people swinging pillows in a feathery blizzard, white fluff drifting up into the sky. Pip and Bram in the middle swing wildly. A tree line and city buildings behind. Vermilion scarf on one figure.",
+      "famousFor": "Mass public pillow fights with thousands of people have set world records.",
+      "alt": "A crowd of cartoon people swing pillows in a park as white feathers swirl in the air.",
+      "referenceSearch": ["mass pillow fight", "International Pillow Fight Day"]
+    },
+    {
+      "title": "Pillow arsenal",
+      "kind": "detail",
+      "description": "A field-guide still life on empty paper: a large foam competition pillow with handles, a soft feather pillow, a helmet, a championship belt, a bell and a small bag of fluff. Neatly arranged with arrows only (no lettering). Vermilion belt.",
+      "famousFor": "A tough foam pillow with handles is the weapon of choice in the ring.",
+      "alt": "A tidy illustration of a foam pillow with handles, a feather pillow, a helmet, a belt, a bell and a bag of fluff.",
+      "referenceSearch": ["pillow", "championship belt"]
+    }
+  ]
+}
