@@ -5,11 +5,9 @@ import { t } from "./i18n.ts";
  */
 function siteUrl() {
   const url = process.env.NEXT_PUBLIC_SITE_URL;
-  // A production build without this would ship localhost canonicals, sitemap and JSON-LD.
-  if (!url && process.env.NODE_ENV === "production") {
-    throw new Error("NEXT_PUBLIC_SITE_URL must be set for production builds (see .env.example).");
-  }
-  return (url ?? "http://localhost:3000").replace(/\/$/, "");
+  // Production falls back to the real domain so canonicals, sitemap and JSON-LD never say localhost.
+  const fallback = process.env.NODE_ENV === "production" ? "https://sport404.com" : "http://localhost:3000";
+  return (url || fallback).replace(/\/$/, "");
 }
 
 export const site = {
