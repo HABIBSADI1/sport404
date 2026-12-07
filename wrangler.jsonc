@@ -3,6 +3,9 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "sport404",
   "compatibility_date": "2026-12-03",
+  // Only sport404.com serves the site; a second public copy on workers.dev would be duplicate content.
+  "workers_dev": false,
+  "preview_urls": false,
   "assets": {
     "directory": "./out",
     "not_found_handling": "404-page"
