@@ -3,26 +3,17 @@
     {
       "file": "hurling.webp",
       "scene": 1,
-      "title": "File:James McDonald vs Cork.jpg",
-      "author": "Sport 404 illustration after Jlawlor99",
-      "license": "CC BY-SA 4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:James_McDonald_vs_Cork.jpg"
+      "author": "Sport 404 illustration"
     },
     {
       "file": "hurling-2.webp",
       "scene": 2,
-      "title": "File:Hurling Ball and Hurley.JPG",
-      "author": "Sport 404 illustration after a Wikimedia Commons photo",
-      "license": "CC BY-SA 3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Hurling_Ball_and_Hurley.JPG"
+      "author": "Sport 404 illustration"
     },
     {
       "file": "hurling-3.webp",
       "scene": 3,
-      "title": "File:Team warming up, Croke Park.jpg",
-      "author": "Sport 404 illustration after Sheila1988",
-      "license": "CC BY-SA 4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Team_warming_up,_Croke_Park.jpg"
+      "author": "Sport 404 illustration"
     },
     {
       "file": "hurling-4.webp",
@@ -39,11 +30,6 @@
     {
       "file": "parkour-2.webp",
       "scene": 2,
-      "author": "Sport 404 illustration"
-    },
-    {
-      "file": "parkour-3.webp",
-      "scene": 3,
       "author": "Sport 404 illustration"
     },
     {
@@ -106,24 +92,38 @@
     {
       "file": "sepak-takraw.webp",
       "scene": 1,
-      "title": "File:Defense.gov News Photo 960509-O-0000S-005.jpg",
-      "author": "Sport 404 illustration after U.S. Department of Defence",
-      "license": "Public domain",
-      "page": "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_960509-O-0000S-005.jpg"
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "sepak-takraw-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
     },
     {
       "file": "sepak-takraw-3.webp",
       "scene": 3,
-      "title": "File:Sepak Takraw, Laos(1).jpg",
-      "author": "Sport 404 illustration after Ekrem Canli",
-      "license": "CC BY-SA 4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Sepak_Takraw,_Laos(1).jpg"
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "sepak-takraw-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
     }
   ],
   "wife-carrying": [
     {
       "file": "wife-carrying.webp",
       "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "wife-carrying-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "wife-carrying-3.webp",
+      "scene": 3,
       "author": "Sport 404 illustration"
     },
     {
@@ -136,18 +136,22 @@
     {
       "file": "kabaddi.webp",
       "scene": 1,
-      "title": "File:Asian Youth Championship - Iran and Sri Lanka Boys' National Kabaddi Team Match Avash 01.jpg",
-      "author": "Sport 404 illustration after Fooroogh Taherkhani",
-      "license": "CC BY 4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Asian_Youth_Championship_-_Iran_and_Sri_Lanka_Boys%27_National_Kabaddi_Team_Match_Avash_01.jpg"
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "kabaddi-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "kabaddi-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
     },
     {
       "file": "kabaddi-4.webp",
       "scene": 4,
-      "title": "File:Kabaddi Game play(2273574).jpg",
-      "author": "Sport 404 illustration after Avinashsatamraju",
-      "license": "CC BY-SA 4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Kabaddi_Game_play(2273574).jpg"
+      "author": "Sport 404 illustration"
     }
   ],
   "chess-boxing": [
@@ -157,15 +161,40 @@
       "author": "Sport 404 illustration"
     },
     {
+      "file": "chess-boxing-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
       "file": "chess-boxing-3.webp",
       "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "chess-boxing-4.webp",
+      "scene": 4,
       "author": "Sport 404 illustration"
     }
   ],
   "underwater-hockey": [
     {
+      "file": "underwater-hockey.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
       "file": "underwater-hockey-2.webp",
       "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "underwater-hockey-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "underwater-hockey-4.webp",
+      "scene": 4,
       "author": "Sport 404 illustration"
     }
   ],
@@ -173,35 +202,61 @@
     {
       "file": "bossaball.webp",
       "scene": 1,
-      "title": "File:Bossaball 2014 (14512489929).jpg",
-      "author": "Sport 404 illustration after Volleybal Isala",
-      "license": "CC BY 2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Bossaball_2014_(14512489929).jpg"
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "bossaball-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "bossaball-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "bossaball-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
     }
   ],
   "kin-ball": [
     {
       "file": "kin-ball.webp",
       "scene": 1,
-      "title": "File:20e journée du championnat de france 2013-2014 de Kin-Ball 009.jpg",
-      "author": "Sport 404 illustration after Pierre-Yves Beaudouin",
-      "license": "CC BY-SA 4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:20e_journ%C3%A9e_du_championnat_de_france_2013-2014_de_Kin-Ball_009.jpg"
+      "author": "Sport 404 illustration"
     },
     {
       "file": "kin-ball-2.webp",
       "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "kin-ball-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "kin-ball-4.webp",
+      "scene": 4,
       "author": "Sport 404 illustration"
     }
   ],
   "buzkashi": [
     {
       "file": "buzkashi.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "buzkashi-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "buzkashi-3.webp",
       "scene": 3,
-      "title": "File:In the competition of Kupkari.jpg",
-      "author": "Sport 404 illustration after ShShShDDD",
-      "license": "CC BY-SA 4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:In_the_competition_of_Kupkari.jpg"
+      "author": "Sport 404 illustration"
     },
     {
       "file": "buzkashi-4.webp",
@@ -223,6 +278,11 @@
     {
       "file": "basque-pelota-3.webp",
       "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "basque-pelota-4.webp",
+      "scene": 4,
       "author": "Sport 404 illustration"
     }
   ],
@@ -277,6 +337,11 @@
       "author": "Sport 404 illustration"
     },
     {
+      "file": "bed-racing-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
       "file": "bed-racing-3.webp",
       "scene": 3,
       "author": "Sport 404 illustration"
@@ -318,6 +383,11 @@
     {
       "file": "blind-football-2.webp",
       "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "blind-football-3.webp",
+      "scene": 3,
       "author": "Sport 404 illustration"
     },
     {
@@ -374,6 +444,11 @@
     {
       "file": "bmx-freestyle.webp",
       "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "bmx-freestyle-2.webp",
+      "scene": 2,
       "author": "Sport 404 illustration"
     },
     {

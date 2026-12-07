@@ -50,6 +50,21 @@ const n = Math.max(1, Number(flag("n") ?? 1));
 const modelId = flag("model") ?? DEFAULT_MODEL;
 const maxCost = Number(flag("max-cost") ?? 1.5);
 const go = args.includes("--yes");
+// --style=<name>: try another look instead of the house style (no style anchors, house-style text swapped out).
+const STYLES: Record<string, string> = {
+  anime:
+    "Japanese anime style illustration: clean cel-shaded line art, bright saturated colours, expressive original characters, dynamic action poses, crisp lighting. Original characters only, not resembling any existing anime or franchise.",
+  photo:
+    "Documentary sports photograph: realistic, natural light, candid, sharp focus on the action, like a news agency photo. Ordinary anonymous athletes, faces partly hidden by equipment.",
+  flat: "Flat editorial vector illustration for a magazine: simplified geometric shapes, a limited palette of five colours, no outlines, subtle paper texture, no gradients.",
+  watercolour:
+    "Watercolour and gouache painting: loose washes, visible brush texture and paper grain, soft edges, warm natural colours, hand-painted feel.",
+};
+const style = flag("style");
+if (style && !STYLES[style]) {
+  console.error(`Unknown --style. Choose one of: ${Object.keys(STYLES).join(", ")}`);
+  process.exit(1);
+}
 
 if (!slugs.length || shots.some((s) => !(s in shotFiles))) {
   console.error(
@@ -99,10 +114,13 @@ if (!model) {
   process.exit(1);
 }
 // Image-only models take ["image"]; text+image models (and unknown ones) take both.
-const modalities = !model.architecture || model.architecture.output_modalities?.includes("text") ? ["image", "text"] : ["image"];
+// Without the catalogue, image-only GPT models are still known to need /images.
+const modalities = !model.architecture
+  ? /gpt-image/.test(modelId) ? ["image"] : ["image", "text"]
+  : model.architecture.output_modalities?.includes("text") ? ["image", "text"] : ["image"];
 
-const anchors = images(path.join(root, "art-refs", "_anchors"), 2);
-if (!anchors.length)
+const anchors = style ? [] : images(path.join(root, "art-refs", "_anchors"), 2);
+if (!anchors.length && !style)
   console.warn("⚠ art-refs/_anchors/ is empty: results will not share one look. Add 1–2 approved style images first.");
 
 type Job = { slug: string; shot: Shot; file: string; prompt: string; refs: string[]; content: string[] };
@@ -125,7 +143,8 @@ for (const slug of slugs) {
     const n = file === slug ? 1 : Number(file.slice(slug.length + 1));
     const own = allRefs.filter((f) => path.basename(f).startsWith(`scene-${n}.`));
     const content = [...own, ...allRefs.filter((f) => !own.includes(f))].slice(0, own.length ? 2 : 3);
-    const scene = block(md, `\`${file}\``);
+    const houseScene = block(md, `\`${file}\``);
+    const scene = style && houseScene ? `${STYLES[style]} 3:2 landscape. ${houseScene.slice(houseScene.indexOf("SCENE:"))}` : houseScene;
     if (!scene) {
       console.error(`✗ ${file}: no prompt for it in art-prompts/${slug}.md (run: pnpm art:prompts ${slug})`);
       continue;
@@ -134,7 +153,7 @@ for (const slug of slugs) {
       anchors.length
         ? `Images 1 to ${anchors.length} are STYLE references ONLY: copy their line weight, palette, grain and character design exactly, but NEVER their composition, setting, buildings, camera angle or how many people they show.`
         : "",
-      own.length
+      own.length && !style
         ? // Restyle mode: the scene's own photo is the composition to keep.
           `Image ${anchors.length + 1} is a PHOTO to RESTYLE. Keep its camera angle, composition, each person's pose and role, their clothing colours and the equipment and setting. Redraw every person as a cute cartoon cast character in the house style (cartoon faces with tiny dot eyes, never the real faces) and redraw the whole scene as a hand-inked illustration. If the photo conflicts with the SPORT RULES below (for example more than three players on a side), follow the rules. Do not copy the photographic look, lighting, text, logos or sponsors.${content.length > 1 ? ` Image ${anchors.length + 2} is an extra reference for equipment and setting only.` : ""}`
         : content.length
@@ -144,11 +163,11 @@ for (const slug of slugs) {
       "Accuracy matters more than charm: draw the sport's equipment, court or field, net height and player count exactly as in the reference photos and the scene text. Hands, feet and limbs must be anatomically correct (five fingers, two feet, natural joints). Ball and net must be physically plausible. Add no props, badges, ribbons, trophies, flags, text or lettering that are not in the references.",
       // Whole, readable figures and teams: a cropped or merged player teaches nothing.
       "Every player is drawn whole and fully inside the frame: head, both arms, both legs and the equipment visible, nobody cut off by the image edge, no half bodies, no floating limbs, no merged or duplicated people. When two teams play, every player's team must be obvious at a glance from strongly contrasting kit colours (one team in the accent colour, the other in white or charcoal), the same on every member of a team. Cast traits (beanie, glasses, ponytail) never replace compulsory sport kit: if the rules require a cap or helmet, the cast member wears that instead.",
-      "Create ONE new illustration, landscape 3:2.",
+      `Create ONE new ${style === "photo" ? "photograph" : "illustration"}, landscape 3:2.`,
     ]
       .filter(Boolean)
       .join(" ");
-    jobs.push({ slug, shot, file, prompt: `${intro}\n\n${scene}${rules ? `\n\n${rules}` : ""}\n\nAvoid: ${negative}`, refs: anchors, content });
+    jobs.push({ slug, shot, file, prompt: `${intro}\n\n${scene}${rules ? `\n\n${rules}` : ""}${style ? "" : `\n\nAvoid: ${negative}`}`, refs: anchors, content });
   }
 }
 
@@ -236,7 +255,7 @@ async function call(job: Job, variant: number) {
     const dir = path.join(root, "art-candidates", job.slug);
     fs.mkdirSync(dir, { recursive: true });
     // Model name in the file name, so runs with different models never overwrite each other.
-    const tag = modelId.split("/").pop()!.replace(/[^\w.-]/g, "");
+    const tag = modelId.split("/").pop()!.replace(/[^\w.-]/g, "") + (style ? `-${style}` : "");
     const out = path.join(dir, `${job.file}-${tag}-v${variant}.${m[1] === "jpeg" ? "jpg" : m[1]}`);
     fs.writeFileSync(out, Buffer.from(m[2] ?? "", "base64"));
     return out;

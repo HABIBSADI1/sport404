@@ -8,8 +8,8 @@ const nextConfig: NextConfig = {
   // Builds on a busy dev machine exceeded the default 60s per page; nothing here is slow by itself.
   staticPageGenerationTimeout: 300,
   // Photos carry ?v=<mtime> (lib/images.ts) so replacing one busts the image cache.
-  // No image server on a static host.
-  images: { unoptimized: true, localPatterns: [{ pathname: "/photos/**" }, { pathname: "/**", search: "" }] },
+  // No image server on a static host: lib/image-loader.ts serves pre-sized copies instead.
+  images: { loader: "custom", loaderFile: "./lib/image-loader.ts", localPatterns: [{ pathname: "/photos/**" }, { pathname: "/**", search: "" }] },
   turbopack: {
     rules: {
       "*.css": {

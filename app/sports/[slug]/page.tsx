@@ -87,7 +87,8 @@ export default async function SportPage({ params }: PageProps<"/sports/[slug]">)
   const category = categories[sport.category];
   const photo = photoFor(sport.slug);
   const gallery = galleryFor(sport.slug);
-  const credits = creditsFor(sport.slug);
+  // Our own illustrations share one credit line instead of repeating it per image.
+  const credits = creditsFor(sport.slug).filter((c, i, all) => c.page || all.findIndex((x) => !x.page && x.author === c.author) === i);
   const related = getRelatedSports(sport, 3);
   const author = authors[sport.author];
   const quickId = "how-to-play-quick-guide";

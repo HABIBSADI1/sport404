@@ -49,3 +49,5 @@ next-env.d.ts
 /.cache/
 *.log
 .claude/settings.local.json
+/public/photos/w640/
+/public/photos/w1080/
