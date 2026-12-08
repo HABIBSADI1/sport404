@@ -4,9 +4,9 @@
     {
       "title": "The village scrum on Easter Monday",
       "kind": "hero",
-      "description": "Wide view of green English countryside fields with hedges and a stream, a church spire behind a hill. A huge heaving scrum of cartoon villagers in old clothes in the middle of a field, steam rising, a small wooden barrel passed over their heads, a few spectators on a hedge bank. Two sides in different coloured scarves. Vermilion is the barrel and scarves of one village.",
+      "description": "Wide view of green English countryside fields with hedges and a stream, a church spire behind a hill. A huge heaving scrum of grown-up adult villagers (no children) in muddy jeans, rugby shirts and jackets in the middle of a field, steam rising, a small wooden barrel held up at the centre of the pile, spectators standing well back on a hedge bank. Vermilion is the barrel.",
       "famousFor": "A huge muddy scrum surging across fields behind a small wooden barrel is the heart of the Hallaton tradition.",
-      "alt": "A large cartoon scrum of villagers surges across a green field with a small wooden barrel passed overhead.",
+      "alt": "Flat illustration of a huge muddy scrum of villagers in rugby shirts and jeans pushing in a green field, a small wooden keg held up at its centre, with spectators lined along a hedge and a church spire on the hill behind",
       "referenceSearch": [
         "Hallaton bottle kicking",
         "Hallaton Hare Pie Scramble and Bottle Kicking",
@@ -16,26 +16,35 @@
     {
       "title": "Over the stream",
       "kind": "action",
-      "description": "Close view of the stream goal: a pile of cartoon villagers pushing a little barrel across a narrow stream, Dot and Bram knee-deep pushing, spray in halftone dots, a few spectators on the opposite bank cheering. A hedge and bare tree behind. Vermilion is the barrel.",
+      "description": "Close view of the stream goal: a pile of grown-up adult men (no children) pushing a small wooden barrel across a narrow muddy stream, two of them knee-deep in the water, spray, spectators on the opposite bank cheering. A hedge and bare spring tree behind. Vermilion is the barrel.",
       "famousFor": "Forcing the barrel across the stream is the whole goal of each of the three rounds.",
-      "alt": "Cartoon villagers push a small barrel across a narrow stream while spectators cheer from the bank.",
-      "referenceSearch": ["bottle kicking stream", "Hallaton Medbourne bottle kicking"]
+      "alt": "Flat illustration of men knee-deep in a muddy stream wrestling a small wooden keg across it while spectators cheer from the bank",
+      "referenceSearch": [
+        "bottle kicking stream",
+        "Hallaton Medbourne bottle kicking"
+      ]
     },
     {
       "title": "Hare pie on the hill",
       "kind": "moment",
-      "description": "A cartoon villager in a long coat holds up a large pie and a basket of small loaves on a stone cross-shaped monument, scattering crumbs while a crowd of children and adults catch pie pieces with outstretched hands, beside a church and village green. Vermilion is the pie.",
+      "description": "A village green beside an old stone church: a vicar in a white surplice blesses a large round pie held up by villagers, while a crowd of adults reaches out with raised hands for pieces being thrown. A short conical stone buttercross with a stone ball on top stands on the green. Vermilion is the pie.",
       "famousFor": "The blessing and scattering of the hare pie to the crowd opens the day in a ceremony older than the game.",
-      "alt": "A cartoon villager scatters a big pie and loaves to a crowd of reaching hands beside a stone monument.",
-      "referenceSearch": ["Hallaton hare pie scramble", "Hallaton Buttercross"]
+      "alt": "Flat illustration of a vicar in a white surplice blessing a large pie beside a stone cross on a village green, as pieces fly into a crowd of reaching hands",
+      "referenceSearch": [
+        "Hallaton hare pie scramble",
+        "Hallaton Buttercross"
+      ]
     },
     {
       "title": "Bottles and the hare pie",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: three small wooden barrels with rope handles, one painted in two bands, a large round pie with a decorative top, two penny loaves, a pair of muddy boots and a scarf, laid out neatly with small arrows and no lettering. Vermilion is the painted barrel.",
+      "description": "Tidy still life on empty paper: three small wooden kegs with iron hoops, one painted in red and white bands, a large round pie with a pastry top, two small bread loaves, a pair of muddy boots and a few ribbons, laid out neatly with no lettering. Vermilion is the painted keg.",
       "famousFor": "Three small wooden barrels, one painted red and white, are the prized objects of the fight.",
-      "alt": "A neat illustration of three small barrels, a pie, small loaves, muddy boots and a scarf on plain paper.",
-      "referenceSearch": ["wooden barrel small", "hare pie"]
+      "alt": "Flat illustration of three small wooden kegs, one painted in red and white bands, with a round pie, two small loaves, muddy boots and red and white ribbons",
+      "referenceSearch": [
+        "wooden barrel small",
+        "hare pie"
+      ]
     }
   ]
 }

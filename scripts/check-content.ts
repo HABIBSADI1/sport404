@@ -37,6 +37,7 @@ for (const slug of slugs) {
       else {
         const d = parsed.data;
         if (d.slug !== slug) problems.push(`slug "${d.slug}" must equal filename`);
+        if (d.updated < d.published) problems.push(`updated ${d.updated} is before published ${d.published}`);
         if (!known.has(slug)) problems.push("slug is not in content/roster.json");
         const bad = d.related.filter((r) => !known.has(r) || r === slug);
         if (bad.length) problems.push(`related not in roster: ${bad.join(", ")}`);

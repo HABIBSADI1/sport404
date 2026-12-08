@@ -55,6 +55,7 @@ Read the flagged sentences, rewrite them, re-run. Do not tune the text to the ch
 
 ## 5. Go live
 
-- Set `status: live` and set both `published` and `updated` to today in the frontmatter. `published` is the go-live date, not when the draft was written: it drives the Article schema, the RSS feed and the homepage "Recently added" list. The build refuses `live` without `public/photos/<slug>.webp`.
+- Set `status: live` and set both `published` and `updated` to today in the frontmatter. `published` is the go-live date, not when the draft was written: it drives the Article schema, the RSS feed and the homepage "Recently added" list. Equal dates on day one are correct; the page shows "Updated" only once they differ.
+- Later edits to a live page: bump `updated` only, and only for a real content change (text, facts, photos), never for formatting or bulk script runs. Never change `published` again. `pnpm content:check` fails if `updated` is before `published`. The build refuses `live` without `public/photos/<slug>.webp`.
 - `pnpm build`, then open the page in `pnpm start` (production = English) and look at it: hero photo, credits line, no broken links.
 - Report to the user in Persian: what changed, which photos were used (author + licence), and anything left unverified.

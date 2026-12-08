@@ -1,19 +1,17 @@
 [
   {
-    "slug": "calcio-fiorentino",
-    "words": 1940,
-    "slop": 1,
-    "slopHits": [
-      "stands as"
-    ],
+    "slug": "bottle-kicking",
+    "words": 1625,
+    "slop": 0,
+    "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 7,
-    "whStart": 1,
-    "passive": 9,
-    "burst": 0.5076091943911885,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 1,
+    "burst": 0.5074551795309726,
     "dupSentences": 0,
-    "score": 4.767966532197819,
+    "score": 0.18691588785046728,
     "flags": []
   }
 ]

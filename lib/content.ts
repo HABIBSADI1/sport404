@@ -71,6 +71,8 @@ const getEverySport = cache((): Sport[] => {
   for (const s of sports) {
     const missing = s.related.filter((r) => !slugs.has(r));
     if (missing.length) throw new Error(`content/sports/${s.slug}.mdx: unknown related slug(s) ${missing.join(", ")}`);
+    if (s.updated < s.published)
+      throw new Error(`content/sports/${s.slug}.mdx: updated ${s.updated} is before published ${s.published}`);
     if (s.status === "live" && !fs.existsSync(path.join(process.cwd(), "public", "photos", `${s.slug}.webp`)))
       throw new Error(
         `content/sports/${s.slug}.mdx: status live needs a real hero photo at public/photos/${s.slug}.webp`,

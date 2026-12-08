@@ -4,34 +4,46 @@
     {
       "title": "The tower rises in the square",
       "kind": "hero",
-      "description": "A cobbled town square with a stone town hall behind. A human tower of several tiers stands at the centre, strong broad base of cartoon people locked together, upper tiers of Pip, Dot and Moss in white trousers and vermilion shirts, a small child climbing at the top. A ring of spectators and two musicians with reed pipes and a drum watch.",
+      "description": "A cobbled Catalan town square with a stone town hall behind. A human tower of seven levels stands at the centre: a dense base crowd (the pinya) of adults locked together, then levels of grown-up adults in white trousers, black waist sashes and red team shirts standing on each other's shoulders, getting smaller towards the top, where one small helmeted figure raises a hand. Everyone barefoot on the tower. A ring of spectators and two musicians with a reed pipe and a drum watch. Vermilion is the team shirts.",
       "famousFor": "Dozens of people packed into a pinya with a child climbing the top is the image of Catalan castells.",
-      "alt": "Cartoon human tower in a cobbled square with a packed base, climbers on the upper tiers, a child at the top and musicians watching.",
-      "referenceSearch": ["castell Catalan human tower", "Castellers Valls Santa Ursula"]
+      "alt": "Flat illustration of a human tower of castellers in red shirts and white trousers rising from a dense crowd in a Catalan town square, a helmeted climber waving from the top",
+      "referenceSearch": [
+        "castell Catalan human tower",
+        "Castellers Valls Santa Ursula"
+      ]
     },
     {
       "title": "The little one climbs",
       "kind": "action",
-      "description": "Close view of the upper tiers: Dot, small and brave in a helmet, scrambles up over the shoulders of Moss and Pip. Big hands grip waists and hold sashes steady. Her ponytail pokes from the helmet. Dark sashes at every waist. The helmet and shirts are vermilion. Empty paper around the narrow tower.",
+      "description": "Close view of the middle levels of the tower: adult castellers in red shirts, white trousers and black waist sashes standing on the shoulders of the level below, barefoot, gripping each other's shoulders, one adult climbing up using the sashes as footholds. Blue sky behind. Vermilion is the shirts. No faces in close-up detail, no children in this shot.",
       "famousFor": "The child who climbs to the top and raises a hand completes the tower and defines the thrill of the performance.",
-      "alt": "A small cartoon climber in a helmet scrambling up the shoulders of a tall human tower while others hold steady.",
-      "referenceSearch": ["enxaneta castell top", "Castellers climbing tower child"]
+      "alt": "Flat illustration of castellers in red shirts, white trousers and black sashes standing on each other's shoulders while one climbs up the side using the sashes as footholds",
+      "referenceSearch": [
+        "enxaneta castell top",
+        "Castellers climbing tower child"
+      ]
     },
     {
       "title": "The pinya holds firm",
       "kind": "moment",
-      "description": "View from low ground: the base of the tower, a dense crowd called a pinya, arms linked, shoulders pressed together, holding the structure steady. Bram stands in the middle with his moustache and braced shoulders. Above, a lifted hand of the top climber is drawn tiny against the sky. Musicians play to the side. Vermilion shirts throughout.",
+      "description": "View from low ground: the base of the tower, a dense crowd of adults called a pinya, arms linked and raised, shoulders pressed together, holding the legs of the first level steady. The tower rises out of frame above. A gralla player and a drummer play to the side. Vermilion is the shirts.",
       "famousFor": "The crowd that physically carries the tower is the heart of the castell, built on trust and teamwork.",
-      "alt": "Cartoon crowd forming the dense base of a human tower, arms linked, with the tiny top climber's raised hand above.",
-      "referenceSearch": ["pinya castellers base", "castellers Tarragona competition"]
+      "alt": "Flat illustration of the pinya, a packed crowd of castellers pushing up on the legs of the first level, with a gralla player and a drummer beside them",
+      "referenceSearch": [
+        "pinya castellers base",
+        "castellers Tarragona competition"
+      ]
     },
     {
       "title": "Sash, helmet and drum",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: a long black sash coiled in a spiral, a small child's helmet, a team shirt with white trousers laid flat, a reed instrument and a hand drum. The shirt is vermilion. No people, no text.",
+      "description": "Tidy still life on empty paper: a long black cloth sash coiled in a spiral, a small protective climbing helmet, a red team shirt with white trousers laid flat, a gralla reed instrument and a small drum. No people, no text. Vermilion is the shirt.",
       "famousFor": "The sash and the shrill reed pipe are the signature kit and sound of every tower.",
-      "alt": "Neat illustration of a coiled black sash, a small helmet, a vermilion shirt, a reed pipe and a drum.",
-      "referenceSearch": ["faixa castellers sash", "gralla instrument"]
+      "alt": "Flat illustration of a coiled black sash, a climbing helmet, a red team shirt with white trousers, a gralla and a small drum",
+      "referenceSearch": [
+        "faixa castellers sash",
+        "gralla instrument"
+      ]
     }
   ]
 }
