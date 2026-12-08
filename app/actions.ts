@@ -1,5 +1,24 @@
 // Runs in the browser: static export has no server actions.
 import { z } from "zod";
+import { site } from "@/lib/site";
+
+// Formspree delivers each submission to the site owner's inbox; form ids are public by design.
+async function deliver(formId: string, data: Record<string, unknown>): Promise<boolean> {
+  if (!formId) {
+    console.info("[forms] no Formspree id set, not sent", data);
+    return true;
+  }
+  try {
+    const res = await fetch(`https://formspree.io/f/${formId}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify(data),
+    });
+    return res.ok;
+  } catch {
+    return false;
+  }
+}
 
 export type FormState = {
   ok: boolean;
@@ -32,8 +51,8 @@ export async function subscribe(_prev: FormState, formData: FormData): Promise<F
       errors: z.flattenError(parsed.error).fieldErrors,
     };
   }
-  // shortcut: no email provider wired; connect Resend/ConvertKit/Buttondown here before launch.
-  console.info("[newsletter] signup", parsed.data.email);
+  if (!(await deliver(site.forms.newsletter, { email: parsed.data.email, _subject: "New newsletter signup" })))
+    return { ok: false, message: "Something went wrong. Please try again in a minute." };
   return { ok: true, message: "Thanks, you're on the list. Watch your inbox for the next dispatch." };
 }
 
@@ -47,7 +66,8 @@ export async function sendContact(_prev: FormState, formData: FormData): Promise
       errors: z.flattenError(parsed.error).fieldErrors,
     };
   }
-  // shortcut: messages are only logged; send via Resend (or similar) before launch.
-  console.info("[contact] message from", parsed.data.email);
+  const { name, email, message } = parsed.data;
+  if (!(await deliver(site.forms.contact, { name, email, message, _replyto: email, _subject: `Contact: ${name}` })))
+    return { ok: false, message: "Something went wrong. Please try again, or email us directly." };
   return { ok: true, message: "Thanks, your message has been sent. We reply within a few working days." };
 }

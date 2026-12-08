@@ -13,6 +13,8 @@ function siteUrl() {
 export const site = {
   name: "Sport 404",
   shortName: "Sport 404",
+  // Formspree form ids (the part after formspree.io/f/). Empty = submissions are only logged.
+  forms: { newsletter: "xnpvnbjw", contact: "xwlbpnvr" },
   tagline: "A field guide to the world's unusual sports",
   description:
     "Sport 404 explains obscure, unusual and rare sports from around the world: what they are, how they're played, where they came from and where you can try them.",
