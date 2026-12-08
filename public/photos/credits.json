@@ -461,5 +461,27 @@
       "scene": 4,
       "author": "Sport 404 illustration"
     }
+  ],
+  "cheese-rolling": [
+    {
+      "file": "cheese-rolling.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "cheese-rolling-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "cheese-rolling-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "cheese-rolling-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
   ]
 }

@@ -1,6 +1,7 @@
 import { getAllPosts, getAllSports } from "@/lib/content";
 import { absoluteUrl, site } from "@/lib/site";
 import { facets, type FacetKey } from "@/lib/taxonomy";
+import { facetParams } from "@/components/sport/facet-page";
 
 // Generated from content at build time, so it never drifts from the site (https://llmstxt.org).
 export const dynamic = "force-static";
@@ -27,8 +28,8 @@ export function GET() {
     "## Browse",
     "",
     ...(Object.keys(facets) as FacetKey[]).flatMap((key) =>
-      Object.entries(facets[key].items).map(
-        ([id, item]) => `- [${facets[key].heading(item.label)}](${absoluteUrl(`/${facets[key].path}/${id}`)})`,
+      facetParams(key).map(
+        (id) => `- [${facets[key].heading(facets[key].items[id]!.label)}](${absoluteUrl(`/${facets[key].path}/${id}`)})`,
       ),
     ),
     "",

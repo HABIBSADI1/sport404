@@ -30,7 +30,8 @@ export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
       { userAgent: "*", allow: "/", disallow: ["/search"] },
-      { userAgent: aiCrawlers, allow: "/" },
+      // A bot with its own group ignores "*", so the /search block is repeated here.
+      { userAgent: aiCrawlers, allow: "/", disallow: ["/search"] },
     ],
     sitemap: absoluteUrl("/sitemap.xml"),
     host: site.url,

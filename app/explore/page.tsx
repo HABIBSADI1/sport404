@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRightIcon } from "lucide-react";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { Container } from "@/components/layout/container";
+import { facetParams } from "@/components/sport/facet-page";
 import { SectionHeading } from "@/components/sport/sections";
 import { getSportsBy } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
@@ -31,7 +32,8 @@ export default function ExplorePage() {
             <section key={key} aria-labelledby={`facet-${key}`}>
               <SectionHeading id={`facet-${key}`}>{facet.title}</SectionHeading>
               <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-                {Object.entries(facet.items).map(([id, item]) => {
+                {/* Empty facets have no page (static export), so only link the ones with sports. */}
+                {facetParams(key).map((id) => [id, facet.items[id]!] as const).map(([id, item]) => {
                   const count = getSportsBy(key, id).length;
                   return (
                     <li key={id}>

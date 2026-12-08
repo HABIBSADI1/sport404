@@ -33,7 +33,10 @@ export function buildMetadata({
     description,
     keywords: keywords ? [...keywords] : undefined,
     alternates: { canonical: url },
-    robots: noindex ? { index: false, follow: true } : undefined,
+    // Always set: a `robots` key (even undefined) replaces the layout's, which dropped max-image-preview site-wide.
+    robots: noindex
+      ? { index: false, follow: true }
+      : { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
     openGraph: {
       type,
       url,

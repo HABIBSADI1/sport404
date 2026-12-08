@@ -8,6 +8,12 @@
       "port": 3100
     },
     {
+      "name": "static",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "3300", "-d", "out"],
+      "port": 3300
+    },
+    {
       "name": "dev",
       "runtimeExecutable": "pnpm",
       "runtimeArgs": ["dev", "-p", "3200"],

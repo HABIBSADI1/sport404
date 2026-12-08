@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PageShell } from "@/components/layout/page-shell";
+import { facetParams } from "@/components/sport/facet-page";
 import { getAllPosts, getAllSports } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
 import { facets, type FacetKey } from "@/lib/taxonomy";
@@ -27,9 +28,9 @@ export default function HtmlSitemapPage() {
         <section key={key}>
           <h2>{facets[key].title}</h2>
           <ul>
-            {Object.entries(facets[key].items).map(([id, item]) => (
+            {facetParams(key).map((id) => (
               <li key={id}>
-                <Link href={`/${facets[key].path}/${id}`}>{item.label}</Link>
+                <Link href={`/${facets[key].path}/${id}`}>{facets[key].items[id]!.label}</Link>
               </li>
             ))}
           </ul>

@@ -52,7 +52,7 @@ export function FacetPage({ facetKey, id }: { facetKey: FacetKey; id: string }) 
       </header>
 
       <nav aria-label={`Other ${facet.title.toLowerCase()}`} className="mt-8 flex flex-wrap gap-2">
-        {Object.entries(facet.items).map(([otherId, other]) => (
+        {facetParams(facetKey).map((otherId) => [otherId, facet.items[otherId]!] as const).map(([otherId, other]) => (
           <Link
             key={otherId}
             href={`/${facet.path}/${otherId}`}
