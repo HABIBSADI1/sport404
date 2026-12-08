@@ -769,5 +769,27 @@
       "scene": 4,
       "author": "Sport 404 illustration"
     }
+  ],
+  "running-of-the-bulls": [
+    {
+      "file": "running-of-the-bulls.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "running-of-the-bulls-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "running-of-the-bulls-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "running-of-the-bulls-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
   ]
 }

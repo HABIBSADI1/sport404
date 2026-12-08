@@ -4,34 +4,46 @@
     {
       "title": "Empty street before the rocket",
       "kind": "hero",
-      "description": "A narrow cobbled old-town street in Spain at dawn, empty, with wooden barrier fences on both sides, balconies hung with plain red cloth, and a church tower at the end. A single rocket trail climbs into the sky. A few small silhouettes of spectators in clothes watch from balconies. No people in the street, no animals. Vermilion rocket trail is the key colour.",
+      "description": "Early morning in a narrow old Spanish street lined with balconies full of spectators: adult runners in white shirts and trousers with red sashes and neckerchiefs sprint ahead of a small herd of black bulls and pale steers, no one hurt. (adults only, no children)",
       "famousFor": "The hush of the barricaded street before the rocket marks the release is what the city is known for.",
-      "alt": "A quiet cobbled street with wooden barriers, balconies and a rocket trail in the dawn sky.",
-      "referenceSearch": ["Pamplona Calle Estafeta", "Pamplona encierro street"]
+      "alt": "Runners in white with red sashes sprint ahead of black bulls and pale steers down a narrow street lined with packed balconies",
+      "referenceSearch": [
+        "Pamplona Calle Estafeta",
+        "Pamplona encierro street"
+      ]
     },
     {
       "title": "The wooden barriers",
       "kind": "action",
-      "description": "Close view of a stretch of sturdy double wooden fence along a stone wall with a narrow gap between posts. Hanging on the fence are a rolled newspaper, a red sash and a neckerchief draped over a rail. No people, no animals. Cobbles gleam. Vermilion sash is the key colour.",
+      "description": "Close view: an adult runner in white with a red neckerchief runs alongside the horns of a black bull on cobblestones, holding a rolled newspaper, focused, no contact, no blood. (adults only, no children)",
       "famousFor": "The double wooden fence lining the old town's route is what turns streets into a course.",
-      "alt": "A wooden barrier fence on a cobbled street with a red sash and a rolled newspaper hanging on it.",
-      "referenceSearch": ["Pamplona encierro fence", "Pamplona street cobbles"]
+      "alt": "A runner in white with a red neckerchief and a rolled newspaper runs just ahead of a black bull's horns on cobbles",
+      "referenceSearch": [
+        "Pamplona encierro fence",
+        "Pamplona street cobbles"
+      ]
     },
     {
       "title": "Rocket over the old town",
       "kind": "moment",
-      "description": "Rooftops of an old Spanish town at 8am, a single vermilion rocket burst in the sky with a puff of smoke, balconies packed with distant spectators in light clothes as simple bean silhouettes. A bullring dome on the horizon. No animals, no runners.",
+      "description": "A crowd of adult runners dressed in white with red neckerchiefs stands in a narrow stone street facing a small statue of a saint in a wall niche, raising rolled newspapers as they sing before the run. (adults only, no children)",
       "famousFor": "The signal rocket bursting over Pamplona starts the daily run.",
-      "alt": "A rocket bursts above old rooftops while spectators watch from balconies near a bullring dome.",
-      "referenceSearch": ["Pamplona San Fermin", "Pamplona Plaza de Toros"]
+      "alt": "Runners in white and red raise rolled newspapers and sing towards a small statue of San Fermín in a wall niche",
+      "referenceSearch": [
+        "Pamplona San Fermin",
+        "Pamplona Plaza de Toros"
+      ]
     },
     {
       "title": "Runner's kit",
       "kind": "detail",
-      "description": "A tidy still life on empty paper: a white shirt, white trousers, a red sash, a red neckerchief, a rolled newspaper and a pair of grippy running shoes laid flat. No people, no animals, no text, small arrows. Vermilion sash and neckerchief are the key colour.",
+      "description": "Still life on plain paper: a folded white shirt, a red sash, a red neckerchief, a rolled newspaper and a pair of grippy running shoes. No people, no text.",
       "famousFor": "White clothes with a red sash and neckerchief are the instantly recognised festival dress.",
-      "alt": "Neat illustration of a white shirt, red sash, neckerchief, rolled newspaper and running shoes.",
-      "referenceSearch": ["San Fermin white clothes red sash", "red neckerchief San Fermin"]
+      "alt": "A folded white shirt, a red sash, a red neckerchief, a rolled newspaper and grippy running shoes on plain paper",
+      "referenceSearch": [
+        "San Fermin white clothes red sash",
+        "red neckerchief San Fermin"
+      ]
     }
   ]
 }

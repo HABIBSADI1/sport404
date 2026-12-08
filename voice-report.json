@@ -1,17 +1,17 @@
 [
   {
-    "slug": "scottish-highland-games",
-    "words": 1742,
+    "slug": "running-of-the-bulls",
+    "words": 1773,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 9,
-    "whStart": 0,
-    "passive": 3,
-    "burst": 0.520898445152612,
+    "adverbs": 5,
+    "whStart": 1,
+    "passive": 7,
+    "burst": 0.5132411496579283,
     "dupSentences": 0,
-    "score": 2.3604563109167747,
+    "score": 2.368597749308409,
     "flags": []
   }
 ]
