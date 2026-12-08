@@ -681,5 +681,27 @@
       "scene": 4,
       "author": "Sport 404 illustration"
     }
+  ],
+  "cornish-hurling": [
+    {
+      "file": "cornish-hurling.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "cornish-hurling-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "cornish-hurling-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "cornish-hurling-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
   ]
 }
