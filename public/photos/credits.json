@@ -945,5 +945,27 @@
       "scene": 4,
       "author": "Sport 404 illustration"
     }
+  ],
+  "redneck-games": [
+    {
+      "file": "redneck-games.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "redneck-games-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "redneck-games-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "redneck-games-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
   ]
 }

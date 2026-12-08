@@ -1,17 +1,19 @@
 [
   {
-    "slug": "mud-olympics",
-    "words": 1496,
-    "slop": 0,
-    "slopHits": [],
+    "slug": "redneck-games",
+    "words": 1485,
+    "slop": 1,
+    "slopHits": [
+      "dive into"
+    ],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 3,
+    "adverbs": 6,
     "whStart": 0,
     "passive": 7,
-    "burst": 0.5252910450327111,
+    "burst": 0.5124937837950672,
     "dupSentences": 0,
-    "score": 2.277644600159813,
+    "score": 4.852177690887368,
     "flags": []
   }
 ]

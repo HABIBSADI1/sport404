@@ -4,34 +4,46 @@
     {
       "title": "Summer games in the park",
       "kind": "hero",
-      "description": "Wide sunny park field in small-town Georgia: a muddy pit pool at centre, a toilet-seat horseshoe stake to one side, a hubcap-throwing lane, and a barbecue grill with a torch flame as the ceremonial flame. Pip, Dot, Bram and Moss laugh and compete in summer clothes, spectators on folding chairs. A vermilion flame is the key colour.",
+      "description": "Wide sunny park field in small-town Georgia with tall pines: a muddy pit pool at centre, a toilet-seat horseshoe stake to one side, a hubcap-throwing lane, and a barbecue grill with a propane torch flame as the ceremonial flame. Adults in summer clothes, trucker caps and shorts laugh and compete, adult spectators on folding chairs (adults only, no children). No flags, no logos, no text. A vermilion flame is the key colour.",
       "famousFor": "A tongue-in-cheek spoof Olympics with a barbecue-grill torch and silly rural contests, born as a joke on the 1996 Games.",
-      "alt": "Cartoon summer fair with a mud pit, a barbecue-grill flame and silly contests while spectators cheer.",
-      "referenceSearch": ["East Dublin Georgia", "redneck games mud pit"]
+      "alt": "A man belly flops into a mud pit while others pitch toilet seats and hubcaps and a torch flames over a barbecue grill",
+      "referenceSearch": [
+        "East Dublin Georgia",
+        "redneck games mud pit"
+      ]
     },
     {
       "title": "The big belly flop",
       "kind": "action",
-      "description": "Mid-air moment above a muddy pit: Bram flat on his belly in swim shorts and a vermilion swim cap, arms and legs spread, about to splash, brown spray arcs and drops in flat shapes. Dot and Pip stand back holding up blank score cards, shielding themselves from splatter.",
+      "description": "Mid-air moment above a muddy pit: an adult man flat on his belly in swim shorts and a vermilion swim cap, arms and legs spread, about to splash, brown spray arcs in flat shapes. Two adult judges stand back holding up blank score cards, shielding themselves from splatter (adults only, no children). No text.",
       "famousFor": "The mud-pit belly flop, judged partly on the splat, is the most remembered contest of the games.",
-      "alt": "A cartoon man flat in mid-air above a mud pit as brown water splashes toward cheering onlookers.",
-      "referenceSearch": ["mud pit belly flop", "belly flop contest"]
+      "alt": "A man in a red swim cap belly flops toward a mud pit as two judges hold up blank score cards against the splash",
+      "referenceSearch": [
+        "mud pit belly flop",
+        "belly flop contest"
+      ]
     },
     {
       "title": "Toilet seat horseshoes",
       "kind": "moment",
-      "description": "A dusty horseshoe pitch where Moss tosses a toilet seat at a stake in the ground, the seat spinning mid-flight while Pip and Dot watch with raised arms. A cooler and picnic table sit beside a pickup truck, with hay bales and bunting of plain triangles. Vermilion toilet seat is the key colour.",
+      "description": "A dusty pitch in a park where an adult man in a trucker cap tosses a plain white plastic toilet seat at a metal stake in the ground, the seat spinning mid-flight while two adults watch with raised arms. A cooler and picnic table sit beside an old pickup truck, hay bales and bunting of plain triangles (adults only, no children). No flags, no logos, no text. Vermilion bunting.",
       "famousFor": "Pitching toilet seats instead of horseshoes became the symbol of the games' deliberate silliness.",
-      "alt": "A cartoon player tosses a toilet seat onto a stake while friends watch beside a pickup truck.",
-      "referenceSearch": ["toilet seat horseshoes", "horseshoe pitching stake"]
+      "alt": "A man in a trucker cap pitches a white toilet seat at a metal stake while two friends cheer beside a pickup truck",
+      "referenceSearch": [
+        "toilet seat horseshoes",
+        "horseshoe pitching stake"
+      ]
     },
     {
       "title": "Trophy and junkyard discus",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: a hubcap, a toilet seat, a plastic tub with a floating foot shape, a small bucket of mud and a trophy topped with a crushed can shape. No people, no text, small arrows as labels. Vermilion trophy top is the key colour.",
+      "description": "Tidy still life on empty paper: a chrome car hubcap, a plain white toilet seat, a tub of water with a pig's trotter, a small bucket of mud and a small trophy topped with a plain crushed silver can with no label. No people, no text, no logos, no arrows. Vermilion trophy base is the key colour.",
       "famousFor": "The crushed-can trophy and the junkyard discus hubcap capture the spoof tone of the games.",
-      "alt": "Neat illustration of a hubcap, toilet seat, mud bucket and a trophy topped with a crushed can.",
-      "referenceSearch": ["hubcap", "crushed beer can trophy"]
+      "alt": "A hubcap, a toilet seat, a tub of water with a pig's trotter, a bucket of mud and a crushed can on a red trophy base",
+      "referenceSearch": [
+        "hubcap",
+        "crushed beer can trophy"
+      ]
     }
   ]
 }
