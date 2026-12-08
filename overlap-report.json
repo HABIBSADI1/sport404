@@ -1,12 +1,12 @@
 [
   {
-    "slug": "worm-charming",
-    "words": 1556,
-    "sourcesOk": 2,
-    "sourcesTotal": 2,
-    "ratio8": 0.0032278889606197547,
-    "longestRun": 9,
-    "sample": "tom shufflebotham charmed 511 worms in half an hour",
+    "slug": "stone-skipping",
+    "words": 1633,
+    "sourcesOk": 4,
+    "sourcesTotal": 4,
+    "ratio8": 0.0018450184501845018,
+    "longestRun": 10,
+    "sample": "the only competitor to hit the quarry s back wall",
     "flag": false
   }
 ]

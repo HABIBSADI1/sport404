@@ -1,17 +1,17 @@
 [
   {
-    "slug": "worm-charming",
-    "words": 1567,
+    "slug": "stone-skipping",
+    "words": 1610,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 6,
-    "whStart": 0,
-    "passive": 6,
-    "burst": 0.5254397470588509,
+    "adverbs": 9,
+    "whStart": 1,
+    "passive": 4,
+    "burst": 0.5063121040761239,
     "dupSentences": 0,
-    "score": 2.688088892225684,
+    "score": 2.6796805678793256,
     "flags": []
   }
 ]

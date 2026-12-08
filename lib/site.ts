@@ -21,12 +21,9 @@ export const site = {
   url: siteUrl(),
   locale: "en_US",
   email: "support@sport404.com",
-  twitter: "@sport404",
-  socials: [
-    { label: "X (Twitter)", href: "https://x.com/sport404" },
-    { label: "Instagram", href: "https://instagram.com/sport404" },
-    { label: "YouTube", href: "https://youtube.com/@sport404" },
-  ],
+  // Accounts not created yet: fill these in once they exist (footer column, schema sameAs and twitter:site follow).
+  twitter: undefined as string | undefined, // e.g. "@sport404"
+  socials: [] as { label: string; href: string }[], // e.g. { label: "Instagram", href: "https://instagram.com/sport404" }
   nav: [
     { label: t("Sports"), href: "/sports" },
     { label: t("Explore"), href: "/explore" },

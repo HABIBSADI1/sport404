@@ -4,34 +4,46 @@
     {
       "title": "Racing on the damp cloth",
       "kind": "hero",
-      "description": "Wide village hall or tent with a long table, in the middle of which a round damp cloth rings with a drawn circle, a dozen tiny garden snails with numbered shell dots inching outwards. Pip, Dot, Bram and Moss lean over the table with chins on hands. Crowds and bunting behind. Vermilion shell dots and Pip's beanie are the key colour.",
+      "description": "A village fete on a cricket ground: a trestle table in the middle holds a round damp cloth with an inner start ring and an outer finish ring, a dozen garden snails with small numbered shell dots inching outwards. Four adults lean over the table with chins on hands; adult spectators and plain triangle bunting behind (adults only, no children). Vermilion shell dots are the key colour. No text, no logos.",
       "famousFor": "A crowd leaning over a table watching snails creep to the edge of a circle is the comedy of this contest.",
-      "alt": "Cartoon spectators lean over a table where tiny snails creep across a round damp cloth.",
-      "referenceSearch": ["World Snail Racing Championships Congham", "snail racing"]
+      "alt": "Adults lean over a fete table watching numbered snails crawl outwards across a ringed cloth",
+      "referenceSearch": [
+        "World Snail Racing Championships Congham",
+        "snail racing"
+      ]
     },
     {
       "title": "Encouraging the champion",
       "kind": "action",
-      "description": "Close view of Dot holding her chin on the table beside a single snail, one finger lifting to make a coaxing gesture, tiny trails behind the snail across the cloth, big close-up of the snail's wavy trail. Vermilion shell is the key colour.",
+      "description": "Close view at table level of a single garden snail with a vermilion shell dot gliding across a damp cloth, a glistening wavy trail behind it, and an adult's face resting on folded arms at the table edge watching closely without touching (adults only, no children). No text, no logos.",
       "famousFor": "The slow, patient coaxing of a single snail is the heart of the contest.",
-      "alt": "A cartoon girl coaxes a tiny snail across a damp cloth with a wavy trail behind it.",
-      "referenceSearch": ["garden snail race", "snail race cloth circle"]
+      "alt": "A man rests his chin on folded arms watching a snail with a red dot glide across a damp cloth",
+      "referenceSearch": [
+        "garden snail race",
+        "snail race cloth circle"
+      ]
     },
     {
       "title": "Touching the edge",
       "kind": "moment",
-      "description": "The winning moment: a single snail with a vermilion shell dot reaching the outer ring of the cloth while onlookers throw arms up, Bram holds a tiny stopwatch and a small trophy shaped like a lettuce leaf sits ready. Bunting of plain triangles behind. Vermilion shell is the key colour.",
+      "description": "The winning moment at a village fete: a round damp cloth with two drawn rings lies flat on top of a wooden trestle table at waist height; a single snail with a vermilion shell dot reaches the outer ring. Adult onlookers standing around the table throw their arms up, an adult official in a plain white polo shirt holds a stopwatch, and a bowl of fresh lettuce sits on the table as the prize. Plain triangle bunting behind (adults only, no children). No text, no logos.",
       "famousFor": "The first snail to touch the edge wins a minute of cheering for a very small champion.",
-      "alt": "A tiny snail reaches the edge of a cloth circle as cartoon onlookers cheer with a stopwatch.",
-      "referenceSearch": ["snail racing winner", "Congham Norfolk snail"]
+      "alt": "Spectators cheer as a snail reaches the outer ring while an official holds a stopwatch",
+      "referenceSearch": [
+        "snail racing winner",
+        "Congham Norfolk snail"
+      ]
     },
     {
       "title": "Racer's table",
       "kind": "detail",
-      "description": "A tidy still life on empty paper: a round damp cloth with a ring drawn on it, three small snails with painted shell dots, a lettuce leaf, a small spray bottle and a tiny trophy. No people, no text, small arrows. Vermilion shell dots are the key colour.",
+      "description": "A tidy still life on empty paper: a round damp cloth with two rings drawn on it, three garden snails with painted shell dots, a lettuce leaf, a slice of cucumber, a small spray bottle and a stopwatch. No people, no text, small arrows only. Vermilion shell dots are the key colour. No logos.",
       "famousFor": "A damp cloth and a lettuce leaf are the whole racetrack and the training diet.",
-      "alt": "Neat illustration of a damp circular cloth, tiny snails, a lettuce leaf, a spray bottle and a trophy.",
-      "referenceSearch": ["garden snail", "lettuce leaf"]
+      "alt": "Three marked snails on a ringed cloth beside lettuce, cucumber, a spray bottle and a stopwatch",
+      "referenceSearch": [
+        "garden snail",
+        "lettuce leaf"
+      ]
     }
   ]
 }

@@ -67,7 +67,9 @@ export function Footer() {
             ]}
           />
           <FooterColumn title={t("Site")} links={siteLinks} />
-          <FooterColumn title={t("Follow")} links={site.socials.map((s) => ({ ...s, external: true }))} />
+          {site.socials.length > 0 && (
+            <FooterColumn title={t("Follow")} links={site.socials.map((s) => ({ ...s, external: true }))} />
+          )}
         </nav>
         <div className="lg:col-span-4">
           <h2 className="font-display text-lg font-semibold">{t("The Sport 404 Dispatch")}</h2>
