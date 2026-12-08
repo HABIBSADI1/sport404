@@ -130,6 +130,16 @@
     "flag": false
   },
   {
+    "slug": "royal-shrovetide-football",
+    "words": 1903,
+    "sourcesOk": 4,
+    "sourcesTotal": 4,
+    "ratio8": 0.003691983122362869,
+    "longestRun": 10,
+    "sample": "when the ball is turned up from a stone plinth",
+    "flag": false
+  },
+  {
     "slug": "ostrich-racing",
     "words": 1645,
     "sourcesOk": 5,
@@ -137,16 +147,6 @@
     "ratio8": 0.003663003663003663,
     "longestRun": 10,
     "sample": "the international camel and ostrich races in virginia city nevada",
-    "flag": false
-  },
-  {
-    "slug": "royal-shrovetide-football",
-    "words": 1928,
-    "sourcesOk": 4,
-    "sourcesTotal": 4,
-    "ratio8": 0.003643935450286309,
-    "longestRun": 10,
-    "sample": "when the ball is turned up from a stone plinth",
     "flag": false
   },
   {
@@ -160,6 +160,16 @@
     "flag": false
   },
   {
+    "slug": "ottery-tar-barrels",
+    "words": 1447,
+    "sourcesOk": 4,
+    "sourcesTotal": 4,
+    "ratio8": 0.003472222222222222,
+    "longestRun": 9,
+    "sample": "born in the town or who have lived there",
+    "flag": false
+  },
+  {
     "slug": "eton-wall-game",
     "words": 1749,
     "sourcesOk": 2,
@@ -167,16 +177,6 @@
     "ratio8": 0.003444316877152698,
     "longestRun": 9,
     "sample": "the ball against the wall with his foot and",
-    "flag": false
-  },
-  {
-    "slug": "ottery-tar-barrels",
-    "words": 1479,
-    "sourcesOk": 4,
-    "sourcesTotal": 4,
-    "ratio8": 0.0033967391304347825,
-    "longestRun": 9,
-    "sample": "born in the town or who have lived there",
     "flag": false
   },
   {

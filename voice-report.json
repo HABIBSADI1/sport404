@@ -1,17 +1,17 @@
 [
   {
-    "slug": "royal-shrovetide-football",
-    "words": 1906,
+    "slug": "ottery-tar-barrels",
+    "words": 1456,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 7,
-    "whStart": 1,
-    "passive": 6,
-    "burst": 0.5117555850961897,
+    "adverbs": 6,
+    "whStart": 0,
+    "passive": 3,
+    "burst": 0.5333614942457007,
     "dupSentences": 0,
-    "score": 2.3251216984189638,
+    "score": 2.0477836769971605,
     "flags": []
   }
 ]
