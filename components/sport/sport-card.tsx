@@ -74,15 +74,18 @@ export function SportGrid({
   sports,
   className,
   headingLevel,
+  fullRows,
 }: {
   sports: CardSport[];
   className?: string;
   headingLevel?: "h2" | "h3";
+  /** Pass 8 cards: shows 8 on 4 columns and 6 on 2 or 3 columns, so no row is half empty. */
+  fullRows?: boolean;
 }) {
   return (
     <ul className={cn("grid gap-6 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4", className)}>
-      {sports.map((s) => (
-        <li key={s.slug}>
+      {sports.map((s, i) => (
+        <li key={s.slug} className={fullRows && i >= 6 ? "hidden 2xl:block" : undefined}>
           <SportCard sport={s} headingLevel={headingLevel} />
         </li>
       ))}
