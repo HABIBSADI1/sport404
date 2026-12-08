@@ -571,5 +571,27 @@
       "scene": 4,
       "author": "Sport 404 illustration"
     }
+  ],
+  "royal-shrovetide-football": [
+    {
+      "file": "royal-shrovetide-football.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "royal-shrovetide-football-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "royal-shrovetide-football-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "royal-shrovetide-football-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
   ]
 }

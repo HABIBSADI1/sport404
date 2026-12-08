@@ -1,17 +1,17 @@
 [
   {
-    "slug": "haxey-hood",
-    "words": 1882,
+    "slug": "royal-shrovetide-football",
+    "words": 1906,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 9,
-    "whStart": 0,
-    "passive": 5,
-    "burst": 0.5065783536429248,
+    "adverbs": 7,
+    "whStart": 1,
+    "passive": 6,
+    "burst": 0.5117555850961897,
     "dupSentences": 0,
-    "score": 2.5286283234181175,
+    "score": 2.3251216984189638,
     "flags": []
   }
 ]

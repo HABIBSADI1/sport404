@@ -70,16 +70,6 @@
     "flag": false
   },
   {
-    "slug": "royal-shrovetide-football",
-    "words": 1919,
-    "sourcesOk": 4,
-    "sourcesTotal": 4,
-    "ratio8": 0.005230125523012552,
-    "longestRun": 10,
-    "sample": "when the ball is turned up from a stone plinth",
-    "flag": false
-  },
-  {
     "slug": "redneck-games",
     "words": 1493,
     "sourcesOk": 3,
@@ -147,6 +137,16 @@
     "ratio8": 0.003663003663003663,
     "longestRun": 10,
     "sample": "the international camel and ostrich races in virginia city nevada",
+    "flag": false
+  },
+  {
+    "slug": "royal-shrovetide-football",
+    "words": 1928,
+    "sourcesOk": 4,
+    "sourcesTotal": 4,
+    "ratio8": 0.003643935450286309,
+    "longestRun": 10,
+    "sample": "when the ball is turned up from a stone plinth",
     "flag": false
   },
   {
