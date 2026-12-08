@@ -1,17 +1,17 @@
 [
   {
-    "slug": "egg-rolling",
-    "words": 1644,
+    "slug": "ba-game",
+    "words": 2119,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 1,
+    "adverbs": 0,
     "whStart": 0,
-    "passive": 1,
-    "burst": 0.6333872097897797,
+    "passive": 3,
+    "burst": 0.5059940885345247,
     "dupSentences": 0,
-    "score": 0.3781960985188031,
+    "score": 0.4195804195804196,
     "flags": []
   }
 ]
