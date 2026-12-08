@@ -85,6 +85,8 @@ const fa: Record<string, string> = {
   Regions: "مناطق",
   "Start here": "از اینجا شروع کنید",
   "Featured sports": "ورزش‌های برگزیده",
+  "Just added": "تازه اضافه‌شده",
+  "Recently added sports": "ورزش‌های تازه",
   "View all {0}": "دیدن همهٔ {0} ورزش",
   Spotlight: "در کانون توجه",
   "Read the full guide": "خواندن راهنمای کامل",

@@ -31,6 +31,8 @@ export default function HomePage() {
   const sports = getAllSports();
   // Early on few sports are live: fall back to the newest ones so the page is never empty.
   const featured = sports.some((s) => s.featured) ? sports.filter((s) => s.featured) : sports.slice(0, 6);
+  // Newest go-lives (sports are sorted by `published`), so each new page gets a link from the homepage.
+  const recent = sports.filter((s) => !featured.includes(s)).slice(0, 4);
   const spotlight = featured[0];
   const posts = getAllPosts().slice(0, 3);
   const regionCount = new Set(sports.map((s) => s.region)).size;
@@ -124,6 +126,17 @@ export default function HomePage() {
             <SportGrid sports={featured.map(toCard)} />
           </FadeIn>
         </section>
+
+        {recent.length > 0 && (
+          <section aria-labelledby="recent" className="pt-20">
+            <FadeIn>
+              <SectionHeading id="recent" kicker={t("Just added")}>
+                {t("Recently added sports")}
+              </SectionHeading>
+              <SportGrid sports={recent.map(toCard)} />
+            </FadeIn>
+          </section>
+        )}
 
         {spotlight && (
           <section aria-labelledby="spotlight" className="pt-24">

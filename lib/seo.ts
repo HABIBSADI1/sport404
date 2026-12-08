@@ -32,7 +32,8 @@ export function buildMetadata({
     title,
     description,
     keywords: keywords ? [...keywords] : undefined,
-    alternates: { canonical: url },
+    // Page-level `alternates` replaces the layout's, so the feed link lives here.
+    alternates: { canonical: url, types: { "application/rss+xml": [{ url: absoluteUrl("/feed.xml"), title: site.name }] } },
     // Always set: a `robots` key (even undefined) replaces the layout's, which dropped max-image-preview site-wide.
     robots: noindex
       ? { index: false, follow: true }

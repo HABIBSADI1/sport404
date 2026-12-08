@@ -761,10 +761,10 @@
   },
   {
     "slug": "calcio-fiorentino",
-    "words": 1956,
+    "words": 1897,
     "sourcesOk": 3,
     "sourcesTotal": 3,
-    "ratio8": 0.001026167265264238,
+    "ratio8": 0.0010582010582010583,
     "longestRun": 8,
     "sample": "on easter sunday during the scoppio del carro",
     "flag": false
@@ -1251,7 +1251,7 @@
   },
   {
     "slug": "cheese-rolling",
-    "words": 1815,
+    "words": 1817,
     "sourcesOk": 4,
     "sourcesTotal": 4,
     "ratio8": 0,
