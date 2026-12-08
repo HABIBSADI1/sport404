@@ -4,9 +4,9 @@
     {
       "title": "A small Welsh town gone odd",
       "kind": "hero",
-      "description": "Wide view of a tiny hill town street and green field filled with oddball contests at once: Pip in flippers and snorkel waddles toward a muddy trench, Dot swings a sack at Bram on a log, and two spectators with raised finger-jousting hands face off at a table. Rolling Welsh hills, a bunting line and a handful of cartoon spectators behind a rope. Vermilion is the snorkel and bunting.",
+      "description": "Wide view of a small Welsh hill town street and green field with several oddball contests at once (adults only, no children): an adult in flippers and snorkel waddles toward a muddy peat trench, two adults in hessian sacks wobble and push each other on the grass, and two adults sit at a table finger jousting with linked right hands. Rolling green hills, a bunting line and adult spectators behind a rope. Vermilion is the snorkel and bunting.",
       "famousFor": "Dozens of eccentric contests sharing one tiny Welsh town is the whole joke and charm of the festival.",
-      "alt": "Cartoon competitors in snorkels, sacks and finger jousting poses fill a small Welsh town field while spectators cheer.",
+      "alt": "Snorkeller in flippers by a peat trench, sack fighters and a finger joust on a village green as spectators watch",
       "referenceSearch": [
         "Llanwrtyd Wells",
         "World Alternative Games Llanwrtyd Wells",
@@ -16,26 +16,35 @@
     {
       "title": "Finger joust at the table",
       "kind": "action",
-      "description": "Close view of Dot and Pip facing each other across a small wooden table, each wearing a tiny paper lance-like sleeve on an extended index finger and holding a toy shield in the other hand, elbows braced, leaning in with fierce dot eyes. Moss in round glasses referees behind with a raised arm. Vermilion is the little lance sleeve.",
+      "description": "Close view of two adults facing each other across a small wooden table, right hands linked in a grip like an arm-wrestling start, each with the index finger pointed straight out trying to tap the other's shoulder, leaning in with fierce eyes (adults only, no children). An adult referee stands behind with a raised arm. No shields, no props. Vermilion is the referee's armband.",
       "famousFor": "Two grown-ups jousting with a single finger each is the silliest, most photographed duel of the Games.",
-      "alt": "Two cartoon competitors joust with extended index fingers across a table while a bespectacled referee watches.",
-      "referenceSearch": ["finger jousting", "World Finger Jousting Championships"]
+      "alt": "Two competitors finger jousting across a table, hands linked and index fingers out, as a referee raises an arm",
+      "referenceSearch": [
+        "finger jousting",
+        "World Finger Jousting Championships"
+      ]
     },
     {
       "title": "Fancy dress in the peat trench",
       "kind": "moment",
-      "description": "A long narrow water-filled trench cut through dark peat bog under a big sky. Pip in mask, snorkel, flippers and a silly hat paddles along it, only head and kicking flippers visible, as Bram and a few spectators in raincoats crouch along the bank with umbrellas and flags. Distant Welsh hills. Vermilion is the snorkel and hat.",
+      "description": "A long narrow water-filled trench cut through dark peat bog under a big sky. An adult in mask, snorkel, flippers and a silly hat paddles along it face down, only head and kicking flippers visible, as adult spectators in raincoats stand along the bank (adults only, no children). Distant Welsh hills. Vermilion is the snorkel and hat.",
       "famousFor": "Snorkelling along a muddy peat trench in fancy dress is the image the town is best known for.",
-      "alt": "A cartoon swimmer in snorkel, mask and flippers swims down a narrow muddy trench while spectators watch from the bank.",
-      "referenceSearch": ["bog snorkelling Waen Rhydd", "Llanwrtyd Wells bog snorkelling championships"]
+      "alt": "A snorkeller in a red hat swims down a water-filled peat trench while spectators in raincoats watch from the bank",
+      "referenceSearch": [
+        "bog snorkelling Waen Rhydd",
+        "Llanwrtyd Wells bog snorkelling championships"
+      ]
     },
     {
       "title": "The oddball kit pile",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: a snorkel, mask and pair of flippers, a hessian sack, a small foam jousting shield with a finger sleeve, a towel, a small trophy and a pair of muddy boots, neatly spaced with small arrows pointing to each item and no lettering. Vermilion is the snorkel.",
+      "description": "Tidy still life on empty paper: a snorkel, mask and pair of flippers, a hessian sack, a towel, a small trophy and a pair of muddy boots, neatly spaced with no lettering. Vermilion is the snorkel.",
       "famousFor": "A heap of snorkels, sacks and towels sums up how little gear it takes to enter an alternative Games event.",
-      "alt": "A neat illustration of a snorkel, mask, flippers, sack, towel, foam shield and muddy boots laid out on plain paper.",
-      "referenceSearch": ["snorkel mask flippers", "hessian sack"]
+      "alt": "Snorkel, mask, flippers, a hessian sack, a towel, a small trophy and muddy boots laid out on plain paper",
+      "referenceSearch": [
+        "snorkel mask flippers",
+        "hessian sack"
+      ]
     }
   ]
 }

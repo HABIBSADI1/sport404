@@ -1,17 +1,17 @@
 [
   {
-    "slug": "wood-chopping",
-    "words": 1557,
+    "slug": "alternative-games",
+    "words": 1584,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 11,
-    "whStart": 0,
-    "passive": 2,
-    "burst": 0.5173158587894859,
+    "adverbs": 6,
+    "whStart": 1,
+    "passive": 1,
+    "burst": 0.5539362677340487,
     "dupSentences": 0,
-    "score": 2.7760087437604932,
+    "score": 1.500721500721501,
     "flags": []
   }
 ]

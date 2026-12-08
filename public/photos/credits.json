@@ -879,5 +879,27 @@
       "scene": 4,
       "author": "Sport 404 illustration"
     }
+  ],
+  "alternative-games": [
+    {
+      "file": "alternative-games.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "alternative-games-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "alternative-games-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "alternative-games-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
   ]
 }
