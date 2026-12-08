@@ -1,17 +1,17 @@
 [
   {
-    "slug": "fireball-soccer",
-    "words": 1581,
+    "slug": "scottish-highland-games",
+    "words": 1742,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
     "adverbs": 9,
-    "whStart": 2,
+    "whStart": 0,
     "passive": 3,
-    "burst": 0.5114157067078089,
+    "burst": 0.520898445152612,
     "dupSentences": 0,
-    "score": 2.603415559772296,
+    "score": 2.3604563109167747,
     "flags": []
   }
 ]

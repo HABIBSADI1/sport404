@@ -747,5 +747,27 @@
       "scene": 4,
       "author": "Sport 404 illustration"
     }
+  ],
+  "scottish-highland-games": [
+    {
+      "file": "scottish-highland-games.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "scottish-highland-games-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "scottish-highland-games-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "scottish-highland-games-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
   ]
 }
