@@ -1,17 +1,17 @@
 [
   {
-    "slug": "ottery-tar-barrels",
-    "words": 1456,
+    "slug": "egg-rolling",
+    "words": 1644,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 6,
+    "adverbs": 1,
     "whStart": 0,
-    "passive": 3,
-    "burst": 0.5333614942457007,
+    "passive": 1,
+    "burst": 0.6333872097897797,
     "dupSentences": 0,
-    "score": 2.0477836769971605,
+    "score": 0.3781960985188031,
     "flags": []
   }
 ]

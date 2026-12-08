@@ -615,5 +615,27 @@
       "scene": 4,
       "author": "Sport 404 illustration"
     }
+  ],
+  "egg-rolling": [
+    {
+      "file": "egg-rolling.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "egg-rolling-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "egg-rolling-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "egg-rolling-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
   ]
 }
