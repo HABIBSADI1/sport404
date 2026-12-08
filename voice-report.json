@@ -1,17 +1,17 @@
 [
   {
-    "slug": "cornish-hurling",
-    "words": 1951,
+    "slug": "eton-wall-game",
+    "words": 1941,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 10,
-    "whStart": 0,
-    "passive": 3,
-    "burst": 0.5064126097418239,
+    "adverbs": 6,
+    "whStart": 1,
+    "passive": 9,
+    "burst": 0.5042994061420665,
     "dupSentences": 0,
-    "score": 2.2910498143015197,
+    "score": 2.7446824170162656,
     "flags": []
   }
 ]
