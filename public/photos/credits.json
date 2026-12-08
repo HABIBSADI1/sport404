@@ -549,5 +549,27 @@
       "scene": 4,
       "author": "Sport 404 illustration"
     }
+  ],
+  "haxey-hood": [
+    {
+      "file": "haxey-hood.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "haxey-hood-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "haxey-hood-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "haxey-hood-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
   ]
 }

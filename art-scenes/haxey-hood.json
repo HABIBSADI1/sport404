@@ -4,34 +4,46 @@
     {
       "title": "The Sway on the hill",
       "kind": "hero",
-      "description": "Wide winter village view: a huge steaming scrum of about a dozen cartoon figures in muddy coats and caps pushing together in a field, the central steam cloud rising, a stone church and an inn in the background. A Lord in a red jacket stands at the edge beside a Fool in colourful rags with soot dots on his face. Vermilion is the Lord's red jacket.",
+      "description": "Wide winter view of a muddy field on a hill above an English village at dusk: a huge steaming scrum of grown-up adult men (no children) in muddy jeans, jackets and woolly hats packed tight together, steam rising from the pile, a stone church tower and village roofs below. At the edge stands the Lord in a red hunting coat and a top hat decorated with flowers, holding a tall staff of bound willow wands, and a Fool in a costume of multicoloured cloth strips with a feathered hat and soot-smeared face. A big crowd watches from a distance. Vermilion is the Lord's coat.",
       "famousFor": "The giant steaming scrum pushing the Hood across the fields is the image of Haxey.",
-      "alt": "A cartoon winter village field with a huge steaming scrum of muddy figures, a church and an inn behind.",
-      "referenceSearch": ["Haxey Hood", "Haxey Hood Sway"]
+      "alt": "Flat illustration of a steaming scrum of muddy villagers in woolly hats pushing together in a field at dusk, watched by the Lord in a red hunting coat and flowered top hat holding a willow staff and the Fool in a costume of coloured rags",
+      "referenceSearch": [
+        "Haxey Hood",
+        "Haxey Hood Sway"
+      ]
     },
     {
       "title": "The Fool's speech",
       "kind": "action",
-      "description": "Close view of the Fool in ragged colourful strips with a feathered hat and soot-smeared cheeks, standing on a stone with raised hand while a small fire of straw smoulders behind him. Bram in a red coat holds the Lord's bundle of willow wands, Dot listens. Vermilion is the Lord's coat.",
+      "description": "In front of an old stone church, the Fool, an adult man in a costume of multicoloured cloth strips and a feathered flowered hat, his face smeared with soot and red ochre, stands on a low stone mounting block with one arm raised, making a speech, while thick white smoke from smouldering damp straw rises behind him. A crowd of adults in winter coats listens. Beside him the Lord in a red hunting coat and flowered top hat holds a staff of willow wands. Vermilion is the Lord's coat.",
       "famousFor": "The Fool's speech at the Mowbray Stone opens the day.",
-      "alt": "A cartoon fool in ragged coloured strips giving a speech from a stone in front of a church and smoky straw.",
-      "referenceSearch": ["Haxey Hood Fool", "Mowbray Stone Haxey"]
+      "alt": "Flat illustration of the Fool, face smeared with soot and wearing coloured rags and a feathered flowered hat, giving a speech from a stone block as smoke rises from burning straw behind him, beside the Lord in a red coat outside a church",
+      "referenceSearch": [
+        "Haxey Hood Fool",
+        "Mowbray Stone Haxey"
+      ]
     },
     {
       "title": "Leather tube at the pub door",
       "kind": "moment",
-      "description": "A pub doorstep scene: the landlord touches a long leather tube held by muddy hands pushing through the doorway as the scrum presses in. A pub sign with an unlettered picture, steam rising, Pip on a barrel, Moss cheering. Vermilion is the hood tube.",
+      "description": "Dusk outside a brick village pub with lit windows and a hanging sign with only a picture and no lettering: the landlord in a shirt leans out from the front doorstep and touches a short thick leather tube held up by muddy hands at the front of a steaming packed crowd of adult men pressing towards the door. Vermilion is the leather tube.",
       "famousFor": "The game ends when the landlord touches the Hood on a pub doorstep.",
-      "alt": "A cartoon landlord touching a leather tube at a pub door while a muddy scrum steams outside.",
-      "referenceSearch": ["Haxey Hood pub", "Haxey Hood game January"]
+      "alt": "Flat illustration of a landlord leaning out of a pub doorway at dusk to touch a leather tube held up by a crowd of muddy men pressing towards the door",
+      "referenceSearch": [
+        "Haxey Hood pub",
+        "Haxey Hood game January"
+      ]
     },
     {
       "title": "Hood and wands",
       "kind": "detail",
-      "description": "Still life on empty paper: a leather tube Hood, a staff of thirteen willow wands tied together, a feathered Fool's hat, a sock stuffed with bran, a sack hood and a pint mug. Arrows only. Vermilion is the Hood.",
+      "description": "Still life on empty paper: a short thick leather tube about the length of a forearm, a staff of thirteen willow wands bound with twigs and a red ribbon at the top, a feathered hat decorated with flowers and rags, a sock stuffed with bran, a rolled sewn hessian sack and a pint glass of beer. No lettering. Vermilion is the ribbon.",
       "famousFor": "The Hood, the willow wands and the Fool's costume are the game's unmistakable props.",
-      "alt": "A neat illustration of a leather Hood tube, bundled willow wands, feathered hat and a sack.",
-      "referenceSearch": ["Haxey Hood", "Haxey Hood Fool"]
+      "alt": "Flat illustration of a leather tube, a bundle of willow wands tied with a red ribbon, a feathered hat with flowers and rags, a stuffed sock, a rolled hessian sack and a pint of beer",
+      "referenceSearch": [
+        "Haxey Hood",
+        "Haxey Hood Fool"
+      ]
     }
   ]
 }
