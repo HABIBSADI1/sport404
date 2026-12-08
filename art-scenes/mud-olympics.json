@@ -4,34 +4,46 @@
     {
       "title": "Football in the Elbe mud",
       "kind": "hero",
-      "description": "Wide view of tidal mud flats under a big grey-blue sky with a long dike and a distant ship. Two mud-covered teams, including Pip, Dot and Bram, wade knee-deep in mud chasing a ball, arms flailing, mud splashing. Tiny spectators stand on the dike and a flag flutters. The ball is vermilion.",
+      "description": "Wide view of grey tidal mud flats at a river mouth under a big grey-blue sky, a long grassy dike behind and a distant cargo ship. Two mud-covered adult teams in old sports kit wade knee-deep chasing a football, arms flailing, mud splashing; small goals stand in the mud. Adult spectators line the top of the dike (adults only, no children). The ball is vermilion.",
       "famousFor": "Adult teams sinking to their knees chasing a ball across the Elbe mud flats is the picture of the Wattolympiade.",
-      "alt": "Cartoon mud-covered teams wade knee-deep across tidal mud flats chasing a football as spectators watch from a dike.",
-      "referenceSearch": ["Wattolympiade Brunsbüttel", "Mud Olympics Brunsbüttel"]
+      "alt": "Mud-caked teams chase a red ball knee-deep on Elbe tidal flats as spectators line the dyke and a ship passes",
+      "referenceSearch": [
+        "Wattolympiade Brunsbüttel",
+        "Mud Olympics Brunsbüttel"
+      ]
     },
     {
       "title": "The wriggling eel relay",
       "kind": "action",
-      "description": "Close view of a relay hand-off in the mud: Moss with a long squirming rubber tube baton, wobbling and mud-splattered, handing it to Pip who struggles to hold it. Mud sprays up around them. The baton is vermilion.",
+      "description": "Close view of a relay hand-off in deep grey mud: one mud-caked adult in a homemade ladybird costume passes a long floppy bicycle inner-tube 'eel' to a teammate in a plain yellow raincoat and swimming cap who fumbles it, both sunk to the knees, mud spraying (adults only, no children). No striped clothing, no glasses, no recognisable characters. The inner tube is vermilion.",
       "famousFor": "The eel relay, with its wriggling baton, is the best-known oddity of the games.",
-      "alt": "A cartoon runner hands a wriggling rubber tube baton to a teammate in knee-deep mud.",
-      "referenceSearch": ["Wattolympiade Aalstaffel", "Wattolympiade eel relay"]
+      "alt": "A player in a ladybird costume hands a red inner-tube eel to a teammate in a yellow raincoat, both knee-deep in mud",
+      "referenceSearch": [
+        "Wattolympiade Aalstaffel",
+        "Wattolympiade eel relay"
+      ]
     },
     {
       "title": "Mud sledge dash",
       "kind": "moment",
-      "description": "A mud sledge race: a team of four crouched on a flat sledge sliding across glistening mud, arms paddling, mud fountaining from the sides, while rivals tumble past. A dike with flags and cheering tiny spectators behind. The sledge is vermilion.",
+      "description": "A mud sledge race on glistening grey tidal flats: several adults each kneel with one knee on a small flat wooden mud sledge and push along with the other leg, leaning on the handrail, mud fountaining behind; one has fallen over. A grassy dike with flags and adult spectators behind (adults only, no children). The lead sledge is vermilion.",
       "famousFor": "Teams sledging across the shining mud flats is the festival's playful finale.",
-      "alt": "A cartoon team on a flat sledge slides over shining mud flats as rival teams tumble and spectators cheer.",
-      "referenceSearch": ["Wattolympiade Schlickschlitten", "Wattolympiade Elbe Brunsbüttel"]
+      "alt": "Racers push small wooden mud sledges across grey tidal flats while one falls flat and spectators watch from a dyke",
+      "referenceSearch": [
+        "Wattolympiade Schlickschlitten",
+        "Wattolympiade Elbe Brunsbüttel"
+      ]
     },
     {
       "title": "Mud games kit",
       "kind": "detail",
-      "description": "A field-guide still life on empty paper: a muddy football, a mud sledge, a rubber tube eel baton, a rubber boot, a bucket and a medal on ribbon. Neatly arranged with arrows only (no lettering). Vermilion medal ribbon.",
+      "description": "A still life on empty paper: a muddy football, a small flat wooden mud sledge with a handrail, a coiled bicycle inner tube, a muddy rubber boot, a bucket and a medal on a ribbon. Neatly arranged, no lettering, no arrows. Vermilion medal ribbon.",
       "famousFor": "A football, a mud sledge and a rubber eel are the gear of the games.",
-      "alt": "A tidy illustration of a muddy football, a sledge, a tube eel, a boot, a bucket and a medal.",
-      "referenceSearch": ["mud flats football Wadden Sea", "rubber tube eel baton"]
+      "alt": "A muddy football, a wooden mud sledge, a coiled inner tube, a rubber boot, a bucket and a medal on a red ribbon",
+      "referenceSearch": [
+        "mud flats football Wadden Sea",
+        "rubber tube eel baton"
+      ]
     }
   ]
 }

@@ -1,17 +1,17 @@
 [
   {
-    "slug": "rural-games",
-    "words": 1547,
+    "slug": "mud-olympics",
+    "words": 1496,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 8,
-    "whStart": 1,
-    "passive": 1,
-    "burst": 0.5564792438500237,
+    "adverbs": 3,
+    "whStart": 0,
+    "passive": 7,
+    "burst": 0.5252910450327111,
     "dupSentences": 0,
-    "score": 1.929951996659092,
+    "score": 2.277644600159813,
     "flags": []
   }
 ]

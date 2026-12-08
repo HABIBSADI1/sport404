@@ -923,5 +923,27 @@
       "scene": 4,
       "author": "Sport 404 illustration"
     }
+  ],
+  "mud-olympics": [
+    {
+      "file": "mud-olympics.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "mud-olympics-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "mud-olympics-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "mud-olympics-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
   ]
 }
