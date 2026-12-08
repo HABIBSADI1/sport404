@@ -725,5 +725,27 @@
       "scene": 4,
       "author": "Sport 404 illustration"
     }
+  ],
+  "fireball-soccer": [
+    {
+      "file": "fireball-soccer.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "fireball-soccer-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "fireball-soccer-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "fireball-soccer-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
   ]
 }

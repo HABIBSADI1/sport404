@@ -1,17 +1,17 @@
 [
   {
-    "slug": "eton-wall-game",
-    "words": 1941,
+    "slug": "fireball-soccer",
+    "words": 1581,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 6,
-    "whStart": 1,
-    "passive": 9,
-    "burst": 0.5042994061420665,
+    "adverbs": 9,
+    "whStart": 2,
+    "passive": 3,
+    "burst": 0.5114157067078089,
     "dupSentences": 0,
-    "score": 2.7446824170162656,
+    "score": 2.603415559772296,
     "flags": []
   }
 ]
