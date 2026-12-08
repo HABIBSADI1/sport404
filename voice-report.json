@@ -1,17 +1,17 @@
 [
   {
-    "slug": "haggis-hurling",
-    "words": 1666,
+    "slug": "wood-chopping",
+    "words": 1557,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 1,
+    "adverbs": 11,
     "whStart": 0,
     "passive": 2,
-    "burst": 0.526207326336973,
+    "burst": 0.5173158587894859,
     "dupSentences": 0,
-    "score": 0.581032412965186,
+    "score": 2.7760087437604932,
     "flags": []
   }
 ]

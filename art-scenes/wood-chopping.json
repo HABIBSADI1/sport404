@@ -4,34 +4,46 @@
     {
       "title": "Axemen at the show",
       "kind": "hero",
-      "description": "Wide view of an agricultural show arena: three axemen in singlets with big hats stand on standing logs, chopping hard, chips flying, a timekeeper Moss with a stopwatch circle, a crowd on straw bales. Tent and flags as plain stripes. Vermilion axe handles and wood chips.",
+      "description": "An Australian agricultural show ring on a sunny day: a row of adult axemen in white singlets each stand on top of a thick horizontal log lying on the ground, feet apart, swinging the axe straight down into the log between their own feet, V-shaped cut in the log, wood chips flying; no upright blocks; crowd in the grandstand behind. (adults only, no children)",
       "famousFor": "Axemen racing through a standing log at a country show is the heart of the sport.",
-      "alt": "Cartoon axemen chop through standing logs at an agricultural show while spectators watch.",
-      "referenceSearch": ["wood chopping competition", "axemen competition Australia"]
+      "alt": "A row of axemen in white singlets stand on logs and chop down between their feet in front of a packed show grandstand",
+      "referenceSearch": [
+        "wood chopping competition",
+        "axemen competition Australia"
+      ]
     },
     {
       "title": "Underhand chop",
       "kind": "action",
-      "description": "Close view of Bram standing on a log, axe raised overhead then swinging down, chips flying, tiny arrows showing the chop, a protective sock on the foot. Vermilion axe.",
+      "description": "An adult competitor balanced on a springboard wedged into a tall upright pole, swinging an axe at a block near the top, other boards below. (adults only, no children)",
       "famousFor": "The underhand chop is the lightning-fast core of the sport.",
-      "alt": "A cartoon axeman stands on a log and swings an axe downward, wood chips flying.",
-      "referenceSearch": ["underhand chop", "wood chopping"]
+      "alt": "An axeman balanced on a springboard high on a tall pole swings at the block near the top, two more boards below",
+      "referenceSearch": [
+        "underhand chop",
+        "wood chopping"
+      ]
     },
     {
       "title": "Springboard climb",
       "kind": "moment",
-      "description": "A tall standing trunk with Dot high up on springboards wedged into notches, chopping the top block with an axe, Pip below holding the base, a crowd looking up. Vermilion axe and springboards.",
+      "description": "Two adult sawyers pulling a long crosscut saw through a thick horizontal log on a sawhorse, sawdust spraying, at an outdoor show. (adults only, no children)",
       "famousFor": "Chopping from planks wedged in a tree trunk is the most dramatic discipline.",
-      "alt": "A cartoon axewoman stands on a springboard high up a trunk and chops the top.",
-      "referenceSearch": ["springboard chopping", "STIHL Timbersports"]
+      "alt": "Two sawyers in braces pull a long crosscut saw through a log on a sawhorse as sawdust sprays",
+      "referenceSearch": [
+        "springboard chopping",
+        "STIHL Timbersports"
+      ]
     },
     {
       "title": "Axe, saw and boards",
       "kind": "detail",
-      "description": "Still life on empty paper: a racing axe, a long crosscut saw, a pair of springboards, a protective sock and a chainsaw, neatly arranged. Arrows only for labels. Vermilion axe handle is the key colour.",
+      "description": "Still life on plain paper: a racing axe with a long wooden handle, a crosscut saw, a pair of chain-mail foot guards and a few fresh wood chips. No people, no text.",
       "famousFor": "The finely ground axe and crosscut saw are what make the sport recognisable.",
-      "alt": "A tidy illustration of an axe, a crosscut saw, springboards, a protective sock and a chainsaw on plain paper.",
-      "referenceSearch": ["racing axe", "crosscut saw"]
+      "alt": "A racing axe, a two-handled crosscut saw, chain-mail foot guards and wood chips on plain paper",
+      "referenceSearch": [
+        "racing axe",
+        "crosscut saw"
+      ]
     }
   ]
 }
