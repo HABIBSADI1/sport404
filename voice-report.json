@@ -1,17 +1,17 @@
 [
   {
-    "slug": "ba-game",
-    "words": 2119,
+    "slug": "uppies-and-downies",
+    "words": 1526,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 0,
+    "adverbs": 8,
     "whStart": 0,
-    "passive": 3,
-    "burst": 0.5059940885345247,
+    "passive": 6,
+    "burst": 0.50298884327939,
     "dupSentences": 0,
-    "score": 0.4195804195804196,
+    "score": 3.0808213193534293,
     "flags": []
   }
 ]

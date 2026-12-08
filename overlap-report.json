@@ -1,12 +1,12 @@
 [
   {
-    "slug": "ba-game",
-    "words": 2101,
-    "sourcesOk": 5,
-    "sourcesTotal": 5,
-    "ratio8": 0,
-    "longestRun": 0,
-    "sample": "",
+    "slug": "uppies-and-downies",
+    "words": 1486,
+    "sourcesOk": 3,
+    "sourcesTotal": 3,
+    "ratio8": 0.002704530087897228,
+    "longestRun": 8,
+    "sample": "good friday easter tuesday and the following saturday",
     "flag": false
   }
 ]
