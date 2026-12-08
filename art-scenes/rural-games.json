@@ -4,34 +4,46 @@
     {
       "title": "Country sport in the city",
       "kind": "hero",
-      "description": "Wide city park in New Zealand on a sunny day with a wood-chopping stage, a shearing platform with a sheep, a gumboot throwing lane and a crowd of bean-shaped spectators on hay bales. Pip, Dot, Bram and Moss take part in work boots. Green hills in the distance. Vermilion gumboot is the key colour.",
+      "description": "Wide central city park square in a New Zealand town on a sunny day, with a wood-chopping stage, a raised shearing board with a sheep, a gumboot throwing lane and a crowd of adult spectators on hay bales (adults only, no children). Adult competitors in work boots and singlets. Low green hills beyond the town roofs. Vermilion gumboot is the key colour.",
       "famousFor": "Bringing farming and bush skills into a city park is the heart of this festival.",
-      "alt": "Cartoon rural contests in a city park with wood chopping, shearing and boot throwing.",
-      "referenceSearch": ["New Zealand Rural Games Palmerston North", "Rural Games wood chopping"]
+      "alt": "Axemen chop, a shearer works a sheep and a thrower hurls a red gumboot in a town square as a crowd watches",
+      "referenceSearch": [
+        "New Zealand Rural Games Palmerston North",
+        "Rural Games wood chopping"
+      ]
     },
     {
       "title": "Gumboot throw",
       "kind": "action",
-      "description": "Close view of Dot spinning with one arm swung back, a vermilion gumboot leaving her hand in a high arc, grass flying, a distance marker flags pole in the background and Pip cheering. Hay bale seating.",
+      "description": "Close view of an adult woman in a farm shirt mid-throw, one arm swung back, a vermilion gumboot leaving her hand in a high arc down a grass lane with distance marker flags, adult spectators cheering behind a rope and hay bale seating (adults only, no children).",
       "famousFor": "Hurling a gumboot for distance is the most recognisable rural contest.",
-      "alt": "A cartoon woman throws a red gumboot high through the air while friends cheer.",
-      "referenceSearch": ["gumboot throwing", "Rural Games New Zealand"]
+      "alt": "A woman in a checked shirt hurls a red gumboot down a flagged grass lane while spectators on hay bales cheer",
+      "referenceSearch": [
+        "gumboot throwing",
+        "Rural Games New Zealand"
+      ]
     },
     {
       "title": "Speed shearing",
       "kind": "moment",
-      "description": "A wooden shearing stage: Bram in a singlet and moccasin-style shoes holds a calm healthy sheep between his knees, the sheep relaxed, wool falling in a pile, a crowd of spectators watching from rails and a clock stand. Vermilion clippers handle is the key colour.",
+      "description": "A wooden shearing board on a stage: an adult male shearer in a black singlet and moccasin-style shoes bent over a calm sheep held between his knees, using an electric shearing handpiece on a cord from an overhead drive, the fleece peeling off in one piece, adult spectators at rails and a digital clock stand (adults only, no children). Vermilion handpiece is the key colour.",
       "famousFor": "Fast, skilled shearing on stage is a signature national championship event of rural New Zealand.",
-      "alt": "A cartoon shearer works on a calm sheep on a wooden stage while a crowd watches.",
-      "referenceSearch": ["sheep shearing competition", "speed shearing New Zealand"]
+      "alt": "A shearer in a black singlet takes the fleece off a calm sheep on a wooden board as a clock and spectators watch",
+      "referenceSearch": [
+        "sheep shearing competition",
+        "speed shearing New Zealand"
+      ]
     },
     {
       "title": "Country sports kit",
       "kind": "detail",
-      "description": "A tidy still life on empty paper: a pair of gumboots, a woodchopping axe, a two-handed saw, a coal shovel, a pair of sheep shears and a ribbon rosette. No people, no text, small arrows. Vermilion gumboots are the key colour.",
+      "description": "A tidy still life on empty paper: a pair of gumboots, a woodchopping axe, a long one-man crosscut saw, a coal shovel, an electric sheep shearing handpiece and a ribbon rosette. No people, no text, no arrows. Vermilion gumboots are the key colour.",
       "famousFor": "Gumboots, axes and shears are the working tools turned into sporting kit.",
-      "alt": "Neat illustration of gumboots, an axe, a saw, a shovel, shears and a rosette.",
-      "referenceSearch": ["gumboots", "sheep shears"]
+      "alt": "Red gumboots, an axe, a crosscut saw, a coal shovel, an electric shearing handpiece and a red rosette",
+      "referenceSearch": [
+        "gumboots",
+        "sheep shears"
+      ]
     }
   ]
 }
