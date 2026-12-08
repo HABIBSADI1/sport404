@@ -37,6 +37,7 @@ export default function HomePage() {
   const spotlight = featured[0];
   const posts = getAllPosts().slice(0, 3);
   const regionCount = new Set(sports.map((s) => s.region)).size;
+  const liveRegions = Object.entries(regions).filter(([id]) => getSportsBy("region", id).length > 0);
 
   return (
     <>
@@ -210,23 +211,25 @@ export default function HomePage() {
             <SectionHeading id="regions" kicker={t("Browse by place")}>
               {t("Around the world")}
             </SectionHeading>
-            <ul className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-              {Object.entries(regions)
-                .filter(([id]) => getSportsBy("region", id).length > 0)
-                .map(([id, r]) => (
-                  <li key={id}>
-                    <Link
-                      href={`/regions/${id}`}
-                      className="group flex items-center justify-between rounded-2xl border bg-card px-5 py-6 transition-all hover:border-primary/40 hover:shadow-md"
-                    >
-                      <span className="font-display text-lg font-semibold sm:text-xl">{r.label}</span>
-                      <ArrowRightIcon
-                        className="size-4 text-muted-foreground transition-transform group-hover:translate-x-1 group-hover:text-primary rtl:rotate-180 rtl:group-hover:-translate-x-1"
-                        aria-hidden
-                      />
-                    </Link>
-                  </li>
-                ))}
+            {/* One row of N on wide screens; below that flex-1 items stretch so no row is left half empty. */}
+            <ul
+              className="flex flex-wrap gap-4 lg:grid lg:[grid-template-columns:repeat(var(--cols),minmax(0,1fr))]"
+              style={{ "--cols": liveRegions.length } as React.CSSProperties}
+            >
+              {liveRegions.map(([id, r]) => (
+                <li key={id} className="min-w-40 flex-1 lg:min-w-0">
+                  <Link
+                    href={`/regions/${id}`}
+                    className="group flex items-center justify-between rounded-2xl border bg-card px-5 py-6 transition-all hover:border-primary/40 hover:shadow-md"
+                  >
+                    <span className="font-display text-lg font-semibold sm:text-xl">{r.label}</span>
+                    <ArrowRightIcon
+                      className="size-4 text-muted-foreground transition-transform group-hover:translate-x-1 group-hover:text-primary rtl:rotate-180 rtl:group-hover:-translate-x-1"
+                      aria-hidden
+                    />
+                  </Link>
+                </li>
+              ))}
             </ul>
           </FadeIn>
         </section>
@@ -237,9 +240,9 @@ export default function HomePage() {
               <SectionHeading id="guides" kicker={t("From the journal")}>
                 {t("Latest guides")}
               </SectionHeading>
-              <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+              <ul className="flex flex-wrap gap-6">
                 {posts.map((p) => (
-                  <li key={p.slug}>
+                  <li key={p.slug} className="min-w-72 flex-1">
                     <article className="group relative flex h-full flex-col gap-3 rounded-2xl border bg-card p-6 transition-all hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/5">
                       <p className="text-xs text-muted-foreground">
                         <time dateTime={p.published}>{formatDate(p.published)}</time> ·{" "}
