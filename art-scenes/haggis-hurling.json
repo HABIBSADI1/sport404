@@ -4,34 +4,46 @@
     {
       "title": "The haggis throw",
       "kind": "hero",
-      "description": "Wide view of a Highland games field with green grass, a distant tent and a small raised wooden platform. Bram in a kilt winds up to throw a round haggis over his shoulder, Pip and Dot watch with a measuring tape and a flag marking the landing area. A few clothed spectators sit on bales. A vermilion pennant flaps on the platform.",
+      "description": "A Highland games field in Scotland: an adult man in a kilt stands on a low wooden platform and swings a round haggis up into a high arc over the grass, spectators along a rope line, hills behind. (adults only, no children)",
       "famousFor": "Hurling a haggis from a raised platform at a Highland games is the sport's whole spectacle.",
-      "alt": "A cartoon man in a kilt throws a haggis from a wooden platform at a Highland games field while friends watch with a measuring tape.",
-      "referenceSearch": ["haggis hurling", "Milngavie Highland Games"]
+      "alt": "A kilted thrower on a low wooden platform sends a haggis arcing over a Highland games field as spectators watch",
+      "referenceSearch": [
+        "haggis hurling",
+        "Milngavie Highland Games"
+      ]
     },
     {
       "title": "Mid-air haggis",
       "kind": "action",
-      "description": "Close view of a plump haggis tumbling through the sky, trailing a small arc line, with Bram's follow-through pose below on the platform and Dot shielding her eyes. A tape measure and a flag in the grass in the distance. Vermilion is the haggis.",
+      "description": "Close view: a round haggis in its pale casing lands softly and intact on green turf, a measuring tape stretched across the grass beside it and an official's boots nearby. (adults only, no children)",
       "famousFor": "The mid-air haggis, which must land intact, is the decisive instant.",
-      "alt": "A cartoon haggis flying through the air in an arc above a kilted thrower and a watching woman.",
-      "referenceSearch": ["haggis hurling throw", "haggis hurling Perth Ontario"]
+      "alt": "An intact haggis rests on the grass beside a stretched tape measure and an official's black shoes",
+      "referenceSearch": [
+        "haggis hurling throw",
+        "haggis hurling Perth Ontario"
+      ]
     },
     {
       "title": "Inspecting the landing",
       "kind": "moment",
-      "description": "Field scene: Moss in glasses and Pip kneel over a haggis lying in the grass, one pointing to an uncracked skin while Dot measures with a tape. A tiny judge holds a flag. The haggis is whole, with a vermilion ribbon. Crowd cheers in the distance.",
+      "description": "A charity tent at a Scottish games: adult volunteers in tartan take donations into a bucket while a queue of adults waits to throw, a stack of haggises on a table. (adults only, no children)",
       "famousFor": "A haggis that splits is disqualified, so the inspection after landing is the sport's tense moment.",
-      "alt": "Cartoon officials inspecting a whole haggis in the grass with a measuring tape.",
-      "referenceSearch": ["haggis hurling measuring", "haggis hurling Highland games"]
+      "alt": "Kilted volunteers at a tent take donations in a bucket and hand out haggises to a queue of throwers",
+      "referenceSearch": [
+        "haggis hurling measuring",
+        "haggis hurling Highland games"
+      ]
     },
     {
       "title": "Highland kit",
       "kind": "detail",
-      "description": "Still life on empty paper: a haggis with string ties, a folded tartan kilt, a measuring tape, a bagpipe, a thistle and a small stand. Neat field-guide arrangement with arrows only. Vermilion is the haggis ribbon.",
+      "description": "Still life on plain paper: a whole round haggis on a wooden board, a kitchen scale, a rolled tape measure and a small tartan cloth. No people, no text.",
       "famousFor": "The haggis and the kilt are Scotland's most recognisable symbols in this event.",
-      "alt": "A neat illustration of a haggis, tartan kilt, bagpipes, tape measure and thistle.",
-      "referenceSearch": ["haggis", "Highland games kilt bagpipe"]
+      "alt": "A whole haggis on a wooden board beside kitchen scales, a tape measure and a tartan cloth",
+      "referenceSearch": [
+        "haggis",
+        "Highland games kilt bagpipe"
+      ]
     }
   ]
 }

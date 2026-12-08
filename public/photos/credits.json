@@ -835,5 +835,27 @@
       "scene": 4,
       "author": "Sport 404 illustration"
     }
+  ],
+  "haggis-hurling": [
+    {
+      "file": "haggis-hurling.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "haggis-hurling-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "haggis-hurling-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "haggis-hurling-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
   ]
 }

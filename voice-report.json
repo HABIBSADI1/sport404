@@ -1,19 +1,17 @@
 [
   {
-    "slug": "shin-kicking",
-    "words": 1510,
-    "slop": 1,
-    "slopHits": [
-      "in today's"
-    ],
+    "slug": "haggis-hurling",
+    "words": 1666,
+    "slop": 0,
+    "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 4,
+    "adverbs": 1,
     "whStart": 0,
-    "passive": 4,
-    "burst": 0.5034422446167159,
+    "passive": 2,
+    "burst": 0.526207326336973,
     "dupSentences": 0,
-    "score": 3.781878611999901,
+    "score": 0.581032412965186,
     "flags": []
   }
 ]
