@@ -813,5 +813,27 @@
       "scene": 4,
       "author": "Sport 404 illustration"
     }
+  ],
+  "shin-kicking": [
+    {
+      "file": "shin-kicking.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "shin-kicking-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "shin-kicking-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "shin-kicking-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
   ]
 }

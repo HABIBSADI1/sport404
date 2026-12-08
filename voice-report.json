@@ -1,17 +1,19 @@
 [
   {
-    "slug": "cotswold-olimpicks",
-    "words": 1721,
-    "slop": 0,
-    "slopHits": [],
+    "slug": "shin-kicking",
+    "words": 1510,
+    "slop": 1,
+    "slopHits": [
+      "in today's"
+    ],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 7,
-    "whStart": 1,
-    "passive": 9,
-    "burst": 0.5044272546678337,
+    "adverbs": 4,
+    "whStart": 0,
+    "passive": 4,
+    "burst": 0.5034422446167159,
     "dupSentences": 0,
-    "score": 3.2505377330601344,
+    "score": 3.781878611999901,
     "flags": []
   }
 ]
