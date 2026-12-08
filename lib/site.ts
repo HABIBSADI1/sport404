@@ -20,7 +20,7 @@ export const site = {
     "Sport 404 explains obscure, unusual and rare sports from around the world: what they are, how they're played, where they came from and where you can try them.",
   url: siteUrl(),
   locale: "en_US",
-  email: "hello@example.com",
+  email: "support@sport404.com",
   twitter: "@sport404",
   socials: [
     { label: "X (Twitter)", href: "https://x.com/sport404" },
