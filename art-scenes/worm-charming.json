@@ -4,34 +4,46 @@
     {
       "title": "Charmers on the turf",
       "kind": "hero",
-      "description": "Wide view of a village green divided into marked square plots: teams of charmers twang garden forks stuck in the grass, stamp, hum and sprinkle water, small pink worms emerging in lines, a judge Moss with a stopwatch circle, a crowd of villagers on the edge with tea cups. Vermilion fork handles.",
+      "description": "Wide view of an English village school field divided into square plots marked with string and pegs. In each plot a garden fork stands upright, its tines pushed into the untouched turf; an adult competitor stands beside it plucking or tapping the top of the handle to vibrate the ground while a teammate crouches to pick up small pink earthworms appearing on the grass. No soil is turned over, no digging. An adult judge holds a stopwatch, adult villagers watch with tea cups (adults only, no children). No text. Vermilion fork handles.",
       "famousFor": "Teams stamping, twanging forks and coaxing worms up from a green is the distinctive image of Willaston.",
-      "alt": "Cartoon teams twang garden forks on marked lawn plots to lure worms to the surface.",
-      "referenceSearch": ["Worm charming World Championships Willaston", "worm charming"]
+      "alt": "Teams vibrate upright garden forks in string-marked plots and gather surfacing worms as a judge and villagers watch",
+      "referenceSearch": [
+        "Worm charming World Championships Willaston",
+        "worm charming"
+      ]
     },
     {
       "title": "Twang the fork",
       "kind": "action",
-      "description": "Close view of Dot kneeling beside a garden fork pushed into the turf, tapping its handle with a stick so that the soil ripples, tiny worms wriggling up like commas, Pip leaning near with a bucket. Vermilion fork handle.",
+      "description": "Close view of an adult kneeling beside a garden fork pushed into damp turf, rocking its handle so the soil ripples, small earthworms wriggling up out of the grass, a second adult leaning in with a plastic tub (adults only, no children). Vermilion fork handle.",
       "famousFor": "Vibrating the soil with a fork is the core technique.",
-      "alt": "A cartoon charmer taps a garden fork stuck in turf while small worms wriggle up.",
-      "referenceSearch": ["worm charming fork", "worm charmers"]
+      "alt": "A kneeling man rocks a red-handled fork in the turf as earthworms surface and a woman waits with a plastic tub",
+      "referenceSearch": [
+        "worm charming fork",
+        "worm charmers"
+      ]
     },
     {
       "title": "The count",
       "kind": "moment",
-      "description": "A weigh-in table: Moss counts worms from a tray into a bucket, Bram holds a finishing flag, a crowd of children point, a drawn arrow shows worms heading back to the grass. Buckets and plots in the background. Vermilion flag and bucket.",
+      "description": "A counting table on a village field: an adult official counts earthworms from a tray into a bucket of soil, another adult holds a flag, adult spectators watch (adults only, no children). Pegged plots in the background. No text, no arrows. Vermilion flag and bucket.",
       "famousFor": "Counting the haul before releasing all the worms is the satisfying finale.",
-      "alt": "Cartoon officials count worms in a tray at a table while children watch.",
-      "referenceSearch": ["worm charming Cheshire", "Willaston worm charming"]
+      "alt": "An official counts earthworms from a tray at a field table while a woman holds a red flag and spectators look on",
+      "referenceSearch": [
+        "worm charming Cheshire",
+        "Willaston worm charming"
+      ]
     },
     {
       "title": "Fork, bucket and square",
       "kind": "detail",
-      "description": "Still life on empty paper: a garden fork, a small bucket with worms, a stopwatch, a 3 by 3 plot marker pegged out with string, and a watering can. Arrows only. Vermilion fork handle is the key colour.",
+      "description": "Still life on empty paper: a garden fork, a small tub of earthworms on soil, a stopwatch, four wooden pegs with string, and a watering can. No text, no arrows. Vermilion fork handle is the key colour.",
       "famousFor": "The fork and the little square plot are all that the contest needs.",
-      "alt": "A tidy illustration of a fork, a bucket, a stopwatch, a plot marker and a watering can on plain paper.",
-      "referenceSearch": ["garden fork", "earthworms"]
+      "alt": "A red-handled garden fork, a tub of earthworms, a stopwatch, wooden pegs, string and a green watering can",
+      "referenceSearch": [
+        "garden fork",
+        "earthworms"
+      ]
     }
   ]
 }
