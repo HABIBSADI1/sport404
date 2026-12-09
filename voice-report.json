@@ -1,17 +1,17 @@
 [
   {
-    "slug": "botaoshi",
-    "words": 1638,
+    "slug": "cane-toad-racing",
+    "words": 1621,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 8,
-    "whStart": 0,
-    "passive": 4,
-    "burst": 0.5016613124078192,
+    "adverbs": 13,
+    "whStart": 2,
+    "passive": 3,
+    "burst": 0.5170705581084104,
     "dupSentences": 0,
-    "score": 2.537092537092537,
+    "score": 3.339913633559531,
     "flags": []
   }
 ]

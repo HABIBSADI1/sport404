@@ -4,34 +4,47 @@
     {
       "title": "Race night at the pub",
       "kind": "hero",
-      "description": "Wide view of an open-sided tropical pub with palm trees, string lights and a round racing table in the middle with a circular marked finish edge. Six small cartoon toads in tiny coloured harnesses hop away from an upturned bucket in the centre, each with a cartoon jockey (Pip, Dot, Moss, Bram and two others) leaning over the table with a party blower, a crowd cheering behind. Vermilion is the bucket and Pip's blower.",
+      "description": "Wide view of a lively outdoor pub arena at dusk: a round wooden table in the centre with several cane toads wearing small coloured scrunchie harnesses hopping outward from an upturned bucket, adult jockeys around the rim leaning in with party blowers, and an adult crowd cheering behind (adults only, no children). No text, no logos, no signs.",
       "famousFor": "A ring of jockeys blowing party blowers behind hopping toads is the cheerfully ridiculous heart of the evening.",
-      "alt": "Cartoon jockeys with party blowers lean over a round table as small toads in harnesses hop away from a bucket while a crowd cheers.",
-      "referenceSearch": ["cane toad racing", "cane toad racing Queensland pub", "Port Douglas cane toad races"]
+      "alt": "Cane toads in coloured harnesses hop across a round table as jockeys puff party blowers",
+      "referenceSearch": [
+        "cane toad racing",
+        "cane toad racing Queensland pub",
+        "Port Douglas cane toad races"
+      ]
     },
     {
       "title": "Lift the bucket",
       "kind": "action",
-      "description": "Tight view of the instant the bucket is lifted: a small crowd of tiny toads in coloured harnesses scatter outward from the centre in a starburst of motion lines, while Dot, Pip and Moss lean in with party blowers ready and Bram in the background hoists the bucket high. Vermilion is the bucket.",
+      "description": "Tight low view at table height of an adult pub-goer in a casual T-shirt, both hands resting flat on the round wooden table edge, puffing a curly party blower behind a warty brown cane toad wearing a small green scrunchie harness, the toad mid-hop towards the table edge (adults only, no children). The person holds nothing else: no stick, no cane, no whip, no jockey helmet. No text, no logos.",
       "famousFor": "The bucket being lifted and the toads scattering from the centre of the table is the start of every race.",
-      "alt": "A cartoon host lifts a bucket as small toads in harnesses scatter across a round table while jockeys lean in with party blowers.",
-      "referenceSearch": ["cane toad race start bucket", "cane toad race table"]
+      "alt": "A pub-goer puffs a party blower behind a cane toad in a green harness",
+      "referenceSearch": [
+        "cane toad race start bucket",
+        "cane toad race table"
+      ]
     },
     {
       "title": "First toad to the edge",
       "kind": "moment",
-      "description": "Close on one chubby cartoon toad in a vermilion harness hopping over the edge of the table's marked ring, its jockey leaping with a blower in the air and a group of costumed spectators cheering around, a host with a microphone in a sash. Other toads still dawdle behind. Toads are shown healthy and calm. Vermilion is the winning toad's harness.",
+      "description": "An adult race master with a microphone lifts an upturned bucket from the centre of a round table, revealing a cluster of cane toads in coloured harnesses, while adult jockeys and spectators lean in laughing (adults only, no children). No text, no logos.",
       "famousFor": "The first toad over the table edge, backed by a jockey and a roaring crowd, is the payoff of the night.",
-      "alt": "A cartoon toad in a harness hops over the edge of a round racing table as its jockey leaps and spectators cheer.",
-      "referenceSearch": ["cane toad race finish", "cane toad Queensland"]
+      "alt": "A race master lifts the bucket to release harnessed cane toads as jockeys laugh",
+      "referenceSearch": [
+        "cane toad race finish",
+        "cane toad Queensland"
+      ]
     },
     {
       "title": "Harnesses and party blowers",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: an upturned bucket, three tiny coloured harnesses on a string, four party blowers, a round marked table drawn from above with concentric circles, a whistle and a microphone, laid out neatly with small arrows and no lettering. Vermilion is the bucket.",
+      "description": "Tidy still life on empty paper: an upturned plastic bucket, several small coloured scrunchie harnesses, a curly party blower, a small trophy cup and one cane toad sitting calmly. No text, no lettering, no arrows, no logos.",
       "famousFor": "A bucket, tiny harnesses and party blowers are the quirky kit of the toad race.",
-      "alt": "A neat illustration of a bucket, tiny harnesses, party blowers, a round racing table and a microphone on plain paper.",
-      "referenceSearch": ["party blower", "round table racing circle"]
+      "alt": "An upturned bucket, coloured harnesses, a party blower, a trophy and a cane toad",
+      "referenceSearch": [
+        "party blower",
+        "round table racing circle"
+      ]
     }
   ]
 }

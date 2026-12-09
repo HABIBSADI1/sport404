@@ -4,34 +4,47 @@
     {
       "title": "The line of camels",
       "kind": "hero",
-      "description": "Wide view of a sandy open space near a palm-lined coast with a row of calm camels standing side by side. A cartoon jumper in a rolled-up blue robe sprints barefoot toward a small mud mound, a crowd of spectators in robes and headcloths watching on both sides, drummers beating drums. Pip leaps in the foreground. Vermilion is the jumper's sash.",
+      "description": "Wide view of a sandy coastal plain under hot sky: an adult man in a blue robe rolled up and tucked at the waist flies almost horizontally over a row of four camels standing side by side, having launched from a small mud mound; adult men in blue and white clothing watch and clap at a distance (adults only, no children). No text, no logos.",
       "famousFor": "A young man sprinting to leap over a wall of standing camels is the thrilling spectacle of the Zaraniq tribe.",
-      "alt": "A cartoon jumper in a rolled-up robe sprints toward a mound and a row of camels as spectators watch.",
-      "referenceSearch": ["Zaraniq camel jumping Yemen", "camel jumping Tihama", "Tihama Yemen festival"]
+      "alt": "A man in a blue robe flies flat over a row of four standing camels on a sandy coast",
+      "referenceSearch": [
+        "Zaraniq camel jumping Yemen",
+        "camel jumping Tihama",
+        "Tihama Yemen festival"
+      ]
     },
     {
       "title": "Over the humps",
       "kind": "action",
-      "description": "Tight view of a jumper in mid-air, both knees tucked, robe flapping, arms out, clearing the backs of four calm camels standing in a row, their ears relaxed, a sharp blue sky behind. The mud mound is just visible at the bottom. Vermilion is the jumper's sash.",
+      "description": "Tight side view of a barefoot adult man sprinting towards a small knee-high mud mound in front of a row of standing camels, his blue robe tucked up at the waist, dust kicking up behind (adults only, no children). No text, no logos.",
       "famousFor": "Sailing cleanly over the backs of standing camels without touching any of them is the point of the contest.",
-      "alt": "A cartoon jumper soars with tucked knees over the backs of four calm camels in a row.",
-      "referenceSearch": ["camel jumping Yemen", "Zaraniq jump over camels"]
+      "alt": "A barefoot jumper sprints towards a mud mound in front of a line of camels",
+      "referenceSearch": [
+        "camel jumping Yemen",
+        "Zaraniq jump over camels"
+      ]
     },
     {
       "title": "Drums and cheers at the wedding",
       "kind": "moment",
-      "description": "A festive circle around the camels: spectators in headcloths clapping in a ring, drummers beating drums and tambourines, children sitting on a wall waving, a jumper holding his arms up after a clean leap, a small tent with draped cloth behind. Vermilion is the draped cloth and the drums.",
+      "description": "A barefoot adult jumper in a blue robe tucked at the waist lands on the far side of a row of camels that are STANDING upright side by side, arms out, as adult men in blue and white clothing sing, drum and dance around the scene at a village celebration (adults only, no children). The camels stand on all four legs, not kneeling. No text, no logos.",
       "famousFor": "Camel jumping is part of weddings and festivals, with drums and clapping crowds around the performers.",
-      "alt": "A ring of cartoon spectators and drummers cheer a jumper who raises his arms in front of a row of camels.",
-      "referenceSearch": ["Yemen Tihama wedding festival", "Zaraniq tribe Yemen"]
+      "alt": "A jumper soars over standing camels as men drum, clap and dance around them",
+      "referenceSearch": [
+        "Yemen Tihama wedding festival",
+        "Zaraniq tribe Yemen"
+      ]
     },
     {
       "title": "Mound, robe and sash",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: a small rounded mud mound, a rolled-up blue robe with a sash, a pair of bare footprints in a row, a small drum, a rope halter and a water jug, laid out neatly with small arrows and no lettering. Vermilion is the sash.",
+      "description": "Tidy still life on empty paper: a small mound of mud, a pair of sandals, a rolled blue cloth sash, a camel halter rope and a hand drum, laid out neatly. No text, no lettering, no arrows, no logos.",
       "famousFor": "A small mud mound and a tucked-up robe are the only equipment a jumper needs.",
-      "alt": "A neat illustration of a mud mound, a rolled blue robe with sash, footprints, a drum and a jug on plain paper.",
-      "referenceSearch": ["mud mound sand", "traditional Yemen robe"]
+      "alt": "A mud mound, sandals, a blue sash, a camel halter and a hand drum",
+      "referenceSearch": [
+        "mud mound sand",
+        "traditional Yemen robe"
+      ]
     }
   ]
 }
