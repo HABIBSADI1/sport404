@@ -4,34 +4,46 @@
     {
       "title": "A dog rides the wave",
       "kind": "hero",
-      "description": "A sunny beach with gentle breaking waves drawn as simple curls. A happy cartoon dog in a life jacket stands on a longboard riding a small wave, tongue out, while Dot wades beside it in the shallows and Pip and Bram clap from the sand. Palm trees and umbrellas in the distance. The life jacket is vermilion.",
+      "description": "Wide sunny view of a Californian beach contest: a medium-sized dog in a bright life vest rides a wide foam surfboard on a small clean wave toward shore, adult helpers waist-deep in the water and an adult crowd cheering on the sand (adults only, no children). No text, no logos, no banners with lettering.",
       "famousFor": "A dog balancing on a surfboard as a wave rolls in is the joyful image of dog surfing contests.",
-      "alt": "A cartoon dog in a vermilion life jacket riding a small wave on a surfboard while people cheer from the shore.",
-      "referenceSearch": ["dog surfing competition", "surf dog Imperial Beach"]
+      "alt": "Illustration of a dog in a life vest riding a surfboard toward shore as helpers wait and a crowd cheers",
+      "referenceSearch": [
+        "dog surfing competition",
+        "surf dog Imperial Beach"
+      ]
     },
     {
       "title": "Tandem ride",
       "kind": "action",
-      "description": "Close view: Pip and a calm dog in a life jacket share a wide board on a small wave, Pip kneeling behind with arms spread, the dog standing at the front, ears flapping. Foam curls around. Simple spray droplets. Pip's beanie and the board stripe are vermilion.",
+      "description": "Tight view of a small dog in a green life vest balancing on the nose of a longboard as a gentle wave breaks behind it, spray in the air (no people). No text, no logos.",
       "famousFor": "A person and dog riding a wave together is a favourite of the contests.",
-      "alt": "A cartoon child and a dog in a life jacket riding a surfboard together on a small wave with spray around them.",
-      "referenceSearch": ["dog and owner surfing tandem", "surfing dog wave"]
+      "alt": "Illustration of a small terrier in a green life vest balancing on a surfboard on a wave",
+      "referenceSearch": [
+        "dog and owner surfing tandem",
+        "surfing dog wave"
+      ]
     },
     {
       "title": "Beach competition day",
       "kind": "moment",
-      "description": "A beach event with a row of judges sitting on a raised stand with score paddles marked with symbols, and a line of dogs in life jackets and floral garlands waiting with owners, Moss and Dot. A small crowd with umbrellas, a banner without text, a charity table. The banner is vermilion.",
+      "description": "A tandem ride: two dogs in life vests and an adult on a stand-up paddleboard riding a small wave together, adult spectators clapping on the beach (adults only, no children). No text, no logos.",
       "famousFor": "Surf dog contests are festive beach days where judges score the dogs' style and raise money for animal charities.",
-      "alt": "Cartoon beach contest with judges holding score paddles, dogs in life jackets waiting with owners and a cheering crowd.",
-      "referenceSearch": ["surf dog contest judges beach", "World Dog Surfing Championships Pacifica"]
+      "alt": "Illustration of two dogs in life vests riding a paddleboard with their owner as people clap",
+      "referenceSearch": [
+        "surf dog contest judges beach",
+        "World Dog Surfing Championships Pacifica"
+      ]
     },
     {
       "title": "Board, vest and towel",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: a wide soft-top surfboard, a dog life jacket with a grab handle, a towel, a bowl of water, a ball and a small ribbon. The life jacket is vermilion. No people, no animals, no text.",
+      "description": "Tidy still life on empty paper: a small dog life vest with a grab handle, a soft-top surfboard fin, a beach towel, a water bowl and a medal on a ribbon. No text, no lettering, no numbers, no logos.",
       "famousFor": "A wide stable board and a flotation vest are what keep dogs safe and happy on waves.",
-      "alt": "Neat illustration of a wide surfboard, a vermilion dog life jacket, a towel, a water bowl, a ball and a ribbon.",
-      "referenceSearch": ["dog life jacket", "surfboard longboard beach"]
+      "alt": "Illustration of a dog life vest, a surfboard fin, a towel, a water bowl and a medal",
+      "referenceSearch": [
+        "dog life jacket",
+        "surfboard longboard beach"
+      ]
     }
   ]
 }

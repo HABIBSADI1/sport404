@@ -4,34 +4,46 @@
     {
       "title": "Two on two on the small court",
       "kind": "hero",
-      "description": "An indoor hall with a small walled court and sloping boards, a square goal at each end. Two teams of two cartoon riders on brakeless fixed-gear bikes, Pip and Dot against Moss and Bram, chase a small ball near the middle, one rider balancing still. Spectators lean over the boards. Pip's bike frame is vermilion.",
+      "description": "Wide view of an indoor sports hall: a small walled court with a low sloping board around it and a square goal at each end, two pairs of adult riders on brakeless fixed-gear bicycles with upturned handlebars battling for a small ball, adult spectators on benches (adults only, no children). No text, no logos, no sponsor boards with lettering.",
       "famousFor": "Two riders per side on brakeless bikes on a tiny indoor court is the look of cycle-ball.",
-      "alt": "Cartoon cycle-ball match with two riders per team on small fixed-gear bikes chasing a ball on a walled indoor court.",
-      "referenceSearch": ["cycle-ball radball match", "Radball Germany"]
+      "alt": "Illustration of two pairs on fixed-gear bikes playing cycle-ball on a walled indoor court before a crowd",
+      "referenceSearch": [
+        "cycle-ball radball match",
+        "Radball Germany"
+      ]
     },
     {
       "title": "Front wheel shot",
       "kind": "action",
-      "description": "Close view: Dot on a bike with an upturned handlebar, rear wheel twisting, front wheel flicking a small ball toward the goal while the goalkeeper Bram on his bike balances on the spot, tilting to block. Motion arcs show the shot. The ball is vermilion.",
+      "description": "Tight view of an adult rider balancing on a fixed-gear bike with the front wheel lifted, striking a small round ball with the wheel while an opponent rides in to block (adults only). No text, no logos.",
       "famousFor": "Flicking the ball with the front wheel while balancing on the spot is the sport's signature skill.",
-      "alt": "A cartoon rider flicking a small ball with the front wheel toward a goal while a balancing goalkeeper tries to block.",
-      "referenceSearch": ["cycle-ball goal shot", "radball goalkeeper"]
+      "alt": "Illustration of a rider lifting the front wheel to strike a small ball as an opponent closes in",
+      "referenceSearch": [
+        "cycle-ball goal shot",
+        "radball goalkeeper"
+      ]
     },
     {
       "title": "Balance on the spot",
       "kind": "moment",
-      "description": "A hall with a lone rider, Pip, perfectly still, balanced upright on a bike with no brakes, ball resting against the front tyre, while the opposing pair circles around. Moss and Dot watch. A hand-drawn scoreboard of simple dots in the background. The bike seat is vermilion.",
+      "description": "An adult goalkeeper on a bicycle in front of a small square net, both feet on the pedals, blocking a shot with their hands, the ball deflecting away (adults only). No text, no logos.",
       "famousFor": "Standing perfectly still on a brakeless bike is the strangely graceful trademark.",
-      "alt": "A cartoon rider balancing perfectly still on a fixed-gear bike with a ball at the front wheel while opponents circle.",
-      "referenceSearch": ["radball balancing", "UCI Indoor Cycling World Championships cycle ball"]
+      "alt": "Illustration of a goalkeeper on a bicycle catching a shot in front of a small goal",
+      "referenceSearch": [
+        "radball balancing",
+        "UCI Indoor Cycling World Championships cycle ball"
+      ]
     },
     {
       "title": "The cycle-ball bike and ball",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: a small fixed-gear bike with an upturned handlebar and a long seat post seen from the side, a stuffed small ball, a square goal frame model and a pair of cycling shoes. The ball is vermilion. No people, no text.",
+      "description": "Tidy still life on empty paper: a fixed-gear cycle-ball bicycle with upturned handlebars and no brakes, a small round stitched ball, a pair of padded gloves and flat indoor shoes. No text, no lettering, no logos.",
       "famousFor": "A brakeless fixed-gear bike with a long seat post is the unique machine of the sport.",
-      "alt": "Neat illustration of a small fixed-gear bike, a vermilion stuffed ball, a goal frame and cycling shoes.",
-      "referenceSearch": ["cycle ball bike", "radball bike"]
+      "alt": "Illustration of a red cycle-ball bike with upturned handlebars, a ball, gloves and indoor shoes",
+      "referenceSearch": [
+        "cycle ball bike",
+        "radball bike"
+      ]
     }
   ]
 }

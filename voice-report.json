@@ -1,19 +1,17 @@
 [
   {
-    "slug": "cow-racing",
-    "words": 1515,
+    "slug": "duck-racing",
+    "words": 1665,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 10,
+    "adverbs": 9,
     "whStart": 0,
-    "passive": 4,
-    "burst": 0.513997403615317,
-    "dupSentences": 1,
-    "score": 7.187874342989855,
-    "flags": [
-      "repeated sentences x1"
-    ]
+    "passive": 5,
+    "burst": 0.5129809364590221,
+    "dupSentences": 0,
+    "score": 2.85443338074917,
+    "flags": []
   }
 ]
