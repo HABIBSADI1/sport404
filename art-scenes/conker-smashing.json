@@ -4,34 +4,46 @@
     {
       "title": "Conkers under the chestnut tree",
       "kind": "hero",
-      "description": "A village pub garden under a big horse chestnut tree with spiky green husks on the ground. Pip and Dot face each other at a picnic table, one dangling a conker on a string while the other swings. Moss as referee in glasses and Bram, watch with a crowd of spectators holding drinks. Safety goggles on the players. The conker on the string is vermilion.",
+      "description": "Wide autumn view of a pub garden competition: two adult players face each other on a small stage, one holding a horse chestnut still on a shoelace while the other swings down to strike it, adult spectators in fancy dress including a bee costume watching (adults only, no children). No text, no logos, no banners with lettering.",
       "famousFor": "Two players taking turns to smash conkers beneath an autumn chestnut tree is the quintessential British playground game.",
-      "alt": "Cartoon players trading conker strikes under a horse chestnut tree with a referee and spectators watching at a garden table.",
-      "referenceSearch": ["World Conker Championships Southwick", "conkers game horse chestnut"]
+      "alt": "Illustration of two players in a pub garden, one striking a conker held still on a lace as costumed fans watch",
+      "referenceSearch": [
+        "World Conker Championships Southwick",
+        "conkers game horse chestnut"
+      ]
     },
     {
       "title": "The swing",
       "kind": "action",
-      "description": "Close view of two hands: one holding a conker on a string taut and still, the other winding back to strike with a second conker, a spiral motion line behind it. A tiny crack and flying splinter shapes burst from the target nut. Pip's beanie peeks over the top. The striking conker is vermilion.",
+      "description": "Tight view of two horse chestnuts on white laces colliding mid-swing, one cracking apart with fragments flying, adult hands gripping the laces (adults only). No text, no logos.",
       "famousFor": "The moment of impact, when one nut shatters, is the thrill of conkers.",
-      "alt": "Cartoon hands swinging a conker on a string against another conker, with small splinters flying from the impact.",
-      "referenceSearch": ["conker smashing", "conker string playing"]
+      "alt": "Illustration of two conkers on laces colliding, one shattering into fragments",
+      "referenceSearch": [
+        "conker smashing",
+        "conker string playing"
+      ]
     },
     {
       "title": "Champion of the chestnuts",
       "kind": "moment",
-      "description": "A pub garden with rows of tables and a hand-painted banner without text. Bram, big and delighted, raises a conker on a string above his head as the last champion, a small crowd in fancy dress clapping. Dot holds up a bunch of shattered conkers. Moss presents a small trophy. The ribbon on the trophy is vermilion.",
+      "description": "A crowned adult champion in a paper crown holds up a conker on a lace as adult spectators applaud under autumn trees (adults only, no children). No text, no logos.",
       "famousFor": "The world conker championships on the second Sunday of October crown a champion in a village garden.",
-      "alt": "Cartoon winner raising a conker on a string above his head while a referee hands over a trophy and costumed spectators clap.",
-      "referenceSearch": ["World Conker Championship winner", "conker championship Ashton"]
+      "alt": "Illustration of a champion in a paper crown holding up a conker as people applaud under autumn trees",
+      "referenceSearch": [
+        "World Conker Championship winner",
+        "conker championship Ashton"
+      ]
     },
     {
       "title": "A conker and its string",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: a glossy conker on a knotted string, a spiky green husk split open, a pile of smaller chestnuts, a skewer for piercing, a pair of safety goggles and a small trophy. The string is vermilion. No people, no text.",
+      "description": "Tidy still life on empty paper: several shiny horse chestnuts, an opened spiky green husk, a white shoelace, a skewer and a few fallen chestnut leaves. No text, no lettering, no logos.",
       "famousFor": "The glossy chestnut, pierced and knotted on a string, is a symbol of British autumn.",
-      "alt": "Neat illustration of a conker on a vermilion string, a split spiky husk, spare chestnuts, a skewer, goggles and a trophy.",
-      "referenceSearch": ["horse chestnut conker", "conker on string"]
+      "alt": "Illustration of horse chestnuts, an open spiky husk, a shoelace, a skewer and autumn leaves",
+      "referenceSearch": [
+        "horse chestnut conker",
+        "conker on string"
+      ]
     }
   ]
 }

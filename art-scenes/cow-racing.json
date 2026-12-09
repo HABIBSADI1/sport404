@@ -4,34 +4,46 @@
     {
       "title": "Race day at the Compass Cup",
       "kind": "hero",
-      "description": "A grass paddock at a country festival with a straight lane marked by rope and flags. Four calm dairy cows in the lane, each with a helmeted rider, Dot, Pip and others, clinging on, ground crews in boots tugging lead ropes beside them. Spectators fill a fence line. The cows are healthy and calm. One rider's helmet is vermilion.",
+      "description": "Wide sunny view of a country festival in South Australian hills: adult riders in helmets cling to the backs of black-and-white dairy cows on a short grassy straight, adult helpers walking alongside with lead ropes, a large adult crowd behind a rope fence (adults only, no children). No text, no banners with lettering, no logos.",
       "famousFor": "Untrained dairy cows with brave riders lurching down a country lane is the comic image of the Compass Cup.",
-      "alt": "Cartoon dairy cows with helmeted riders and rope-holding crew trundling down a country festival lane while a crowd watches.",
-      "referenceSearch": ["Compass Cup cow race Mount Compass", "cow racing Australia"]
+      "alt": "Illustration of riders in helmets on dairy cows racing down a grassy straight as helpers run beside them",
+      "referenceSearch": [
+        "Compass Cup cow race Mount Compass",
+        "cow racing Australia"
+      ]
     },
     {
       "title": "Hold on and steer",
       "kind": "action",
-      "description": "Close view of a calm brown dairy cow ambling with Pip aboard, small arms hugging its neck, legs dangling, a helmet on. Two crew members in boots hold lead ropes and point towards the finish, Bram pushes gently from behind. Dotted motion lines show a slow amble. The helmet is vermilion.",
+      "description": "Tight view of one adult rider in a helmet gripping a dairy cow's back while four adult helpers in the grass hold its lead ropes and coax it forward (adults only, no children). No text, no logos.",
       "famousFor": "A rider clinging on while a ground crew coaxes the cow towards the finish is the essence of the race.",
-      "alt": "A cartoon child in a helmet clinging to a calm cow's neck while crew hold lead ropes and guide it along.",
-      "referenceSearch": ["cow race rider ground crew", "Mount Compass cow race"]
+      "alt": "Illustration of a rider clinging to a dairy cow while four helpers hold its lead ropes",
+      "referenceSearch": [
+        "cow race rider ground crew",
+        "Mount Compass cow race"
+      ]
     },
     {
       "title": "Cow auction day",
       "kind": "moment",
-      "description": "A farm gate with a small stage: Moss as auctioneer in a wide hat points at a calm cow standing with a ribbon on its horns-free head, while a crowd of villagers waves hats bidding for the right to ride. Dot is on tiptoe at the front. A vermilion banner without text hangs on the fence.",
+      "description": "A dairy cow wanders sideways away from the finish line while its adult rider in a helmet laughs and adult helpers tug gently on the rope, a crowd laughing behind (adults only, no children). No text, no logos.",
       "famousFor": "Spectators bidding at an auction for the right to ride a cow is a quirky tradition of the day.",
-      "alt": "Cartoon auctioneer pointing at a calm cow while villagers wave hats to bid for the right to ride it.",
-      "referenceSearch": ["cow auction country fair", "Compass Cup festival Mount Compass"]
+      "alt": "Illustration of a laughing rider on a cow as two helpers pull its lead rope and the crowd laughs",
+      "referenceSearch": [
+        "cow auction country fair",
+        "Compass Cup festival Mount Compass"
+      ]
     },
     {
       "title": "Rider's kit and rope",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: a small helmet, a pair of sturdy boots, a lead rope coiled in a neat spiral, a milk pail, a pair of gloves and a ribbon. The helmet is vermilion. No people, no animals, no text.",
+      "description": "Tidy still life on empty paper: a riding helmet, a coiled lead rope with a halter, a pair of sturdy boots, a wide-brimmed sun hat and a small trophy cup. No text, no lettering, no logos.",
       "famousFor": "A helmet and a lead rope are all the kit for a ride on a dairy cow.",
-      "alt": "Neat illustration of a vermilion helmet, boots, a coiled lead rope, a milk pail, gloves and a ribbon.",
-      "referenceSearch": ["dairy cow farm", "lead rope coiled"]
+      "alt": "Illustration of a riding helmet, a halter and lead rope, boots, a sun hat and a trophy",
+      "referenceSearch": [
+        "dairy cow farm",
+        "lead rope coiled"
+      ]
     }
   ]
 }

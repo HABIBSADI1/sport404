@@ -1,17 +1,19 @@
 [
   {
-    "slug": "coal-carrying",
-    "words": 1598,
+    "slug": "cow-racing",
+    "words": 1515,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 8,
+    "adverbs": 10,
     "whStart": 0,
-    "passive": 2,
-    "burst": 0.5203685953035332,
-    "dupSentences": 0,
-    "score": 2.168752607425949,
-    "flags": []
+    "passive": 4,
+    "burst": 0.513997403615317,
+    "dupSentences": 1,
+    "score": 7.187874342989855,
+    "flags": [
+      "repeated sentences x1"
+    ]
   }
 ]

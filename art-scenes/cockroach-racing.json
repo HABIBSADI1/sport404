@@ -4,34 +4,46 @@
     {
       "title": "Ring of racing roaches",
       "kind": "hero",
-      "description": "A pub car park party. A big painted circle on the ground with a glass jar in the centre and a dozen cartoon cockroaches scurrying outward in all directions. Pip, Dot, Moss and Bram crowd around the ring in fancy dress hats, pointing and cheering, bunting overhead. A pub building in the background. One cockroach leads in vermilion.",
+      "description": "Wide sunny view of a street party outside a pub: adults in fancy dress crowd around a large circular ring painted on the ground, leaning in to cheer as small cockroaches dash outward from glass jars in the centre (adults only, no children). No text, no pub signs, no logos.",
       "famousFor": "Roaches released from the centre of a circle and scuttling to the edge is the heart of the Brisbane Australia Day races.",
-      "alt": "Cartoon cockroaches scurrying outward from a jar in a painted circle while costumed spectators cheer around the ring.",
-      "referenceSearch": ["Story Bridge Hotel cockroach races", "cockroach races Brisbane Australia Day"]
+      "alt": "Illustration of spectators in fancy dress cheering as cockroaches scatter from jars in a painted ring",
+      "referenceSearch": [
+        "Story Bridge Hotel cockroach races",
+        "cockroach races Brisbane Australia Day"
+      ]
     },
     {
       "title": "Lift the jar",
       "kind": "action",
-      "description": "Close view: Pip lifts a big glass jar upward from the centre of the ring, a small group of cartoon cockroaches bursting out beneath it. Dot at the edge points to the finish line, Bram leans in with his moustache twitching. Dotted motion lines show the scurry. The jar's lid is vermilion.",
+      "description": "Close-up at ground level of a handful of brown cockroaches scattering across a smooth circular ring from upturned glass jars in the middle, the rim of the ring in the foreground (no people). No text, no logos.",
       "famousFor": "The instant the jar is lifted and the roaches bolt for the edge starts every race.",
-      "alt": "A cartoon child lifting a glass jar in the centre of a ring as cockroaches burst outward and others watch.",
-      "referenceSearch": ["cockroach race ring jar", "cockroach race Story Bridge"]
+      "alt": "Illustration of cockroaches leaving tipped glass jars and running for the rim of the ring",
+      "referenceSearch": [
+        "cockroach race ring jar",
+        "cockroach race Story Bridge"
+      ]
     },
     {
       "title": "First across the line",
       "kind": "moment",
-      "description": "The edge of the ring: one cartoon cockroach in a tiny vermilion sash crosses the line first. Dot holds a winner's ribbon above it, Moss in round glasses checks the finish with a magnifier, and Pip jumps. The crowd behind wears silly hats and holds a charity bucket. A chalk finish line, no text.",
+      "description": "An adult race official in a straw boater crouches at the centre of a plain round ring marked only by one circle line (no lanes), lifting a row of upturned glass jars so cockroaches scatter outwards in all directions, adult spectators in costumes shouting around the circle (adults only, no children). No text, no logos.",
       "famousFor": "The punning roach names and a roar when one crosses the line make the party atmosphere.",
-      "alt": "A cartoon cockroach crossing the finish line of a ring while a child holds a ribbon and costumed spectators cheer.",
-      "referenceSearch": ["cockroach race winner", "cockroach racing party fancy dress"]
+      "alt": "Illustration of a race official in a boater lifting jars as cockroaches scatter and costumed fans shout",
+      "referenceSearch": [
+        "cockroach race winner",
+        "cockroach racing party fancy dress"
+      ]
     },
     {
       "title": "The roach stable",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: a glass jar with a few small cartoon cockroaches, a tiny racing sash, a chalk ring drawn around a dot, a magnifying glass, a stopwatch, a winner's ribbon and a small bucket. The sash is vermilion. No people, no text.",
+      "description": "Tidy still life on empty paper: a small glass jar with a ventilated lid, a straw boater hat, a little gold trophy cup and a coil of rope. No text, no lettering, no numbers, no logos.",
       "famousFor": "A jar of roaches and a chalk ring is all the equipment the race needs.",
-      "alt": "Neat illustration of a glass jar of cockroaches, a vermilion racing sash, a chalk ring, a magnifier, a stopwatch and a ribbon.",
-      "referenceSearch": ["glass jar", "cockroach insect"]
+      "alt": "Illustration of a jar of cockroaches, a straw boater, a small gold trophy and a coil of rope",
+      "referenceSearch": [
+        "glass jar",
+        "cockroach insect"
+      ]
     }
   ]
 }
