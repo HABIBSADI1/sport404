@@ -4,34 +4,47 @@
     {
       "title": "Dancing with the dog",
       "kind": "hero",
-      "description": "Wide view of an indoor show hall with a polished floor and a row of judges at a table. In the centre, Dot in a sparkly costume dances with a small shaggy dog spinning on its hind legs beside her, both mirroring an arm and paw raised. Spectators sit on rows of chairs with tiny musical note symbols floating above. Vermilion is Dot's costume and the dog's bandana.",
+      "description": "Wide view of an indoor show ring with a green carpet and a ring of adult spectators: an adult handler in a smart themed outfit dances while a Border Collie weaves between her legs, off lead, with soft spotlight (adults only, no children). No text, no logos, no banners with writing.",
       "famousFor": "A handler and dog moving in step to music, off lead, is the charming picture of canine freestyle.",
-      "alt": "A cartoon handler in a sparkly costume dances with a small dog spinning beside her while judges and spectators watch.",
-      "referenceSearch": ["canine freestyle", "dog dancing freestyle competition", "heelwork to music"]
+      "alt": "A handler dances in a show ring as a Border Collie weaves between her legs, off lead",
+      "referenceSearch": [
+        "canine freestyle",
+        "dog dancing freestyle competition",
+        "heelwork to music"
+      ]
     },
     {
       "title": "The weave and spin",
       "kind": "action",
-      "description": "Tight view of Dot striding with legs apart while the dog weaves between her legs in a figure-eight path drawn as a dotted line, her hands out in a graceful pose, a tiny musical note symbol above. Plain polished floor. Vermilion is the dotted path.",
+      "description": "Tight view of a Border Collie standing on its hind legs and spinning beside an adult handler who gestures with one open hand, both mid-move on a carpeted ring (adults only, no children). No lead, no props. No text, no logos.",
       "famousFor": "Weaving through the handler's legs while keeping time with the music is a signature move of the sport.",
-      "alt": "A cartoon handler stands with legs apart as a small dog weaves between them in a figure-eight path.",
-      "referenceSearch": ["dog weaving between legs freestyle", "heelwork to music dog"]
+      "alt": "A Border Collie rises on its hind legs beside a handler mid-move",
+      "referenceSearch": [
+        "dog weaving between legs freestyle",
+        "heelwork to music dog"
+      ]
     },
     {
       "title": "The bow at the finish",
       "kind": "moment",
-      "description": "The final pose: the handler bows low with one hand on her heart while the dog does a play-bow, front paws on the floor and bottom in the air, the judges and audience clapping with raised hands, a ribbon rosette on the table. Tiny musical symbols drift above. Vermilion is the rosette.",
+      "description": "An adult handler and a Border Collie take a bow together at the end of a routine, the dog in a play bow, while three adult judges at a table mark score sheets and adult spectators applaud (adults only, no children). No text, no numbers, no logos.",
       "famousFor": "The matching bow at the end of a routine is the sweet finale of every freestyle performance.",
-      "alt": "A cartoon handler bows beside a dog in a play-bow as judges and the audience applaud.",
-      "referenceSearch": ["dog play bow performance", "canine freestyle finale"]
+      "alt": "A handler and a Border Collie bow together as judges mark sheets and the crowd applauds",
+      "referenceSearch": [
+        "dog play bow performance",
+        "canine freestyle finale"
+      ]
     },
     {
       "title": "Props for the routine",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: a small speaker with musical note symbols, a sparkly handler's costume jacket, a hoop, a treat pouch, a ball and a ribbon rosette, laid out neatly with small arrows and no lettering. Vermilion is the hoop.",
+      "description": "Tidy still life on empty paper: a small speaker, a dog treat pouch, a squeaky toy, a folded handler's waistcoat and a dog collar without lead. No text, no lettering, no arrows, no logos.",
       "famousFor": "Costumes, music and a few simple props are all the kit a dancing duo needs.",
-      "alt": "A neat illustration of a speaker, a sparkly jacket, a hoop, a treat pouch, a ball and a rosette on plain paper.",
-      "referenceSearch": ["dog agility hoop", "dog treat pouch"]
+      "alt": "A speaker, a treat pouch, a dog toy, a waistcoat and a collar",
+      "referenceSearch": [
+        "dog agility hoop",
+        "dog treat pouch"
+      ]
     }
   ]
 }

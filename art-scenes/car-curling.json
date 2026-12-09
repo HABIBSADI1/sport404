@@ -4,34 +4,47 @@
     {
       "title": "Pushing a car across the ice",
       "kind": "hero",
-      "description": "Wide view of a frosty outdoor rink with painted target rings on the ice and a snowy city skyline behind. A small boxy hatchback with no engine glides across the ice with one cartoon steerer at the wheel and nine pushers in coats and hats running behind, Pip and Dot among them. Teammates with brooms stand beside the target. Vermilion is the little car.",
+      "description": "Wide view of a full-size outdoor ice rink with white boards, surrounded by plain snowy apartment blocks and bare trees, no famous landmarks, no onion domes, no towers: a team of adults in winter coats pushes a car towards giant red and blue concentric curling rings painted on the ice while adult spectators line the boards (adults only, no children). The car is a tiny old boxy Soviet-style hatchback with ALL window glass removed (empty window frames, no windscreen). No text, no logos, no number plates.",
       "famousFor": "A whole team pushing a tiny car across a curling rink is the absurd image the event was made for.",
-      "alt": "A cartoon team pushes a small boxy car across an icy rink toward painted target rings while others with brooms watch.",
-      "referenceSearch": ["car curling Yekaterinburg", "car curling Oka", "curling rink target ice"]
+      "alt": "A team pushes a windowless small hatchback onto giant curling rings on an outdoor rink",
+      "referenceSearch": [
+        "car curling Yekaterinburg",
+        "car curling Oka",
+        "curling rink target ice"
+      ]
     },
     {
       "title": "The big shove",
       "kind": "action",
-      "description": "Close view of the team charging forward from the back of a small boxy car, bodies leaning, feet slipping, a steerer at the wheel braced and a pusher giving a final strong push before letting go, motion lines streaking the ice. Moss watches ahead with arms raised. Vermilion is the car.",
+      "description": "Tight side view on a rink with white boards behind: nine adults in winter coats and hats lean into the back of the car pushing it together, one adult driver inside steering, clearly visible through the empty window frame (adults only, no children). It is on a rink, not a lake. The car is a tiny old boxy Soviet-style hatchback with ALL window glass removed (empty window frames, no windscreen). No text, no logos, no number plates.",
       "famousFor": "The final shove and release before the car glides on alone is the key moment of each throw.",
-      "alt": "A cartoon team shoves a small car with leaning bodies and slipping feet as the car begins to glide on alone.",
-      "referenceSearch": ["car curling", "pushing car ice"]
+      "alt": "Nine people push a small hatchback along an ice rink while a driver steers",
+      "referenceSearch": [
+        "car curling",
+        "pushing car ice"
+      ]
     },
     {
       "title": "Closest to the button",
       "kind": "moment",
-      "description": "The car coming to a halt on the bullseye of a huge painted target on the ice, rings in two colours, while pushers collapse in a happy heap and others raise a measuring stick, a crowd behind a barrier cheering. Moss pointing at the centre ring. Vermilion is the car and the centre ring.",
+      "description": "Three cars resting on giant painted curling rings on an outdoor ice rink, one near the centre, while a team of adults in winter coats cheers and hugs at the rink edge (adults only, no children). The car is a tiny old boxy Soviet-style hatchback with ALL window glass removed (empty window frames, no windscreen). No text, no numbers, no logos, no number plates.",
       "famousFor": "A car sliding to a stop on the centre of the giant target decides the contest.",
-      "alt": "A small car stops on the centre of a giant painted ice target while pushers collapse happily and spectators cheer.",
-      "referenceSearch": ["car curling target", "Yekaterinburg ice rink"]
+      "alt": "Three small cars rest on painted curling rings as the winning team celebrates",
+      "referenceSearch": [
+        "car curling target",
+        "Yekaterinburg ice rink"
+      ]
     },
     {
       "title": "Stripped car and brooms",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: a stripped-down small hatchback without windows, a curling broom, a measuring tape, a pair of grippy ice shoes, a stopwatch, a flag and a tiny circular target drawn from above, laid out neatly with small arrows and no lettering. Vermilion is the car.",
+      "description": "Tidy still life on empty paper: a toy-sized boxy hatchback car without windows, a curling stone, a curling broom crossed out by being laid aside, a pair of winter gloves and a woolly hat. No text, no lettering, no arrows, no logos.",
       "famousFor": "A small stripped-down hatchback replaces the granite stone in this ice sport.",
-      "alt": "A neat illustration of a stripped small hatchback, a broom, tape measure, ice shoes, stopwatch and target on plain paper.",
-      "referenceSearch": ["curling broom", "Oka car"]
+      "alt": "A model car shell, a curling stone, a broom, gloves and a bobble hat",
+      "referenceSearch": [
+        "curling broom",
+        "Oka car"
+      ]
     }
   ]
 }

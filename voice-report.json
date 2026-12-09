@@ -1,17 +1,17 @@
 [
   {
-    "slug": "cane-toad-racing",
-    "words": 1621,
+    "slug": "carjitsu",
+    "words": 1508,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 13,
-    "whStart": 2,
+    "adverbs": 10,
+    "whStart": 1,
     "passive": 3,
-    "burst": 0.5170705581084104,
+    "burst": 0.5121666395487572,
     "dupSentences": 0,
-    "score": 3.339913633559531,
+    "score": 2.9699269158020796,
     "flags": []
   }
 ]
