@@ -4,34 +4,47 @@
     {
       "title": "Apples drifting down the Huon",
       "kind": "hero",
-      "description": "Wide view of a calm river in a green valley, with a small bridge at the top and a finish line of two poles and a rope across the water downstream. Dozens of red apples drift in a loose bunch, each with a tiny dot mark. Pip, Dot and Bram cheer on the bank among a few spectators, apple orchard rows behind. Vermilion is the floating apples.",
+      "description": "Wide view of a calm river in a green Tasmanian valley, with a small road bridge upstream and a finish line of two poles and a rope across the water downstream. Dozens of red and green apples drift in a loose bunch, each with a small dot mark. Adult spectators cheer on the grassy bank, apple orchard rows on the hills behind (adults only, no children). Vermilion apples are the key colour. No text, no logos.",
       "famousFor": "A pack of numbered apples floating downstream towards a finish line is the whole delightfully gentle spectacle.",
-      "alt": "Cartoon spectators cheer from a riverbank as a bunch of apples float down a calm river towards a finish line.",
-      "referenceSearch": ["Huon River Tasmania", "Huonville bridge Huon River", "apple race river Tasmania"]
+      "alt": "Red and green apples float down a valley river towards a rope finish as people cheer on the bank",
+      "referenceSearch": [
+        "Huon River Tasmania",
+        "Huonville bridge Huon River",
+        "apple race river Tasmania"
+      ]
     },
     {
       "title": "The big apple tip",
       "kind": "action",
-      "description": "Seen from the bridge rail: Bram and Dot tip a large crate of apples over the edge so they tumble in a spray down towards the river, while Pip leans over the rail pointing excitedly and Moss holds a board with simple arrows. Apples fall in a rain of vermilion circles over the water below.",
+      "description": "Seen from a bridge rail: two adult volunteers in plain vests tip a large wooden crate of red and green apples over the edge so they tumble together towards the river, while another adult leans over the rail watching. Apples fall in a rain of circles over the water below (adults only, no children). No text, no logos.",
       "famousFor": "The moment the whole crate of apples is tipped off the bridge starts the race and sets every ticket holder's hopes afloat.",
-      "alt": "Cartoon volunteers tip a crate of apples off a bridge into a river while a small child points excitedly.",
-      "referenceSearch": ["apple race bridge Huonville", "Great Huon Apple Race"]
+      "alt": "Volunteers on a stone bridge tip a crate of red and green apples into the river below",
+      "referenceSearch": [
+        "apple race bridge Huonville",
+        "Great Huon Apple Race"
+      ]
     },
     {
       "title": "The winning apple crosses",
       "kind": "moment",
-      "description": "Close on the finish line: a single apple bobs over a rope stretched across the water while a crowd of cartoon ticket holders on the bank waves paper tickets in the air, Pip jumping with joy, Dot and Moss pointing, a small child on Bram's shoulders. Other apples bunch just behind. Vermilion is the winning apple and Pip's beanie.",
+      "description": "Close on the finish line: a single red apple bobs past a rope stretched across the water while adult ticket holders on the bank wave small paper tickets in the air and point; other apples bunch just behind (adults only, no children). Vermilion winning apple. No text, no logos.",
       "famousFor": "The lone apple bobbing over the line, with the river alone deciding the winner, is the charm of the whole charity race.",
-      "alt": "A single cartoon apple floats over a finish rope as cheering spectators wave tickets from the riverbank.",
-      "referenceSearch": ["apple race finish line", "Franklin foreshore Tasmania"]
+      "alt": "A red apple crosses a rope finish line while ticket holders wave their tickets from the bank",
+      "referenceSearch": [
+        "apple race finish line",
+        "Franklin foreshore Tasmania"
+      ]
     },
     {
       "title": "Apples, tickets and a toy salmon",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: three apples marked with dots as simple numbers, a paper ticket with a tear-off stub, a small toy salmon with a tag, a wicker apple basket and a tiny flag on a stick, laid out neatly with small arrows and no lettering. Vermilion is the apples.",
+      "description": "Tidy still life on empty paper: three apples marked with dots, a blank paper ticket with a tear-off stub, a small toy salmon with a tag, a wicker apple basket and a tiny plain flag on a stick, laid out neatly with small arrows only. Vermilion apples. No text, no lettering, no logos.",
       "famousFor": "Apples, tickets and a toy salmon capture the whole low-tech charity race in a handful of props.",
-      "alt": "A neat illustration of marked apples, a ticket, a toy salmon, a basket and a small flag laid out on plain paper.",
-      "referenceSearch": ["apple basket Tasmania", "Huon Valley apples"]
+      "alt": "Dotted apples, a blank ticket, a tagged toy salmon, a wicker basket and a small flag",
+      "referenceSearch": [
+        "apple basket Tasmania",
+        "Huon Valley apples"
+      ]
     }
   ]
 }
