@@ -4,9 +4,9 @@
     {
       "title": "The great hall of whiskers",
       "kind": "hero",
-      "description": "Wide view of a grand hall stage with a curtain and a row of judges at a long table. On stage stand five cartoon contestants showing off outrageous facial hair: Bram with giant handlebar whiskers, a figure with a swirling spiral beard, another with a branching freestyle beard shaped like a tree. Spectators in rows below. Vermilion is the moustache wax ribbon on one entrant.",
+      "description": "Wide view of a grand concert hall stage with a curtain and a row of adult judges at a long table. On stage stand five adult men showing off outrageous facial hair: giant waxed handlebar moustache, a long natural full beard, a spiral-curled freestyle beard, an upward-pointing thin moustache, and a fan-shaped sculpted beard. Adult spectators in rows below (adults only, no children). Vermilion bow tie on one entrant. No text, no logos, no numbers.",
       "famousFor": "A stage of contestants with spectacularly sculpted beards and moustaches is the unmistakable look of the championships.",
-      "alt": "Cartoon contestants with huge sculpted beards and moustaches pose on a stage in front of a row of judges.",
+      "alt": "Five men with huge moustaches and sculpted beards stand on stage before a row of judges",
       "referenceSearch": [
         "World Beard and Moustache Championships",
         "beard championship stage",
@@ -16,26 +16,35 @@
     {
       "title": "Waxing the handlebars",
       "kind": "action",
-      "description": "Tight view of Bram, bushy-moustached, twisting one moustache tip with a tiny pot of wax in his other hand, a pocket mirror held by Pip and a comb in his top pocket. A shaving-brush-style dust of halftone dots floats in the air. Plain backstage curtain. Vermilion is the wax pot and Pip's beanie.",
+      "description": "Tight view backstage of an adult man with a bushy moustache twisting one moustache tip upwards with wax from a small tin, looking into a hand mirror held by another adult, a comb in his top pocket. Plain backstage curtain (adults only, no children). Vermilion wax tin. No text, no logos.",
       "famousFor": "The last-minute twirl and wax of a moustache backstage is where a champion look is finished.",
-      "alt": "A cartoon man twists his moustache tip with wax while a small friend holds up a mirror backstage.",
-      "referenceSearch": ["moustache wax styling", "handlebar moustache"]
+      "alt": "A man twists a moustache tip with wax while another holds up a hand mirror backstage",
+      "referenceSearch": [
+        "moustache wax styling",
+        "handlebar moustache"
+      ]
     },
     {
       "title": "Freestyle on parade",
       "kind": "moment",
-      "description": "A cartoon contestant with a freestyle beard sculpted into a tall fan, a sail shape and tiny looped swirls stands under a spotlight shown as simple rays, while judges hold up paddles drawn as plain circles with no numbers and the audience points and laughs warmly. Vermilion is the beard's lowest swirl.",
+      "description": "An adult contestant with a freestyle beard sculpted into a tall fan with looped swirls stands under a spotlight shown as simple rays, while adult judges at a table watch and the adult audience applauds warmly (adults only, no children). Vermilion lowest swirl. No text, no numbers, no logos.",
       "famousFor": "The freestyle category, where beards are sculpted into wild shapes, is the crowd favourite of the contest.",
-      "alt": "A cartoon contestant displays a sculpted freestyle beard on stage while judges hold up paddles and the audience laughs.",
-      "referenceSearch": ["freestyle beard championship", "World Beard Championships"]
+      "alt": "A man with a looped freestyle beard stands in a spotlight as judges and audience applaud",
+      "referenceSearch": [
+        "freestyle beard championship",
+        "World Beard Championships"
+      ]
     },
     {
       "title": "The grooming kit",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: a moustache comb, a small brush, a pot of wax, a pair of curling tongs, a pocket mirror, a pair of small scissors and a ribbon, laid out neatly with small arrows and no lettering. Vermilion is the wax pot.",
+      "description": "Tidy still life on empty paper: a moustache comb, a small beard brush, a tin of moustache wax, a pocket mirror and a pair of small grooming scissors, laid out neatly with no arrows. Vermilion wax tin. No text, no lettering, no logos.",
       "famousFor": "Combs, wax and a mirror are the tools behind every show-stopping beard.",
-      "alt": "A neat illustration of a comb, brush, wax pot, curling tongs, mirror and scissors laid out on plain paper.",
-      "referenceSearch": ["moustache comb wax", "beard grooming tools"]
+      "alt": "A comb, a beard brush, a tin of moustache wax, a pocket mirror and small scissors",
+      "referenceSearch": [
+        "moustache comb wax",
+        "beard grooming tools"
+      ]
     }
   ]
 }

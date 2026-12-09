@@ -1,17 +1,17 @@
 [
   {
-    "slug": "bathtubbing",
-    "words": 1787,
+    "slug": "botaoshi",
+    "words": 1638,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 6,
-    "whStart": 1,
-    "passive": 3,
-    "burst": 0.5263500740415488,
+    "adverbs": 8,
+    "whStart": 0,
+    "passive": 4,
+    "burst": 0.5016613124078192,
     "dupSentences": 0,
-    "score": 1.7314390781494469,
+    "score": 2.537092537092537,
     "flags": []
   }
 ]
