@@ -1,17 +1,17 @@
 [
   {
-    "slug": "carjitsu",
-    "words": 1508,
+    "slug": "coal-carrying",
+    "words": 1598,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 10,
-    "whStart": 1,
-    "passive": 3,
-    "burst": 0.5121666395487572,
+    "adverbs": 8,
+    "whStart": 0,
+    "passive": 2,
+    "burst": 0.5203685953035332,
     "dupSentences": 0,
-    "score": 2.9699269158020796,
+    "score": 2.168752607425949,
     "flags": []
   }
 ]

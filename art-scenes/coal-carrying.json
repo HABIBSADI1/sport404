@@ -4,34 +4,46 @@
     {
       "title": "Up the street with a sack",
       "kind": "hero",
-      "description": "A steep terraced Yorkshire village street with stone houses and a pub sign symbol at the bottom. Four runners (Bram, Pip, Dot, Moss) stagger uphill with black sacks of coal on their shoulders, bent forward, faces red. Spectators lean over the pavement railings with flags. The sacks are black, one runner's vest is vermilion.",
+      "description": "Wide view of a terraced Yorkshire village street on a grey spring day: adult runners in vests hunched under black sacks of coal on their shoulders race uphill towards a tall striped maypole on a green, with adult spectators lining the pavements (adults only, no children). No text, no logos, no race numbers with digits.",
       "famousFor": "Dozens of runners hauling coal sacks uphill through a village is the image of the Gawthorpe race.",
-      "alt": "Cartoon runners carrying sacks of coal on their shoulders up a steep village street while spectators cheer from the pavement.",
-      "referenceSearch": ["World Coal Carrying Championships Gawthorpe", "coal carrying race Yorkshire"]
+      "alt": "Illustration of runners carrying black coal sacks up a village street towards a maypole, with spectators lining the pavements",
+      "referenceSearch": [
+        "World Coal Carrying Championships Gawthorpe",
+        "coal carrying race Yorkshire"
+      ]
     },
     {
       "title": "The sack on the shoulder",
       "kind": "action",
-      "description": "Close view of Bram bending to heave a heavy black coal sack onto his shoulder at the start line, both hands gripping the neck, knees bent, a cloud of coal dust drawn as simple dots. Pip holds the next sack steady. A start line and a few spectators behind a rope. The sack tie is vermilion.",
+      "description": "Tight side view of an adult runner gripping the neck of a heavy black coal sack across the upper back, short quick strides, face straining, on a tarmac road (adults only, no children). No text, no logos, no numbers.",
       "famousFor": "The heave of the 50 kg sack onto the shoulder is the opening test of the race.",
-      "alt": "A cartoon runner heaving a heavy black coal sack onto his shoulder at the start line while a helper steadies another sack.",
-      "referenceSearch": ["coal sack start line race", "Gawthorpe Maypole coal race start"]
+      "alt": "Illustration of a runner gripping a heavy coal sack across the shoulders",
+      "referenceSearch": [
+        "coal sack start line race",
+        "Gawthorpe Maypole coal race start"
+      ]
     },
     {
       "title": "Drop on the hay bales",
       "kind": "moment",
-      "description": "The finish at a village green with a tall maypole with ribbons and a stack of hay bales. Dot, worn out, drops her sack onto the bales with arms thrown up while Moss gives a thumbs-up and a timekeeper in a flat cap holds a stopwatch. Cheering villagers with flags. The maypole ribbons are vermilion.",
+      "description": "An adult runner heaves a black coal sack onto a stack of hay bales at the foot of a maypole on a village green as adult spectators cheer (adults only, no children). No text, no logos, no numbers.",
       "famousFor": "A run only counts when the sack is dropped on the hay bales at the maypole, a fixed ritual finish.",
-      "alt": "Cartoon runner dropping a coal sack on hay bales beside a ribboned maypole while a timekeeper and cheering crowd look on.",
-      "referenceSearch": ["Maypole Green Gawthorpe", "coal carrying finish hay bales"]
+      "alt": "Illustration of a runner dropping a coal sack onto hay bales at the foot of a maypole as the crowd cheers",
+      "referenceSearch": [
+        "Maypole Green Gawthorpe",
+        "coal carrying finish hay bales"
+      ]
     },
     {
       "title": "Sack, scales and flat cap",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: a bulging coal sack tied at the neck, a hand scale, a lump of coal, a pair of thin gloves, a flat cap, a stopwatch and a pair of running shoes. The stopwatch is vermilion. No people, no text.",
+      "description": "Tidy still life on empty paper: a tied hessian sack of coal, a few loose lumps of coal, a pair of thin work gloves, a stopwatch and a hay bale. No text, no lettering, no arrows, no logos.",
       "famousFor": "The weighed sack of coal is the simple prop that gives the race its meaning.",
-      "alt": "Neat illustration of a coal sack, a hand scale, a lump of coal, gloves, a flat cap, running shoes and a vermilion stopwatch.",
-      "referenceSearch": ["sack of coal", "coal lumps sack"]
+      "alt": "Illustration of a hessian sack, lumps of coal, work gloves, a stopwatch and a hay bale",
+      "referenceSearch": [
+        "sack of coal",
+        "coal lumps sack"
+      ]
     }
   ]
 }
