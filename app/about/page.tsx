@@ -30,10 +30,19 @@ export default function AboutPage() {
         We stick to well-established facts, avoid invented statistics, and record the date each guide was last updated.
         If you spot an error, please <Link href="/contact">tell us</Link> and we will fix it.
       </p>
+      <p>
+        Every guide lists the sources it draws on, from event organisers and local news to encyclopaedias. Where
+        sources disagree, we say so rather than pick one quietly.
+      </p>
+      <h2>About the illustrations</h2>
+      <p>
+        The pictures on {site.name} are stylised illustrations made with AI image tools and checked by an editor. They
+        show what a sport looks like, not a specific event or real people, and contain no logos or brands.
+      </p>
       <h2>Who writes it</h2>
       <p>
-        Guides are written and edited by the {editors.name}, a small team of writers and amateur players. Many of the
-        sports here are ones we have tried ourselves, usually badly.
+        Guides are written and edited by the {editors.name}, who check every guide against its sources before it
+        goes live.
       </p>
       <h2>How the site is funded</h2>
       <p>
