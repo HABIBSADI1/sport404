@@ -1,17 +1,17 @@
 [
   {
-    "slug": "duck-racing",
-    "words": 1665,
+    "slug": "egg-and-spoon-race",
+    "words": 1541,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 9,
+    "adverbs": 10,
     "whStart": 0,
-    "passive": 5,
-    "burst": 0.5129809364590221,
+    "passive": 2,
+    "burst": 0.5186834099983603,
     "dupSentences": 0,
-    "score": 2.85443338074917,
+    "score": 2.656924716193589,
     "flags": []
   }
 ]
