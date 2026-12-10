@@ -1,17 +1,17 @@
 [
   {
-    "slug": "outhouse-racing",
-    "words": 1641,
+    "slug": "pie-eating",
+    "words": 1504,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 7,
+    "adverbs": 11,
     "whStart": 0,
-    "passive": 1,
-    "burst": 0.5072592729682239,
+    "passive": 6,
+    "burst": 0.5297315788466836,
     "dupSentences": 0,
-    "score": 1.659992455239256,
+    "score": 3.8497079682937003,
     "flags": []
   }
 ]

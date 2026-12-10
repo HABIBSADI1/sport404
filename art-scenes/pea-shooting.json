@@ -4,34 +4,46 @@
     {
       "title": "Village green showdown",
       "kind": "hero",
-      "description": "A cheerful English village green with a pond, a pub and bunting. A row of cartoon shooters, including Pip, Dot and Bram, lean toward a putty-covered round target on a stand, each holding a thin tube to the lips, tiny dried peas flying in dotted lines. Spectators sit on hay bales. The target's centre is vermilion.",
+      "description": "Wide view of an English village green in summer with a white marquee, an adult man aiming a short peashooter tube at a round putty-covered target on a stand, adult spectators and bunting (adults only). No text, no logos, no flags.",
       "famousFor": "Contestants on a village green blowing peas at a putty target is the quirky heart of the championship.",
-      "alt": "Cartoon shooters blow peas through tubes at a round target on a village green while spectators watch.",
-      "referenceSearch": ["World Pea Shooting Championships Witcham", "Witcham village green"]
+      "alt": "A man aims a peashooter at a putty target on a village green beside a marquee",
+      "referenceSearch": [
+        "World Pea Shooting Championships Witcham",
+        "Witcham village green"
+      ]
     },
     {
       "title": "Take aim",
       "kind": "action",
-      "description": "Close view of Dot kneeling with a tube held to her lips, one eye squinting, a pea mid-flight in a dotted path to a target ring of putty with a few peas stuck in it. Judges with clipboards crouch near the target. The ring centre is vermilion.",
+      "description": "Close side view of an adult woman blowing through a short plain peashooter, cheeks puffed, a dried pea flying toward a target (adults only). No text, no logos.",
       "famousFor": "Taking aim and blowing a pea at a target twelve feet away is the one move of the sport.",
-      "alt": "A cartoon character blows a pea through a tube at a putty target while judges look on.",
-      "referenceSearch": ["pea shooting competition", "peashooter target putty"]
+      "alt": "A woman blows a dried pea through a short peashooter toward a ringed target",
+      "referenceSearch": [
+        "pea shooting competition",
+        "peashooter target putty"
+      ]
     },
     {
       "title": "Pea inspection",
       "kind": "moment",
-      "description": "A judges' table on the green: Moss, with round glasses, inspects a single pea through a magnifying glass while a bag of dried peas sits beside a tiny scoreboard of dots. Bunting overhead and a tiny crowd. A vermilion rosette sits on the table.",
+      "description": "Close view of a round target with three coloured rings covered in grey putty, several dried green peas stuck in it, an adult judge's hand pointing (adults only). No text, no numbers, no logos.",
       "famousFor": "Judges inspecting each pea to stop cheating is the formal comedy of the championship.",
-      "alt": "A cartoon judge studies a single pea through a magnifying glass at a table with a bag of dried peas.",
-      "referenceSearch": ["Witcham pea shooting judges", "dried peas bag"]
+      "alt": "A judge points at dried peas stuck in the putty of a ringed target",
+      "referenceSearch": [
+        "Witcham pea shooting judges",
+        "dried peas bag"
+      ]
     },
     {
       "title": "Shooter's kit",
       "kind": "detail",
-      "description": "A field-guide still life on empty paper: a plain tube peashooter, a laser-sight shooter, a paper bag of dried peas, a putty-covered round target board, a small pot of putty and a ribbon. Neatly arranged with arrows only (no lettering). Vermilion target centre.",
+      "description": "Still life on a wooden table: several short peashooter tubes, one with a small sight, a paper bag spilling dried green peas and a small engraved shield without text. No text, no logos.",
       "famousFor": "A plain tube and a bag of dried peas are all a shooter needs.",
-      "alt": "A tidy illustration of a tube peashooter, a sighted shooter, a bag of peas, a putty target and a ribbon.",
-      "referenceSearch": ["peashooter", "dried peas"]
+      "alt": "Peashooter tubes, one with a sight, a bag of dried peas and a blank shield",
+      "referenceSearch": [
+        "peashooter",
+        "dried peas"
+      ]
     }
   ]
 }

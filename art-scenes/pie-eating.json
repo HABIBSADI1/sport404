@@ -4,34 +4,46 @@
     {
       "title": "Pie-eating line-up",
       "kind": "hero",
-      "description": "A cheerful hall with a long table: a row of eager cartoon contestants, including Bram, Pip and Dot, each with a small round pie in front of them and a napkin tucked in. A referee holds a stopwatch, tiny spectators crowd behind a rope and bunting hangs overhead. The pies' crusts are vermilion.",
+      "description": "Wide view inside a cosy English pub: adult contestants at a long table each eating a single round meat pie as fast as possible, an adult timer holding a stopwatch, adult crowd cheering (adults only). No signs with text, no logos, no brands.",
       "famousFor": "A row of contestants at a long table with one pie each, waiting for the starting signal, is the classic image.",
-      "alt": "Cartoon contestants sit in a row at a long table, each with a pie, while a referee holds a stopwatch.",
-      "referenceSearch": ["World Pie Eating Championship Wigan", "pie eating contest"]
+      "alt": "Contestants sit at a long pub table with one pie each as a timer and crowd cheer",
+      "referenceSearch": [
+        "World Pie Eating Championship Wigan",
+        "pie eating contest"
+      ]
     },
     {
       "title": "Tuck in",
       "kind": "action",
-      "description": "Close view of Bram with his bushy moustache diving face-first into a meat pie with crumbs flying, gravy on his chin, the stopwatch at the edge. Dot cheers on one side and Pip counts down with his fingers. The pie crust is vermilion.",
+      "description": "Close view of an adult man biting into a round golden meat and potato pie, crumbs flying, a stopwatch in the foreground (adults only). No text, no logos.",
       "famousFor": "The race to finish one pie as fast as possible is the whole contest.",
-      "alt": "A cartoon character with a moustache dives into a pie with crumbs flying while friends cheer.",
-      "referenceSearch": ["pie eating contest", "Wigan pie eating"]
+      "alt": "A man bites into a meat and potato pie, crumbs flying, beside a stopwatch",
+      "referenceSearch": [
+        "pie eating contest",
+        "Wigan pie eating"
+      ]
     },
     {
       "title": "Empty plate",
       "kind": "moment",
-      "description": "The winning moment: a cartoon contestant with arms raised and crumbs on his chin sits behind a completely empty plate, the referee pointing at a clean plate and a stopwatch, confetti floating down and a trophy shaped like a pie on the table. The trophy is vermilion.",
+      "description": "Close view of a single round meat and potato pie on a plain plate beside a ruler showing its size and a stopwatch. No text, no numbers, no logos.",
       "famousFor": "The empty plate held up to the judge is the proof of a finished pie.",
-      "alt": "A cartoon winner raises his arms behind a clean plate as a referee points at a stopwatch and confetti falls.",
-      "referenceSearch": ["Wigan pie eating championship winner", "pie eating competition"]
+      "alt": "A single round meat and potato pie on a plate with a ruler and a stopwatch",
+      "referenceSearch": [
+        "Wigan pie eating championship winner",
+        "pie eating competition"
+      ]
     },
     {
       "title": "Pie table kit",
       "kind": "detail",
-      "description": "A field-guide still life on empty paper: a round meat and potato pie with a cut slice, a napkin, a fork, a stopwatch, a glass of water and a pie-shaped trophy. Neatly arranged with arrows only (no lettering). Vermilion trophy.",
+      "description": "Still life on a pub table: a small trophy cup, a stack of round meat pies, a glass of water and a stopwatch. No text, no logos, no brands.",
       "famousFor": "A single pie, a napkin and a stopwatch are all the contest needs.",
-      "alt": "A tidy illustration of a pie with a slice cut out, a napkin, a fork, a stopwatch, a glass and a trophy.",
-      "referenceSearch": ["meat and potato pie", "stopwatch"]
+      "alt": "A trophy cup, a plate of meat pies, a glass of water and a stopwatch on a table",
+      "referenceSearch": [
+        "meat and potato pie",
+        "stopwatch"
+      ]
     }
   ]
 }

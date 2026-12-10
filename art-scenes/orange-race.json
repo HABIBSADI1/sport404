@@ -4,34 +4,46 @@
     {
       "title": "Down Fore Street",
       "kind": "hero",
-      "description": "Wide view down a steep old English high street of crooked timbered houses, a clock tower arch at the top. A crowd of runners in summer clothes, including Pip, Dot and Moss, chase bouncing oranges down the hill, tiny spectators leaning from windows and the kerb. Bunting overhead. The oranges are vermilion.",
+      "description": "Wide view of a steep English market-town high street lined with old shopfronts and a medieval arch, adult runners in summer clothes chasing and kicking oranges down the hill while adult spectators line the pavements (adults only). No signs with text, no logos.",
       "famousFor": "A pack of runners kicking and chasing oranges down a steep Devon street is the image of the race.",
-      "alt": "Cartoon runners chase bouncing oranges down a steep old street lined with timbered houses and spectators.",
-      "referenceSearch": ["Totnes Orange Race", "Totnes Fore Street"]
+      "alt": "Runners chase oranges down a steep town street below an old stone arch as crowds watch",
+      "referenceSearch": [
+        "Totnes Orange Race",
+        "Totnes Fore Street"
+      ]
     },
     {
       "title": "Kick and run",
       "kind": "action",
-      "description": "Close view of Pip mid-stride kicking a vermilion orange down the cobbled slope, arms out for balance, while Dot scoops an orange with both hands beside him. A squished orange splat marks the road behind. A finishing line drawn across the street ahead.",
+      "description": "Close view of an adult runner mid-kick sending an orange bouncing down a steep cobbled street, juice splashing, other adult runners behind (adults only). No text, no logos.",
       "famousFor": "Kicking or throwing the orange ahead while sprinting downhill is the decisive move.",
-      "alt": "Cartoon runners kick and scoop oranges down a cobbled street toward a finish line.",
-      "referenceSearch": ["Totnes Orange Race runners", "Totnes Elizabethan Society"]
+      "alt": "A runner kicks an orange down a cobbled street with other runners close behind",
+      "referenceSearch": [
+        "Totnes Orange Race runners",
+        "Totnes Elizabethan Society"
+      ]
     },
     {
       "title": "Drake's tumbling oranges",
       "kind": "moment",
-      "description": "A legend scene: a cartoon sailor-hat character with a pointed beard stands beside a cart of oranges tipping over, fruit rolling down the old street while onlookers stoop to catch it. Timbered houses and a gull on a roof. The oranges are vermilion.",
+      "description": "A finish line at the bottom of a steep street: an adult runner crosses holding a squashed orange, pulp and peel on the road (adults only). No text, no logos.",
       "famousFor": "The race recalls a legend about a famous sailor and a spilled load of oranges on the street.",
-      "alt": "A cartoon character in a sailor's hat watches a cart tip as oranges roll down an old street.",
-      "referenceSearch": ["Totnes Devon historic street", "Totnes Elizabethan costume"]
+      "alt": "A runner crosses the finish line on a street strewn with burst oranges",
+      "referenceSearch": [
+        "Totnes Devon historic street",
+        "Totnes Elizabethan costume"
+      ]
     },
     {
       "title": "Orange race kit",
       "kind": "detail",
-      "description": "A field-guide still life on empty paper: a pile of oranges, one squashed, a basket, a pair of running shoes, a finish ribbon, a starting whistle and a tiny medal. Neatly arranged with arrows only (no lettering). Vermilion oranges.",
+      "description": "Still life on old paving stones: a basket of oranges, one split open, a Tudor-style feathered cap and a small brass trophy. No text, no logos.",
       "famousFor": "A basket of oranges is all the race needs.",
-      "alt": "A tidy illustration of oranges, a basket, running shoes, a ribbon, a whistle and a medal.",
-      "referenceSearch": ["oranges basket", "running shoes"]
+      "alt": "A basket of oranges, a halved orange, a feathered Tudor cap and a small trophy",
+      "referenceSearch": [
+        "oranges basket",
+        "running shoes"
+      ]
     }
   ]
 }
