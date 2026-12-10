@@ -1,17 +1,19 @@
 [
   {
-    "slug": "luge",
-    "words": 1561,
+    "slug": "milk-carton-regatta",
+    "words": 1505,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
-    "binary": 0,
-    "adverbs": 0,
-    "whStart": 0,
-    "passive": 0,
-    "burst": 0.5885649691124499,
+    "binary": 1,
+    "adverbs": 5,
+    "whStart": 2,
+    "passive": 3,
+    "burst": 0.5040496335298479,
     "dupSentences": 0,
-    "score": 0,
-    "flags": []
+    "score": 4.830311278335936,
+    "flags": [
+      "contrast x1"
+    ]
   }
 ]

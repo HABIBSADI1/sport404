@@ -4,34 +4,46 @@
     {
       "title": "Knuckle down at the ring",
       "kind": "hero",
-      "description": "Outdoor pub garden: a raised sand-covered circle with small glass marbles arranged in a cross inside it. Pip and Dot kneel at the edge flicking shooters, Bram with a bushy moustache watches, a few tiny spectators crowd around, and a country pub with a hanging sign shown as a simple symbol sits behind. Vermilion shooter marble.",
+      "description": "Wide view outside an English country pub on a spring day: adult players kneel around a raised round concrete ring covered in sand, flicking marbles, adult spectators in coats watching (adults only). No pub sign text, no text, no logos.",
       "famousFor": "Kneeling players around a sand ring at a Sussex pub on Good Friday is the classic marbles championship scene.",
-      "alt": "Cartoon players kneel around a sandy ring of marbles outside a country pub while spectators watch.",
-      "referenceSearch": ["British and World Marbles Championship Tinsley Green", "Greyhound pub Tinsley Green marbles"]
+      "alt": "Players kneel round a sanded concrete ring outside a country pub as spectators watch",
+      "referenceSearch": [
+        "British and World Marbles Championship Tinsley Green",
+        "Greyhound pub Tinsley Green marbles"
+      ]
     },
     {
       "title": "The thumb flick",
       "kind": "action",
-      "description": "Extreme close-up: a small hand with knuckle on the sand flicks a large shooter with the thumb toward a cluster of small marbles, which scatter outward across the ring in a burst. Tiny motion lines show the line of the shot. The shooter is vermilion.",
+      "description": "Close view of an adult hand knuckled down on sand, thumb flicking a large glass shooter marble towards a cluster of small marbles (adults only). No text, no logos.",
       "famousFor": "The knuckle-down thumb flick that scatters the target marbles is the key move of the game.",
-      "alt": "A cartoon hand flicks a large marble with the thumb into a cluster of small marbles that scatter across sand.",
-      "referenceSearch": ["marbles knuckle down shooter", "ring taw marbles"]
+      "alt": "A hand knuckled down on sand flicks a shooter marble towards a group of targets",
+      "referenceSearch": [
+        "marbles knuckle down shooter",
+        "ring taw marbles"
+      ]
     },
     {
       "title": "Good Friday at Tinsley Green",
       "kind": "moment",
-      "description": "A festive garden scene: teams of six in matching scarves kneel at the ring while a referee measures, bunting hangs across the pub garden, and a tiny trophy sits on a table. Moss, tall in round glasses, peers over the shoulders. Vermilion bunting.",
+      "description": "Overhead view of a sand-covered ring with many small glass marbles clustered in the centre and an adult player's shooter marble at the edge, a referee's shoes nearby (adults only). No text, no logos.",
       "famousFor": "The Good Friday tournament at one Sussex pub has been staged since 1932.",
-      "alt": "Cartoon teams kneel at a marbles ring under bunting in a pub garden while a referee measures a shot.",
-      "referenceSearch": ["Tinsley Green marbles Good Friday", "marbles championship Sussex"]
+      "alt": "Overhead view of a sand ring with a cluster of marbles as a player lines up a shot",
+      "referenceSearch": [
+        "Tinsley Green marbles Good Friday",
+        "marbles championship Sussex"
+      ]
     },
     {
       "title": "Marble kit",
       "kind": "detail",
-      "description": "A field-guide still life on empty paper: a ring plan with a cross of small marbles, a large tolley shooter, a small drawstring bag of glass marbles, a knee pad, a chalk line and a trophy. Neatly arranged with arrows only (no lettering). Vermilion tolley.",
+      "description": "Still life on a plain background: a cloth bag spilling colourful glass marbles, one larger shooter marble and a knee pad. No text, no logos.",
       "famousFor": "Small glass target marbles and a bigger tolley are the essentials of ring taw.",
-      "alt": "A tidy illustration of a marble ring plan, glass marbles, a large shooter, a pouch, a knee pad and a trophy.",
-      "referenceSearch": ["glass marbles", "marbles ring taw tolley"]
+      "alt": "A cloth bag spilling glass marbles beside a larger shooter and a knee pad",
+      "referenceSearch": [
+        "glass marbles",
+        "marbles ring taw tolley"
+      ]
     }
   ]
 }

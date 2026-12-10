@@ -4,34 +4,46 @@
     {
       "title": "The silent hall",
       "kind": "hero",
-      "description": "Wide view of a bright hall with rows of small desks, each with a competitor in sound-reducing earmuffs bent over a pile of sheets or a deck of cards. Pip, Dot, Moss and Bram sit among a dozen tiny competitors, a big wall clock and judges pacing the aisles. A vermilion timer sits on the front desk.",
+      "description": "Wide view of a quiet competition hall: rows of adult competitors at desks studying decks of cards and printed sheets of numbers, wearing ear defenders, an adult arbiter walking between rows (adults only). No readable text, no logos.",
       "famousFor": "Rows of silent, earmuffed competitors racing the clock is the unmistakable look of a memory championship.",
-      "alt": "Cartoon competitors in earmuffs sit at rows of desks memorising sheets and cards under a large clock.",
-      "referenceSearch": ["World Memory Championships", "memory championship competitors"]
+      "alt": "Competitors in ear defenders study decks of cards at desks as an arbiter walks past",
+      "referenceSearch": [
+        "World Memory Championships",
+        "memory championship competitors"
+      ]
     },
     {
       "title": "Speed cards",
       "kind": "action",
-      "description": "Close view of Pip at a desk flipping through a fanned deck of playing cards at high speed, a thought bubble above him containing a little memory palace of rooms with objects (images only, no letters). A stopwatch ticks beside him. The cards' suit symbols are vermilion.",
+      "description": "Close view of an adult competitor wearing ear defenders flicking through a deck of playing cards against a stopwatch (adults only). No readable text, no logos.",
       "famousFor": "Memorising a shuffled deck in seconds by turning cards into images is the best-known memory feat.",
-      "alt": "A cartoon character flips through a deck of cards with a thought bubble showing a memory palace of rooms.",
-      "referenceSearch": ["memory sport speed cards", "playing cards deck shuffled"]
+      "alt": "A competitor in ear defenders flicks through a deck of cards against a stopwatch",
+      "referenceSearch": [
+        "memory sport speed cards",
+        "playing cards deck shuffled"
+      ]
     },
     {
       "title": "The memory palace",
       "kind": "moment",
-      "description": "A cutaway of a cosy house in cartoon style: in every room an odd object stands on a path (a giant playing card, a stack of coins, a banana), with Dot walking the route and pointing at each. A vermilion arrow traces the route from room to room.",
+      "description": "An adult competitor at a desk laying out a second deck of cards in order from memory while an adult arbiter checks against a reference deck (adults only). No readable text, no logos.",
       "famousFor": "The memory palace, walking a mental route of vivid images, is the technique every memory athlete is known for.",
-      "alt": "A cartoon cutaway of a house where a character walks from room to room past odd objects, following an arrow.",
-      "referenceSearch": ["method of loci memory palace", "memory athlete training"]
+      "alt": "A competitor lays out a deck in order from memory as an arbiter checks the cards",
+      "referenceSearch": [
+        "method of loci memory palace",
+        "memory athlete training"
+      ]
     },
     {
       "title": "Memory tools",
       "kind": "detail",
-      "description": "A field-guide still life on empty paper: a deck of playing cards, a printed sheet of digit rows, a stopwatch, sound-reducing earmuffs, a pencil and a recall sheet. Neatly arranged with arrows only (no lettering). Vermilion stopwatch.",
+      "description": "Still life on a plain background: a deck of playing cards fanned out, a stopwatch, ear defenders and a pencil on blank paper. No text, no logos.",
       "famousFor": "Cards, digit sheets, a timer and earmuffs are the gear of every memory discipline.",
-      "alt": "A tidy illustration of playing cards, a digit sheet, a stopwatch, earmuffs, a pencil and a recall sheet.",
-      "referenceSearch": ["ear defenders", "playing cards"]
+      "alt": "Playing cards, a stopwatch, ear defenders and a pencil on a blank notepad",
+      "referenceSearch": [
+        "ear defenders",
+        "playing cards"
+      ]
     }
   ]
 }
