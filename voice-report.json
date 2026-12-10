@@ -1,17 +1,19 @@
 [
   {
-    "slug": "egg-and-spoon-race",
-    "words": 1541,
+    "slug": "finger-wrestling",
+    "words": 1501,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 10,
-    "whStart": 0,
-    "passive": 2,
-    "burst": 0.5186834099983603,
+    "adverbs": 17,
+    "whStart": 2,
+    "passive": 1,
+    "burst": 0.5570990593676881,
     "dupSentences": 0,
-    "score": 2.656924716193589,
-    "flags": []
+    "score": 4.007819076687893,
+    "flags": [
+      "adverbs 11/1k"
+    ]
   }
 ]

@@ -4,34 +4,46 @@
     {
       "title": "Pulling across the table",
       "kind": "hero",
-      "description": "A Bavarian festival tent with wooden beams and flags. In the middle a low table with a leather loop where Bram and Pip sit on stools in leather shorts and embroidered braces, each with a middle finger hooked in the strap, leaning back and straining. A referee Moss stands by, a cheering crowd in alpine hats. The strap is vermilion.",
+      "description": "A wooden festival hall with beams and plain flags: two adult men in lederhosen sit on stools across a heavy wooden table, middle fingers hooked into a short leather strap, leaning back hard, a referee and spectators watching (adults only). No text, no lettering on flags, no logos.",
       "famousFor": "Two men in lederhosen hooked by one finger across a table is the picture of Fingerhakeln.",
-      "alt": "Cartoon men in lederhosen seated at a table, middle fingers hooked in a leather strap, pulling while a referee and crowd watch.",
-      "referenceSearch": ["Fingerhakeln", "finger wrestling Bavaria"]
+      "alt": "Two men in lederhosen pull a leather strap across a wooden table as a referee and onlookers watch",
+      "referenceSearch": [
+        "Fingerhakeln",
+        "finger wrestling Bavaria"
+      ]
     },
     {
       "title": "Over the line",
       "kind": "action",
-      "description": "Close view of two hands hooked in a short strap on the table, one wrist drawn forward past a painted centre line, the puller's shoulders heaving, the other's feet planted on stool rungs. Dotted strain lines. A tiny tear drop of effort. The strap is vermilion.",
+      "description": "Close view of two hands on a wooden table, middle fingers hooked into a short leather loop, one hand being drawn over a painted centre line, the free hands gripping the table edge (adults only). No text, no logos.",
       "famousFor": "The decisive instant when one puller is dragged across the centre line decides the bout.",
-      "alt": "Cartoon hands hooked in a strap with one pulled across a table's centre line while the other braces.",
-      "referenceSearch": ["Fingerhakeln table strap", "Fingerhakeln Meisterschaft"]
+      "alt": "Two hands hooked in a short leather strap over a table's painted centre line",
+      "referenceSearch": [
+        "Fingerhakeln table strap",
+        "Fingerhakeln Meisterschaft"
+      ]
     },
     {
       "title": "The champion in lederhosen",
       "kind": "moment",
-      "description": "A village hall with flags and wooden beams. Dot stands on a stool, fist raised, holding a small wooden trophy with a vermilion ribbon while a line of seated pullers clap. A brass band blows in the corner and Bram dabs his face with a handkerchief. Hats with feathers. No text.",
+      "description": "The moment of victory: one adult puller flies backwards off his stool into the arms of a catcher sitting behind him while the opponent lurches forward over the table (adults only). No text, no logos.",
       "famousFor": "The champions of the German Fingerhakeln championship are honoured in full traditional dress.",
-      "alt": "Cartoon champion in traditional dress holding up a trophy on a stool while other pullers clap and a brass band plays.",
-      "referenceSearch": ["Fingerhakeln champion", "Bavarian Fingerhakeln competition"]
+      "alt": "A puller flies backwards off his stool into a catcher's arms as the bout ends",
+      "referenceSearch": [
+        "Fingerhakeln champion",
+        "Bavarian Fingerhakeln competition"
+      ]
     },
     {
       "title": "Strap, table and stool",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: a short leather loop, a small wooden table, two square stools, embroidered braces, a feathered hat and a small trophy. The leather loop is vermilion. No people, no text.",
+      "description": "Tidy still life on empty paper: a short leather strap loop, a small pot of chalk, a square wooden stool, embroidered braces and a felt hat. No text, no lettering, no logos.",
       "famousFor": "The standard table and small leather loop are all that the strength contest needs.",
-      "alt": "Neat illustration of a leather loop, a small table, two stools, braces, a feathered hat and a trophy.",
-      "referenceSearch": ["lederhosen braces", "Bavarian traditional hat"]
+      "alt": "A leather strap, a pot of chalk, a wooden stool, embroidered braces and a felt hat",
+      "referenceSearch": [
+        "lederhosen braces",
+        "Bavarian traditional hat"
+      ]
     }
   ]
 }

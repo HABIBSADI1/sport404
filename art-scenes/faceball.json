@@ -4,34 +4,46 @@
     {
       "title": "Showdown in the break room",
       "kind": "hero",
-      "description": "A bright open-plan office with desks, plants and a whiteboard. Two chairs face each other across the floor. Pip sits on one holding a little beach ball, Dot sits on the other, eyes shut tight and chin up, bracing. Moss in glasses referees with a clipboard, Bram and colleagues in lanyards crowd around with phones. The ball is vermilion.",
+      "description": "A bright open-plan office with desks and plants: two adult colleagues sit on plain chairs facing each other about three metres apart; the one on the left lobs a single small pink beach ball through the air towards the other, who sits perfectly still with hands on knees and face clearly visible, coworkers laughing in the background (adults only). Exactly one ball. No text on screens or walls, no logos.",
       "famousFor": "Two workers seated across from each other, one throwing a ball at the other's face, is the image of the office craze.",
-      "alt": "Cartoon office with two chairs facing each other, one worker holding a beach ball and the other bracing while colleagues watch.",
-      "referenceSearch": ["office game two chairs ball", "beach ball office"]
+      "alt": "Two colleagues on chairs in an open-plan office, one lobbing a pink beach ball at the other as coworkers laugh",
+      "referenceSearch": [
+        "office game two chairs ball",
+        "beach ball office"
+      ]
     },
     {
       "title": "No flinching",
       "kind": "action",
-      "description": "Tight view of the throw: a small beach ball flies through the air toward Dot's face, motion lines behind it, Dot sitting rigid and unblinking with a tiny determined smile. A few hairs flutter. Pip's wind-up arm is visible at the edge. The ball is vermilion.",
+      "description": "Side view: two adults both SEATED on plain chairs facing each other a few metres apart; the seated thrower's arm is just extended and a single small blue beach ball floats towards the other seated adult's face, who sits perfectly still with eyes open (adults only). No text, no logos.",
       "famousFor": "The target must not flinch, making the game a test of nerve as well as aim.",
-      "alt": "A small beach ball flies toward a cartoon person who sits rigid and calm in a chair without flinching.",
-      "referenceSearch": ["beach ball thrown", "chair office meeting room"]
+      "alt": "Two seated players face each other as a blue beach ball floats towards one face",
+      "referenceSearch": [
+        "beach ball thrown",
+        "chair office meeting room"
+      ]
     },
     {
       "title": "Boardroom bounce",
       "kind": "moment",
-      "description": "A glossy boardroom with a long table, a glass wall and a city skyline. Two executives in suits, Bram and Moss, sit on chairs a few metres apart for a faceball match while colleagues crowd at the glass door, laughing and filming. A small trophy on the table. The ball is vermilion.",
+      "description": "A glass-walled meeting room: an adult in business clothes sits calmly on a chair as a soft beach ball bounces off their nose, colleagues in suits waiting their turn and grinning (adults only). No text, no logos.",
       "famousFor": "The game spread from a start-up office to the boardroom of a major internet company.",
-      "alt": "Cartoon executives playing the chair-and-ball game in a boardroom while colleagues laugh at the glass door.",
-      "referenceSearch": ["boardroom meeting room", "office break room"]
+      "alt": "A seated man in a suit takes a beach ball to the face as colleagues queue to play",
+      "referenceSearch": [
+        "boardroom meeting room",
+        "office break room"
+      ]
     },
     {
       "title": "Two chairs and a ball",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: two folding chairs facing each other a few metres apart with a small inflatable ball between them, a simple score tally drawn as strokes on a notepad, a pencil and a coffee mug. The ball is vermilion. No people, no text.",
+      "description": "Tidy still life on empty paper: two plain office chairs facing each other with a small pink and a small blue inflatable beach ball between them and a tape measure. No text, no lettering, no logos.",
       "famousFor": "Two chairs and a light ball are all the kit the office game needs.",
-      "alt": "Neat illustration of two chairs facing each other, a vermilion inflatable ball, a tally pad, a pencil and a mug.",
-      "referenceSearch": ["inflatable beach ball", "folding chair"]
+      "alt": "Two office chairs, a pink and a blue beach ball and a tape measure",
+      "referenceSearch": [
+        "inflatable beach ball",
+        "folding chair"
+      ]
     }
   ]
 }

@@ -72,20 +72,24 @@
   ],
   "fencing": [
     {
+      "file": "fencing.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
       "file": "fencing-2.webp",
       "scene": 2,
-      "title": "File:Romania v France EFS 2013 Fencing WCH t163933.jpg",
-      "author": "Marie-Lan Nguyen",
-      "license": "CC BY 3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Romania_v_France_EFS_2013_Fencing_WCH_t163933.jpg"
+      "author": "Sport 404 illustration"
     },
     {
       "file": "fencing-3.webp",
       "scene": 3,
-      "title": "File:Kovalev v Szilagyi 2013 Fencing WCH SMS-IN t195240.jpg",
-      "author": "Marie-Lan Nguyen",
-      "license": "CC BY 3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Kovalev_v_Szilagyi_2013_Fencing_WCH_SMS-IN_t195240.jpg"
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "fencing-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
     }
   ],
   "sepak-takraw": [
@@ -1624,6 +1628,50 @@
     },
     {
       "file": "extreme-ironing-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
+  ],
+  "faceball": [
+    {
+      "file": "faceball.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "faceball-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "faceball-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "faceball-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
+  ],
+  "finger-wrestling": [
+    {
+      "file": "finger-wrestling.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "finger-wrestling-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "finger-wrestling-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "finger-wrestling-4.webp",
       "scene": 4,
       "author": "Sport 404 illustration"
     }
