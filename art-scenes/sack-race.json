@@ -4,34 +4,46 @@
     {
       "title": "Hopping across the sports day field",
       "kind": "hero",
-      "description": "Wide village green on a sunny sports day with bunting of plain triangles and a finish tape. Pip, Dot, Bram and Moss hop side by side, each with both legs inside burlap sacks held up at the waist, some tumbling. Cheering parents on picnic blankets and a tent in the distance. Pip's vermilion beanie and one vermilion sack are the key colour.",
+      "description": "Wide view of a village fete on a sunny grass field with bunting without lettering. A row of adult racers hop in hessian sacks held up to the waist towards a finish tape held by two adults, with adult spectators clapping along a rope line. No text, no numbers, no logos. Vermilion finish tape is the key colour.",
       "famousFor": "A line of children and adults hopping in sacks is the most nostalgic image of a village sports day.",
-      "alt": "Cartoon runners hop in sacks across a village green while spectators on blankets cheer.",
-      "referenceSearch": ["sack race", "sack race sports day"]
+      "alt": "Illustration of adults hopping in hessian sacks towards a finish tape at a fete",
+      "referenceSearch": [
+        "sack race",
+        "sack race sports day"
+      ]
     },
     {
       "title": "The big hop",
       "kind": "action",
-      "description": "Close view of Dot in a vermilion sack, mid-air with both feet off the ground, hands gripping the sack's top, ponytail flying, dust puffs underneath, with Pip tipping over beside her. Grass and a tape line.",
+      "description": "Close view of one adult racer mid-hop in a hessian sack, both feet together inside, knees bent, hands gripping the top edge at the hips, grass flying. Plain clothes. No text, no numbers, no logos. Vermilion shirt is the key colour.",
       "famousFor": "The two-footed bounding leap is the whole technique of a sack race.",
-      "alt": "A cartoon girl leaps forward in a red sack while a friend tumbles beside her.",
-      "referenceSearch": ["sack race jump", "sack racing competition"]
+      "alt": "Illustration of a racer mid-hop in a sack, gripping its top edge at the hips",
+      "referenceSearch": [
+        "sack race jump",
+        "sack racing competition"
+      ]
     },
     {
       "title": "Across the line",
       "kind": "moment",
-      "description": "The finish line with Bram in a sack falling forward through the tape, arms outstretched, while Moss and Pip tumble behind in a heap of sacks. A parent with a stopwatch cheers. A small ribbon rosette lies ready. Vermilion finish tape is the key colour.",
+      "description": "An adult racer tumbling sideways onto soft grass in a sack while two other adults hop past, laughing, cartoon dust puffs, finish line ahead. Plain clothes. No text, no numbers, no logos. Vermilion sack trim is the key colour.",
       "famousFor": "A messy tumble across the tape captures the joy of the classic sports-day finish.",
-      "alt": "A cartoon man in a sack falls forward across a finish tape while others tumble behind.",
-      "referenceSearch": ["sack race finish line", "sports day race village fete"]
+      "alt": "Illustration of a sack racer tumbling onto the grass as two others hop past",
+      "referenceSearch": [
+        "sack race finish line",
+        "sports day race village fete"
+      ]
     },
     {
       "title": "Sacks and markers",
       "kind": "detail",
-      "description": "A tidy still life on empty paper: a stack of burlap sacks, a pillowcase, start and finish cones, a rolled ribbon tape and a ribbon rosette. No people, no text, small arrows. Vermilion cones and rosette are the key colour.",
+      "description": "A still life on a plain background: a folded hessian sack, two traffic cones and a rolled finish tape. No people. No text, no numbers, no logos. Vermilion tape is the key colour.",
       "famousFor": "A few sacks and cones are all the equipment this timeless game needs.",
-      "alt": "Neat illustration of folded sacks, cones, a finish tape and a rosette.",
-      "referenceSearch": ["burlap sacks", "sports day equipment cones"]
+      "alt": "Illustration of a folded hessian sack, two cones and a roll of finish tape",
+      "referenceSearch": [
+        "burlap sacks",
+        "sports day equipment cones"
+      ]
     }
   ]
 }

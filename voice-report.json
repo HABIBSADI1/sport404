@@ -1,17 +1,17 @@
 [
   {
-    "slug": "rossall-hockey",
-    "words": 1630,
+    "slug": "sitting-volleyball",
+    "words": 1514,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 14,
-    "whStart": 2,
-    "passive": 5,
-    "burst": 0.5239275871257458,
+    "adverbs": 3,
+    "whStart": 0,
+    "passive": 7,
+    "burst": 0.5030045930158963,
     "dupSentences": 0,
-    "score": 4.025776382745994,
+    "score": 2.1822411119407272,
     "flags": []
   }
 ]

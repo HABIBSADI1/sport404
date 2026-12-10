@@ -4,34 +4,46 @@
     {
       "title": "The block at the low net",
       "kind": "hero",
-      "description": "Wide view of an indoor court with a low net. Cartoon players Pip, Dot and Moss sit on the floor on one side, their arms stretched high above the net in a block, while Bram on the other side fires the ball down in a hard hit. Motion lines show the ball. A small crowd waves simple flags behind the barrier. Plain kit, no logos.",
+      "description": "Side view of an indoor sports hall with a very low net hung barely above the seated players heads, across a small court. Adult players sit on the floor facing the net on both sides: one seated player hits the ball over while two seated opponents reach up to block, hands just above the net tape. Plain kit, no numbers. One player has a prosthetic leg, shown respectfully. No text, no logos. Vermilion ball stripe is the key colour.",
       "famousFor": "Seated players blocking at a low net, arms stretched high, is the picture of the sport.",
-      "alt": "Cartoon players sit on a court floor stretching their arms over a low net to block a volleyball hit from the other side.",
-      "referenceSearch": ["sitting volleyball Paralympic", "sitting volleyball match"]
+      "alt": "Illustration of seated players blocking a hit at a low sitting volleyball net",
+      "referenceSearch": [
+        "sitting volleyball Paralympic",
+        "sitting volleyball match"
+      ]
     },
     {
       "title": "The serve",
       "kind": "action",
-      "description": "Close view of Dot seated on the floor behind the end line, swinging her arm to serve with the ball just leaving her hand. Moss and Bram wait low on the other side at the net, arms ready to block the serve. A referee on a tall stand watches, drawn simply.",
+      "description": "Close view of an adult player seated on a court floor sliding sideways with one arm stretched to dig a volleyball just above the floor. Plain kit with knee pads. No text, no numbers, no logos. Vermilion kit is the key colour.",
       "famousFor": "Blocking the serve is allowed in this sport, so every serve is a contest at the net.",
-      "alt": "A cartoon player seated on a court floor serves a volleyball while opponents wait with raised arms at a low net.",
-      "referenceSearch": ["sitting volleyball serve", "sitting volleyball service"]
+      "alt": "Illustration of a seated player sliding to dig a volleyball near the floor",
+      "referenceSearch": [
+        "sitting volleyball serve",
+        "sitting volleyball service"
+      ]
     },
     {
       "title": "Sliding for the dig",
       "kind": "moment",
-      "description": "Pip slides across the floor on his hip, one arm out to dig a low ball just before it hits the ground, a bright streak behind him. Dot waits ready to set. The crowd leans forward with raised hands and small cartoon sweat drops show the effort.",
+      "description": "Two adult blockers seated at a low net, arms raised high together to block a serve, seated opponents on the far side. Plain kit. No text, no numbers, no logos. Vermilion ball is the key colour.",
       "famousFor": "Sliding across the floor to dig a ball shows the speed and strength of the seated game.",
-      "alt": "A cartoon player slides across a court floor on his hip to dig a volleyball while a teammate waits to set.",
-      "referenceSearch": ["sitting volleyball dig", "sitting volleyball defence"]
+      "alt": "Illustration of two seated blockers raising their arms at a low net",
+      "referenceSearch": [
+        "sitting volleyball dig",
+        "sitting volleyball defence"
+      ]
     },
     {
       "title": "The court and kit",
       "kind": "detail",
-      "description": "A field-guide style still life on empty paper: a volleyball, a low net with a measuring ruler beside it, a floor with simple court lines marking an attack line, knee and elbow pads and a whistle. Neatly arranged, with labels shown as simple arrows only and no lettering.",
+      "description": "A still life on a plain background: a volleyball, a section of low net and a pair of knee pads. No people. No text, no numbers, no logos. Vermilion ball stripe is the key colour.",
       "famousFor": "The low net and the marked small court are what make sitting volleyball different from the standing game.",
-      "alt": "A neat illustration of a volleyball, a low net with a ruler, court lines, knee and elbow pads and a whistle.",
-      "referenceSearch": ["sitting volleyball net", "sitting volleyball court"]
+      "alt": "Illustration of a volleyball, a low net and a pair of knee pads",
+      "referenceSearch": [
+        "sitting volleyball net",
+        "sitting volleyball court"
+      ]
     }
   ]
 }

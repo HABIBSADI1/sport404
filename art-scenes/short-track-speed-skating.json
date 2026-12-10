@@ -4,34 +4,46 @@
     {
       "title": "Hands on the ice",
       "kind": "hero",
-      "description": "Wide view of a small oval ice rink with padded boards. A pack of four skaters, Pip, Dot, Moss and Bram, leaning deeply into a left corner with gloved hands brushing the ice, blades flashing. Spectators in blank-faced rows behind the boards, a marker block on the ice. Vermilion helmet on the leader is the key colour.",
+      "description": "Wide view of an indoor ice rink with padded boards. A pack of five adult skaters in plain skin-tight racing suits and helmets lean low into a left-hand corner on a small oval marked by small black corner blocks. Blank boards with no advertising. No text, no numbers, no logos. Vermilion suit on the leader is the key colour.",
       "famousFor": "A pack of skaters leaning low into a tight corner, one hand touching the ice, is the signature sight of short track.",
-      "alt": "Four cartoon skaters in a tight pack lean into a corner of a small ice oval with one hand brushing the ice.",
-      "referenceSearch": ["short track speed skating corner", "short track skating pack"]
+      "alt": "Illustration of a pack of short track skaters leaning into a corner of the oval",
+      "referenceSearch": [
+        "short track speed skating corner",
+        "short track skating pack"
+      ]
     },
     {
       "title": "Off the line",
       "kind": "action",
-      "description": "Close view of the start: Dot and Pip crouch on the line, blades angled, helmets low, and an official stands with a raised arm in a plain jacket. Ice marks and a corner block in the distance.",
+      "description": "Close side view of an adult skater in a plain racing suit, helmet and glasses, crouched low and leaning deep into a turn, ice spray from the blades. No text, no numbers, no logos. Vermilion suit is the key colour.",
       "famousFor": "The explosive start decides the shortest races and sets up the fight for the inside track.",
-      "alt": "Cartoon skaters crouch at the start line of a short track race while an official raises an arm.",
-      "referenceSearch": ["short track start line", "short track speed skating start"]
+      "alt": "Illustration of a short track skater crouched low in a turn with ice spray",
+      "referenceSearch": [
+        "short track start line",
+        "short track speed skating start"
+      ]
     },
     {
       "title": "Pile-up on the last lap",
       "kind": "moment",
-      "description": "A gentle comic tangle at the final bend: three skaters sliding on their bottoms toward padded boards, helmets bumping, while the last skater, Bram, glides past with arms wide. Foam board pads absorb the slide; stars and dust drawn in simple shapes.",
+      "description": "A relay exchange on the ice: one adult skater in a plain suit pushes a team-mate forward from behind with both hands at the hips, other skaters in the background. No text, no numbers, no logos. Vermilion suits are the key colour.",
       "famousFor": "The last-lap pile-up that lets a distant skater win is one of the most famous kinds of moment in short track.",
-      "alt": "Cartoon skaters tumble toward padded boards on the final bend while a fourth skater glides past to the finish.",
-      "referenceSearch": ["short track crash", "short track final lap fall"]
+      "alt": "Illustration of a short track relay skater pushing a team-mate forward",
+      "referenceSearch": [
+        "short track crash",
+        "short track final lap fall"
+      ]
     },
     {
       "title": "Skates and safety kit",
       "kind": "detail",
-      "description": "Field-guide still life on empty paper: a short track skate with an offset blade, a helmet, cut-resistant gloves, shin guards, a neck guard and safety glasses laid out neatly with arrows only, no lettering.",
+      "description": "A still life on a plain background: a pair of long-bladed racing skates, a helmet, safety glasses, gloves and a neck guard. No people. No text, no numbers, no logos. Vermilion helmet is the key colour.",
       "famousFor": "Offset blades and heavy protective kit explain how skaters lean and survive crashes.",
-      "alt": "An illustration of an offset-blade skate, helmet, gloves, shin guards, neck guard and glasses laid out neatly.",
-      "referenceSearch": ["short track speed skates", "speed skating helmet gloves"]
+      "alt": "Illustration of racing skates, a helmet, glasses, gloves and a neck guard",
+      "referenceSearch": [
+        "short track speed skates",
+        "speed skating helmet gloves"
+      ]
     }
   ]
 }
