@@ -1,19 +1,21 @@
 [
   {
-    "slug": "milk-carton-regatta",
-    "words": 1505,
-    "slop": 0,
-    "slopHits": [],
+    "slug": "monster-truck-rally",
+    "words": 1601,
+    "slop": 1,
+    "slopHits": [
+      "showcase"
+    ],
     "emDash": 0,
-    "binary": 1,
-    "adverbs": 5,
-    "whStart": 2,
-    "passive": 3,
-    "burst": 0.5040496335298479,
+    "binary": 0,
+    "adverbs": 16,
+    "whStart": 0,
+    "passive": 6,
+    "burst": 0.522670395627539,
     "dupSentences": 0,
-    "score": 4.830311278335936,
+    "score": 6.621573881915201,
     "flags": [
-      "contrast x1"
+      "adverbs 10/1k"
     ]
   }
 ]

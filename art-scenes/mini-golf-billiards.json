@@ -4,34 +4,46 @@
     {
       "title": "A course of tables",
       "kind": "hero",
-      "description": "Wide indoor hall with a row of green felt tables, each with its own obstacle: a ramp, a diamond block, a hurdle. Pip, Dot and Moss take turns with long cues, tiny spectators sit on benches, and a scoreboard hangs on the wall (symbols only). A vermilion ball sits on the front table.",
+      "description": "Wide view of an outdoor obstacle-billiards course in a Central European park: rows of waist-high green cushioned tables, each with a small obstacle and a hole, adult players with short cues, mountains behind (adults only). No text, no logos, no numbers.",
       "famousFor": "A line of tables each with its own obstacle is the look of a Pit-Pat course.",
-      "alt": "Cartoon players with cues stand at a row of green tables each fitted with a different obstacle.",
-      "referenceSearch": ["Pit-Pat mini golf billiards", "Hindernis-Billard"]
+      "alt": "Players cue balls along rows of green obstacle tables in a park below mountains",
+      "referenceSearch": [
+        "Pit-Pat mini golf billiards",
+        "Hindernis-Billard"
+      ]
     },
     {
       "title": "Over the ramp",
       "kind": "action",
-      "description": "Close view of a table with an inclined ramp: Dot leans over with her ponytail swinging, cue tip about to strike a vermilion ball that will roll up the ramp toward a hole. A dotted line shows the planned path. Pip peeks over the cushion.",
+      "description": "Close view of an adult player bending over a green cushioned table, sighting along a cue at a small rubber ball before a ramp obstacle (adults only). No text, no logos.",
       "famousFor": "Steering a ball over a ramp with a cue is the key skill of the game.",
-      "alt": "A cartoon player aims a cue at a ball heading for a ramp on a table with a hole beyond it.",
-      "referenceSearch": ["Pit-Pat table obstacle", "crazy snooker table"]
+      "alt": "A player lines up a cue shot at a ball in front of a small ramp obstacle",
+      "referenceSearch": [
+        "Pit-Pat table obstacle",
+        "crazy snooker table"
+      ]
     },
     {
       "title": "Knock down the pins",
       "kind": "moment",
-      "description": "The last table of the round: three small pins stand at the far end and Bram, with his bushy moustache, strikes the ball, which is just about to scatter them. Pip and Moss crowd in, arms raised in anticipation. The ball is vermilion.",
+      "description": "Outdoors in a park: a small narrow waist-high green table about three metres long with raised wooden cushions, no pockets, three small skittle pins at the far end; an adult player in casual clothes aims a short cue at a small rubber ball, a friend watching (adults only). Not a snooker or pool table. No text, no logos.",
       "famousFor": "The final table asks for three pins to be knocked down instead of one hole, a finale to the round.",
-      "alt": "A cartoon player with a cue sends a ball toward three pins on a table as friends watch eagerly.",
-      "referenceSearch": ["Pit-Pat final table pins", "Pit-Pat Switzerland tournament"]
+      "alt": "A player aims at three pins at the end of the last table while a friend watches",
+      "referenceSearch": [
+        "Pit-Pat final table pins",
+        "Pit-Pat Switzerland tournament"
+      ]
     },
     {
       "title": "Table-golf kit",
       "kind": "detail",
-      "description": "A field-guide still life on empty paper: a cue, four hard rubber balls in different colours, a small ramp obstacle, a diamond block, a pin and a score card. Neatly arranged with arrows only (no lettering). Vermilion ball.",
+      "description": "Still life on a plain background: a short billiard cue and four small rubber balls in different colours beside a pencil and a blank scorecard. No text, no logos.",
       "famousFor": "Hard rubber balls and a cue are the equipment that turns a table into a golf hole.",
-      "alt": "A tidy illustration of a cue, four coloured balls, a ramp, a diamond block, a pin and a score card.",
-      "referenceSearch": ["billiard cue and balls", "miniature golf obstacle"]
+      "alt": "A short cue, four coloured balls, a pencil and a blank scorecard",
+      "referenceSearch": [
+        "billiard cue and balls",
+        "miniature golf obstacle"
+      ]
     }
   ]
 }
