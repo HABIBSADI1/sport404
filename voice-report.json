@@ -1,17 +1,17 @@
 [
   {
-    "slug": "steeplechase",
-    "words": 1571,
+    "slug": "three-legged-race",
+    "words": 1528,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 0,
-    "whStart": 0,
+    "adverbs": 10,
+    "whStart": 1,
     "passive": 0,
-    "burst": 0.5962150895094328,
+    "burst": 0.5033589890439069,
     "dupSentences": 0,
-    "score": 0,
+    "score": 2.181500872600349,
     "flags": []
   }
 ]

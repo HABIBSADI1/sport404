@@ -4,34 +4,46 @@
     {
       "title": "Knights on paddleboards",
       "kind": "hero",
-      "description": "Wide sunny lake with a wooden jetty and a cheering crowd on the shore. Pip and Dot stand on stand-up paddleboards facing each other, foam noodles held like lances, wearing buoyancy aids and cardboard-style helmets, with bunting of plain triangles and a floating buoy start line. Vermilion boards are the key colour.",
+      "description": "Wide view of a calm harbour on a summer day: two adults in playful costumes stand on stand-up paddleboards facing each other, each swinging a long foam-tipped pole, while adult spectators cheer from a wooden jetty. No text, no numbers, no logos. Vermilion foam tip is the key colour.",
       "famousFor": "Two people on paddleboards charging with foam lances turns a medieval tournament into a lakeside game.",
-      "alt": "Two cartoon paddleboarders with foam lances face off on a lake as a crowd cheers from the shore.",
-      "referenceSearch": ["SUP jousting", "stand up paddleboard jousting"]
+      "alt": "Illustration of two costumed paddleboarders jousting with foam-tipped poles",
+      "referenceSearch": [
+        "SUP jousting",
+        "stand up paddleboard jousting"
+      ]
     },
     {
       "title": "The wobbly clash",
       "kind": "action",
-      "description": "Close view of Pip and Bram mid-clash, foam noodles bent against each other, both bodies leaning and wobbling, spray in flat arcs, Bram's arm swinging, Pip's board tilting. Vermilion board is the key colour. Wave lines drawn simply.",
+      "description": "Close view of an adult jouster on a paddleboard, knees bent, low wide stance, pushing a foam-tipped pole at an opponent who is wobbling. Plain clothes and buoyancy aid. No text, no numbers, no logos. Vermilion buoyancy aid is the key colour.",
       "famousFor": "The comical wobble before someone tips in is what everyone remembers from a joust.",
-      "alt": "Two cartoon paddleboarders clash with foam lances as their boards tilt and spray flies.",
-      "referenceSearch": ["paddleboard jousting", "SUP joust festival"]
+      "alt": "Illustration of a jouster in a low stance pushing a wobbling opponent",
+      "referenceSearch": [
+        "paddleboard jousting",
+        "SUP joust festival"
+      ]
     },
     {
       "title": "Splash!",
       "kind": "moment",
-      "description": "The moment after the clash: Dot plunging into the water with a big flat splash crown, arms flung out, her board upside down and her foam lance floating, while Moss stands safely cheering with both arms up and spectators laugh. Vermilion board is the key colour. All in a safe, playful buoyancy aid.",
+      "description": "An adult jouster in a buoyancy aid toppling backwards off a paddleboard into the water with a big white and blue splash, foam pole flying, the winner standing on the other board with arms raised. Clear white water spray only. No text, no numbers, no logos. Vermilion foam tips are the key colour.",
       "famousFor": "Knocking the opponent into the water ends the bout with a splash and a cheer.",
-      "alt": "A cartoon girl plunges into a lake with a splash while a rival cheers on a paddleboard.",
-      "referenceSearch": ["paddleboard jousting splash", "stand up paddleboard fall"]
+      "alt": "Illustration of a jouster falling off a paddleboard as the winner celebrates",
+      "referenceSearch": [
+        "paddleboard jousting splash",
+        "stand up paddleboard fall"
+      ]
     },
     {
       "title": "Jousting kit",
       "kind": "detail",
-      "description": "A tidy still life on empty paper: a paddleboard with a paddle, two foam noodles, a buoyancy aid, a plastic knight's helmet and a small ribbon medal. No people, no text, small arrows. Vermilion board is the key colour.",
+      "description": "A still life on a plain background: a stand-up paddleboard, a long pole with a padded foam tip, a paddle and a buoyancy aid. No people. No text, no numbers, no logos. Vermilion foam tip is the key colour.",
       "famousFor": "A foam noodle lance and a buoyancy aid are the soft kit for a safe joust.",
-      "alt": "Neat illustration of a paddleboard, foam noodles, a buoyancy aid and a toy knight helmet.",
-      "referenceSearch": ["foam pool noodle", "stand up paddleboard"]
+      "alt": "Illustration of a paddleboard, paddle, foam-tipped pole and buoyancy aid",
+      "referenceSearch": [
+        "foam pool noodle",
+        "stand up paddleboard"
+      ]
     }
   ]
 }
