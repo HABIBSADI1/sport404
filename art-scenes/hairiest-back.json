@@ -4,34 +4,46 @@
     {
       "title": "Half-time at the arena",
       "kind": "hero",
-      "description": "Wide arena view with empty seats and a court line. Four contestants in a row in the middle, seen from behind: Bram, Moss, Pip and a friend, each wearing a shaggy fur-pattern sweater and shorts, towels over their shoulders. Crowd silhouettes wave foam hands. A vermilion banner without text hangs from the rafters.",
+      "description": "A basketball arena during half-time: three adult men stand shirtless on the court with their hairy backs turned to a cheering adult crowd, one flexing playfully, a host with a microphone pointing at them (adults only). No text, no scoreboard numbers, no logos.",
       "famousFor": "The half-time arena stage where the crowd votes by cheering is the contest's home.",
-      "alt": "Cartoon contestants in shaggy sweaters seen from behind on an arena court at half-time with a crowd waving foam hands.",
-      "referenceSearch": ["half-time contest arena", "basketball half time entertainment"]
+      "alt": "Three shirtless men show their hairy backs on a basketball court as a host points and fans cheer",
+      "referenceSearch": [
+        "half-time contest arena",
+        "basketball half time entertainment"
+      ]
     },
     {
       "title": "Showmanship",
       "kind": "action",
-      "description": "Close view of Bram strutting along a court line with a towel, flexing like a showman, in a shaggy fur-pattern sweater suggesting a hairy back; Dot pretends to measure with a comb and a ruler. The crowd behind is just coloured dots. Vermilion is the towel.",
+      "description": "Back view of one adult man on a basketball arena court, wearing knee-length basketball shorts and completely plain white sneakers with no swoosh, stripe or brand mark, flexing his very hairy back and doing a little dance while the crowd cheers (adults only). Modest clothing, no underwear or briefs, no text, no logos.",
       "famousFor": "Showmanship matters as much as hair, since the crowd votes on the performance.",
-      "alt": "A cartoon man in a shaggy sweater strutting with a towel on a court as a woman holds a comb and ruler.",
-      "referenceSearch": ["half time contest crowd", "arena crowd cheering"]
+      "alt": "A man flexes his hairy back on a basketball court as the crowd cheers",
+      "referenceSearch": [
+        "half time contest crowd",
+        "arena crowd cheering"
+      ]
     },
     {
       "title": "Judged by the noise",
       "kind": "moment",
-      "description": "Arena scene: a large vermilion cartoon noise meter without numbers rises over a stage while contestants in shaggy sweaters line up. Pip holds a tiny microphone and points at the gauge. Silhouette crowd, arms up. Vermilion is the meter.",
+      "description": "On a basketball arena court the adult host in a suit raises the arm of the winning contestant, who stands with his hairy back turned to the cheering crowd; all contestants wear knee-length basketball shorts and sneakers, the other two applaud (adults only). Modest clothing, no underwear or briefs, no text, no logos.",
       "famousFor": "Winners are picked by how loudly the crowd cheers, not by a scoring panel.",
-      "alt": "A cartoon arena with a giant noise meter above a row of shaggy-sweater contestants and a cheering crowd.",
-      "referenceSearch": ["arena crowd cheering", "half-time show arena"]
+      "alt": "The host raises the winner's arm on court as the other contestants applaud",
+      "referenceSearch": [
+        "arena crowd cheering",
+        "half-time show arena"
+      ]
     },
     {
       "title": "Prize and props",
       "kind": "detail",
-      "description": "Still life on empty paper: a hair comb, a simple handheld wand standing for a laser prize, a trophy cup, a foam finger, a microphone and a towel. Arrows only, tidy arrangement. Vermilion is the foam finger.",
+      "description": "Tidy still life on empty paper: a folded T-shirt, a microphone, a small plain gold trophy and a fluffy hand towel. No text, no lettering, no logos.",
       "famousFor": "The comb and the laser-removal prize are the joke at the heart of the contest.",
-      "alt": "A neat illustration of a comb, trophy, foam finger, microphone and a laser wand.",
-      "referenceSearch": ["trophy cup", "foam finger"]
+      "alt": "A folded T-shirt, a microphone, a small gold trophy and a towel",
+      "referenceSearch": [
+        "trophy cup",
+        "foam finger"
+      ]
     }
   ]
 }

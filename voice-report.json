@@ -1,17 +1,17 @@
 [
   {
-    "slug": "giant-pumpkin-kayaking",
-    "words": 1515,
+    "slug": "gurning",
+    "words": 1469,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 12,
+    "adverbs": 9,
     "whStart": 0,
     "passive": 3,
-    "burst": 0.5113383072414093,
+    "burst": 0.5268880487776927,
     "dupSentences": 0,
-    "score": 3.2996046857432995,
+    "score": 2.7480879349697673,
     "flags": []
   }
 ]
