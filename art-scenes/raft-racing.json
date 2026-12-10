@@ -4,34 +4,46 @@
     {
       "title": "Boxing Day flotilla",
       "kind": "hero",
-      "description": "Wide winter river scene with bare trees, a stone bridge and crowds on both banks. A fleet of fancy-dress rafts floats down: a giant shark, a pirate ship and a plain platform with Pip, Dot and Bram in wetsuits paddling hard. Tiny spectators wave from the banks. A vermilion flag tops the pirate ship.",
+      "description": "Wide view of a winter river in a wooded English gorge: home-made rafts in fancy dress paddled by adult crews in wetsuits, adult spectators on a stone bridge throwing flour bombs, white flour clouds in the air (adults only). No text, no logos, no brands.",
       "famousFor": "A winter river full of costumed home-made rafts cheered by crowds is the image of the Boxing Day race.",
-      "alt": "Cartoon crews in costumes paddle home-made rafts down a winter river as crowds cheer from the banks.",
-      "referenceSearch": ["Matlock Raft Race", "Matlock Boxing Day raft race Derwent"]
+      "alt": "Costumed crews paddle home-made rafts under a stone bridge as spectators throw flour",
+      "referenceSearch": [
+        "Matlock Raft Race",
+        "Matlock Boxing Day raft race Derwent"
+      ]
     },
     {
       "title": "Flour bomb battle",
       "kind": "action",
-      "description": "Close view of a raft crew ducking as flour bombs burst around them in white puffs, Moss throwing one back from the raft with a grin, spectators on the bank hurling from above, flour clouds drifting over the water. A rope barrier and a paddle in the corner. The paddle is vermilion.",
+      "description": "Close view of an adult crew in wetsuits and costumes paddling a raft built from plastic drums over small rapids, spray flying (adults only). No text, no logos, no brands.",
       "famousFor": "The flour-and-water bomb battle between spectators and crews is the best-loved tradition of the race.",
-      "alt": "A cartoon raft crew ducks and throws as flour bombs burst around them near a crowded riverbank.",
-      "referenceSearch": ["Matlock raft race flour", "raft race river crowd"]
+      "alt": "A costumed crew in wetsuits paddles a raft of blue drums through rapids",
+      "referenceSearch": [
+        "Matlock raft race flour",
+        "raft race river crowd"
+      ]
     },
     {
       "title": "The comeback rafts",
       "kind": "moment",
-      "description": "A line of themed rafts launching in a row from a muddy bank: a huge ship, a shark and a toy-like off-road truck, crews in fancy dress raising paddles, a starter with a flag. A steep wooded bank behind. The starter's flag is vermilion.",
+      "description": "Adults in a yard lashing sealed blue plastic drums under a wooden platform to build a raft, ropes and paddles nearby (adults only). No text, no logos, no brands.",
       "famousFor": "The elaborate themed rafts, from ocean liners to sharks, are what people remember about the race.",
-      "alt": "Cartoon themed rafts shaped like a ship, a shark and a truck line up on a muddy riverbank as crews raise paddles.",
-      "referenceSearch": ["Matlock raft race themed rafts", "raft race fancy dress"]
+      "alt": "Four adults lash blue plastic drums under a wooden platform to build a raft",
+      "referenceSearch": [
+        "Matlock raft race themed rafts",
+        "raft race fancy dress"
+      ]
     },
     {
       "title": "Raft builder's kit",
       "kind": "detail",
-      "description": "A field-guide still life on empty paper: a small home-made platform raft of barrels and planks, two paddles, a wetsuit, a buoyancy aid, a costume hat and a bag of flour. Neatly arranged with arrows only (no lettering). Vermilion buoyancy aid.",
+      "description": "Still life on a riverbank: a wooden paddle, a buoyancy vest, a wetsuit, a coil of rope and a paper bag of flour. No text, no logos, no brands.",
       "famousFor": "A wetsuit, a buoyancy aid and a home-made raft are the essentials of a winter river race.",
-      "alt": "A tidy illustration of a barrel raft, paddles, a wetsuit, a buoyancy aid, a costume hat and a bag of flour.",
-      "referenceSearch": ["homemade raft barrels", "river raft race"]
+      "alt": "A paddle, a buoyancy vest, a wetsuit, a coil of rope and a bag of flour",
+      "referenceSearch": [
+        "homemade raft barrels",
+        "river raft race"
+      ]
     }
   ]
 }

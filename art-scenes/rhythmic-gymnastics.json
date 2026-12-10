@@ -4,34 +4,46 @@
     {
       "title": "Ribbon spirals on the carpet",
       "kind": "hero",
-      "description": "Wide view of a square carpet floor in a hall with a plain wall behind. Dot dances in the centre with a long ribbon tracing a large vermilion spiral, while Pip and Moss sit as small judges at a table and Bram tends a music player. A few spectators sit on bleachers. Vermilion ribbon is the key colour.",
+      "description": "Wide view of a large arena with a square competition carpet, an adult female rhythmic gymnast in a plain sparkly leotard leaping in a split while a long ribbon spirals around her, judges at a table and audience in the dark (adults only). No text, no logos, no flags, no rings.",
       "famousFor": "The ribbon tracing great spirals across the floor is the best-known image of rhythmic gymnastics.",
-      "alt": "A cartoon gymnast dances with a long ribbon in a spiral on a carpet floor while friends watch as judges.",
-      "referenceSearch": ["Rhythmic gymnastics Olympic Games", "Rhythmic gymnastics ribbon"]
+      "alt": "A gymnast leaps into a split as her ribbon spirals, watched by judges in an arena",
+      "referenceSearch": [
+        "Rhythmic gymnastics Olympic Games",
+        "Rhythmic gymnastics ribbon"
+      ]
     },
     {
       "title": "Hoop toss",
       "kind": "action",
-      "description": "Close view of Dot tossing a large hoop high above her while she leaps in a split below, one arm reaching up. The hoop is drawn as a clean ring with a simple spin line. Pip watches wide-eyed beside the carpet.",
+      "description": "Close view of an adult rhythmic gymnast in a high balance on one foot, catching a thrown hoop behind her back (adults only). Plain leotard, no text, no logos.",
       "famousFor": "Throwing the hoop and leaping beneath it is a classic rhythmic move.",
-      "alt": "A cartoon gymnast leaps in a split beneath a hoop she has thrown high above her.",
-      "referenceSearch": ["Rhythmic gymnastics hoop", "Rhythmic gymnastics leap"]
+      "alt": "A gymnast balances on one foot, leg raised high, as she catches a hoop",
+      "referenceSearch": [
+        "Rhythmic gymnastics hoop",
+        "Rhythmic gymnastics leap"
+      ]
     },
     {
       "title": "Five in step",
       "kind": "moment",
-      "description": "A group of five cartoon gymnasts, Pip, Dot, Moss, Bram and a new friend, in matching leotards pass balls to each other across the carpet in a clean line, one ball in mid-air. Simple arrows suggest the flow. The carpet edge and a small crowd frame the scene.",
+      "description": "Five adult female gymnasts in matching plain leotards throwing and exchanging balls and hoops in unison on a carpet (adults only). No text, no logos, no flags.",
       "famousFor": "The group exercise, with five gymnasts passing apparatus in sync, is a highlight of every competition.",
-      "alt": "Five cartoon gymnasts in matching leotards pass balls to each other in a line across a carpet.",
-      "referenceSearch": ["Rhythmic gymnastics group", "Rhythmic gymnastics group exercise"]
+      "alt": "Five gymnasts in matching leotards throw and catch balls and hoops together",
+      "referenceSearch": [
+        "Rhythmic gymnastics group",
+        "Rhythmic gymnastics group exercise"
+      ]
     },
     {
       "title": "The apparatus set",
       "kind": "detail",
-      "description": "A field-guide style still life on empty paper: a hoop, a ball, a pair of clubs and a coiled ribbon on a stick, with a small leotard and soft shoes. Neatly arranged with arrows only and no lettering.",
+      "description": "Still life on a gymnastics carpet: a hoop, a ball, a pair of clubs and a ribbon on a stick, with half-shoes. No text, no logos.",
       "famousFor": "Hoop, ball, clubs and ribbon are the four senior apparatus.",
-      "alt": "A neat illustration of a hoop, a ball, a pair of clubs, a ribbon on a stick and a leotard.",
-      "referenceSearch": ["Rhythmic gymnastics apparatus", "Rhythmic gymnastics clubs"]
+      "alt": "A hoop, a ball, a pair of clubs, a ribbon on a stick and gymnastics half-shoes",
+      "referenceSearch": [
+        "Rhythmic gymnastics apparatus",
+        "Rhythmic gymnastics clubs"
+      ]
     }
   ]
 }

@@ -1,17 +1,17 @@
 [
   {
-    "slug": "pillow-fighting",
-    "words": 1622,
+    "slug": "raft-racing",
+    "words": 1572,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 6,
-    "whStart": 0,
-    "passive": 2,
-    "burst": 0.5061441725591378,
+    "adverbs": 8,
+    "whStart": 2,
+    "passive": 7,
+    "burst": 0.5057034966365189,
     "dupSentences": 0,
-    "score": 1.645416756708658,
+    "score": 3.4036699145617413,
     "flags": []
   }
 ]
