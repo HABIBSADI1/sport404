@@ -4,34 +4,46 @@
     {
       "title": "Pipes between the legs",
       "kind": "hero",
-      "description": "Wide grass pitch with three tall hoops at each end. Teams of seven in matching bibs, including Pip, Dot, Moss and Bram, run with sticks held between their legs, a deflated volleyball carried in one arm, others dodging a ball. Tiny spectators on the touchline and a vermilion flag on a pole. The sticks of the lead team are vermilion.",
+      "description": "Wide view of a grass sports field with three tall hoops on poles at one end, adult players in plain coloured shirts and headbands running with plastic pipes held between their legs, one carrying a white volleyball, others throwing dodgeballs (adults only). No text, no logos, no numbers, no wands, no capes, no fantasy elements. Every player rides a short plastic pipe held between their legs like a hobby horse, one hand gripping it at the hip.",
       "famousFor": "Players sprinting with sticks between their legs while chasing a ball toward tall hoops is the real-world version of a boy-wizard sport with brooms.",
-      "alt": "Cartoon players run on a pitch with sticks between their legs towards tall goal hoops while spectators watch.",
-      "referenceSearch": ["quadball match", "quidditch World Cup"]
+      "alt": "Quadball players with pipes run across a grass pitch toward three tall hoops",
+      "referenceSearch": [
+        "quadball match",
+        "quidditch World Cup"
+      ]
     },
     {
       "title": "Beater strike",
       "kind": "action",
-      "description": "Close view of Bram mid-throw hurling a dodgeball with a stick between his legs, a rival ducking behind a wide-eyed runner. Hoops loom behind. A motion line shows the ball's flight. The dodgeball is vermilion.",
+      "description": "Close action view of an adult chaser with a plastic pipe between the legs leaping to throw a white volleyball through a hoop while an adult keeper reaches to block (adults only). Plain shirts, no text, no logos, no fantasy. Every player rides a short plastic pipe held between their legs like a hobby horse, one hand gripping it at the hip.",
       "famousFor": "Beaters throwing dodgeballs to sideline opponents is the most distinctive tactic in the sport.",
-      "alt": "A cartoon player with a stick between his legs hurls a dodgeball as an opponent ducks.",
-      "referenceSearch": ["quadball beater dodgeball", "quidditch beater"]
+      "alt": "A chaser leaps to throw a volleyball at a hoop as the keeper reaches to block",
+      "referenceSearch": [
+        "quadball beater dodgeball",
+        "quidditch beater"
+      ]
     },
     {
       "title": "Chase for the flag",
       "kind": "moment",
-      "description": "The decisive moment: a neutral runner in yellow with a pouch-tail of a small tennis ball dashes away while two stick-riding seekers lunge for it, hands outstretched. Pip and Dot cheer from the touchline and the hoops stand behind. The pouch is vermilion.",
+      "description": "An adult player in a yellow headband with a pipe between the legs lunging to grab a yellow cloth tail hanging from the shorts of a runner dressed in plain yellow (adults only). No text, no logos, no fantasy.",
       "famousFor": "Chasing the neutral flag runner for the tennis ball pouch ends the match.",
-      "alt": "Two cartoon seekers with sticks between their legs lunge for a runner's yellow pouch while teammates cheer.",
-      "referenceSearch": ["quidditch snitch runner", "quadball seeker flag"]
+      "alt": "A seeker in a yellow headband grabs the flag tail from the runner's shorts",
+      "referenceSearch": [
+        "quidditch snitch runner",
+        "quadball seeker flag"
+      ]
     },
     {
       "title": "Match gear",
       "kind": "detail",
-      "description": "A field-guide still life on empty paper: a pipe stick, a volleyball, a dodgeball, a pouch with a tennis ball, a headband and a hoop. Neatly arranged with arrows only (no lettering). Vermilion volleyball.",
+      "description": "Still life on grass: a short plastic pipe, a white volleyball, three red dodgeballs, coloured headbands and a small hoop on a pole. No text, no logos.",
       "famousFor": "A pipe, a volleyball and a headband are all it takes to play.",
-      "alt": "A tidy illustration of a pipe stick, a volleyball, a dodgeball, a pouch, a headband and a hoop.",
-      "referenceSearch": ["quidditch equipment", "PVC pipe volleyball hoop"]
+      "alt": "A plastic pipe, a volleyball, three red dodgeballs, headbands and a hoop",
+      "referenceSearch": [
+        "quidditch equipment",
+        "PVC pipe volleyball hoop"
+      ]
     }
   ]
 }

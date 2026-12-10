@@ -1,17 +1,17 @@
 [
   {
-    "slug": "pie-eating",
-    "words": 1504,
+    "slug": "pillow-fighting",
+    "words": 1622,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 11,
+    "adverbs": 6,
     "whStart": 0,
-    "passive": 6,
-    "burst": 0.5297315788466836,
+    "passive": 2,
+    "burst": 0.5061441725591378,
     "dupSentences": 0,
-    "score": 3.8497079682937003,
+    "score": 1.645416756708658,
     "flags": []
   }
 ]

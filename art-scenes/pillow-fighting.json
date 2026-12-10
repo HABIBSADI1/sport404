@@ -4,34 +4,46 @@
     {
       "title": "Feathers in the ring",
       "kind": "hero",
-      "description": "A boxing-style ring under bright lights with soft ropes. Pip and Dot, in pyjamas and helmets, swing big foam pillows at each other with white fluff flying, a referee in the corner and a crowd of tiny spectators cheering. A bell hangs at one corner. The pillows and corner pads are vermilion.",
+      "description": "Wide view of a city square at dusk filled with a huge crowd of adults in casual clothes swinging white pillows at each other, a few loose feathers in the air (adults only). No signs with text, no logos.",
       "famousFor": "Two fighters swinging pillows in a ring with fluff flying is the playful image of organised pillow fighting.",
-      "alt": "Cartoon fighters in pyjamas swing foam pillows at each other in a ring while a referee and a crowd watch.",
-      "referenceSearch": ["Pillow Fight Championship", "Pillow Fight League Toronto"]
+      "alt": "A huge crowd swings white pillows at each other in a city square at dusk",
+      "referenceSearch": [
+        "Pillow Fight Championship",
+        "Pillow Fight League Toronto"
+      ]
     },
     {
       "title": "The 360 swing",
       "kind": "action",
-      "description": "Close view of Dot spinning a full 360-degree turn with her pillow arcing in a big circle, her ponytail trailing, Moss ducking in surprise. Motion lines show the spin. A referee holds a hand up. The pillow is vermilion.",
+      "description": "Two adult fighters in a boxing-style ring swinging large plain foam pillows with handles, one landing a hit to the other's head, a referee nearby (adults only). Plain clothing, no text, no logos, no numbers. The pillows are ordinary rectangular bed pillows shape, soft and puffy, not tubes or cylinders.",
       "famousFor": "A full-circle swing that lands counts double in scoring, so it is the move everyone tries.",
-      "alt": "A cartoon character spins a full circle with a pillow arcing around as an opponent ducks.",
-      "referenceSearch": ["pillow fight championship swing", "pillow fight ring"]
+      "alt": "A fighter lands a pillow hit to his opponent's head in a ring as a referee watches",
+      "referenceSearch": [
+        "pillow fight championship swing",
+        "pillow fight ring"
+      ]
     },
     {
       "title": "The great pillow fight",
       "kind": "moment",
-      "description": "A mass public pillow fight in a big park: hundreds of tiny cartoon people swinging pillows in a feathery blizzard, white fluff drifting up into the sky. Pip and Bram in the middle swing wildly. A tree line and city buildings behind. Vermilion scarf on one figure.",
+      "description": "Close view of a large plain pillow with a ripstop cover and a sewn handle, held in an adult's gloved hand (adults only). No text, no logos.",
       "famousFor": "Mass public pillow fights with thousands of people have set world records.",
-      "alt": "A crowd of cartoon people swing pillows in a park as white feathers swirl in the air.",
-      "referenceSearch": ["mass pillow fight", "International Pillow Fight Day"]
+      "alt": "A gloved hand grips the sewn handle of a large ripstop fight pillow",
+      "referenceSearch": [
+        "mass pillow fight",
+        "International Pillow Fight Day"
+      ]
     },
     {
       "title": "Pillow arsenal",
       "kind": "detail",
-      "description": "A field-guide still life on empty paper: a large foam competition pillow with handles, a soft feather pillow, a helmet, a championship belt, a bell and a small bag of fluff. Neatly arranged with arrows only (no lettering). Vermilion belt.",
+      "description": "Still life: a stack of plain white pillows, a small title belt with a blank gold plate and a referee's whistle on a ring canvas. No text, no logos.",
       "famousFor": "A tough foam pillow with handles is the weapon of choice in the ring.",
-      "alt": "A tidy illustration of a foam pillow with handles, a feather pillow, a helmet, a belt, a bell and a bag of fluff.",
-      "referenceSearch": ["pillow", "championship belt"]
+      "alt": "A stack of fight pillows with handles, a title belt and a whistle in a ring",
+      "referenceSearch": [
+        "pillow",
+        "championship belt"
+      ]
     }
   ]
 }
