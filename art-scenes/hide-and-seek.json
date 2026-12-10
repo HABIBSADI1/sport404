@@ -4,34 +4,46 @@
     {
       "title": "The count begins",
       "kind": "hero",
-      "description": "Wide view of a park with a big tree, a bench, a hedge and a playhouse. Moss leans against the tree with his hands covering his eyes, counting on fingers, while Pip, Dot and Bram tiptoe away to hide behind a bush, a bench and a bin. A vermilion base flag stands near the tree.",
+      "description": "Wide view of an overgrown abandoned Italian hillside village: an adult seeker leans against a wall with eyes covered, counting, while adults in plain team T-shirts tiptoe off to hide behind ruined walls and bushes (adults only, no children). No text, no logos, no numbers.",
       "famousFor": "The seeker counting at a tree while everyone scatters is the universal image of the game.",
-      "alt": "A cartoon park where a boy counts against a tree while three friends sneak away to hide.",
-      "referenceSearch": ["hide and seek children", "hide and seek park"]
+      "alt": "A seeker counts against a wall as adults hide among ruins of an abandoned village",
+      "referenceSearch": [
+        "hide and seek children",
+        "hide and seek park"
+      ]
     },
     {
       "title": "Peek and dash",
       "kind": "action",
-      "description": "Close view of Dot peeking around a tree trunk, one eye dot visible, while Moss stands nearby with a flashlight swinging round in the dim dusk. Pip dashes toward the vermilion base flag. Funny suspense.",
+      "description": "Close view of an adult peeking round a crumbling stone doorway at dusk while an adult seeker searches nearby with a torch (adults only, no children). No text, no logos.",
       "famousFor": "The moment a hider bolts for the base before being spotted is the decisive instant.",
-      "alt": "A cartoon girl peeking around a tree while a boy with a flashlight searches nearby.",
-      "referenceSearch": ["hide and seek", "children playing hide and seek"]
+      "alt": "A hider peeks round a stone doorway at dusk as a seeker searches with a torch",
+      "referenceSearch": [
+        "hide and seek",
+        "children playing hide and seek"
+      ]
     },
     {
       "title": "Nascondino in a ghost town",
       "kind": "moment",
-      "description": "Empty Italian village street with wooden crates, doors, a tower and laundry lines. Teams of adults crouch behind crates and barrels. A target in the middle of the square is a vermilion circle. Bram, Pip, Moss and Dot dash across the square. No text.",
+      "description": "An empty square in an abandoned village: an adult hider sprints towards a painted circle target in the middle while two adult referees watch and a seeker turns too late (adults only, no children). No text, no logos.",
       "famousFor": "The Nascondino championship turned the game into an adult team contest in a ghost town.",
-      "alt": "Cartoon adults hiding and dashing in an empty old Italian village square with a vermilion target in the middle.",
-      "referenceSearch": ["Nascondino World Championship", "hide and seek championship Italy"]
+      "alt": "A hider sprints for the target circle in a deserted village square as referees watch",
+      "referenceSearch": [
+        "Nascondino World Championship",
+        "hide and seek championship Italy"
+      ]
     },
     {
       "title": "Hiding spots",
       "kind": "detail",
-      "description": "Still life on empty paper: a cardboard box, a blanket, a flashlight, a potted bush, a wooden crate, a clock with hands and a golden fig leaf trophy. Arrows only. Vermilion is the flashlight.",
+      "description": "Still life on a plain background: a wooden crate, a folded blanket, a torch, a stopwatch and a small golden fig leaf trophy. No text, no logos.",
       "famousFor": "The cardboard box and the flashlight capture hide and seek's simplest tools.",
-      "alt": "A neat illustration of a cardboard box, blanket, flashlight, crate, clock and golden leaf trophy.",
-      "referenceSearch": ["hide and seek", "Nascondino"]
+      "alt": "A wooden crate, a blanket, a torch, a stopwatch and a golden fig leaf trophy",
+      "referenceSearch": [
+        "hide and seek",
+        "Nascondino"
+      ]
     }
   ]
 }

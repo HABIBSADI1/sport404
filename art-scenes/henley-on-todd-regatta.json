@@ -4,34 +4,46 @@
     {
       "title": "Boats on the dry riverbed",
       "kind": "hero",
-      "description": "Wide view of a wide pale sandy riverbed with red cliffs and gum trees. Four bottomless boats with crews running inside them, their legs showing underneath: a pirate crew with Pip, a Viking crew with Dot and Moss in a bathtub-like boat. Spectators on the bank. Vermilion is one boat's hull.",
+      "description": "Wide view of a dry sandy riverbed under a blue outback sky with red ranges and gum trees: two adult crews each stand INSIDE an open bottomless boat-shaped frame, holding its rails at waist height, their running legs visible through the missing floor, racing on foot; adult crowd cheering on the banks (adults only). No text, no logos.",
       "famousFor": "Crews running their bottomless boats across the dry Todd River bed is the regatta's iconic sight.",
-      "alt": "Cartoon crews running bottomless boats across a dry sandy riverbed with gum trees and red cliffs.",
-      "referenceSearch": ["Henley-on-Todd Regatta", "Todd River Alice Springs regatta"]
+      "alt": "Two crews run inside floorless boat frames along the dry Todd River as crowds cheer",
+      "referenceSearch": [
+        "Henley-on-Todd Regatta",
+        "Todd River Alice Springs regatta"
+      ]
     },
     {
       "title": "Legs under the hull",
       "kind": "action",
-      "description": "Close view of a pirate crew of Pip, Moss, Dot and Bram inside a bottomless boat running through deep sand, with feet kicking up sand clouds and flags flying. Dot looks ahead with determination. Vermilion is the boat hull.",
+      "description": "Close view of an adult crew in pirate costumes running inside a floorless boat frame through deep red sand, sand flying from their feet (adults only). No text, no logos.",
       "famousFor": "The crew running with the hull around them is the regatta's decisive action.",
-      "alt": "A cartoon pirate crew running inside a bottomless boat, kicking up sand.",
-      "referenceSearch": ["Henley-on-Todd", "bottomless boat race"]
+      "alt": "A pirate crew runs inside a floorless boat frame through red sand",
+      "referenceSearch": [
+        "Henley-on-Todd",
+        "bottomless boat race"
+      ]
     },
     {
       "title": "Battle of the Gun Boats",
       "kind": "moment",
-      "description": "Dry riverbed finale: two decorated trucks dressed as warships facing each other, with cartoon crews firing clouds of flour and spurts of water from toy cannons. Spectators ducking behind sandbanks. Vermilion is one ship's flag.",
+      "description": "Dry riverbed finale: two trucks dressed up as warships face each other, adult crews in pirate and Viking costumes throwing flour bombs and spraying water cannon, clouds of flour in the air, adult spectators laughing at a distance (adults only). No text, no logos.",
       "famousFor": "The flour-bomb finale between warship trucks ends the day.",
-      "alt": "Cartoon ship-shaped trucks firing flour and water at each other on a dry riverbed.",
-      "referenceSearch": ["Henley-on-Todd Regatta battle", "Alice Springs Todd River"]
+      "alt": "Trucks dressed as warships battle with flour bombs and water cannon in the riverbed",
+      "referenceSearch": [
+        "Henley-on-Todd Regatta battle",
+        "Alice Springs Todd River"
+      ]
     },
     {
       "title": "Regatta gear",
       "kind": "detail",
-      "description": "Still life on empty paper: a bottomless boat frame, a pirate hat, a Viking helmet with horns, a paddle, a bag of flour, a water cannon and running shoes. Arrows only. Vermilion is the hat.",
+      "description": "Still life on a plain background: a floorless wooden boat frame, a pirate hat, a horned costume helmet, a paper bag of flour and a pair of running shoes. No text, no logos.",
       "famousFor": "The bottomless boat and costumes are the regatta's emblems.",
-      "alt": "A neat illustration of a bottomless boat, pirate hat, helmet, paddle and water cannon.",
-      "referenceSearch": ["Henley-on-Todd Regatta", "bottomless boat"]
+      "alt": "A floorless boat frame, a pirate hat, a horned helmet, a bag of flour and shoes",
+      "referenceSearch": [
+        "Henley-on-Todd Regatta",
+        "bottomless boat"
+      ]
     }
   ]
 }

@@ -1,17 +1,17 @@
 [
   {
-    "slug": "gurning",
-    "words": 1469,
+    "slug": "hide-and-seek",
+    "words": 1555,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 9,
+    "adverbs": 0,
     "whStart": 0,
-    "passive": 3,
-    "burst": 0.5268880487776927,
+    "passive": 0,
+    "burst": 0.5105235932157971,
     "dupSentences": 0,
-    "score": 2.7480879349697673,
+    "score": 0,
     "flags": []
   }
 ]
