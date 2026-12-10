@@ -4,34 +4,46 @@
     {
       "title": "Lawn court with the heavy ball",
       "kind": "hero",
-      "description": "Wide view of a grass lawn with a volleyball-type net, a big white house in the distance and trees. Two teams of three: Bram and friends catch a large heavy ball and heave it over the net, while Moss and Dot brace on the other side. Vermilion is the medicine ball.",
+      "description": "Wide view of an early-morning lawn before a large white mansion: exactly three adult men per side in 1920s shirts, ties and trousers either side of a high net; one man clutches a heavy brown medicine ball to his chest after catching it while the others wait, nobody hitting or volleying the ball (adults only). No text, no logos.",
       "famousFor": "Teams heaving a medicine ball over a net on the lawn is the whole sport.",
-      "alt": "Cartoon players heaving a heavy ball over a net on a lawn with a big house behind.",
-      "referenceSearch": ["Hoover-Ball National Championship West Branch", "medicine ball game"]
+      "alt": "Two teams of three in shirts and ties play hoover ball on a lawn before a white mansion",
+      "referenceSearch": [
+        "Hoover-Ball National Championship West Branch",
+        "medicine ball game"
+      ]
     },
     {
       "title": "The catch and throw",
       "kind": "action",
-      "description": "Close view of Pip catching the heavy ball in both arms, knees bending with the weight, while Dot at the net reaches over to return it. Sweat drops drawn around. Vermilion is the ball.",
+      "description": "Close view of an adult man catching a heavy leather medicine ball against his chest, knees bent under the weight, at a high net on grass (adults only). No text, no logos.",
       "famousFor": "The two-handed catch and return is the key move.",
-      "alt": "A cartoon player catching a heavy ball against his chest near a net.",
-      "referenceSearch": ["medicine ball catch", "Hoover Ball"]
+      "alt": "A player catches a heavy medicine ball against his chest at the net",
+      "referenceSearch": [
+        "medicine ball catch",
+        "Hoover Ball"
+      ]
     },
     {
       "title": "The morning game of the cabinet",
       "kind": "moment",
-      "description": "Early morning lawn scene: men in shirts and ties, suits and vests, formed in a loose group beside the net, throwing a big ball under tree shadows. A flag on a pole, a lawn chair and a spectator. Moss and Bram are among them. Vermilion is the ball.",
+      "description": "A modern summer grass court in a small town: adult teams of three in plain T-shirts play hoover ball, one man throwing the medicine ball two-handed over his head across the high net (adults only). No text, no logos, no numbers.",
       "famousFor": "Officials playing a daily morning game on the White House lawn made the sport famous.",
-      "alt": "Cartoon men in suits and vests playing a heavy-ball game over a net on a lawn.",
-      "referenceSearch": ["Medicine Ball Cabinet", "Herbert Hoover medicine ball"]
+      "alt": "A player leaps to catch the medicine ball at the net on a grass court in a small town",
+      "referenceSearch": [
+        "Medicine Ball Cabinet",
+        "Herbert Hoover medicine ball"
+      ]
     },
     {
       "title": "Ball and net",
       "kind": "detail",
-      "description": "Still life on empty paper: a large medicine ball with stitched seams, a net with posts, a tape measure, a pair of sneakers, a towel and a stopwatch. Arrows only. Vermilion is the ball.",
+      "description": "Still life on a plain background: a stitched leather medicine ball, a coiled volleyball net, a measuring tape and a stopwatch. No text, no logos.",
       "famousFor": "The heavy medicine ball is the sport's signature prop.",
-      "alt": "A neat illustration of a medicine ball, net and posts, sneakers, towel and stopwatch.",
-      "referenceSearch": ["medicine ball", "Hoover Ball"]
+      "alt": "A stitched leather medicine ball, a folded net, a tape measure and a stopwatch",
+      "referenceSearch": [
+        "medicine ball",
+        "Hoover Ball"
+      ]
     }
   ]
 }

@@ -1,17 +1,17 @@
 [
   {
-    "slug": "hide-and-seek",
-    "words": 1555,
+    "slug": "hop-pocket-race",
+    "words": 1517,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 0,
+    "adverbs": 4,
     "whStart": 0,
-    "passive": 0,
-    "burst": 0.5105235932157971,
+    "passive": 5,
+    "burst": 0.5010680527600623,
     "dupSentences": 0,
-    "score": 0,
+    "score": 2.0837469853044346,
     "flags": []
   }
 ]
