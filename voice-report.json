@@ -1,19 +1,17 @@
 [
   {
-    "slug": "finger-wrestling",
-    "words": 1501,
+    "slug": "giant-pumpkin-kayaking",
+    "words": 1515,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 17,
-    "whStart": 2,
-    "passive": 1,
-    "burst": 0.5570990593676881,
+    "adverbs": 12,
+    "whStart": 0,
+    "passive": 3,
+    "burst": 0.5113383072414093,
     "dupSentences": 0,
-    "score": 4.007819076687893,
-    "flags": [
-      "adverbs 11/1k"
-    ]
+    "score": 3.2996046857432995,
+    "flags": []
   }
 ]
