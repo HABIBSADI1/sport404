@@ -1,17 +1,17 @@
 [
   {
-    "slug": "jaffa-race",
-    "words": 1448,
+    "slug": "jump-rope-sprint",
+    "words": 1464,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
     "adverbs": 5,
     "whStart": 0,
-    "passive": 3,
-    "burst": 0.5178833121466649,
+    "passive": 5,
+    "burst": 0.513653176970398,
     "dupSentences": 0,
-    "score": 1.8917536320851238,
+    "score": 2.4542229891669063,
     "flags": []
   }
 ]

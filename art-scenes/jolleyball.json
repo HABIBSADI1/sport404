@@ -4,34 +4,46 @@
     {
       "title": "Juggling over the net",
       "kind": "hero",
-      "description": "Wide view of a gym court with a low net. Two teams of two: Pip and Dot each keep two balls spinning in the air, while Moss and Bram on the other side juggle three balls. Spectators on a bench. Vermilion is one ball.",
+      "description": "Wide view of a sports hall badminton court with a net: two adult jugglers on each side, every player juggling small beanbag balls in a cascade while one ball arcs over the net (adults only). No text, no logos, no numbers.",
       "famousFor": "Teams juggling two balls each across a net is the sport's unmistakable sight.",
-      "alt": "Cartoon players juggling balls on both sides of a net on a gym court.",
-      "referenceSearch": ["jolleyball", "juggling ball"]
+      "alt": "Two pairs of jugglers keep balls in the air on a badminton court as one ball arcs over the net",
+      "referenceSearch": [
+        "jolleyball",
+        "juggling ball"
+      ]
     },
     {
       "title": "The catch into the pattern",
       "kind": "action",
-      "description": "Close view of Dot catching an incoming ball mid-juggle, hands tracing three-ball arcs, tongue out in concentration. Vermilion is the incoming ball.",
+      "description": "Close view of an adult juggler catching an incoming ball straight into a three-ball cascade, eyes up, other balls in the air, net behind (adults only). No text, no logos.",
       "famousFor": "Catching the ball into a three-ball pattern is the decisive move.",
-      "alt": "A cartoon girl catching a ball into a juggling pattern.",
-      "referenceSearch": ["juggling", "juggling balls"]
+      "alt": "A juggler watches an incoming ball while keeping a cascade going in front of the net",
+      "referenceSearch": [
+        "juggling",
+        "juggling balls"
+      ]
     },
     {
       "title": "The tournament",
       "kind": "moment",
-      "description": "Gym scene: banners without text, benches, juggling clubs and balls around, Pip holding a trophy and Bram juggling. Vermilion is the trophy.",
+      "description": "Singles match in a hall: two adult jugglers face each other across a shoulder-high net, an adult umpire watching from the side, balls in the air on both sides (adults only). No text, no logos.",
       "famousFor": "University tournaments made the sport a juggler favourite.",
-      "alt": "A cartoon juggling tournament in a gym with trophies and benches.",
-      "referenceSearch": ["juggling convention", "juggling"]
+      "alt": "Two jugglers face off across a low net while an umpire watches from the sideline",
+      "referenceSearch": [
+        "juggling convention",
+        "juggling"
+      ]
     },
     {
       "title": "Juggler's kit",
       "kind": "detail",
-      "description": "Still life on empty paper: a set of juggling balls, a net with posts, a whistle, a scorecard, a juggling club and a water bottle. Arrows only. Vermilion is a ball.",
+      "description": "Still life on a plain background: three soft juggling beanbags in different colours, a folded badminton net and plain indoor shoes. No text, no logos.",
       "famousFor": "Juggling balls and the net combine the two sports.",
-      "alt": "A neat illustration of juggling balls, net, whistle and club.",
-      "referenceSearch": ["juggling balls", "volleyball net"]
+      "alt": "Three coloured juggling beanbags, a folded badminton net and plain indoor shoes",
+      "referenceSearch": [
+        "juggling balls",
+        "volleyball net"
+      ]
     }
   ]
 }
