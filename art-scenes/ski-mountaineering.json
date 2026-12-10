@@ -4,34 +4,46 @@
     {
       "title": "Climbing toward the ridge on skins",
       "kind": "hero",
-      "description": "Wide view of a bright, snowy mountain slope with a zigzag uphill track. Pip, Dot and Moss climb in a line on narrow skis, each leaning forward on poles, with grey grip strips visible under their skis. Bram waits at the top beside a simple gate flag. Rocky peaks and a blue sky behind. Plain race suits and helmets with no logos.",
+      "description": "Wide alpine scene on a bright winter day: adult racers in plain tight suits and helmets climb a snowy slope on skis with skins in a line, while further down other racers ski through simple gates. Mountains behind. No text, no numbers, no logos, no flags. Vermilion suit on the lead climber is the key colour.",
       "famousFor": "The uphill skin climb on a snowy Alpine slope is the heart of ski mountaineering.",
-      "alt": "Cartoon skiers climb a snowy mountain slope in a line on skis with grip skins, using poles, while a gate flag marks the top.",
-      "referenceSearch": ["ski mountaineering race", "skimo race Alps"]
+      "alt": "Illustration of ski mountaineers climbing on skins as others ski down through gates",
+      "referenceSearch": [
+        "ski mountaineering race",
+        "skimo race Alps"
+      ]
     },
     {
       "title": "The quick change at the top",
       "kind": "action",
-      "description": "Close view at the summit of a short climb: Pip crouches in the snow, ripping a grey skin from the bottom of a ski with a big cartoon yank, while Dot clips skis on to her pack and starts up a steep foot section. A small stopwatch cloud and sparks of effort show how fast the change is. Snow, rocks and a single flag.",
+      "description": "Close view of an adult racer in a plain suit and helmet ripping a climbing skin off the base of a ski in a transition area, the other ski on the snow. No text, no numbers, no logos, no flags. Vermilion skin is the key colour.",
       "famousFor": "The fast skin-removing transition at the top decides many races.",
-      "alt": "A cartoon skier crouches at a summit pulling a grip skin off a ski while a teammate straps skis to a pack for the foot climb.",
-      "referenceSearch": ["ski mountaineering transition", "skimo skins removal"]
+      "alt": "Illustration of a skimo racer pulling a climbing skin off a ski",
+      "referenceSearch": [
+        "ski mountaineering transition",
+        "skimo skins removal"
+      ]
     },
     {
       "title": "Boot-packing up the steep step",
       "kind": "moment",
-      "description": "A steep snowy step where Moss and Dot climb on foot with skis carried across their backpacks, lifting their boots high, one hand on the slope. Bram skis down a gate course beside them, turning around a flag. A tiny crowd with flags and cowbells stands along a rope at the side. Mountain village in the distance.",
+      "description": "An adult racer boot-packing up a steep snowy step on foot, skis strapped to the pack, poles in hand, other racers following. No text, no numbers, no logos, no flags. Vermilion pack is the key colour.",
       "famousFor": "Carrying skis up a steep step while others ski down gates shows the sport mix of climbing and skiing.",
-      "alt": "Cartoon skiers climb a steep snowy step on foot carrying skis on their backs while another skis down past gates.",
-      "referenceSearch": ["ski mountaineering boot packing", "skimo bootpack"]
+      "alt": "Illustration of skimo racers climbing a steep snow step on foot, skis on packs",
+      "referenceSearch": [
+        "ski mountaineering boot packing",
+        "skimo bootpack"
+      ]
     },
     {
       "title": "The skimo kit",
       "kind": "detail",
-      "description": "A field-guide style still life on empty paper: a pair of narrow touring skis, a roll of grey climbing skins, a light touring boot, a helmet, a pair of poles and a small pack. Neatly arranged with simple arrows in place of labels and no lettering.",
+      "description": "A still life on a plain background: a pair of narrow touring skis, a folded climbing skin, touring boots, poles and a helmet. No people. No text, no numbers, no logos, no flags. Vermilion helmet is the key colour.",
       "famousFor": "Light skis, skins and walk-mode boots are the kit that lets racers climb and ski.",
-      "alt": "A neat illustration of narrow skis, rolled skins, a touring boot, helmet, poles and a small pack arranged on paper.",
-      "referenceSearch": ["climbing skins skis", "ski touring equipment"]
+      "alt": "Illustration of touring skis, a climbing skin, boots, poles and a helmet",
+      "referenceSearch": [
+        "climbing skins skis",
+        "ski touring equipment"
+      ]
     }
   ]
 }

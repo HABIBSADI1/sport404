@@ -1,17 +1,17 @@
 [
   {
-    "slug": "sitting-volleyball",
-    "words": 1514,
+    "slug": "sledge-hockey",
+    "words": 1542,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 3,
+    "adverbs": 0,
     "whStart": 0,
-    "passive": 7,
-    "burst": 0.5030045930158963,
+    "passive": 0,
+    "burst": 0.57429916517285,
     "dupSentences": 0,
-    "score": 2.1822411119407272,
+    "score": 0,
     "flags": []
   }
 ]

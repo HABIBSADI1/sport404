@@ -4,34 +4,46 @@
     {
       "title": "Racing for the puck",
       "kind": "hero",
-      "description": "Wide view of an ice rink with boards and a goal. Pip, Dot and Bram sit on low bladed sledges and push themselves across the ice with two short sticks each, chasing a black puck. Moss in goalie pads waits in the net. A small crowd with plain flags stands behind the glass. Vermilion puck and helmets are the key colour.",
+      "description": "Wide view of an indoor ice rink with plain boards and no advertising. Adult players sit in low sledges on blades, each holding two short sticks, racing for a puck, with a goaltender in a sledge before a net. Plain jerseys without numbers. No text, no numbers, no logos, no flags. Vermilion jerseys on one team are the key colour.",
       "famousFor": "Sledge players racing for the puck at hip height on two sticks is the sport's best-known image.",
-      "alt": "Cartoon players on low sledges race across an ice rink with two sticks each, chasing a puck towards a goalie.",
-      "referenceSearch": ["sledge hockey", "Paralympic ice sledge hockey game"]
+      "alt": "Illustration of para ice hockey players in sledges chasing a puck near goal",
+      "referenceSearch": [
+        "sledge hockey",
+        "Paralympic ice sledge hockey game"
+      ]
     },
     {
       "title": "Pick and push",
       "kind": "action",
-      "description": "Close view of Dot on her sledge, one stick planted pick-first into the ice to push, the other turned blade-down to carry the puck. The sledge blades throw up little ice chips. Her helmet cage and straps are visible.",
+      "description": "Close view of an adult player in a low sledge pushing across the ice by digging the pick ends of two short sticks into the ice, ice chips flying. Helmet with cage, plain jersey. No text, no numbers, no logos, no flags. Vermilion jersey is the key colour.",
       "famousFor": "Using the pick ends of the sticks to drive the sledge and the blades to handle the puck is the core of the game.",
-      "alt": "A cartoon player drives a sledge with the pick of one stick while controlling the puck with the other.",
-      "referenceSearch": ["sledge hockey stick pick", "sledge hockey player"]
+      "alt": "Illustration of a sledge hockey player pushing across the ice with stick picks",
+      "referenceSearch": [
+        "sledge hockey stick pick",
+        "sledge hockey player"
+      ]
     },
     {
       "title": "Goal!",
       "kind": "moment",
-      "description": "Bram on a sledge slides to a stop with both sticks raised while the red goal light glows and Moss the goalkeeper lies sprawled across the crease. Pip and Dot swarm in from the side with arms up. The crowd behind the glass throws up their hands.",
+      "description": "Two adult players in sledges meet along the boards in a contest for the puck, sticks low, helmets with cages. Plain jerseys. No text, no numbers, no logos, no flags. Vermilion jersey is the key colour.",
       "famousFor": "The goal celebration shows the speed and contact that make the Paralympic tournament so popular.",
-      "alt": "A cartoon sledge hockey team celebrates a goal while the goalie lies in the crease.",
-      "referenceSearch": ["sledge hockey goal", "para ice hockey celebration"]
+      "alt": "Illustration of two sledge hockey players battling for the puck by the boards",
+      "referenceSearch": [
+        "sledge hockey goal",
+        "para ice hockey celebration"
+      ]
     },
     {
       "title": "Sledge and sticks",
       "kind": "detail",
-      "description": "A field-guide still life on empty paper: a sledge with two blades and a bucket seat from the side, a pair of sticks with hooked blades and spiked ends, a helmet with cage, a puck and gloves. Arrows only, no lettering.",
+      "description": "A still life on a plain background: a low hockey sledge with two blades and a bucket seat, two short sticks with small metal teeth at one end, a helmet with cage and a black puck. No people. No text, no numbers, no logos, no flags. Vermilion seat is the key colour.",
       "famousFor": "The sledge and the two-ended sticks are the unique equipment of the sport.",
-      "alt": "A neat illustration of a bladed sledge, two spiked sticks, a helmet with a cage, a puck and gloves.",
-      "referenceSearch": ["sledge hockey sledge", "sledge hockey sticks"]
+      "alt": "Illustration of a hockey sledge, two short sticks, a caged helmet and a puck",
+      "referenceSearch": [
+        "sledge hockey sledge",
+        "sledge hockey sticks"
+      ]
     }
   ]
 }
