@@ -1,7 +1,7 @@
 [
   {
-    "slug": "sledge-hockey",
-    "words": 1542,
+    "slug": "steeplechase",
+    "words": 1571,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
@@ -9,7 +9,7 @@
     "adverbs": 0,
     "whStart": 0,
     "passive": 0,
-    "burst": 0.57429916517285,
+    "burst": 0.5962150895094328,
     "dupSentences": 0,
     "score": 0,
     "flags": []

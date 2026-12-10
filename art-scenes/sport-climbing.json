@@ -4,34 +4,46 @@
     {
       "title": "The race up the wall",
       "kind": "hero",
-      "description": "Wide view of an indoor climbing arena with a tall, slightly leaning wall split into two matching lanes. Pip in a vermilion beanie and Dot race side by side up the colourful holds, while Bram and Moss cheer below beside crash mats. Vermilion holds along one lane are the key colour.",
+      "description": "Wide view of a tall indoor competition wall with coloured holds. Two adult climbers race side by side up identical speed lanes, each on an auto-belay rope. Plain clothes. No text, no numbers, no logos, no flags, no bibs with numbers. Vermilion holds on one lane are the key colour.",
       "famousFor": "Two climbers racing up identical walls is the best-known image of speed climbing.",
-      "alt": "Two cartoon climbers racing up matching lanes of a tall indoor wall while friends cheer below.",
-      "referenceSearch": ["speed climbing Olympic", "sport climbing speed race"]
+      "alt": "Illustration of two climbers racing side by side up identical speed walls",
+      "referenceSearch": [
+        "speed climbing Olympic",
+        "sport climbing speed race"
+      ]
     },
     {
       "title": "The dyno",
       "kind": "action",
-      "description": "Close view of Dot leaping between two holds on a steep boulder problem, both feet off the wall, one hand stretched toward a vermilion hold with chalk dust puffing. Thick crash mats beneath.",
+      "description": "An adult boulderer in plain clothes hangs from large volumes on a short overhanging wall above thick crash mats, one leg stretched for a foothold. No text, no numbers, no logos, no flags, no bibs with numbers. Vermilion holds are the key colour.",
       "famousFor": "The dynamic leap to a distant hold is the signature move of bouldering.",
-      "alt": "A cartoon climber leaping between two holds on a steep wall with chalk dust and a crash mat below.",
-      "referenceSearch": ["bouldering dyno competition", "boulder climbing Olympic"]
+      "alt": "Illustration of a boulderer hanging from big holds above thick crash mats",
+      "referenceSearch": [
+        "bouldering dyno competition",
+        "boulder climbing Olympic"
+      ]
     },
     {
       "title": "Reaching the top",
       "kind": "moment",
-      "description": "Moss clips a rope into the last quickdraw at the very top of a tall overhanging lead wall, one hand raised in triumph. Far below tiny cartoon spectators look up, and a coil of rope hangs in a graceful curve.",
+      "description": "An adult lead climber in a harness clips a rope into a quickdraw high on an overhanging indoor wall, chalky hands. Plain clothes. No text, no numbers, no logos, no flags, no bibs with numbers. Vermilion rope is the key colour.",
       "famousFor": "Clipping the top and raising a hand at the end of a lead route is the climax of the discipline.",
-      "alt": "A cartoon climber at the top of a tall overhanging wall clips the last quickdraw while spectators look up from below.",
-      "referenceSearch": ["lead climbing Olympic final", "lead climbing competition top"]
+      "alt": "Illustration of a lead climber clipping the rope into a quickdraw",
+      "referenceSearch": [
+        "lead climbing Olympic final",
+        "lead climbing competition top"
+      ]
     },
     {
       "title": "The climber's kit",
       "kind": "detail",
-      "description": "A field-guide style still life on empty paper: a pair of climbing shoes, a chalk bag, a harness with quickdraws, a coil of rope and a few colourful holds. Neatly arranged with small hand-drawn arrows only (no lettering).",
+      "description": "A still life on a plain background: a pair of climbing shoes, a chalk bag, a harness with quickdraws and a coil of rope. No people. No text, no numbers, no logos, no flags, no bibs with numbers. Vermilion rope is the key colour.",
       "famousFor": "Shoes, chalk and quickdraws are the essentials every climber carries.",
-      "alt": "A neat illustration of climbing shoes, a chalk bag, a harness, quickdraws, rope and colourful holds laid out on paper.",
-      "referenceSearch": ["climbing shoes chalk bag", "quickdraw climbing"]
+      "alt": "Illustration of climbing shoes, a chalk bag, a harness, quickdraws and rope",
+      "referenceSearch": [
+        "climbing shoes chalk bag",
+        "quickdraw climbing"
+      ]
     }
   ]
 }
