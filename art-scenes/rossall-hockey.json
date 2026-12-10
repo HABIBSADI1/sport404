@@ -4,34 +4,46 @@
     {
       "title": "Hockey on the beach",
       "kind": "hero",
-      "description": "Wide wet beach under a big sky, a line of sea in the background and a distant school building on the dunes. Pip, Dot, Bram and Moss in rugby-style jerseys with hockey sticks battle for a ball; a D-shaped arc scratched in the sand near a goal. Footprints in the sand and a few watching pupils. Vermilion ball is the key colour.",
+      "description": "Wide wet beach under a big winter sky, a line of sea in the background and a distant stone building on low dunes. Adult players in plain rugby-style jerseys with hockey sticks battle for a ball, a D-shaped arc scratched in the sand near a simple goal. Footprints in the sand. No text, no logos, no numbers. Vermilion ball is the key colour.",
       "famousFor": "A hockey game played on a windswept Lancashire beach, with the pitch drawn in sand, is unique to one school.",
-      "alt": "Cartoon players with hockey sticks chase a ball across a wide sandy beach beside the sea.",
-      "referenceSearch": ["Rossall School hockey", "Rossall beach Fleetwood"]
+      "alt": "Illustration of hockey players contesting a ball inside a D drawn on a beach",
+      "referenceSearch": [
+        "Rossall School hockey",
+        "Rossall beach Fleetwood"
+      ]
     },
     {
       "title": "The bully",
       "kind": "action",
-      "description": "Close view of a tight huddle on the sand: seven players in a bundle with sticks jabbed in towards the ball, like a rugby scrum, while Pip crouches ready to pounce from behind with three other flies spread behind. Flying sand and low sun. Vermilion ball at centre is the key colour.",
+      "description": "Close view of a tight scrum on the sand: adult players bent over in a bundle with hockey sticks locked in towards a ball at the centre, like a rugby scrum, while three other adult players wait just outside ready to pounce. Flying sand and low sun. No text, no logos. Vermilion ball is the key colour.",
       "famousFor": "The scrum-like bully, with sticks and legs tangled over the ball, is what sets this game apart from ordinary hockey.",
-      "alt": "A cartoon huddle of hockey players pushes sticks toward a ball on a sandy beach.",
-      "referenceSearch": ["Rossall hockey bully", "Rossall School"]
+      "alt": "Illustration of players locking hockey sticks over a ball in a sandy scrum",
+      "referenceSearch": [
+        "Rossall hockey bully",
+        "Rossall School"
+      ]
     },
     {
       "title": "Scratching the lines",
       "kind": "moment",
-      "description": "Early morning on the empty sand: Moss and Bram walk across the beach scratching a long goal line and a D shape in the sand with the tips of their sticks, the tide line visible in the distance with a gentle wave. Gulls overhead. Vermilion stick tips are the key colour.",
+      "description": "Early morning on an empty beach: two adults in plain winter jerseys walk across the sand scratching a long line and a D shape with the tips of their hockey sticks, the tide line in the distance with a gentle wave and gulls overhead. No text, no logos. Vermilion stick tips are the key colour.",
       "famousFor": "The pitch is drawn afresh in the sand before every match, then the tide decides how long it lasts.",
-      "alt": "Two cartoon players draw a D-shaped goal area in wet beach sand with their sticks.",
-      "referenceSearch": ["Fleetwood beach low tide", "Rossall School Lancashire"]
+      "alt": "Illustration of two players scratching pitch lines in the sand with sticks",
+      "referenceSearch": [
+        "Fleetwood beach low tide",
+        "Rossall School Lancashire"
+      ]
     },
     {
       "title": "Sticks and ball",
       "kind": "detail",
-      "description": "A tidy still life on empty paper: two light wooden hockey-style sticks crossed, a solid rubber ball, a striped school scarf and a small wooden tide board drawn with a wave symbol only. No characters, no text. Vermilion ball is the key colour.",
+      "description": "A still life on a plain background: two light wooden hockey-style sticks crossed, a solid rubber ball and a plain striped scarf. No people, no text, no logos. Vermilion ball is the key colour.",
       "famousFor": "A plain stick and a solid rubber ball are the whole kit for this beach game.",
-      "alt": "Neat illustration of crossed wooden hockey sticks, a rubber ball and a scarf.",
-      "referenceSearch": ["field hockey stick wooden", "hockey ball stick"]
+      "alt": "Illustration of two crossed wooden hockey sticks, a ball and a striped scarf",
+      "referenceSearch": [
+        "field hockey stick wooden",
+        "hockey ball stick"
+      ]
     }
   ]
 }

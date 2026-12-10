@@ -1,17 +1,17 @@
 [
   {
-    "slug": "raft-racing",
-    "words": 1572,
+    "slug": "rossall-hockey",
+    "words": 1630,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 8,
+    "adverbs": 14,
     "whStart": 2,
-    "passive": 7,
-    "burst": 0.5057034966365189,
+    "passive": 5,
+    "burst": 0.5239275871257458,
     "dupSentences": 0,
-    "score": 3.4036699145617413,
+    "score": 4.025776382745994,
     "flags": []
   }
 ]

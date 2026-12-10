@@ -4,34 +4,46 @@
     {
       "title": "Straight up the rope",
       "kind": "hero",
-      "description": "Wide view of a high gymnasium hall with tall windows. Pip climbs a long hanging rope with his legs straight out in front in an L shape, high above a thick mat. Dot and Bram watch from the floor, with Moss as the judge holding a stopwatch. A beam at the top holds the rope. Vermilion rope is the key colour.",
+      "description": "Wide view of a tall old gymnasium hall with high windows. An adult male gymnast in a plain vest climbs a long hanging rope with his legs held straight out in front in an L shape, high above a thick mat. Two adults watch from the floor and an adult judge holds a plain stopwatch. The rope hangs from a wooden beam. No text, no logos. Vermilion rope is the key colour.",
       "famousFor": "A climber hauling themselves up a tall rope with legs out in front is the lasting image of the event.",
-      "alt": "A cartoon gymnast climbs a tall rope with legs held out in front while others watch from the floor.",
-      "referenceSearch": ["rope climbing", "gymnastics rope climb"]
+      "alt": "Illustration of a gymnast climbing a rope with legs held out in an L shape",
+      "referenceSearch": [
+        "rope climbing",
+        "gymnastics rope climb"
+      ]
     },
     {
       "title": "Hand over hand",
       "kind": "action",
-      "description": "Close view of Dot's arms and shoulders gripping a rope, one hand reaching high above the other, her body held tight and straight. Her legs stretch forward. Chalk dust drifts from her hands.",
+      "description": "Close view of an adult athlete's arms and shoulders gripping a thick rope, one hand reaching high above the other, body straight, legs stretched forward off the rope. A little chalk dust drifts from the hands. Plain clothing, no text, no logos.",
       "famousFor": "The alternating hand-over-hand pull is the technique at the heart of a rope climb.",
-      "alt": "A cartoon climber pulls herself up a rope hand over hand with her legs held out.",
-      "referenceSearch": ["rope climb technique", "legless rope climb"]
+      "alt": "Illustration of an athlete gripping a thick rope hand over hand",
+      "referenceSearch": [
+        "rope climb technique",
+        "legless rope climb"
+      ]
     },
     {
       "title": "Touching the top",
       "kind": "moment",
-      "description": "Pip at the very top of the rope reaching up to slap a wooden beam, with a tiny stopwatch dial with no numbers held far below by Moss. Dot and Bram cheer on the mat, arms up.",
+      "description": "An adult gymnast at the very top of a rope touching a wooden beam with one hand, seen from below, with a thick mat far beneath. Plain clothing, no text, no logos. Vermilion rope is the key colour.",
       "famousFor": "Touching the top beam stops the clock and decides the race.",
-      "alt": "A cartoon climber touches the beam at the top of a rope while friends cheer below.",
-      "referenceSearch": ["rope climbing finish", "rope climb gym"]
+      "alt": "Illustration of a climber reaching for the beam at the top of a long rope",
+      "referenceSearch": [
+        "rope climbing finish",
+        "rope climb gym"
+      ]
     },
     {
       "title": "Gym rope and mat",
       "kind": "detail",
-      "description": "A field-guide still life on empty paper: a coil of thick rough rope, a thick gym mat, a small pot of chalk, a stopwatch, a whistle and a wooden beam with a hook. Arrows only, no lettering and no rings.",
+      "description": "A still life on a plain background: a coil of thick rough rope, a folded gym mat, a small bowl of chalk, a plain stopwatch with no numbers and a whistle. No people, no text, no lettering.",
       "famousFor": "The rough rope, the mat and the stopwatch are the basic kit of a timed climb.",
-      "alt": "A neat illustration of a coiled rope, a gym mat, chalk, a stopwatch, a whistle and a beam hook.",
-      "referenceSearch": ["gym climbing rope", "rope climbing gymnasium"]
+      "alt": "Illustration of a coiled rope, gym mat, chalk bowl, stopwatch and whistle",
+      "referenceSearch": [
+        "gym climbing rope",
+        "rope climbing gymnasium"
+      ]
     }
   ]
 }
