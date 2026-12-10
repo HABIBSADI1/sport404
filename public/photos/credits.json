@@ -2071,5 +2071,71 @@
       "scene": 4,
       "author": "Sport 404 illustration"
     }
+  ],
+  "kibasen": [
+    {
+      "file": "kibasen.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "kibasen-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "kibasen-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "kibasen-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
+  ],
+  "land-diving": [
+    {
+      "file": "land-diving.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "land-diving-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "land-diving-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "land-diving-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
+  ],
+  "luge": [
+    {
+      "file": "luge.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "luge-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "luge-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "luge-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
   ]
 }

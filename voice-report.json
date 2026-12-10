@@ -1,17 +1,17 @@
 [
   {
-    "slug": "jump-rope-sprint",
-    "words": 1464,
+    "slug": "luge",
+    "words": 1561,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 5,
+    "adverbs": 0,
     "whStart": 0,
-    "passive": 5,
-    "burst": 0.513653176970398,
+    "passive": 0,
+    "burst": 0.5885649691124499,
     "dupSentences": 0,
-    "score": 2.4542229891669063,
+    "score": 0,
     "flags": []
   }
 ]
