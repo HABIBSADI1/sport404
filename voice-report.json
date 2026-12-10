@@ -1,21 +1,17 @@
 [
   {
-    "slug": "monster-truck-rally",
-    "words": 1601,
-    "slop": 1,
-    "slopHits": [
-      "showcase"
-    ],
+    "slug": "outhouse-racing",
+    "words": 1641,
+    "slop": 0,
+    "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 16,
+    "adverbs": 7,
     "whStart": 0,
-    "passive": 6,
-    "burst": 0.522670395627539,
+    "passive": 1,
+    "burst": 0.5072592729682239,
     "dupSentences": 0,
-    "score": 6.621573881915201,
-    "flags": [
-      "adverbs 10/1k"
-    ]
+    "score": 1.659992455239256,
+    "flags": []
   }
 ]

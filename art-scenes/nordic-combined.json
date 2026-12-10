@@ -4,34 +4,46 @@
     {
       "title": "Flight over the hill",
       "kind": "hero",
-      "description": "Wide view of a large ski jump hill with Pip in mid-flight, skis in a V, arms back, above a snowy slope. Moss and Dot watch from the landing area, and a cross-country trail loops through pines at the bottom with tiny skiers. Vermilion jumping suit is the key colour.",
+      "description": "Wide view of a winter ski stadium: an adult ski jumper in flight off a large ski jump on the left, adult cross-country skiers racing on groomed trails below, snowy pine forest (adults only). Plain suits, no bibs numbers, no text, no logos, no rings.",
       "famousFor": "Flying through the air above a ski hill before turning to cross-country racing is the dual nature of Nordic combined.",
-      "alt": "A cartoon ski jumper flies through the air above a hill while skiers watch from below beside a cross-country trail.",
-      "referenceSearch": ["ski jumping hill flight", "Holmenkollen ski jump"]
+      "alt": "A ski jumper flies off a large hill as cross-country skiers race on trails below",
+      "referenceSearch": [
+        "ski jumping hill flight",
+        "Holmenkollen ski jump"
+      ]
     },
     {
       "title": "Gundersen start",
       "kind": "action",
-      "description": "A stadium start line where skiers stand in a staggered line with the leader well ahead and Dot, Pip and Moss behind at gaps of several steps. Poles ready, bibs plain. Banners are blank bars and a few fans cheer.",
+      "description": "Close view of an adult ski jumper in flight, skis in a V shape, arms by his sides, snowy valley far below (adults only). Plain suit and helmet, no text, no logos, no numbers.",
       "famousFor": "Skiers released at staggered gaps based on their jump points is the key idea of the Gundersen method.",
-      "alt": "Cartoon cross-country skiers wait in a staggered start with one skier well ahead of the others.",
-      "referenceSearch": ["cross-country ski start stadium", "Nordic combined cross-country start"]
+      "alt": "A ski jumper in flight with skis in a V shape above a snowy valley",
+      "referenceSearch": [
+        "cross-country ski start stadium",
+        "Nordic combined cross-country start"
+      ]
     },
     {
       "title": "Landing a telemark",
       "kind": "moment",
-      "description": "The landing slope: Bram lands with one foot slightly ahead in a telemark pose, arms wide, with a judges tower sketched as plain boxes and the distance markers as simple lines. Snow spray rises behind.",
+      "description": "Adult cross-country skiers in a tight pack skating up a snowy trail, one chasing hard at the front (adults only). Plain suits, no text, no logos, no numbers.",
       "famousFor": "The graceful telemark landing is what judges reward, and the moment the jump is decided.",
-      "alt": "A cartoon jumper lands on a snowy slope in a telemark pose as a judges tower looks on.",
-      "referenceSearch": ["ski jumping telemark landing", "ski jump judges tower"]
+      "alt": "A pack of cross-country skiers skates up a snowy trail, the leader pushing hard",
+      "referenceSearch": [
+        "ski jumping telemark landing",
+        "ski jump judges tower"
+      ]
     },
     {
       "title": "Skis for two sports",
       "kind": "detail",
-      "description": "Field-guide still life on empty paper: a pair of long jumping skis, a pair of narrow cross-country skis with poles, a helmet, goggles and a bib laid out neatly with arrows only, no lettering.",
+      "description": "Still life on snow: long wide ski-jumping skis beside narrow cross-country skis and poles, a helmet and goggles. No text, no logos.",
       "famousFor": "Two very different sets of skis show how the sport joins flying and racing.",
-      "alt": "An illustration of long jumping skis, narrow cross-country skis with poles, a helmet and goggles laid out neatly.",
-      "referenceSearch": ["ski jumping skis", "cross-country skis poles"]
+      "alt": "Wide ski-jumping skis beside narrow cross-country skis, poles, helmet and goggles",
+      "referenceSearch": [
+        "ski jumping skis",
+        "cross-country skis poles"
+      ]
     }
   ]
 }

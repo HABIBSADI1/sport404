@@ -4,34 +4,46 @@
     {
       "title": "The great moonrock toss",
       "kind": "hero",
-      "description": "Wide outback field of red earth and scrub under a huge sky. A line of cartoon throwers (Pip, Dot, Bram and Moss among them) winds up to hurl round pale stones, which arc through the air toward a measuring tape laid on the ground. Tiny spectators in hats stand behind a rope, a dinosaur statue stands on the horizon. A vermilion flag marks the best throw.",
+      "description": "Wide view of an Australian outback country festival: an adult man in a wide-brimmed hat throws a round white stone ball two-handed across red dirt while adult spectators watch behind a rope, flat dry plains and blue sky (adults only). No text, no logos.",
       "famousFor": "Locals hurling round pale stones across a red outback field at a fossil festival is the picture of the contest.",
-      "alt": "Cartoon throwers hurl round pale stones across a red outback field toward a measuring tape as spectators watch.",
-      "referenceSearch": ["Richmond Queensland moonrock throwing", "Richmond Queensland Kronosaurus Korner"]
+      "alt": "A man in a bush hat throws a round white stone over red dirt as a crowd watches",
+      "referenceSearch": [
+        "Richmond Queensland moonrock throwing",
+        "Richmond Queensland Kronosaurus Korner"
+      ]
     },
     {
       "title": "The wind-up",
       "kind": "action",
-      "description": "Close side view of Bram with his bushy moustache mid-throw, one leg back, a round white stone held at shoulder height, red dust kicking up around his boots. Pip crouches beside a small stone in a child-sized line. A painted throwing line is drawn across the dirt. The line is vermilion.",
+      "description": "Close view of an adult woman in a hat, knees bent, swinging a heavy round white stone underarm to throw it (adults only). No text, no logos.",
       "famousFor": "The heave of a heavy round stone from the throwing line is the moment of the contest.",
-      "alt": "A cartoon character with a bushy moustache winds up to throw a round white stone from a painted line.",
-      "referenceSearch": ["moonrock throwing competition", "Richmond fossil festival Queensland"]
+      "alt": "A woman in a cap swings a heavy round white stone underarm to throw it",
+      "referenceSearch": [
+        "moonrock throwing competition",
+        "Richmond fossil festival Queensland"
+      ]
     },
     {
       "title": "A rock full of fossils",
       "kind": "moment",
-      "description": "A museum yard: a split open pale round rock reveals a tiny ancient sea creature skeleton inside, Dot and Moss leaning in with a magnifying glass, a big dinosaur-shaped sculpture behind them, and a basket of round rocks of different sizes. Vermilion magnifier handle.",
+      "description": "An adult official in a hat measuring the throw with a long tape from a white line to a round white stone lying on red dirt, another adult watching (adults only). No text, no logos.",
       "famousFor": "The surprise that these moon-like stones are natural concretions that sometimes hold ancient marine fossils is the story behind the contest.",
-      "alt": "Cartoon characters examine a split pale round rock containing a small fossil beside a dinosaur sculpture.",
-      "referenceSearch": ["Richmond Queensland concretions fossils", "Kronosaurus Korner Richmond"]
+      "alt": "An official measures a throw with a tape from the line to a white stone on red dirt",
+      "referenceSearch": [
+        "Richmond Queensland concretions fossils",
+        "Kronosaurus Korner Richmond"
+      ]
     },
     {
       "title": "Rocks and tape",
       "kind": "detail",
-      "description": "A field-guide still life on empty paper: three round pale stones in graded sizes, a measuring tape, a throwing line stake, a hat, a clipboard and a ribbon rosette. Neatly arranged with arrows only (no lettering). Vermilion rosette.",
+      "description": "Still life on red dirt: several round white concretion stones of different sizes, one broken open showing a small fossil shell inside, beside a wide-brimmed hat. No text, no logos.",
       "famousFor": "Round pale rocks of different weights are all the contest needs.",
-      "alt": "A tidy illustration of three round pale stones, a measuring tape, a stake, a hat and a rosette.",
-      "referenceSearch": ["concretion round stone", "measuring tape field"]
+      "alt": "Round white moonrocks of many sizes, one split to show a fossil, beside a hat",
+      "referenceSearch": [
+        "concretion round stone",
+        "measuring tape field"
+      ]
     }
   ]
 }
