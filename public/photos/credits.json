@@ -1939,5 +1939,71 @@
       "scene": 4,
       "author": "Sport 404 illustration"
     }
+  ],
+  "hot-dog-eating": [
+    {
+      "file": "hot-dog-eating.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "hot-dog-eating-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "hot-dog-eating-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "hot-dog-eating-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
+  ],
+  "irish-road-bowling": [
+    {
+      "file": "irish-road-bowling.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "irish-road-bowling-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "irish-road-bowling-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "irish-road-bowling-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
+  ],
+  "jaffa-race": [
+    {
+      "file": "jaffa-race.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "jaffa-race-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "jaffa-race-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "jaffa-race-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
   ]
 }

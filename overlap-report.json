@@ -1,12 +1,12 @@
 [
   {
-    "slug": "hop-pocket-race",
-    "words": 1504,
-    "sourcesOk": 4,
-    "sourcesTotal": 4,
-    "ratio8": 0.004008016032064128,
-    "longestRun": 10,
-    "sample": "town square to the top of the town and back",
+    "slug": "jaffa-race",
+    "words": 1374,
+    "sourcesOk": 5,
+    "sourcesTotal": 5,
+    "ratio8": 0,
+    "longestRun": 0,
+    "sample": "",
     "flag": false
   }
 ]

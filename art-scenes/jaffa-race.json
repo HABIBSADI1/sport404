@@ -4,34 +4,46 @@
     {
       "title": "Giant Jaffas down Baldwin Street",
       "kind": "hero",
-      "description": "Wide view of a very steep street with rows of small houses, bunting and a crowd at the bottom. Hundreds of giant round orange-red sweets tumble down the slope like a rolling river. Pip, Dot and Bram watch from the pavement. Vermilion is the jaffas.",
+      "description": "Wide view of an extremely steep residential street with houses on both sides: thousands of small round red balls pour down the slope like a red river, adult spectators lining the pavements and cheering (adults only). No text, no logos, no signs, no numbers.",
       "famousFor": "Thousands of giant sweets tumbling down the steepest street is the iconic image.",
-      "alt": "Cartoon giant sweets rolling down a very steep street while spectators watch.",
-      "referenceSearch": ["Baldwin Street Dunedin", "Jaffa Race Dunedin"]
+      "alt": "A red river of giant Jaffas pours down a steep residential street as crowds cheer",
+      "referenceSearch": [
+        "Baldwin Street Dunedin",
+        "Jaffa Race Dunedin"
+      ]
     },
     {
       "title": "The release",
       "kind": "action",
-      "description": "Top of the hill: Moss tips a net of numbered jaffas out of a big bin over the edge of the street while volunteers in bibs steady it. Pip points downhill. Vermilion is the bin lip.",
+      "description": "Close view of round red balls bouncing and tumbling down a steep street, some cracked open, kerbs and a garden fence beside them (no people). No text, no logos, no numbers.",
       "famousFor": "Releasing the sweets at the top starts the race.",
-      "alt": "A cartoon volunteer tipping a bin of jaffas down a steep street.",
-      "referenceSearch": ["Jaffa Race Baldwin Street", "Dunedin Cadbury carnival"]
+      "alt": "Red Jaffas bounce down a steep street, some cracked open on the tarmac",
+      "referenceSearch": [
+        "Jaffa Race Baldwin Street",
+        "Dunedin Cadbury carnival"
+      ]
     },
     {
       "title": "Finish line scramble",
       "kind": "moment",
-      "description": "Bottom of the street: a finish arch and a net catching the first jaffas, kids pointing, Dot holding a ticket aloft. Pip and Bram with a prize basket. Vermilion is the first jaffa.",
+      "description": "At the bottom of a steep street the red balls funnel into a wide collecting chute while adult officials peer to see which arrived first (adults only). No text, no logos, no numbers.",
       "famousFor": "The first jaffas home win prizes for their sponsors.",
-      "alt": "Cartoon children cheering at a finish arch as jaffas roll in.",
-      "referenceSearch": ["Jaffa Race finish", "Baldwin Street Dunedin"]
+      "alt": "Officials watch red Jaffas funnel into a collecting chute at the foot of the street",
+      "referenceSearch": [
+        "Jaffa Race finish",
+        "Baldwin Street Dunedin"
+      ]
     },
     {
       "title": "Sweet kit",
       "kind": "detail",
-      "description": "Still life on empty paper: a pile of giant jaffas, a ticket stub, a paper bib, a bucket, a finish flag and a prize ribbon. Arrows only. Vermilion is the jaffa.",
+      "description": "Still life on a plain background: a pile of round red candy-shelled balls, one cracked showing an orange-brown chocolate centre, a fresh orange and a paper ticket with no writing. No text, no logos.",
       "famousFor": "The numbered jaffas are the race's stars.",
-      "alt": "A neat illustration of giant jaffas, ticket stub, bib, bucket and ribbon.",
-      "referenceSearch": ["Jaffa Race", "Baldwin Street"]
+      "alt": "A pile of red Jaffas, one cracked open, beside an orange and a blank ticket",
+      "referenceSearch": [
+        "Jaffa Race",
+        "Baldwin Street"
+      ]
     }
   ]
 }

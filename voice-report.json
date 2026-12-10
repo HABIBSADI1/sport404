@@ -1,17 +1,17 @@
 [
   {
-    "slug": "hop-pocket-race",
-    "words": 1517,
+    "slug": "jaffa-race",
+    "words": 1448,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 4,
+    "adverbs": 5,
     "whStart": 0,
-    "passive": 5,
-    "burst": 0.5010680527600623,
+    "passive": 3,
+    "burst": 0.5178833121466649,
     "dupSentences": 0,
-    "score": 2.0837469853044346,
+    "score": 1.8917536320851238,
     "flags": []
   }
 ]

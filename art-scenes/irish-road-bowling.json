@@ -4,34 +4,46 @@
     {
       "title": "Bowling along the lane",
       "kind": "hero",
-      "description": "Wide view of a winding country road with hedges, a stone wall and rolling hills. A bowler Bram swings an arm back to throw an iron ball while a crowd of spectators follows along the verge, with a road shower Pip holding a hand up. Vermilion is the bowl.",
+      "description": "Wide view of a narrow Irish country road between green hedges and fields: an adult bowler in mid run-up swings back to throw a small iron ball underarm while adult spectators walk along the verge behind (adults only). No text, no logos, no road signs.",
       "famousFor": "Following the bowl along a country lane is the sport's signature scene.",
-      "alt": "Cartoon bowler throwing an iron ball on a country lane with a crowd following.",
-      "referenceSearch": ["Irish road bowling", "road bowling Armagh"]
+      "alt": "A bowler throws an iron bowl along a hedged country lane as spectators follow on the verge",
+      "referenceSearch": [
+        "Irish road bowling",
+        "road bowling Armagh"
+      ]
     },
     {
       "title": "The throw",
       "kind": "action",
-      "description": "Close view of Moss in a run-up, one arm sweeping behind him, the bowl at his hip, a tuft of grass on the road ahead. Dot crouches with a chalk stick, ready to mark the stop. Vermilion is the bowl.",
+      "description": "Side view of an adult road bowler in casual jacket and jeans sprinting along a narrow tarmac country lane between hedges, arm swung far back behind him with a small iron ball the size of an orange, about to whip it forward underarm; a second adult watching from the verge (adults only). Not lawn bowls, no white uniforms, no text, no logos.",
       "famousFor": "The big run-up and release is the decisive instant.",
-      "alt": "A cartoon man in a run-up about to throw an iron ball while a girl crouches ready to chalk the road.",
-      "referenceSearch": ["road bowling Cork", "Irish road bowling throw"]
+      "alt": "A bowler swings an iron bowl far back in his run-up on a narrow country road",
+      "referenceSearch": [
+        "road bowling Cork",
+        "Irish road bowling throw"
+      ]
     },
     {
       "title": "Final stretch and cheer",
       "kind": "moment",
-      "description": "Lane scene: the bowl rolling to a stop near a finishing post as the crowd waves hats and flags, Pip chalking the stop mark. Vermilion is a flag.",
+      "description": "On a bend of a country lane an adult helper stands ahead in the road holding up a tuft of grass as a target while the bowler takes aim from far behind and onlookers keep to the verge (adults only). No text, no logos.",
       "famousFor": "The roadside crowd cheering the final throws is the sport's atmosphere.",
-      "alt": "A cartoon crowd along a road cheering as an iron ball nears a finishing post.",
-      "referenceSearch": ["Irish road bowling", "road bowling Ballinagree"]
+      "alt": "A helper holds up a tuft of grass as a target while a bowler takes aim down the lane",
+      "referenceSearch": [
+        "Irish road bowling",
+        "road bowling Ballinagree"
+      ]
     },
     {
       "title": "Bowls and chalk",
       "kind": "detail",
-      "description": "Still life on empty paper: an iron bowl, a stick of chalk, a tuft of grass, a flat cap, a measuring tape and a small flag. Arrows only. Vermilion is the flag.",
+      "description": "Still life on a plain background: a small solid iron bowl, a stick of chalk, a tuft of grass and a pair of sturdy walking shoes. No text, no logos.",
       "famousFor": "The iron bowl and the chalk mark are the sport's tools.",
-      "alt": "A neat illustration of an iron bowl, chalk, tuft of grass, flat cap and tape.",
-      "referenceSearch": ["road bowling bowl", "Irish road bowling"]
+      "alt": "A small iron bowl, a stick of chalk, a tuft of grass and walking shoes",
+      "referenceSearch": [
+        "road bowling bowl",
+        "Irish road bowling"
+      ]
     }
   ]
 }
