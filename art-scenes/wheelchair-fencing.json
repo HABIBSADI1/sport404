@@ -4,34 +4,46 @@
     {
       "title": "Duel on the frames",
       "kind": "hero",
-      "description": "Wide view of an indoor fencing hall with a long narrow strip. Dot and Bram sit in wheelchairs fixed to metal frames facing each other, both in white jackets and masks, their blades crossed in the middle. Pip as the referee stands to one side with a raised hand, and a small group of spectators watches from behind a rope. Vermilion blade tips are the key colour.",
+      "description": "Two adult fencers in white fencing jackets and mesh masks, seated in wheelchairs fixed to a low metal frame on the floor facing each other, blades crossed mid-exchange, a referee standing to the side in a plain indoor hall. No text, no numbers, no logos, no brands, no flags. Adults only. Vermilion piste line is the key colour.",
       "famousFor": "Two fencers in fixed chairs duelling across a short gap is the defining view of the sport.",
-      "alt": "Cartoon fencers in wheelchairs fixed to frames cross blades while a referee watches.",
-      "referenceSearch": ["wheelchair fencing", "Paralympic wheelchair fencing match"]
+      "alt": "Illustration of two fencers in wheelchairs fixed to a floor frame, blades crossed",
+      "referenceSearch": [
+        "wheelchair fencing",
+        "Paralympic wheelchair fencing match"
+      ]
     },
     {
       "title": "The lunge",
       "kind": "action",
-      "description": "Close view of Dot leaning far forward from her fixed wheelchair in a long lunge, blade extended at Bram's chest, while Bram twists his upper body to parry. Their chair wheels are locked to the frame. Sweat drops and motion lines show the speed.",
+      "description": "Close view of an adult seated fencer in a fixed wheelchair leaning forward from the waist to thrust an épée, the opponent parrying. Both wear white jackets and masks. No text, no numbers, no logos, no brands, no flags. Adults only. Vermilion trim is the key colour.",
       "famousFor": "With the chairs fixed, all the speed and reach come from the upper body, so the lunge is the sport's key action.",
-      "alt": "A cartoon fencer leans far forward in a wheelchair lunge while her opponent twists to parry.",
-      "referenceSearch": ["wheelchair fencing lunge", "wheelchair fencing parry"]
+      "alt": "Illustration of a seated fencer leaning forward to thrust as the opponent parries",
+      "referenceSearch": [
+        "wheelchair fencing lunge",
+        "wheelchair fencing parry"
+      ]
     },
     {
       "title": "The winning touch",
       "kind": "moment",
-      "description": "A bout has just ended. Pip, in a wheelchair, holds his mask in one hand and raises his weapon in the other as a scoring light box glows with a simple shape and no numbers. His opponent Moss salutes with his blade. A referee points to the winner.",
+      "description": "Detail of the wheels of two sports wheelchairs clamped into a metal floor frame, with the fencers' white trouser legs and a blade tip visible. No text, no numbers, no logos, no brands, no flags. Adults only. Vermilion clamp is the key colour.",
       "famousFor": "The salute and handshake after the final hit capture the courtesy that fencing is known for.",
-      "alt": "A cartoon wheelchair fencer raises his weapon after winning a bout while the opponent salutes.",
-      "referenceSearch": ["wheelchair fencing winner", "wheelchair fencing salute"]
+      "alt": "Illustration of a metal frame clamping two fencing wheelchairs to the floor",
+      "referenceSearch": [
+        "wheelchair fencing winner",
+        "wheelchair fencing salute"
+      ]
     },
     {
       "title": "Frame and weapons",
       "kind": "detail",
-      "description": "A field-guide still life on empty paper: a metal fencing frame with a small wheelchair wheel clamp, a foil, an epee and a sabre laid side by side, a mask, a glove and a jacket. Arrows only, no lettering.",
+      "description": "A still life on a plain background: a fencing mask, a foil, an épée, a sabre and a white glove laid out together. No people. No text, no numbers, no logos, no brands, no flags. Adults only. Vermilion glove cuff is the key colour.",
       "famousFor": "The frame that locks the chair to the floor is what makes wheelchair fencing different from standing fencing.",
-      "alt": "A neat illustration of a fencing frame, three weapons, a mask, a glove and a jacket.",
-      "referenceSearch": ["wheelchair fencing frame", "wheelchair fencing equipment"]
+      "alt": "Illustration of a fencing mask, a foil, an épée, a sabre and a white glove",
+      "referenceSearch": [
+        "wheelchair fencing frame",
+        "wheelchair fencing equipment"
+      ]
     }
   ]
 }

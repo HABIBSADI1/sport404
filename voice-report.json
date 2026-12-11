@@ -1,17 +1,17 @@
 [
   {
-    "slug": "wheelbarrow-race",
-    "words": 1473,
+    "slug": "wheelchair-rugby",
+    "words": 1517,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 9,
+    "adverbs": 6,
     "whStart": 0,
-    "passive": 2,
-    "burst": 0.5272873357066072,
+    "passive": 7,
+    "burst": 0.5885779810055501,
     "dupSentences": 0,
-    "score": 2.507248113094525,
+    "score": 2.7325329764354156,
     "flags": []
   }
 ]

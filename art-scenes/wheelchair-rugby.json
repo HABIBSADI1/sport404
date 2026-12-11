@@ -4,34 +4,46 @@
     {
       "title": "Collision at the key",
       "kind": "hero",
-      "description": "Wide view of a bright indoor arena. Cartoon players in sports wheelchairs with bumpers and wings, Pip, Moss and Dot, collide near a marked key area at the end of a basketball-style court while Bram carries a ball in his lap towards the goal line. Bits of motion lines and a few sparks show the impact. A cartoon crowd waves simple flags. Plain kit, no logos.",
+      "description": "Adult players of mixed gender in armoured sports wheelchairs with front bumpers colliding on an indoor hardwood court, one carrying a white volleyball on her lap towards the goal line. No text, no numbers, no logos, no brands, no flags. Adults only. Vermilion jerseys are the key colour.",
       "famousFor": "The full-contact clash of armoured chairs near the goal line is the sport most iconic image.",
-      "alt": "Cartoon players in armoured sports wheelchairs collide near the goal line as one rolls forward holding a ball.",
-      "referenceSearch": ["wheelchair rugby Paralympic", "wheelchair rugby match"]
+      "alt": "Illustration of players in rugby wheelchairs fighting for the ball on court",
+      "referenceSearch": [
+        "wheelchair rugby Paralympic",
+        "wheelchair rugby match"
+      ]
     },
     {
       "title": "Over the line",
       "kind": "action",
-      "description": "Close view of Bram crossing the goal line between two cones with a volleyball held on his lap, his chair tilted slightly with a big grin. Moss, a defender, tries to block with his bumper from the side. A referee with a raised arm signals a goal and a tiny scoreboard glows in colours only.",
+      "description": "An adult player in a low bumper chair blocking an opponent's winged chair on an open indoor hardwood court, chair against chair. The court has only painted lines: no goals, no nets, no posts, no hoops. No text, no numbers, no logos, no brands, no flags. Adults only. Vermilion jersey is the key colour.",
       "famousFor": "Rolling across the goal line with the ball in control is how every goal is scored.",
-      "alt": "A cartoon player in a sports wheelchair rolls over a goal line between cones holding a ball while a defender chases.",
-      "referenceSearch": ["wheelchair rugby goal", "wheelchair rugby scoring"]
+      "alt": "Illustration of a ball carrier and a defender meeting chair to chair on court",
+      "referenceSearch": [
+        "wheelchair rugby goal",
+        "wheelchair rugby scoring"
+      ]
     },
     {
       "title": "The pick that opens the lane",
       "kind": "moment",
-      "description": "Two cartoon chairs lock together at the edge of the key, with Dot, a low-pointer, pinning a defender chair while Pip, the ball carrier, slips past on the outside. Arrows drawn as simple curved lines show the movement. A coach on the sideline waves a clipboard with a simple diagram and no words.",
+      "description": "Close view of a rugby wheelchair: angled wheels with spoke guards, a metal front bumper and a small anti-tip wheel at the back, an adult's taped gloved hands on the push rims. No text, no numbers, no logos, no brands, no flags. Adults only. Vermilion frame is the key colour.",
       "famousFor": "The teamwork of a low-pointer setting a pick for a ball carrier shows what makes the sport a team game.",
-      "alt": "Two cartoon wheelchairs lock at the edge of a key area while a teammate rolls past holding a ball.",
-      "referenceSearch": ["wheelchair rugby pick", "wheelchair rugby defence"]
+      "alt": "Illustration of a rugby wheelchair with a metal bumper and taped gloved hands",
+      "referenceSearch": [
+        "wheelchair rugby pick",
+        "wheelchair rugby defence"
+      ]
     },
     {
       "title": "A rugby chair and ball",
       "kind": "detail",
-      "description": "A field-guide style still life on empty paper: a sports wheelchair with front bumper, side wings and spoke guards, a soft volleyball, a pair of grippy gloves, a roll of tape and a pair of small cones. Neatly arranged, labels shown as arrows only and no lettering.",
+      "description": "An adult team in sports wheelchairs gathered in a huddle on court, hands joined in the middle, a coach crouching beside them. No text, no numbers, no logos, no brands, no flags. Adults only. Vermilion jerseys are the key colour.",
       "famousFor": "The armoured chair with its bumper and wings is the equipment that defines the sport.",
-      "alt": "A neat illustration of a sports wheelchair with bumper and wings, a volleyball, gloves, tape and small cones on paper.",
-      "referenceSearch": ["wheelchair rugby chair", "wheelchair rugby equipment"]
+      "alt": "Illustration of a wheelchair rugby team in a huddle with their coach",
+      "referenceSearch": [
+        "wheelchair rugby chair",
+        "wheelchair rugby equipment"
+      ]
     }
   ]
 }

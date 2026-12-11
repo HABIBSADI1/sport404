@@ -4,34 +4,46 @@
     {
       "title": "Up Gumstool Hill",
       "kind": "hero",
-      "description": "Wide view of a steep cobbled hill in a stone market town: runners in shorts staggering uphill, each with a huge sack across the shoulders, between two pubs shown as simple buildings with hanging boards (no lettering). Crowds line both pavements, bunting shown as triangles. Vermilion sack.",
+      "description": "An adult runner hunched under a bulging hessian wool sack across his shoulders, sprinting up a very steep street lined with honey-coloured Cotswold stone cottages, adult spectators along the pavement. No pub signs. No text, no numbers, no logos, no brands, no flags. Adults only. Vermilion running vest is the key colour.",
       "famousFor": "Staggering up a steep hill under a heavy sack is the sight of the Tetbury race.",
-      "alt": "Cartoon runners carry huge wool sacks up a steep cobbled hill past cheering crowds.",
-      "referenceSearch": ["Tetbury Woolsack Race", "Gumstool Hill Tetbury"]
+      "alt": "Illustration of a runner carrying a wool sack up a steep Cotswold street",
+      "referenceSearch": [
+        "Tetbury Woolsack Race",
+        "Gumstool Hill Tetbury"
+      ]
     },
     {
       "title": "The sack on the shoulders",
       "kind": "action",
-      "description": "Close view of Bram bent forward with a bulging sack on his shoulders, tongue out, running up the slope, with Pip behind with a smaller sack. Cobbles drawn as simple shapes, a roadside barrier. Vermilion sack.",
+      "description": "A relay changeover at the foot of a steep stone-built street: one adult runner passing a heavy wool sack onto the shoulders of a teammate. No text, no numbers, no logos, no brands, no flags. Adults only. Vermilion vest is the key colour.",
       "famousFor": "The weight of the sack on the shoulders makes the hill into a test.",
-      "alt": "A cartoon runner bends under a heavy wool sack while sprinting uphill.",
-      "referenceSearch": ["Woolsack race Tetbury", "Tetbury woolsack"]
+      "alt": "Illustration of a relay runner handing a wool sack to a teammate on a hill",
+      "referenceSearch": [
+        "Woolsack race Tetbury",
+        "Tetbury woolsack"
+      ]
     },
     {
       "title": "Team relay",
       "kind": "moment",
-      "description": "A relay hand-over at the foot of the hill: Dot slaps the sack onto Moss's back, while Pip and a child with a pillowcase run behind, people clapping on pavements, a pub sign shown as a plain rectangle. Vermilion sack.",
+      "description": "Close view of an adult's shoulders and hands gripping a stuffed hessian woolsack, tufts of wool poking out of the seam. No text, no numbers, no logos, no brands, no flags. Adults only. Vermilion vest strap is the key colour.",
       "famousFor": "The team relay down and up the hill, with children carrying pillowcases, is part of the festivity.",
-      "alt": "Cartoon relay runners pass a sack at the foot of a hill while crowds clap.",
-      "referenceSearch": ["Woolsack race relay", "Tetbury bank holiday"]
+      "alt": "Illustration of hands gripping a stuffed hessian woolsack against a red vest",
+      "referenceSearch": [
+        "Woolsack race relay",
+        "Tetbury bank holiday"
+      ]
     },
     {
       "title": "Sack and shoes",
       "kind": "detail",
-      "description": "Still life on empty paper: a bulging woolsack with a rope, grippy running shoes, a stopwatch, a pillowcase and a small cup. Arrows only for labels. Vermilion sack is the key colour.",
+      "description": "An old pillared stone market house in a Cotswold town square with adult visitors at a street fair, bunting without symbols. No text, no numbers, no logos, no brands, no flags. Adults only. Vermilion bunting is the key colour.",
       "famousFor": "The heavy woolsack recalls the town's medieval wool trade.",
-      "alt": "A tidy illustration of a wool sack, running shoes, a stopwatch, a pillowcase and a cup on plain paper.",
-      "referenceSearch": ["woolsack", "wool bale"]
+      "alt": "Illustration of a pillared stone market house during a town street fair",
+      "referenceSearch": [
+        "woolsack",
+        "wool bale"
+      ]
     }
   ]
 }
