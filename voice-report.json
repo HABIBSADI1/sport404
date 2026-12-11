@@ -1,17 +1,17 @@
 [
   {
-    "slug": "wheelchair-rugby",
-    "words": 1517,
+    "slug": "zorbing",
+    "words": 1567,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 6,
+    "adverbs": 8,
     "whStart": 0,
-    "passive": 7,
-    "burst": 0.5885779810055501,
+    "passive": 5,
+    "burst": 0.5062082742621281,
     "dupSentences": 0,
-    "score": 2.7325329764354156,
+    "score": 2.906584858899542,
     "flags": []
   }
 ]
