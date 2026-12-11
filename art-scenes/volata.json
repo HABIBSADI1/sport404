@@ -4,34 +4,46 @@
     {
       "title": "A match in the old stadium",
       "kind": "hero",
-      "description": "Wide view of a sunlit pitch with two teams of eight in two colours, running with a round ball and passing with both hands and feet, goals at each end, a half-way line and two semi-oval areas drawn in the grass. Old stone stands with a few spectators in period clothes. Vermilion ball.",
+      "description": "A 1920s-style illustration of adult players in plain old-fashioned shirts and shorts in a large stone stadium, one leaping to hand-pass a ROUND leather football, others running; a rectangular football-style goal with a net in the background. No rugby posts. No text, no numbers, no logos, no brands. No flags, no political symbols, no emblems. Vermilion shirts on one team are the key colour.",
       "famousFor": "A forgotten ball game with hands and feet, invented as a rival to football, is the story of Volata.",
-      "alt": "Cartoon teams of eight pass a ball by hand and foot on an old pitch watched by spectators in period clothes.",
-      "referenceSearch": ["Volata sport Italy", "Volata fascist Italy game"]
+      "alt": "Illustration of 1920s players hand-passing a ball in a stone stadium",
+      "referenceSearch": [
+        "Volata sport Italy",
+        "Volata fascist Italy game"
+      ]
     },
     {
       "title": "Three seconds with the ball",
       "kind": "action",
-      "description": "Close view of Pip catching the ball in both hands and about to kick, a small stopwatch-like circle symbol with three dots shown above him, a defender lunging. Grass and a goal behind. Vermilion ball.",
+      "description": "Two adult players in plain 1920s sports kit on grass, one tackling the ball carrier with both arms around the waist as he releases a ROUND leather football (spherical, like a soccer ball, not oval). No text, no numbers, no logos, no brands. No flags, no political symbols, no emblems. Vermilion shirt is the key colour.",
       "famousFor": "Holding the ball for only three seconds forces fast, decisive play.",
-      "alt": "A cartoon player catches a ball with both hands while a small circle with three dots floats above, a defender lunging.",
-      "referenceSearch": ["handball 1930s", "Volata ball game"]
+      "alt": "Illustration of a player tackled round the waist as he releases the ball",
+      "referenceSearch": [
+        "handball 1930s",
+        "Volata ball game"
+      ]
     },
     {
       "title": "A federation and hundred clubs",
       "kind": "moment",
-      "description": "A town square with a billboard-style banner of plain stripes and a long table with a trophy, a rolled-up rulebook and a flag, Moss presenting a ball to Dot, a line of young players waiting in neat rows. Old stone buildings. Vermilion ball and flag.",
+      "description": "An adult player in plain 1920s kit shooting a round leather ball with his hand at a narrow goal from outside a semi-oval line on grass, a goalkeeper diving. No text, no numbers, no logos, no brands. No flags, no political symbols, no emblems, no uniforms with insignia. Vermilion shirt is the key colour.",
       "famousFor": "A short-lived federation and over a hundred clubs show how strongly the game was promoted before it disappeared.",
-      "alt": "Cartoon players in neat rows receive a ball from an official in a town square with banners.",
-      "referenceSearch": ["Italian sport 1930s", "Italian piazza 1930s"]
+      "alt": "Illustration of a player throwing at a narrow goal from outside the area",
+      "referenceSearch": [
+        "Italian sport 1930s",
+        "Italian piazza 1930s"
+      ]
     },
     {
       "title": "Ball, goal and pitch plan",
       "kind": "detail",
-      "description": "Still life on empty paper: a round leather ball, a small goal with a net, a whistle, a rolled-up pitch plan with a half-way line and two semi-oval areas drawn as lines, and a stopwatch. Arrows only. Vermilion ball is the key colour.",
+      "description": "A still life on a plain background: an old round leather ball with laces and a pair of 1920s leather football boots. No people. No text, no numbers, no logos, no brands. Vermilion bootlaces are the key colour.",
       "famousFor": "The marked pitch with two semi-oval areas and a leather ball sum up the game.",
-      "alt": "A tidy illustration of a leather ball, small goal, whistle and pitch plan on plain paper.",
-      "referenceSearch": ["leather football 1930s", "handball goal"]
+      "alt": "Illustration of an old laced leather ball and a pair of 1920s boots",
+      "referenceSearch": [
+        "leather football 1930s",
+        "handball goal"
+      ]
     }
   ]
 }

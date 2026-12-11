@@ -1,17 +1,19 @@
 [
   {
-    "slug": "unicycle-hockey",
-    "words": 1778,
-    "slop": 0,
-    "slopHits": [],
+    "slug": "volata",
+    "words": 1546,
+    "slop": 1,
+    "slopHits": [
+      "showcase"
+    ],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 10,
-    "whStart": 1,
-    "passive": 4,
-    "burst": 0.5000617700230284,
+    "adverbs": 9,
+    "whStart": 0,
+    "passive": 11,
+    "burst": 0.5146504347563888,
     "dupSentences": 0,
-    "score": 2.716870917451108,
+    "score": 6.656540973919154,
     "flags": []
   }
 ]
