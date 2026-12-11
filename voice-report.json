@@ -1,21 +1,17 @@
 [
   {
-    "slug": "lizard-racing",
-    "words": 1459,
-    "slop": 1,
-    "slopHits": [
-      "iconic"
-    ],
+    "slug": "makepung",
+    "words": 1581,
+    "slop": 0,
+    "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 14,
-    "whStart": 0,
-    "passive": 3,
-    "burst": 0.5201519707743881,
+    "adverbs": 9,
+    "whStart": 1,
+    "passive": 8,
+    "burst": 0.5099134295803828,
     "dupSentences": 0,
-    "score": 5.977758590507047,
-    "flags": [
-      "adverbs 10/1k"
-    ]
+    "score": 3.802295111593024,
+    "flags": []
   }
 ]

@@ -4019,5 +4019,71 @@
       "scene": 4,
       "author": "Sport 404 illustration"
     }
+  ],
+  "makepung": [
+    {
+      "file": "makepung.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "makepung-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "makepung-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "makepung-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
+  ],
+  "mr-ugly": [
+    {
+      "file": "mr-ugly.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "mr-ugly-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "mr-ugly-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "mr-ugly-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
+  ],
+  "mud-wrestling": [
+    {
+      "file": "mud-wrestling.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "mud-wrestling-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "mud-wrestling-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "mud-wrestling-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
   ]
 }

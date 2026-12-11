@@ -4,34 +4,46 @@
     {
       "title": "The stage in Harare",
       "kind": "hero",
-      "description": "A cheerful hall stage with bunting and a red curtain, a table of judges with score cards, and an audience of tiny cartoon spectators clapping. Pip, Dot, Moss and Bram stand on stage in smart jackets with sashes, all smiling and taking a bow. A vermilion sash is the key colour. Gentle, warm and respectful, nobody mocked.",
+      "description": "A cheerful middle-aged adult man in a smart casual shirt walking a nightclub catwalk under spotlights, grinning broadly, adult judges at a table and an adult audience applauding. Friendly, warm, not mocking. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. No whips, no sticks, no blood, no injury. Vermilion spotlight is the key colour.",
       "famousFor": "A lively stage show in which men celebrate their natural looks instead of hiding them is the pageant's image.",
-      "alt": "Cartoon contestants in sashes bow on a decorated stage before smiling judges and a clapping crowd.",
-      "referenceSearch": ["Mr Ugly Zimbabwe pageant", "Harare stage contest"]
+      "alt": "Illustration of a grinning man walking a catwalk under red spotlights as judges clap",
+      "referenceSearch": [
+        "Mr Ugly Zimbabwe pageant",
+        "Harare stage contest"
+      ]
     },
     {
       "title": "Judges at the table",
       "kind": "action",
-      "description": "Close view of a judging table: three judges holding up score paddles marked with simple star symbols, a microphone on a stand and a stage spotlight beam. One contestant in the background stands proudly with hands on hips. The microphone cable and paddles are vermilion. Respectful and friendly tone.",
+      "description": "Several adult men in casual clothes doing a group walk on a small stage, laughing and waving to an adult crowd. Friendly and dignified. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. No whips, no sticks, no blood, no injury. Vermilion curtain is the key colour.",
       "famousFor": "A panel judging natural appearance and how contestants carry themselves is the core of the contest.",
-      "alt": "Cartoon judges hold up star paddles at a table beneath a spotlight while a proud contestant stands behind them.",
-      "referenceSearch": ["pageant judges panel", "Mr Ugly Zimbabwe contest"]
+      "alt": "Illustration of five men waving to the crowd during a group walk on a stage",
+      "referenceSearch": [
+        "pageant judges panel",
+        "Mr Ugly Zimbabwe contest"
+      ]
     },
     {
       "title": "Crowning the winner",
       "kind": "moment",
-      "description": "The crowning moment: a cartoon contestant in a jacket kneels slightly as a presenter places a crown and sash on him, confetti falls, the crowd silhouettes cheer and a small prize envelope is held aloft. The crown is vermilion. Everyone smiles; no one is mocked.",
+      "description": "Close view of a judges' table with blank score cards, pens and a simple plain two-handled metal cup trophy under stage lights. No statuette, no figurine. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion tablecloth is the key colour.",
       "famousFor": "The 2015 crowning, and the uproar that the winner was too handsome, made the pageant a global headline.",
-      "alt": "A cartoon contestant is crowned with a sash on stage as confetti falls and the audience cheers.",
-      "referenceSearch": ["Mr Ugly Zimbabwe 2015 winner", "beauty pageant crowning ceremony"]
+      "alt": "Illustration of three judges writing score cards behind a silver cup trophy",
+      "referenceSearch": [
+        "Mr Ugly Zimbabwe 2015 winner",
+        "beauty pageant crowning ceremony"
+      ]
     },
     {
       "title": "Pageant props",
       "kind": "detail",
-      "description": "A field-guide still life on empty paper: a winner's crown, a sash, a microphone, a small score paddle, a prize envelope and a bunch of confetti. Neatly arranged with arrows only (no lettering). Vermilion sash.",
+      "description": "A smiling middle-aged adult man in a casual shirt holding a simple plain cup trophy on a small nightclub stage, other adult male contestants clapping him and an adult audience cheering. Friendly, dignified. No crowns, no sashes, no women on stage. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion curtain is the key colour.",
       "famousFor": "A crown, sash and microphone are the trappings of every pageant, including this one.",
-      "alt": "A tidy illustration of a crown, a sash, a microphone, a score paddle, an envelope and confetti.",
-      "referenceSearch": ["pageant sash and crown", "stage microphone"]
+      "alt": "Illustration of a man holding a cup trophy on stage as fellow contestants clap",
+      "referenceSearch": [
+        "pageant sash and crown",
+        "stage microphone"
+      ]
     }
   ]
 }

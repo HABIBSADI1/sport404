@@ -1,12 +1,12 @@
 [
   {
-    "slug": "lizard-racing",
-    "words": 1424,
-    "sourcesOk": 5,
-    "sourcesTotal": 5,
-    "ratio8": 0.011291460832745237,
-    "longestRun": 22,
-    "sample": "the post office opened in 1872 the police station in 1880 and a school in 1888 at its peak the township reportedly",
-    "flag": true
+    "slug": "mud-wrestling",
+    "words": 1449,
+    "sourcesOk": 4,
+    "sourcesTotal": 4,
+    "ratio8": 0.0006934812760055479,
+    "longestRun": 8,
+    "sample": "the main venue of the boryeong mud festival",
+    "flag": false
   }
 ]
