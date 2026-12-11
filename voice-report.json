@@ -1,17 +1,17 @@
 [
   {
-    "slug": "tug-of-war",
-    "words": 1551,
+    "slug": "two-handed-tennis",
+    "words": 1429,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 0,
-    "whStart": 0,
-    "passive": 0,
-    "burst": 0.5994443027000238,
+    "adverbs": 8,
+    "whStart": 1,
+    "passive": 3,
+    "burst": 0.5196079821441275,
     "dupSentences": 0,
-    "score": 0,
+    "score": 2.5803925489019957,
     "flags": []
   }
 ]

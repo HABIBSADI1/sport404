@@ -4,34 +4,46 @@
     {
       "title": "Polo on three wheels",
       "kind": "hero",
-      "description": "Wide view of a seaside football field beside an old fort wall. Two three-wheeled taxis, one vermilion, one plain, chase a small ball across the grass; in each a driver (Bram, Dot) steers while a player (Pip, Moss) leans out swinging a short mallet. Palm trees and a few cheering spectators in the background.",
+      "description": "Wide view of several three-wheeled tuk-tuk taxis on a grassy seaside field with old fort walls behind, each with an adult driver and an adult passenger leaning out with a short mallet toward a small ball, simple goalposts. No text, no numbers, no logos, no brands, no licence plates. Vermilion tuk-tuk is the key colour.",
       "famousFor": "Taxis chasing a ball with passengers swinging mallets replaced the elephants of Galle's old polo matches.",
-      "alt": "Two cartoon three-wheeled taxis race across a grass field, passengers leaning out with mallets, fort wall behind.",
-      "referenceSearch": ["tuk-tuk polo Galle", "Galle Marine Walk tuk tuk"]
+      "alt": "Illustration of tuk-tuks chasing a ball on a seaside field below old fort walls",
+      "referenceSearch": [
+        "tuk-tuk polo Galle",
+        "Galle Marine Walk tuk tuk"
+      ]
     },
     {
       "title": "The mallet swing",
       "kind": "action",
-      "description": "Close view of a vermilion tuk-tuk turning tightly: Pip leans far out of the open side swinging a short mallet at a small ball, while Bram at the handlebars grips tight and the tuk-tuk tips onto two wheels with motion lines. Grass and a goalpost sketched behind.",
+      "description": "Close view of an adult passenger leaning out of the side of a tuk-tuk swinging a short mallet at a small hard ball on grass, the adult driver steering. No text, no numbers, no logos, no brands, no licence plates. Vermilion tuk-tuk is the key colour.",
       "famousFor": "A player leaning out of a tipping taxi to strike the ball is the game's decisive instant.",
-      "alt": "A cartoon player leans from a tipping three-wheeled taxi to hit a ball with a mallet while the driver grips the handlebars.",
-      "referenceSearch": ["tuk tuk polo", "tuk-tuk polo tournament Sri Lanka"]
+      "alt": "Illustration of a passenger leaning out of a tuk-tuk to swing a short mallet",
+      "referenceSearch": [
+        "tuk tuk polo",
+        "tuk-tuk polo tournament Sri Lanka"
+      ]
     },
     {
       "title": "Elephants out, tuk-tuks in",
       "kind": "moment",
-      "description": "A festival-day field edge in Galle: a row of tuk-tuks parked beside the fort wall, a crowd of spectators in clothes under umbrellas, a small trophy on a table and a drawn crossed-out elephant sign symbol replaced by a tuk-tuk icon. Pip and Dot celebrate on a taxi roof. Vermilion taxi is the key colour.",
+      "description": "A tuk-tuk tipping slightly onto two wheels in a sharp turn on a grass field, adult driver and passenger holding on, other tuk-tuks behind. No text, no numbers, no logos, no brands, no licence plates. Vermilion tuk-tuk is the key colour.",
       "famousFor": "The tournament took over from Galle's elephant polo, and the taxis became the new stars.",
-      "alt": "A cartoon crowd and a row of tuk-tuks by an old fort wall, friends celebrating on a taxi roof beside a trophy.",
-      "referenceSearch": ["Galle Fort cricket", "Galle Fort ramparts"]
+      "alt": "Illustration of a tuk-tuk tipping onto two wheels in a sharp turn on grass",
+      "referenceSearch": [
+        "Galle Fort cricket",
+        "Galle Fort ramparts"
+      ]
     },
     {
       "title": "Mallet, ball and taxi key",
       "kind": "detail",
-      "description": "Still life on empty paper: a short polo mallet, a small hard ball, a pair of goalpost markers, a trophy cup, a tuk-tuk steering handle and a small toy tuk-tuk. Neatly arranged, arrows only for labels. Vermilion toy tuk-tuk is the key colour.",
+      "description": "A still life on a plain background: a short wooden polo mallet and a small hard white ball beside a toy-like model of a three-wheeled tuk-tuk. No people. No text, no numbers, no logos, no brands, no licence plates. Vermilion tuk-tuk is the key colour.",
       "famousFor": "The tiny mallet and a three-wheeler are what set this game apart from polo on horseback.",
-      "alt": "A tidy illustration of a short mallet, a hard ball, a toy three-wheeled taxi, a trophy and goalpost markers.",
-      "referenceSearch": ["polo mallet", "auto rickshaw tuk tuk"]
+      "alt": "Illustration of a short polo mallet and a small ball beside a model tuk-tuk",
+      "referenceSearch": [
+        "polo mallet",
+        "auto rickshaw tuk tuk"
+      ]
     }
   ]
 }

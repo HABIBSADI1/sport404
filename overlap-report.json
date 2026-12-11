@@ -1,12 +1,12 @@
 [
   {
-    "slug": "tug-of-war",
-    "words": 1524,
-    "sourcesOk": 3,
-    "sourcesTotal": 3,
-    "ratio8": 0,
-    "longestRun": 0,
-    "sample": "",
+    "slug": "two-handed-tennis",
+    "words": 1458,
+    "sourcesOk": 2,
+    "sourcesTotal": 2,
+    "ratio8": 0.0006891798759476223,
+    "longestRun": 8,
+    "sample": "to help players become ambidextrous with the racket",
     "flag": false
   }
 ]
