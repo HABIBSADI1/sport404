@@ -4,34 +4,47 @@
     {
       "title": "Two triangles of cups",
       "kind": "hero",
-      "description": "Wide view of a long table in a cosy student house room with string lights. A triangle of plastic cups stands at each end. Pip and Dot as a team at one end, Moss and Bram at the other, each pair taking turns throwing a small white ball, friends crowded around cheering with cups in hands. Vermilion is the cups.",
+      "description": "A ping pong ball arcing over a long table towards a triangle of plain cups at the far end, adult players at a party. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion cups are the key colour.",
       "famousFor": "Two triangles of cups at opposite ends of a long table is the instantly recognisable setup of the game.",
-      "alt": "Cartoon teams throw a ball across a long table at triangles of plastic cups as friends cheer around them.",
-      "referenceSearch": ["beer pong table", "beer pong game", "beer pong tournament"]
+      "alt": "Illustration of a ball arcing towards a triangle of red cups at a party",
+      "referenceSearch": [
+        "beer pong table",
+        "beer pong game",
+        "beer pong tournament"
+      ]
     },
     {
       "title": "The arcing toss",
       "kind": "action",
-      "description": "Tight view of Dot mid-throw, elbow raised, ping pong ball arcing high toward a triangle of cups with a dotted trajectory line, Pip at the other end flinching with his hand over the cups. Plain table and a glimpse of string lights. Vermilion is the ball and the cups.",
+      "description": "An adult player standing at the end of a long plain table with no net and no paddles, tossing a small white ball by hand towards a triangle of plain cups at the far end, an adult teammate beside. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion cups are the key colour.",
       "famousFor": "The high arcing toss and the last cup standing is the dramatic instant of any game.",
-      "alt": "A cartoon player tosses a ball in a high arc toward a triangle of cups as the defender flinches.",
-      "referenceSearch": ["beer pong throw", "ping pong ball cup"]
+      "alt": "Illustration of a player tossing a ball by hand towards cups down a table",
+      "referenceSearch": [
+        "beer pong throw",
+        "ping pong ball cup"
+      ]
     },
     {
       "title": "Bounce shot in the last cup",
       "kind": "moment",
-      "description": "Close on a table where only one cup remains at one end, the ball just landing inside with a little splash, the thrower's team leaping with arms high while the other team clutches their heads in cheerful despair. Friends crowd in around the table. Vermilion is the last cup.",
+      "description": "Close view of a triangle of ten plain plastic cups on a table with a white ping pong ball resting on the rim of one. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion cups are the key colour.",
       "famousFor": "The ball dropping into the last cup, with the whole room going wild, is the moment every game builds toward.",
-      "alt": "A ball drops into the last remaining cup on a table as one team leaps in celebration and the other clutches their heads.",
-      "referenceSearch": ["beer pong last cup", "beer pong celebration"]
+      "alt": "Illustration of ten red cups in a triangle with a ball on one rim",
+      "referenceSearch": [
+        "beer pong last cup",
+        "beer pong celebration"
+      ]
     },
     {
       "title": "Cups, balls and a table",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: ten plastic cups stacked in a triangle shape, two white ping pong balls, a small cup of rinse water, a paddle and a miniature table outline with arrows, laid out neatly with no lettering. Vermilion is the cup triangle.",
+      "description": "Adult teams playing at a row of long tables in a tournament hall, spectators watching. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion cups are the key colour.",
       "famousFor": "Ten plastic cups and two ping pong balls are the whole kit of the game.",
-      "alt": "A neat illustration of ten cups in a triangle, two balls, a rinse cup and a paddle on plain paper.",
-      "referenceSearch": ["red plastic cups", "ping pong balls"]
+      "alt": "Illustration of teams playing at a row of tables in a tournament hall",
+      "referenceSearch": [
+        "red plastic cups",
+        "ping pong balls"
+      ]
     }
   ]
 }

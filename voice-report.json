@@ -1,19 +1,19 @@
 [
   {
-    "slug": "beer-crate-running",
-    "words": 1466,
-    "slop": 1,
-    "slopHits": [
-      "dive into"
-    ],
+    "slug": "beer-sculling",
+    "words": 1519,
+    "slop": 0,
+    "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 4,
+    "adverbs": 16,
     "whStart": 0,
     "passive": 2,
-    "burst": 0.5133853917278522,
+    "burst": 0.5276345536659082,
     "dupSentences": 0,
-    "score": 3.4223248329660336,
-    "flags": []
+    "score": 3.998886730144457,
+    "flags": [
+      "adverbs 11/1k"
+    ]
   }
 ]

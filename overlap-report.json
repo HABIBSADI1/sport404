@@ -1,12 +1,12 @@
 [
   {
-    "slug": "beer-crate-running",
-    "words": 1414,
-    "sourcesOk": 3,
-    "sourcesTotal": 3,
-    "ratio8": 0,
-    "longestRun": 0,
-    "sample": "",
-    "flag": false
+    "slug": "beer-sculling",
+    "words": 1537,
+    "sourcesOk": 4,
+    "sourcesTotal": 4,
+    "ratio8": 0.018300653594771243,
+    "longestRun": 17,
+    "sample": "research found that 60 of 18 to 34 year olds believe peer pressure to drink is common",
+    "flag": true
   }
 ]

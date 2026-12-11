@@ -4,34 +4,47 @@
     {
       "title": "The race to the bottom of the glass",
       "kind": "hero",
-      "description": "Wide view of a cheerful pub room with a long wooden bar and string lights. Four cartoon contestants side by side at the counter each tipping back a tall glass, Pip with a yard-long glass, Dot with a mug, Bram with a pint, Moss with a stopwatch officiating. Friends cheer behind. Vermilion is the yard glass.",
+      "description": "A tall yard glass with a round bulb and a row of plain pint glasses on a wooden bar beside a stopwatch. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion stopwatch is the key colour.",
       "famousFor": "A row of contestants tipping their glasses back at a pub bar is the classic scene of a drinking race.",
-      "alt": "Cartoon contestants tip glasses back at a pub counter while friends cheer and a referee holds a stopwatch.",
-      "referenceSearch": ["yard of ale", "beer drinking contest", "pub bar drinking race"]
+      "alt": "Illustration of a yard glass and pint glasses on a bar beside a stopwatch",
+      "referenceSearch": [
+        "yard of ale",
+        "beer drinking contest",
+        "pub bar drinking race"
+      ]
     },
     {
       "title": "Yard glass tilt",
       "kind": "action",
-      "description": "Tight view of Pip raising a very tall yard glass with a bulb at the base above his head, mouth open, elbows high, the foam trailing in a swirl, a friend crouching beside him ready to catch the splash with a towel. Vermilion is the glass.",
+      "description": "Adult friends in a pub lined up side by side holding plain pint glasses of lemonade at the start of a relay race, laughing. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion shirts are the key colour.",
       "famousFor": "The metre-long yard glass, with its bulb waiting at the end, is the most famous vessel for the contest.",
-      "alt": "A cartoon contestant tilts a very tall yard glass above his head while a friend holds a towel ready.",
-      "referenceSearch": ["yard of ale glass", "yard glass drinking"]
+      "alt": "Illustration of friends lined up with glasses of lemonade for a relay",
+      "referenceSearch": [
+        "yard of ale glass",
+        "yard glass drinking"
+      ]
     },
     {
       "title": "Upside-down glass",
       "kind": "moment",
-      "description": "The winner, Dot, slams an empty glass upside down on the bar with a triumphant arm raised and a splash of foam drops, while the other contestants still tip glasses behind her and the crowd roars. A scoreboard drawn as tally marks. Vermilion is the empty glass.",
+      "description": "Close view of a very long narrow glass tube about a metre tall with a round bulb at the bottom, resting horizontally on two wooden pegs on a pub wall. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion wall is the key colour.",
       "famousFor": "Slamming the empty glass upside down to claim victory is the proud gesture of the winner.",
-      "alt": "A cartoon winner slams an empty glass upside down on the bar with an arm raised while rivals still drink behind her.",
-      "referenceSearch": ["beer chugging contest", "pint glass bar"]
+      "alt": "Illustration of a long yard glass resting on wooden pegs on a pub wall",
+      "referenceSearch": [
+        "beer chugging contest",
+        "pint glass bar"
+      ]
     },
     {
       "title": "Glasses of every size",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: a tall yard glass, a pint glass, a small cup, a stopwatch, a bottle of water, a towel and a plate of snacks, laid out neatly with small arrows and no lettering. Vermilion is the yard glass.",
+      "description": "An adult volunteer handing out glasses of water and plates of food at a student social, other adults chatting. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion jug is the key colour.",
       "famousFor": "From a tiny cup up to the yard glass, the vessel sets the size of the race.",
-      "alt": "A neat illustration of a yard glass, a pint glass, a small cup, a stopwatch, water and a towel on plain paper.",
-      "referenceSearch": ["yard of ale", "pint glass"]
+      "alt": "Illustration of a volunteer handing out water and food at a social",
+      "referenceSearch": [
+        "yard of ale",
+        "pint glass"
+      ]
     }
   ]
 }
