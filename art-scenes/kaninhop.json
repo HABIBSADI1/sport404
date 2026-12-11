@@ -4,34 +4,46 @@
     {
       "title": "Rabbit course",
       "kind": "hero",
-      "description": "Wide view of a lawn with a winding course of small jumps in bright colours. Dot jogs beside a rabbit on a harness and lead that hops over a low jump. Pip and Moss queue with their rabbits, spectators on a picnic blanket. Vermilion is the lead.",
+      "description": "A rabbit in a harness leaping a small striped fence on a rubber mat course while an adult handler walks beside holding a loose lead. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. No blood, no injury. Vermilion fence stripes are the key colour.",
       "famousFor": "Rabbits hopping over small fences beside their handlers is the sport's image.",
-      "alt": "Cartoon handler running beside a harnessed rabbit as it jumps a low fence.",
-      "referenceSearch": ["Kaninhop", "rabbit show jumping"]
+      "alt": "Illustration of a harnessed rabbit leaping a striped fence beside its handler",
+      "referenceSearch": [
+        "Kaninhop",
+        "rabbit show jumping"
+      ]
     },
     {
       "title": "The leap",
       "kind": "action",
-      "description": "Close view of a brown rabbit mid-leap over a pole, ears streaming, handler Pip crouching with a loose lead. Vermilion is the lead.",
+      "description": "A rabbit hopping a winding crooked course of low rails in an indoor hall, an adult handler following, adult judge watching. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. No blood, no injury. Vermilion rails are the key colour.",
       "famousFor": "The rabbit's leap over the rail is the decisive instant.",
-      "alt": "A cartoon rabbit in a harness leaping over a jump while a child holds a loose lead.",
-      "referenceSearch": ["rabbit hopping", "rabbit jumping competition"]
+      "alt": "Illustration of a rabbit hopping a winding course of low rails as a judge watches",
+      "referenceSearch": [
+        "rabbit hopping",
+        "rabbit jumping competition"
+      ]
     },
     {
       "title": "The judge's table",
       "kind": "moment",
-      "description": "A competition scene with Bram as judge at a small table with a scoreboard and rosettes. Rabbits wait in carrier baskets and children clap. Vermilion is the rosette.",
+      "description": "Close view of a small rabbit harness and lead lying next to a miniature striped jump rail. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. No blood, no injury. Vermilion harness is the key colour.",
       "famousFor": "The rosettes and judge represent the sport's friendly competition.",
-      "alt": "A cartoon judge's table with rosettes and children and rabbits waiting.",
-      "referenceSearch": ["rabbit jumping", "kaninhop Sweden"]
+      "alt": "Illustration of a red rabbit harness and lead beside a striped jump rail",
+      "referenceSearch": [
+        "rabbit jumping",
+        "kaninhop Sweden"
+      ]
     },
     {
       "title": "Jumping kit",
       "kind": "detail",
-      "description": "Still life on empty paper: a rabbit harness and lead, a set of small jump poles, a rosette, a carrot and a measuring stick. Arrows only. Vermilion is the harness.",
+      "description": "Adult club members sitting around a small rabbit jumping ring in a community hall, clapping, rabbits resting in carriers. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. No blood, no injury. Vermilion carriers are the key colour.",
       "famousFor": "The rabbit harness and fences are the sport's essentials.",
-      "alt": "A neat illustration of a rabbit harness, jump poles, rosette and carrot.",
-      "referenceSearch": ["rabbit harness", "show jumping fence"]
+      "alt": "Illustration of club members clapping around a rabbit jumping ring",
+      "referenceSearch": [
+        "rabbit harness",
+        "show jumping fence"
+      ]
     }
   ]
 }

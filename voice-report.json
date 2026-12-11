@@ -1,17 +1,17 @@
 [
   {
-    "slug": "hemp-olympics",
-    "words": 1460,
+    "slug": "kaninhop",
+    "words": 1511,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 4,
+    "adverbs": 5,
     "whStart": 0,
-    "passive": 0,
-    "burst": 0.5180789587297816,
+    "passive": 4,
+    "burst": 0.5095357363980142,
     "dupSentences": 0,
-    "score": 0.91324200913242,
+    "score": 2.0554032334310297,
     "flags": []
   }
 ]

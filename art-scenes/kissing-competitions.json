@@ -4,34 +4,46 @@
     {
       "title": "Poolside kissing contest",
       "kind": "hero",
-      "description": "Wide view of a water-park pool with colourful slides, bunting and loungers. Couples Pip and Dot, Moss and a friend float with a large vermilion heart-shaped float between them, faces turned toward each other chastely. Crowd of clothed spectators cheers. Vermilion is the heart float.",
+      "description": "A stage with several fully clothed adult couples in casual everyday clothes and jeans standing in a row holding hands and sharing a light kiss, a large stopwatch with heart-shaped hands hanging above, a referee in a striped shirt nearby. No text, no numbers, no letters, no logos, no brands, no flags. Adults only, modest, no swimwear. Vermilion curtain is the key colour.",
       "famousFor": "Pool-based kissing contests are the best-known examples of the format.",
-      "alt": "Cartoon couples floating in a pool with a big heart-shaped float and spectators.",
-      "referenceSearch": ["World Kissing Competition", "Pattaya kissing marathon"]
+      "alt": "Illustration of couples kissing in a row on a stage under a heart stopwatch",
+      "referenceSearch": [
+        "World Kissing Competition",
+        "Pattaya kissing marathon"
+      ]
     },
     {
       "title": "Judges and stopwatch",
       "kind": "action",
-      "description": "Close view of a judge Bram with a stopwatch and a clipboard marked with hearts, watching a pair of couples seated on stools holding drinking straws. Dot cheers. Vermilion is the heart.",
+      "description": "Adult couples at a sunny Italian water park laughing while playing a game passing a basketball between them, pools and slides behind. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. No blood, no injury. Vermilion swim rings are the key colour.",
       "famousFor": "Judges timing the longest kiss are the format's core.",
-      "alt": "A cartoon judge with stopwatch watching couples seated on stools with straws.",
-      "referenceSearch": ["longest kiss record", "kissing marathon Pattaya"]
+      "alt": "Illustration of couples in swim rings tossing a ball at a water park",
+      "referenceSearch": [
+        "longest kiss record",
+        "kissing marathon Pattaya"
+      ]
     },
     {
       "title": "Valentine marathon stage",
       "kind": "moment",
-      "description": "Open-air stage decorated with ribbons and heart-shaped balloons, couples seated on benches in matching jackets, a big clock without numbers and a crowd. Vermilion is the heart balloon.",
+      "description": "Close view of a stopwatch, two drinking straws in glasses of water and a pair of sneakers on a stage floor. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. No blood, no injury. Vermilion stopwatch is the key colour.",
       "famousFor": "The Valentine's Day marathon produced the longest recorded kiss.",
-      "alt": "A cartoon stage with couples on benches, heart balloons and a big clock.",
-      "referenceSearch": ["Pattaya Valentine's Day kissing contest", "longest kiss"]
+      "alt": "Illustration of a stopwatch, two glasses with straws and trainers on a stage",
+      "referenceSearch": [
+        "Pattaya Valentine's Day kissing contest",
+        "longest kiss"
+      ]
     },
     {
       "title": "Contest kit",
       "kind": "detail",
-      "description": "Still life on empty paper: a pair of drinking straws, a stopwatch, a heart-shaped balloon, a trophy cup and a bench. Arrows only. Vermilion is the heart.",
+      "description": "A clear swimming pool with an adult lifeguard watching from a tall chair as adult couples swim, palm trees around. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. No blood, no injury. Vermilion lifeguard float is the key colour.",
       "famousFor": "The straw and stopwatch are the contest's simple tools.",
-      "alt": "A neat illustration of straws, a stopwatch, a heart balloon and trophy.",
-      "referenceSearch": ["drinking straw", "heart balloon"]
+      "alt": "Illustration of a lifeguard watching swimmers from a tall chair by a pool",
+      "referenceSearch": [
+        "drinking straw",
+        "heart balloon"
+      ]
     }
   ]
 }
