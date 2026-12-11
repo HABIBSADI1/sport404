@@ -3821,5 +3821,71 @@
       "scene": 4,
       "author": "Sport 404 illustration"
     }
+  ],
+  "goose-pulling": [
+    {
+      "file": "goose-pulling.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "goose-pulling-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "goose-pulling-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "goose-pulling-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
+  ],
+  "hamster-racing": [
+    {
+      "file": "hamster-racing.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "hamster-racing-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "hamster-racing-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "hamster-racing-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
+  ],
+  "hemp-olympics": [
+    {
+      "file": "hemp-olympics.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "hemp-olympics-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "hemp-olympics-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "hemp-olympics-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
   ]
 }

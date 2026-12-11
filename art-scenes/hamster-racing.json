@@ -4,34 +4,46 @@
     {
       "title": "The 9 metre dash",
       "kind": "hero",
-      "description": "Wide view of a long straight race track on a table, lanes drawn as parallel lines, with six hamsters inside clear balls rolling toward a finish arch. Pip, Dot and Moss lean over the table in cheering poses, with a small flag and a stopwatch. Hamsters are healthy and calm. Vermilion is the finish arch.",
+      "description": "A calm golden Syrian hamster sitting on soft wood shavings beside a short wooden play track at floor level in a cosy room. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. No blood, no injury, no real or dead animals. Vermilion track edges are the key colour.",
       "famousFor": "Hamsters in clear balls racing down a straight lane is the sport's defining picture.",
-      "alt": "Cartoon hamsters in clear balls racing down a table track toward a finish arch while friends cheer.",
-      "referenceSearch": ["hamster ball race", "hamster racing"]
+      "alt": "Illustration of a Syrian hamster beside a short floor-level wooden play track",
+      "referenceSearch": [
+        "hamster ball race",
+        "hamster racing"
+      ]
     },
     {
       "title": "Photo finish",
       "kind": "action",
-      "description": "Close view of two hamster balls neck and neck at the finish line, with Moss kneeling and peering at the tape, Pip holding a stopwatch, and a tiny finish flag. Calm, healthy hamsters. Vermilion is the finish tape.",
+      "description": "Adult owners at a small evening club meeting gently holding hamsters in cupped hands, quiet room. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. No blood, no injury, no real or dead animals. Vermilion cardigans are the key colour.",
       "famousFor": "The close finish at the line is the decisive instant.",
-      "alt": "Two cartoon hamster balls crossing a finish tape together while a boy checks a stopwatch.",
-      "referenceSearch": ["hamster ball", "stopwatch finish line"]
+      "alt": "Illustration of club members gently holding hamsters in cupped hands",
+      "referenceSearch": [
+        "hamster ball",
+        "stopwatch finish line"
+      ]
     },
     {
       "title": "Pet shop derby",
       "kind": "moment",
-      "description": "Pet-shop floor scene with a derby lane and a row of hamsters in balls at the start gate, a hand-drawn board without text, bunting, and Bram holding a hamster in two cupped hands. Dot cheers. A vermilion bunting strand overhead.",
+      "description": "Close view of an empty clear plastic hamster exercise ball lying on a carpet beside a stopwatch. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. No blood, no injury, no real or dead animals. Vermilion stopwatch is the key colour.",
       "famousFor": "In-store derbies drew thousands of amateur hamsters in the 2000s.",
-      "alt": "A cartoon pet shop derby with hamster balls lined up at a start gate and cheering kids.",
-      "referenceSearch": ["hamster ball", "pet shop hamster"]
+      "alt": "Illustration of an empty clear hamster ball on carpet beside a stopwatch",
+      "referenceSearch": [
+        "hamster ball",
+        "pet shop hamster"
+      ]
     },
     {
       "title": "Racing kit",
       "kind": "detail",
-      "description": "Still life on empty paper: a clear hamster ball, a tiny wheeled chassis, a mini finish flag, a stopwatch, a pair of tiny goggles and a sunflower seed. Arrows only, tidy arrangement. Vermilion is the flag.",
+      "description": "A spacious hamster cage with deep bedding, a large solid running wheel and a hideaway house. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. No blood, no injury, no real or dead animals. Vermilion wheel is the key colour.",
       "famousFor": "The clear ball and tiny vehicle are the sport's signature equipment.",
-      "alt": "A neat illustration of a clear hamster ball, tiny wheeled car, stopwatch and finish flag.",
-      "referenceSearch": ["hamster ball", "stopwatch"]
+      "alt": "Illustration of a roomy hamster cage with deep bedding, a wheel and a hideaway",
+      "referenceSearch": [
+        "hamster ball",
+        "stopwatch"
+      ]
     }
   ]
 }
