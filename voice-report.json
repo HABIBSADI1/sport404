@@ -1,17 +1,21 @@
 [
   {
-    "slug": "kaninhop",
-    "words": 1511,
-    "slop": 0,
-    "slopHits": [],
+    "slug": "lizard-racing",
+    "words": 1459,
+    "slop": 1,
+    "slopHits": [
+      "iconic"
+    ],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 5,
+    "adverbs": 14,
     "whStart": 0,
-    "passive": 4,
-    "burst": 0.5095357363980142,
+    "passive": 3,
+    "burst": 0.5201519707743881,
     "dupSentences": 0,
-    "score": 2.0554032334310297,
-    "flags": []
+    "score": 5.977758590507047,
+    "flags": [
+      "adverbs 10/1k"
+    ]
   }
 ]

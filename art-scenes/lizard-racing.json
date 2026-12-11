@@ -4,34 +4,46 @@
     {
       "title": "The ring at Eulo",
       "kind": "hero",
-      "description": "Wide outback scene: a big circular racing ring of red dust with a painted edge, small cartoon lizards scurrying outward from the centre in every direction. Pip, Dot, Bram and Moss crouch and cheer at the rim, a crowd of tiny spectators in hats behind a rope, a tin-roof pub and a lone gum tree on the horizon. A vermilion flag marks the finish edge.",
+      "description": "Small lizards dashing out of a painted circle on red outback earth as adult spectators in hats watch from around the ring, blue sky. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion earth is the key colour.",
       "famousFor": "A tiny outback town turning out in thousands to watch lizards sprint from the middle of a ring is the defining picture of the Eulo championship.",
-      "alt": "Cartoon spectators crowd around a dusty circular ring as small lizards scurry outward from the centre toward the edge.",
-      "referenceSearch": ["Eulo Queensland lizard racing", "Eulo Paroo Track outback"]
+      "alt": "Illustration of small lizards dashing out of a painted ring as outback spectators watch",
+      "referenceSearch": [
+        "Eulo Queensland lizard racing",
+        "Eulo Paroo Track outback"
+      ]
     },
     {
       "title": "Lift the bucket",
       "kind": "action",
-      "description": "Close view of the centre of the ring: Moss, tall and lanky, lifts a bucket off a cluster of lizards while Pip crouches beside him with a starting flag. The lizards burst outward in a star pattern, tiny dust puffs behind their feet. The vermilion bucket is the key colour; the dusty ring edge is seen far behind.",
+      "description": "An adult official lifting an upturned bucket in the centre of a dirt ring, releasing several small lizards that scatter towards the edge, adult crowd behind a rope. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion bucket is the key colour.",
       "famousFor": "Lifting the container so every lizard bolts for the edge at once is the starting moment of every race.",
-      "alt": "A tall cartoon character lifts a bucket in the middle of a ring as lizards dash out in all directions.",
-      "referenceSearch": ["lizard race start ring Australia", "lizard racing Eulo"]
+      "alt": "Illustration of an official lifting a bucket to release lizards in a dirt ring",
+      "referenceSearch": [
+        "lizard race start ring Australia",
+        "lizard racing Eulo"
+      ]
     },
     {
       "title": "Destructo's memorial",
       "kind": "moment",
-      "description": "A quiet outback corner beside the track: a small stone memorial with a cartoon cockroach carved on top and a wreath of paper flowers, Dot and Bram standing hat in hand beside it. The red dirt track, a hand-painted sign shown only as arrows, and a pub veranda sit behind. Vermilion flowers are the key colour.",
+      "description": "Close view of a calm small native lizard basking on a warm rock in the outback. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion rock is the key colour.",
       "famousFor": "A memorial to a racing cockroach that beat the local lizard champion is the town's best-loved joke.",
-      "alt": "Two cartoon characters stand beside a small memorial topped with a carved cockroach near a dusty racetrack.",
-      "referenceSearch": ["Eulo Destructo cockroach memorial", "Eulo Queensland pub"]
+      "alt": "Illustration of a small striped lizard basking on a red outback rock",
+      "referenceSearch": [
+        "Eulo Destructo cockroach memorial",
+        "Eulo Queensland pub"
+      ]
     },
     {
       "title": "Racing kit",
       "kind": "detail",
-      "description": "A field-guide still life on empty paper: a circular racing ring drawn in plan with a centre circle and rim, a release bucket, a starting flag, a small cloth catch bag, a finish ribbon and a stopwatch. Neatly arranged with arrows only (no lettering). Vermilion starting flag.",
+      "description": "A quiet outback town main street with an old corrugated-iron pub, a bronze statue of an extinct giant wombat-like marsupial and a dusty road. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion roof is the key colour.",
       "famousFor": "A simple ring, a bucket and a flag are all it takes to stage a lizard race.",
-      "alt": "A tidy illustration of a racing ring plan, a bucket, a flag, a cloth bag and a stopwatch.",
-      "referenceSearch": ["lizard race ring", "Australian outback festival race day"]
+      "alt": "Illustration of an outback pub beside a bronze statue of an extinct marsupial",
+      "referenceSearch": [
+        "lizard race ring",
+        "Australian outback festival race day"
+      ]
     }
   ]
 }

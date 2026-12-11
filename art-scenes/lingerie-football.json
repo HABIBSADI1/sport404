@@ -4,34 +4,46 @@
     {
       "title": "Empty field and goalposts",
       "kind": "hero",
-      "description": "Wide view of an empty football field at dusk with end-zone markings, stadium lights, goalposts and empty stands, a lone football resting on the grass with a vermilion stripe. No figures. Open, quiet, atmospheric.",
+      "description": "Adult women's seven-a-side American football teams lined up at the scrimmage line on an indoor arena field, players in full athletic jerseys, long trousers, pads and helmets with clear visors. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion jerseys are the key colour.",
       "famousFor": "The shrunken gridiron with end zones is where the league played.",
-      "alt": "A cartoon empty football field at dusk with goalposts, stadium lights and a lone football.",
-      "referenceSearch": ["empty football field stadium", "American football goal posts"]
+      "alt": "Illustration of two seven-a-side women's football teams lined up on an indoor field",
+      "referenceSearch": [
+        "empty football field stadium",
+        "American football goal posts"
+      ]
     },
     {
       "title": "Protective gear",
       "kind": "action",
-      "description": "Still life on empty paper: a helmet with visor, shoulder pads, elbow pads, knee pads and a mouthguard. No figures. Neat arrangement, arrows only. Vermilion is the visor trim.",
+      "description": "An adult female quarterback throwing a pass on an indoor arena field, wearing a loose long-sleeved football jersey that fully covers the torso, long football trousers, shoulder pads and a helmet with clear visor; teammates and defenders in the same full, modest kit. No bare midriff, no skin-tight clothing. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion jersey is the key colour.",
       "famousFor": "Protective gear became a key part of the league's later reforms.",
-      "alt": "A neat illustration of a visored helmet, shoulder pads, elbow and knee pads.",
-      "referenceSearch": ["football helmet", "shoulder pads football"]
+      "alt": "Illustration of a quarterback in full kit throwing a pass as linemen block",
+      "referenceSearch": [
+        "football helmet",
+        "shoulder pads football"
+      ]
     },
     {
       "title": "Scoreboard at the stadium",
       "kind": "moment",
-      "description": "Stadium exterior scene: a distant tall scoreboard without text, a ticket booth, empty seats and a banner showing only a football symbol. No figures. Vermilion is the banner.",
+      "description": "Close view of a helmet with a clear visor, shoulder pads and an American football on artificial turf. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion helmet is the key colour.",
       "famousFor": "The league grew from a pay-per-view alternative to the Super Bowl half-time show.",
-      "alt": "An empty cartoon stadium with scoreboard, ticket booth and banner showing a football symbol.",
-      "referenceSearch": ["stadium scoreboard", "stadium empty seats"]
+      "alt": "Illustration of a helmet with clear visor, shoulder pads and a football on turf",
+      "referenceSearch": [
+        "stadium scoreboard",
+        "stadium empty seats"
+      ]
     },
     {
       "title": "Football and cup",
       "kind": "detail",
-      "description": "Still life on empty paper: an American football, a trophy cup, a whistle, a clipboard with a play diagram of x and o shapes and a flag. No figures. Arrows only. Vermilion is the cup ribbon.",
+      "description": "Adult spectators in an indoor arena cheering as a women's football team in full kit celebrates a touchdown. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion jerseys are the key colour.",
       "famousFor": "The football and the championship cup are the sport's simple symbols.",
-      "alt": "A neat illustration of a football, trophy, whistle and playbook diagram.",
-      "referenceSearch": ["American football ball", "football trophy"]
+      "alt": "Illustration of a women's football team celebrating a touchdown before a crowd",
+      "referenceSearch": [
+        "American football ball",
+        "football trophy"
+      ]
     }
   ]
 }

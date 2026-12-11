@@ -4,34 +4,46 @@
     {
       "title": "Under the bar",
       "kind": "hero",
-      "description": "Wide view of a smooth rink or street with a line of low bars and Pip gliding under in a full split, chest almost on the floor, arms out. Dot and Moss watch with a stopwatch and a long measuring tape, crowd behind. Vermilion is the bar.",
+      "description": "An adult roller skater in a full split gliding under a long line of very low horizontal bars in an indoor rink, chest almost touching the floor, arms outstretched. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion bars are the key colour.",
       "famousFor": "Gliding flat under a row of bars is limbo skating's signature picture.",
-      "alt": "A cartoon skater in a deep split gliding under low bars with onlookers.",
-      "referenceSearch": ["limbo skating", "limbo skating India record"]
+      "alt": "Illustration of a roller skater in full splits gliding under a line of low bars",
+      "referenceSearch": [
+        "limbo skating",
+        "limbo skating India record"
+      ]
     },
     {
       "title": "The lowest pass",
       "kind": "action",
-      "description": "Close view of Pip's nose almost touching the floor as he slides under a bar with skates pointing out, sparks of effort drawn as small lines. Vermilion is the bar.",
+      "description": "An adult roller skater in a full split gliding beneath a row of parked hatchback cars on a smooth car park surface, adult judges watching. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion cars are the key colour.",
       "famousFor": "The lowest clean pass is the decisive instant.",
-      "alt": "A cartoon skater passing flat under a very low bar.",
-      "referenceSearch": ["limbo skating record", "limbo skating"]
+      "alt": "Illustration of a skater in splits gliding beneath a row of parked cars as judges watch",
+      "referenceSearch": [
+        "limbo skating record",
+        "limbo skating"
+      ]
     },
     {
       "title": "Cars in a row",
       "kind": "moment",
-      "description": "Street scene: a row of small parked cars with a skater sliding under them and a crowd on the pavement clapping, a judge with a clipboard. No text. Vermilion is one car.",
+      "description": "Close view of a pair of quad roller skates beside a low limbo bar resting on two small stands on a rink floor. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion wheels are the key colour.",
       "famousFor": "Skating under a long row of cars is a record-style challenge.",
-      "alt": "A cartoon skater gliding under a row of parked cars while the crowd claps.",
-      "referenceSearch": ["limbo skating cars", "limbo skating Guinness"]
+      "alt": "Illustration of quad roller skates beside a low striped limbo bar on a rink",
+      "referenceSearch": [
+        "limbo skating cars",
+        "limbo skating Guinness"
+      ]
     },
     {
       "title": "Skater's kit",
       "kind": "detail",
-      "description": "Still life on empty paper: a pair of quad roller skates, a low bar on stands, knee pads, a measuring tape, a stopwatch and a medal. Arrows only. Vermilion is the skates.",
+      "description": "An adult coach helping an adult skater stretch into the splits on a mat at the edge of a roller rink. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion mat is the key colour.",
       "famousFor": "Quad skates and a low bar are the sport's tools.",
-      "alt": "A neat illustration of quad skates, a low bar, pads, tape measure and medal.",
-      "referenceSearch": ["roller skates quad", "limbo bar"]
+      "alt": "Illustration of a coach helping a skater stretch into the splits on a mat",
+      "referenceSearch": [
+        "roller skates quad",
+        "limbo bar"
+      ]
     }
   ]
 }
