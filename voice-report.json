@@ -1,17 +1,17 @@
 [
   {
-    "slug": "sign-spinning",
-    "words": 1449,
+    "slug": "canoe-slalom",
+    "words": 1536,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 9,
+    "adverbs": 3,
     "whStart": 0,
-    "passive": 0,
-    "burst": 0.5385968173258342,
+    "passive": 2,
+    "burst": 0.5007258508151041,
     "dupSentences": 0,
-    "score": 2.0703933747412004,
+    "score": 1.0720942982456139,
     "flags": []
   }
 ]

@@ -4,34 +4,46 @@
     {
       "title": "The synchronised eight",
       "kind": "hero",
-      "description": "Wide view from the pool edge of a bright blue pool. Eight cartoon swimmers in matching plain swimsuits and nose clips, led by Dot and Pip, rise in a perfect row with arms raised in unison, water arcing from their hands. A few tiny cartoon spectators sit on stepped benches behind a low wall. Vermilion swimsuit trim is the key colour.",
+      "description": "A team of eight adult women artistic swimmers in matching modest one-piece swimsuits in a deep indoor pool, arms raised in unison above the surface in a star formation, seen from poolside. No text, no numbers, no logos, no brands, no flags. Adults only. Vermilion swimsuits are the key colour.",
       "famousFor": "Eight swimmers moving as one in a bright pool is the image everyone associates with the sport.",
-      "alt": "Cartoon swimmers in matching suits rising from a pool in a perfect line with arms raised, spectators watching from benches.",
-      "referenceSearch": ["artistic swimming team routine", "synchronised swimming team Olympic pool"]
+      "alt": "Illustration of a team of artistic swimmers raising their arms in unison in a pool",
+      "referenceSearch": [
+        "artistic swimming team routine",
+        "synchronised swimming team Olympic pool"
+      ]
     },
     {
       "title": "Legs to the sky",
       "kind": "action",
-      "description": "Close view of Dot upside down, one leg-line straight above the water surface in a graceful vertical pose, a second swimmer Pip mirroring beside her. Ripples spread in rings and a few water droplets hang in the air. Plenty of empty blue space around.",
+      "description": "Two adult duet swimmers performing a vertical position: their heads and bodies are completely underwater and invisible, only their straight legs rise vertically out of the surface side by side, toes pointed, ripples around the legs. No text, no numbers, no logos, no brands, no flags. Adults only. Vermilion is the key colour of the pool lane rope.",
       "famousFor": "The vertical leg lines held above the surface show the strength and control hidden under the water.",
-      "alt": "Two cartoon swimmers upside down in a pool with straight legs pointing to the sky and rings of ripples around them.",
-      "referenceSearch": ["artistic swimming duet vertical", "synchronised swimming duet legs"]
+      "alt": "Illustration of two swimmers' legs rising vertically out of the water side by side",
+      "referenceSearch": [
+        "artistic swimming duet vertical",
+        "synchronised swimming duet legs"
+      ]
     },
     {
       "title": "The lift",
       "kind": "moment",
-      "description": "Four cartoon swimmers hold a fifth, Pip, high above the water on their raised hands, Pip striking a star pose with arms wide as splashes burst below. Bram stands as the strong base at the centre. Surprise lines suggest the moment before the throw.",
+      "description": "A still life on a plain poolside tile background: a nose clip, a pair of swim goggles, a jar of clear hair gel, a hair comb and a folded one-piece swimsuit. No people. No text, no numbers, no logos, no brands. Vermilion swimsuit is the key colour.",
       "famousFor": "The acrobatic lift or throw above the surface is the most dramatic moment of a team routine.",
-      "alt": "Cartoon swimmers lift a teammate high above the water as she strikes a star pose, with splashes below.",
-      "referenceSearch": ["artistic swimming acrobatic routine lift", "artistic swimming team lift"]
+      "alt": "Illustration of a nose clip, goggles, hair gel, a comb and a red swimsuit",
+      "referenceSearch": [
+        "artistic swimming acrobatic routine lift",
+        "artistic swimming team lift"
+      ]
     },
     {
       "title": "Poolside kit",
       "kind": "detail",
-      "description": "A field-guide style still life on empty paper: a nose clip, a jar of setting gel with a small brush, a plain swimsuit with a flower hair clip, a pair of goggles and an underwater speaker. Neatly arranged with small hand-drawn arrows only (no lettering).",
+      "description": "Poolside: adult swimmers in robes stretching on mats while a coach counts beats, a still pool behind. No text, no numbers, no logos, no brands, no flags, no Olympic rings. Adults only. Vermilion robes are the key colour.",
       "famousFor": "The nose clip, hair gel and underwater speaker are the quiet kit behind every routine.",
-      "alt": "A neat illustration of a nose clip, a hair gel jar, a swimsuit, goggles and an underwater speaker laid out on paper.",
-      "referenceSearch": ["artistic swimming nose clip", "synchronised swimmer hair gel"]
+      "alt": "Illustration of swimmers in robes stretching on poolside mats with their coach",
+      "referenceSearch": [
+        "artistic swimming nose clip",
+        "synchronised swimmer hair gel"
+      ]
     }
   ]
 }

@@ -4,34 +4,46 @@
     {
       "title": "Threading the gates",
       "kind": "hero",
-      "description": "Wide view from the bank of a foaming whitewater channel. Pip in a vermilion helmet and kayak and Dot in a canoe paddle between green and red hanging gates, spray flying. Small cartoon spectators stand on a concrete bank and a pennant flies from a single pole. Vermilion boat is the key colour.",
+      "description": "An adult kayaker in a helmet and buoyancy aid threading a pair of hanging striped gate poles on a foaming artificial whitewater channel. No text, no numbers, no logos, no brands, no flags, no Olympic rings. Adults only. Vermilion kayak is the key colour.",
       "famousFor": "Paddling through hanging gates on rushing whitewater is the picture most people have of the sport.",
-      "alt": "Cartoon paddlers in a kayak and a canoe weaving through hanging gates on a churning whitewater channel.",
-      "referenceSearch": ["canoe slalom gates", "Olympic canoe slalom course"]
+      "alt": "Illustration of a kayaker threading striped gate poles on a whitewater channel",
+      "referenceSearch": [
+        "canoe slalom gates",
+        "Olympic canoe slalom course"
+      ]
     },
     {
       "title": "Upstream against the flow",
       "kind": "action",
-      "description": "Close view of Moss in a kayak turning sharply to climb up through a red gate against the current, the paddle blade deep in the water and a wave curling over the bow. The hanging poles swing slightly, with one just missed.",
+      "description": "An adult canoeist kneeling in a decked canoe with a single-bladed paddle, turning hard upstream through a red gate in rough water. No text, no numbers, no logos, no brands, no flags, no Olympic rings. Adults only. Vermilion canoe is the key colour.",
       "famousFor": "Taking a red upstream gate against the current is one of the hardest moves in slalom.",
-      "alt": "A cartoon kayaker turning sharply against rushing water to pass through a red upstream gate.",
-      "referenceSearch": ["canoe slalom upstream gate", "kayak slalom turn eddy"]
+      "alt": "Illustration of a canoeist with a single-bladed paddle passing a gate in rapids",
+      "referenceSearch": [
+        "canoe slalom upstream gate",
+        "kayak slalom turn eddy"
+      ]
     },
     {
       "title": "The roll",
       "kind": "moment",
-      "description": "Four cartoon kayakers in a row on a ramp above the water, dropping in at once with paddles raised, while one in the foreground is upside down mid-roll, bubbles around the hull. Bram's boat bumps Pip's boat, splashes everywhere.",
+      "description": "Four adult kayakers racing side by side down a whitewater course, boats bumping in the first rapid. No text, no numbers, no logos, no brands, no flags, no Olympic rings. Adults only. Vermilion kayak is the key colour.",
       "famousFor": "The four-boat start and the forced roll are the thrilling moment of the newer kayak cross.",
-      "alt": "Four cartoon kayakers dropping off a ramp together, one flipping upside down mid-roll, in a mass of splashes.",
-      "referenceSearch": ["kayak cross start ramp", "kayak cross Olympic"]
+      "alt": "Illustration of four kayakers racing side by side down a whitewater course",
+      "referenceSearch": [
+        "kayak cross start ramp",
+        "kayak cross Olympic"
+      ]
     },
     {
       "title": "The paddler's kit",
       "kind": "detail",
-      "description": "A field-guide style still life on empty paper: a short slim kayak, a single-blade canoe paddle, a double-blade kayak paddle, a helmet, a buoyancy aid and a spray skirt. Neatly arranged with small hand-drawn arrows only (no lettering).",
+      "description": "A still life on a plain background: a paddling helmet, a buoyancy aid, a spray deck and a double-bladed paddle. No people. No text, no numbers, no logos, no brands, no flags, no Olympic rings. Adults only. Vermilion buoyancy aid is the key colour.",
       "famousFor": "The helmet, spray deck and light boat are the essentials of whitewater slalom.",
-      "alt": "A neat illustration of a slim kayak, two paddles, a helmet, a buoyancy aid and a spray skirt laid out on paper.",
-      "referenceSearch": ["slalom kayak", "canoe slalom boat helmet"]
+      "alt": "Illustration of a paddling helmet, buoyancy aid, spray deck and paddle",
+      "referenceSearch": [
+        "slalom kayak",
+        "canoe slalom boat helmet"
+      ]
     }
   ]
 }

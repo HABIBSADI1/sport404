@@ -119,6 +119,27 @@ export const categories = {
     description:
       "These are festival events, village traditions and charity races, not sports with fixed rules or a governing body. Most are run by a local club or council once a year, and the rules are often set on the day. We list them separately so you can tell them apart from real sports. Because they happen in one place, reliable details (dates, prizes, whether they still run) change often. Check the organiser before you go.",
   },
+  "drinking-games": {
+    label: t("Drinking Games & Pub Contests"),
+    heading: "Drinking Games & Pub Contests",
+    hue: 45,
+    description:
+      "Drinking games and pub contests are events built around beer: racing with crates, running miles between cans, sailing boats made of empties. They are for adults of legal drinking age, and we cover them as curiosities, not as a recommendation to drink.",
+  },
+  "banned-and-historic": {
+    label: t("Banned & Historic"),
+    heading: "Banned & Historic Sports",
+    hue: 10,
+    description:
+      "Banned and historic sports are contests that were once played and have since been outlawed, abandoned or widely condemned, usually because they harmed animals or people. We describe them as history, so you can understand why they ended.",
+  },
+  "clothing-optional": {
+    label: t("Clothing-Optional Events"),
+    heading: "Clothing-Optional & Naked Sports Events",
+    hue: 340,
+    description:
+      "Clothing-optional events are races and games held naked or nearly so, usually for charity or at naturist resorts. Coverage here is factual and non-explicit, and the pages carry no advertising.",
+  },
   hybrid: {
     label: t("Hybrid"),
     heading: "Unusual Hybrid Sports",
