@@ -1,12 +1,12 @@
 [
   {
-    "slug": "tombstoning",
-    "words": 1539,
-    "sourcesOk": 3,
-    "sourcesTotal": 3,
-    "ratio8": 0.0019582245430809398,
-    "longestRun": 10,
-    "sample": "from a raised platform into the niagara river near the",
+    "slug": "sign-spinning",
+    "words": 1434,
+    "sourcesOk": 2,
+    "sourcesTotal": 2,
+    "ratio8": 0.001401541695865452,
+    "longestRun": 9,
+    "sample": "the annual world sign spinning championship in las vegas",
     "flag": false
   }
 ]

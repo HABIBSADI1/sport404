@@ -1,17 +1,17 @@
 [
   {
-    "slug": "tombstoning",
-    "words": 1593,
+    "slug": "sign-spinning",
+    "words": 1449,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
     "adverbs": 9,
     "whStart": 0,
-    "passive": 2,
-    "burst": 0.5457017851489657,
+    "passive": 0,
+    "burst": 0.5385968173258342,
     "dupSentences": 0,
-    "score": 2.409554960848449,
+    "score": 2.0703933747412004,
     "flags": []
   }
 ]
