@@ -4,34 +4,46 @@
     {
       "title": "Dunk on one wheel",
       "kind": "hero",
-      "description": "Wide view of an indoor court with two hoops: Pip, Dot, Moss and Bram on unicycles in two team colours dribble and chase a basketball, one rider leaning into a shot, arms up. Spectators on a bench, a basket at each end. Wood-court lines in the accent colour; the ball is vermilion.",
+      "description": "Adult players riding unicycles on an indoor basketball court, one rising to shoot at a standard hoop while others reach for the rebound. Plain team shirts. No text, no numbers, no logos, no brands. Vermilion shirts on one team are the key colour.",
       "famousFor": "Riders balancing on one wheel while shooting hoops is the gloriously odd image of the sport.",
-      "alt": "Cartoon players on unicycles dribble and shoot a basketball on an indoor court with hoops at each end.",
-      "referenceSearch": ["unicycle basketball", "Unicon unicycle basketball"]
+      "alt": "Illustration of unicyclists going up for a shot and a rebound under a hoop",
+      "referenceSearch": [
+        "unicycle basketball",
+        "Unicon unicycle basketball"
+      ]
     },
     {
       "title": "The one-wheel shot",
       "kind": "action",
-      "description": "Close view of Dot riding a unicycle with one hand holding the ball over her head, the other arm stretched out for balance, wheel at a lean, the hoop just ahead. Pedals drawn with simple rubber blocks. Vermilion ball.",
+      "description": "An adult player dribbling a basketball while riding a unicycle, a defender on a unicycle idling in front of him, indoor court. No text, no numbers, no logos, no brands. Vermilion shirt is the key colour.",
       "famousFor": "Shooting while holding balance on one wheel is the key skill.",
-      "alt": "A cartoon rider on a unicycle lifts a basketball for a shot with one arm stretched out for balance.",
-      "referenceSearch": ["unicycle basketball shot", "unicycle dribble"]
+      "alt": "Illustration of a player dribbling on a unicycle past an idling defender",
+      "referenceSearch": [
+        "unicycle basketball shot",
+        "unicycle dribble"
+      ]
     },
     {
       "title": "The troupe shows off",
       "kind": "moment",
-      "description": "A hall stage-like court with a row of riders performing in a line: Bram rides carrying Pip on his shoulders, Moss balances a ball on his head, Dot spins, with spectators of all ages clapping and a few banners shown as plain stripes. Vermilion ball and beanie.",
+      "description": "Close view of an adult player seated on a unicycle with both feet on the pedals, holding a basketball ready to pass from the sideline. No text, no numbers, no logos, no brands. Vermilion shirt is the key colour.",
       "famousFor": "Trick-riding basketball troupes are why the game is remembered as entertainment as well as sport.",
-      "alt": "Cartoon unicycle riders perform tricks on a basketball court while spectators clap.",
-      "referenceSearch": ["unicycle basketball team", "Unicon basketball"]
+      "alt": "Illustration of a player seated on a unicycle holding a ball ready to pass",
+      "referenceSearch": [
+        "unicycle basketball team",
+        "Unicon basketball"
+      ]
     },
     {
       "title": "Unicycle and ball",
       "kind": "detail",
-      "description": "Still life on empty paper: a unicycle with plain pedals, a regulation basketball, a pair of shoes with tucked laces, a team shirt and a small hoop. Arrows only for labels. Vermilion ball is the key colour.",
+      "description": "A still life on a plain background: a unicycle and a basketball. No people. No text, no numbers, no logos, no brands. Vermilion unicycle frame is the key colour.",
       "famousFor": "A single-wheel cycle and a normal ball are the only kit in this game.",
-      "alt": "A tidy illustration of a unicycle, a basketball, shoes, a shirt and a small hoop on plain paper.",
-      "referenceSearch": ["unicycle", "basketball hoop"]
+      "alt": "Illustration of a unicycle standing next to a basketball",
+      "referenceSearch": [
+        "unicycle",
+        "basketball hoop"
+      ]
     }
   ]
 }

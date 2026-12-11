@@ -1,17 +1,17 @@
 [
   {
-    "slug": "underwater-cycling",
-    "words": 1576,
+    "slug": "unicycle-hockey",
+    "words": 1778,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 12,
-    "whStart": 0,
-    "passive": 8,
-    "burst": 0.5362346584182526,
+    "adverbs": 10,
+    "whStart": 1,
+    "passive": 4,
+    "burst": 0.5000617700230284,
     "dupSentences": 0,
-    "score": 4.538071065989848,
+    "score": 2.716870917451108,
     "flags": []
   }
 ]

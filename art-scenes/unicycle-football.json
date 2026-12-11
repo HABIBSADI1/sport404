@@ -4,34 +4,46 @@
     {
       "title": "Football on one wheel",
       "kind": "hero",
-      "description": "Wide view of a grass field with two teams of unicycle riders in two colours facing off at a line, helmets on, a quarterback rider holding a football ready to pass. Goalposts in the background and a small crowd on lawn chairs. Vermilion ball and flags.",
+      "description": "Adult players in bike helmets riding unicycles lining up for a snap with an American football in a large car park marked with chalk lines. Plain shirts. No text, no numbers, no logos, no brands. Vermilion shirts on one team are the key colour.",
       "famousFor": "Every player, even the quarterback, riding a unicycle is the delightful image of the league.",
-      "alt": "Cartoon unicycle riders in helmets line up on a grass field while a quarterback holds a football.",
-      "referenceSearch": ["unicycle football", "Unicycle Football League San Marcos"]
+      "alt": "Illustration of helmeted unicyclists lining up for a snap in a car park",
+      "referenceSearch": [
+        "unicycle football",
+        "Unicycle Football League San Marcos"
+      ]
     },
     {
       "title": "The joust",
       "kind": "action",
-      "description": "Close view of two riders approaching head-on at speed, helmets low, Bram leaning forward with a football tucked under his arm, Dot leaning in to pull a flag from his belt. Wheels leaning, motion lines, grass blades. Vermilion ball and flags.",
+      "description": "An adult quarterback on a unicycle throwing an American football as defenders on unicycles close in, car park setting. Bike helmets. No text, no numbers, no logos, no brands. Vermilion shirt is the key colour.",
       "famousFor": "The joust, riders colliding at speed, is the kind of moment spectators come to see.",
-      "alt": "Two cartoon unicycle riders meet head on as one pulls a flag from the other's belt.",
-      "referenceSearch": ["unicycle football joust", "unicycle football game"]
+      "alt": "Illustration of a quarterback on a unicycle throwing as defenders close in",
+      "referenceSearch": [
+        "unicycle football joust",
+        "unicycle football game"
+      ]
     },
     {
       "title": "Down on the spot",
       "kind": "moment",
-      "description": "A runner has put a foot down on the ground and a referee Moss holds both arms up with a whistle; a small crowd laughs, a dropped football sits on the grass with the unicycle tipped over beside it. Goalposts behind. Vermilion ball.",
+      "description": "Close view of a defender on a unicycle pulling a cloth flag from the belt of an adult ball carrier on a unicycle who tucks a brown oval American football under his arm. Bike helmets. No text, no numbers, no logos. Vermilion flag is the key colour.",
       "famousFor": "A carrier who puts a foot down is ruled down on the spot, a rule that makes the game its own.",
-      "alt": "A cartoon referee signals that a player has put a foot down after falling off a unicycle on a football field.",
-      "referenceSearch": ["unicycle football Stupor Bowl", "San Marcos unicycle football"]
+      "alt": "Illustration of a defender pulling a flag from a ball carrier on a unicycle",
+      "referenceSearch": [
+        "unicycle football Stupor Bowl",
+        "San Marcos unicycle football"
+      ]
     },
     {
       "title": "Unicycle, helmet and ball",
       "kind": "detail",
-      "description": "Still life on empty paper: a unicycle, a bike helmet, a football, a few colour flags on a belt and a whistle. Tidy, arrows only. Vermilion ball is the key colour.",
+      "description": "A still life on a plain background: a unicycle, a bike helmet, an American football and two cloth flags. No people. No text, no numbers, no logos, no brands. Vermilion flags are the key colour.",
       "famousFor": "The helmet and unicycle are the kit needed for the field.",
-      "alt": "A tidy illustration of a unicycle, helmet, football, flags and a whistle on plain paper.",
-      "referenceSearch": ["bicycle helmet", "American football ball"]
+      "alt": "Illustration of a unicycle, a bike helmet, an American football and two flags",
+      "referenceSearch": [
+        "bicycle helmet",
+        "American football ball"
+      ]
     }
   ]
 }
