@@ -4,34 +4,46 @@
     {
       "title": "The great pull",
       "kind": "hero",
-      "description": "Wide view of a grassy field where two teams of cartoon pullers lean back on a long rope, heels dug in. Bram anchors one end, Pip and Dot are near the front on the other side, and Moss stands to the side as coach with a raised arm. A cloth marker hangs in the middle of the rope above a chalk line. A small crowd cheers behind a fence. Vermilion rope marker is the key colour.",
+      "description": "Two teams of eight adults leaning far back on opposite ends of a long thick rope on a grass field, heels dug in, an adult referee standing over the centre line. Plain shirts. No text, no numbers, no logos, no brands. Vermilion shirts on one team are the key colour.",
       "famousFor": "Two straining teams on a long rope, with the marker hovering over the line, is the classic tug of war picture.",
-      "alt": "Two teams of cartoon pullers lean back on opposite ends of a long rope over a marked line.",
-      "referenceSearch": ["tug of war", "tug of war team pulling"]
+      "alt": "Illustration of two teams of eight leaning back on a rope as a referee watches",
+      "referenceSearch": [
+        "tug of war",
+        "tug of war team pulling"
+      ]
     },
     {
       "title": "Heels dug in",
       "kind": "action",
-      "description": "Close view of Bram and Dot at the front of the rope, bodies at a steep backward angle, boots with chunky heels pressed into the turf, hands gripping the rope under their arms. Dirt flies behind them and motion lines show the strain.",
+      "description": "Close view of adult pullers in a line gripping a thick rope under their arms, leaning back hard, boots digging into the grass. No text, no numbers, no logos, no brands. Vermilion shirt is the key colour.",
       "famousFor": "The backward lean with heels dug in is the technique every puller needs.",
-      "alt": "Cartoon pullers lean steeply back on a rope with heels dug into the grass.",
-      "referenceSearch": ["tug of war lean", "tug of war feet grip"]
+      "alt": "Illustration of a line of pullers gripping a rope and digging boots into grass",
+      "referenceSearch": [
+        "tug of war lean",
+        "tug of war feet grip"
+      ]
     },
     {
       "title": "Over the line",
       "kind": "moment",
-      "description": "The decisive moment: the marker on the rope has just crossed the chalk line. One team stumbles forward in a heap while Pip and Moss on the winning side topple backwards laughing. A referee holds up one arm to signal the result.",
+      "description": "Close view of the middle of a thick rope with a coloured centre tape directly above a white line painted on grass, adult boots pulling on both sides. No text, no numbers, no logos, no brands. Vermilion tape is the key colour.",
       "famousFor": "The marker crossing the line brings a pull to a sudden end and often the winners fall over in celebration.",
-      "alt": "A cartoon tug of war team tumbles backwards in celebration as the marker crosses the line and the other team stumbles.",
-      "referenceSearch": ["tug of war victory", "tug of war marker line"]
+      "alt": "Illustration of the rope's centre marker held above a white line on the grass",
+      "referenceSearch": [
+        "tug of war victory",
+        "tug of war marker line"
+      ]
     },
     {
       "title": "The vintage pull",
       "kind": "detail",
-      "description": "A field-guide still life on empty paper in an old-fashioned style: a coil of thick rope with a marker ribbon, a pair of heavy boots, a small set of scales, a coach's flag and a medal on a ribbon. Arrows only, no lettering and no rings.",
+      "description": "A still life on a plain background: a coil of thick rope with a coloured tape marker, a pair of heavy boots and leather gloves. No people. No text, no numbers, no logos, no brands. Vermilion tape is the key colour.",
       "famousFor": "The rope with its marker, the boots and the scales show the main elements of the contest and its early Olympic history.",
-      "alt": "A neat illustration of a coiled rope, heavy boots, weighing scales, a coach's flag and a medal.",
-      "referenceSearch": ["tug of war rope", "1908 Olympics tug of war"]
+      "alt": "Illustration of a coil of rope with a marker tape, heavy boots and leather gloves",
+      "referenceSearch": [
+        "tug of war rope",
+        "1908 Olympics tug of war"
+      ]
     }
   ]
 }

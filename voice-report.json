@@ -1,17 +1,17 @@
 [
   {
-    "slug": "toe-wrestling",
-    "words": 1562,
+    "slug": "tug-of-war",
+    "words": 1551,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 10,
-    "whStart": 1,
-    "passive": 5,
-    "burst": 0.5208694693600844,
+    "adverbs": 0,
+    "whStart": 0,
+    "passive": 0,
+    "burst": 0.5994443027000238,
     "dupSentences": 0,
-    "score": 3.245127329634372,
+    "score": 0,
     "flags": []
   }
 ]
