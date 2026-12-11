@@ -1,12 +1,12 @@
 [
   {
-    "slug": "beer-sculling",
-    "words": 1537,
+    "slug": "crawling-races",
+    "words": 1515,
     "sourcesOk": 4,
     "sourcesTotal": 4,
-    "ratio8": 0.018300653594771243,
-    "longestRun": 17,
-    "sample": "research found that 60 of 18 to 34 year olds believe peer pressure to drink is common",
-    "flag": true
+    "ratio8": 0.001326259946949602,
+    "longestRun": 8,
+    "sample": "601 babies aged between six and 16 months",
+    "flag": false
   }
 ]

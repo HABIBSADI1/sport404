@@ -1,19 +1,17 @@
 [
   {
-    "slug": "beer-sculling",
-    "words": 1519,
+    "slug": "crawling-races",
+    "words": 1573,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 16,
+    "adverbs": 13,
     "whStart": 0,
-    "passive": 2,
-    "burst": 0.5276345536659082,
+    "passive": 3,
+    "burst": 0.5271965574408938,
     "dupSentences": 0,
-    "score": 3.998886730144457,
-    "flags": [
-      "adverbs 11/1k"
-    ]
+    "score": 3.45249535524377,
+    "flags": []
   }
 ]
