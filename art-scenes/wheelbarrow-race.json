@@ -4,34 +4,46 @@
     {
       "title": "Sports day wheelbarrows",
       "kind": "hero",
-      "description": "Wide view of a school sports-day field with lane markers: three pairs race, the barrow-walkers on their hands, the drivers holding their ankles. Pip is a barrow with Dot driving, Moss and Bram behind. Parents on lawn chairs, bunting shown as plain triangles. Vermilion finishing ribbon.",
+      "description": "Pairs of adults racing as human wheelbarrows across a grassy field, one partner walking on their hands while the other holds their ankles, lane markers. No text, no numbers, no logos, no brands. Adults only. Vermilion shirts are the key colour.",
       "famousFor": "Pairs racing with one on hands and the other holding ankles is the classic sports-day sight.",
-      "alt": "Cartoon pairs race on a field, one partner walking on hands while the other holds their ankles.",
-      "referenceSearch": ["wheelbarrow race sports day", "human wheelbarrow race"]
+      "alt": "Illustration of adult pairs racing as human wheelbarrows across a grass track",
+      "referenceSearch": [
+        "wheelbarrow race sports day",
+        "human wheelbarrow race"
+      ]
     },
     {
       "title": "Hands and ankles",
       "kind": "action",
-      "description": "Close view of Pip walking on his hands with his body straight, Dot gripping his ankles and leaning forward, both in motion, grass blades and tiny dust puffs. Vermilion beanie on Pip.",
+      "description": "Close view of one adult pair in a human wheelbarrow race: the front partner walking on their hands with a straight body, the driver holding the ankles at hip height. No text, no numbers, no logos, no brands. Adults only. Vermilion shirt is the key colour.",
       "famousFor": "The partnership of arms and ankles is the decisive working of the race.",
-      "alt": "A cartoon pair, one walking on hands while the other holds his ankles, move across the grass.",
-      "referenceSearch": ["human wheelbarrow", "wheelbarrow race"]
+      "alt": "Illustration of a driver holding a partner's ankles as they walk on their hands",
+      "referenceSearch": [
+        "human wheelbarrow",
+        "wheelbarrow race"
+      ]
     },
     {
       "title": "Photo-finish at the ribbon",
       "kind": "moment",
-      "description": "The finish line with a ribbon held by two friends, Pip and Dot's pair lunging across it while a second pair tumbles in a heap beside them, arms flailing. Spectators cheer. Vermilion ribbon.",
+      "description": "An adult human wheelbarrow pair crossing a chalk finish line on grass, the front partner's hands over the line, other pairs behind. No text, no numbers, no logos, no brands. Adults only. Vermilion shirt is the key colour.",
       "famousFor": "The comic collapse near the finish line is the most remembered moment of any sports-day race.",
-      "alt": "Cartoon pairs cross a ribbon in a wheelbarrow race while another pair collapses in a heap.",
-      "referenceSearch": ["sports day race finish", "school sports day"]
+      "alt": "Illustration of a human wheelbarrow pair crossing a chalk finish line",
+      "referenceSearch": [
+        "sports day race finish",
+        "school sports day"
+      ]
     },
     {
       "title": "Start line kit",
       "kind": "detail",
-      "description": "Still life on empty paper: lane markers, a finish ribbon, a whistle, a stopwatch, a small trophy and a folded bib. Neat; arrows only for labels. Vermilion ribbon is the key colour.",
+      "description": "A still life on a plain background: a coiled rope finish tape, a whistle and a stopwatch on grass. No people. No text, no numbers, no logos, no brands. Adults only. Vermilion whistle cord is the key colour.",
       "famousFor": "A flat field, a starting line and a ribbon are all the sport needs.",
-      "alt": "A tidy illustration of lane markers, a ribbon, a whistle, a stopwatch and a trophy on plain paper.",
-      "referenceSearch": ["finish line ribbon", "stopwatch"]
+      "alt": "Illustration of a red finish tape, a whistle and a stopwatch on grass",
+      "referenceSearch": [
+        "finish line ribbon",
+        "stopwatch"
+      ]
     }
   ]
 }

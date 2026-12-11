@@ -1,19 +1,17 @@
 [
   {
-    "slug": "volata",
-    "words": 1546,
-    "slop": 1,
-    "slopHits": [
-      "showcase"
-    ],
+    "slug": "wheelbarrow-race",
+    "words": 1473,
+    "slop": 0,
+    "slopHits": [],
     "emDash": 0,
     "binary": 0,
     "adverbs": 9,
     "whStart": 0,
-    "passive": 11,
-    "burst": 0.5146504347563888,
+    "passive": 2,
+    "burst": 0.5272873357066072,
     "dupSentences": 0,
-    "score": 6.656540973919154,
+    "score": 2.507248113094525,
     "flags": []
   }
 ]

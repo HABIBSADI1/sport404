@@ -4,34 +4,46 @@
     {
       "title": "Village festival race",
       "kind": "hero",
-      "description": "Wide view of a village field with cone courses: racers push wheelbarrows around cones, a triple barrow with three racers behind, spectators on benches, stage and banners as plain stripes. Pip pushes a barrow with Dot sitting inside, Bram behind another. Vermilion barrow.",
+      "description": "An adult racer pushing one garden wheelbarrow and pulling a second behind, steering around orange cones on a village sports pitch, adult spectators clapping, Hungarian hills behind. No text, no numbers, no logos, no brands. Adults only. Vermilion wheelbarrow is the key colour.",
       "famousFor": "The wheelbarrow races in a Hungarian village festival make this an Olympics of the humble garden tool.",
-      "alt": "Cartoon racers push wheelbarrows around cones on a village field while spectators cheer.",
-      "referenceSearch": ["Talicskaolimpia Hosszúhetény", "wheelbarrow race festival"]
+      "alt": "Illustration of a racer pushing one wheelbarrow and pulling another round cones",
+      "referenceSearch": [
+        "Talicskaolimpia Hosszúhetény",
+        "wheelbarrow race festival"
+      ]
     },
     {
       "title": "The sandwich barrow",
       "kind": "action",
-      "description": "Close view of three racers in a line: one sandwiched between two barrows, Bram pushing the front barrow, Dot riding in it, Pip squeezed in the middle holding handles, wheels in a tangle. Mud and dust lines. Vermilion barrows.",
+      "description": "Three adult racers running with two wheelbarrows side by side, the middle racer gripping one handle of each, around a cone on grass. No text, no numbers, no logos, no brands. Adults only. Vermilion wheelbarrows are the key colour.",
       "famousFor": "The sandwich race with two barrows and three people is the funniest form of the contest.",
-      "alt": "Three cartoon racers squeeze between two wheelbarrows in a sandwich race.",
-      "referenceSearch": ["wheelbarrow race", "Hosszúhetény Talicskaolimpia"]
+      "alt": "Illustration of three racers running two wheelbarrows side by side on grass",
+      "referenceSearch": [
+        "wheelbarrow race",
+        "Hosszúhetény Talicskaolimpia"
+      ]
     },
     {
       "title": "Skill test and cheers",
       "kind": "moment",
-      "description": "A skill-test lane: Moss loads and unloads crates and balls from his barrow, with cones, a stopwatch symbol shown as a plain circle, spectators with raised arms. A small stage with a musician in the background. Vermilion barrow.",
+      "description": "An adult racer quickly loading small objects back into a wheelbarrow beside a cone during a timed skill race on grass. No text, no numbers, no logos, no brands. Adults only. Vermilion wheelbarrow is the key colour.",
       "famousFor": "The skill tests and village festival mood make it more than a race.",
-      "alt": "A cartoon racer loads items into a wheelbarrow in a skill test while spectators clap at a village festival.",
-      "referenceSearch": ["Hosszúhetény fesztivál", "wheelbarrow festival Hungary"]
+      "alt": "Illustration of a racer reloading a wheelbarrow beside a cone in a skill race",
+      "referenceSearch": [
+        "Hosszúhetény fesztivál",
+        "wheelbarrow festival Hungary"
+      ]
     },
     {
       "title": "Barrow and cones",
       "kind": "detail",
-      "description": "Still life on empty paper: a garden wheelbarrow, a stack of cones, a small trophy, a few crates and balls and a finishing ribbon. Arrows only. Vermilion barrow is the key colour.",
+      "description": "An evening village festival stage in a field with an adult folk band playing and adults dancing in front, wheelbarrows parked at the side, string lights. No text, no numbers, no logos, no brands. Adults only. Vermilion dress is the key colour.",
       "famousFor": "The ordinary garden wheelbarrow is the star prop.",
-      "alt": "A tidy illustration of a wheelbarrow, cones, crates, a ribbon and a small trophy on plain paper.",
-      "referenceSearch": ["wheelbarrow", "traffic cones"]
+      "alt": "Illustration of a folk band on a village stage with couples dancing at night",
+      "referenceSearch": [
+        "wheelbarrow",
+        "traffic cones"
+      ]
     }
   ]
 }
