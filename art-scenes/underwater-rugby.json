@@ -4,34 +4,46 @@
     {
       "title": "Fighting for the sinking ball",
       "kind": "hero",
-      "description": "Wide cutaway of a deep pool in three dimensions: two teams of six in different caps swirl around a sinking ball, some players hovering high, some at the floor, one reaching towards a metal basket on the bottom. Bubbles and snorkels, spectators on the deck. Blue water is the accent; the ball is vermilion.",
+      "description": "Underwater view of adult snorkellers in a deep blue pool diving towards a round metal basket on the pool floor, one carrying a ball, defenders around the basket. No text, no numbers, no logos, no brands. Vermilion caps on one team are the key colour.",
       "famousFor": "Play happens in three dimensions, with players above, beside and below the ball.",
-      "alt": "Cartoon snorkellers in two cap colours fight over a ball at different depths in a deep pool.",
-      "referenceSearch": ["underwater rugby", "underwater rugby World Championship"]
+      "alt": "Illustration of snorkellers diving towards a metal basket on a pool floor",
+      "referenceSearch": [
+        "underwater rugby",
+        "underwater rugby World Championship"
+      ]
     },
     {
       "title": "Into the basket",
       "kind": "action",
-      "description": "Close view: Bram, big and strong in a mask and fins, drives the ball down into a heavy metal basket sitting on the pool floor while a defender grabs at his arm, bubbles streaming. The basket is a round bucket drawn plainly; the ball is vermilion.",
+      "description": "Underwater view of two adult players tackling for a ball in midwater, fins and masks, bubbles, pool floor below. No text, no numbers, no logos, no brands. Vermilion cap is the key colour.",
       "famousFor": "Dropping the ball into the basket on the pool floor is how a goal is scored.",
-      "alt": "A cartoon swimmer pushes a ball into a metal basket on a pool floor while a defender grabs his arm.",
-      "referenceSearch": ["underwater rugby basket", "underwater rugby goal"]
+      "alt": "Illustration of two players tackling for the ball in midwater above a basket",
+      "referenceSearch": [
+        "underwater rugby basket",
+        "underwater rugby goal"
+      ]
     },
     {
       "title": "The pool-floor scrum",
       "kind": "moment",
-      "description": "Wide view from above and below of a bundle of swimmers wrestling around the basket, arms and fins tangled, a goalkeeper hovering above it, Pip peeking from the surface with a snorkel. Lane lines and the pool wall frame the shot. Vermilion ball peeks out of the scrum.",
+      "description": "Underwater close view of an adult player pushing a ball down into a round metal basket on the pool floor while a goalkeeper curls around it. No text, no numbers, no logos, no brands. Vermilion cap is the key colour.",
       "famousFor": "The full-contact scramble round the basket makes the sport unique among underwater games.",
-      "alt": "A cartoon scrum of swimmers tangled around a metal basket on a pool floor, with a goalkeeper hovering above.",
-      "referenceSearch": ["underwater rugby match", "Unterwasserrugby Spiel"]
+      "alt": "Illustration of a player pushing the ball into a basket past a goalkeeper",
+      "referenceSearch": [
+        "underwater rugby match",
+        "Unterwasserrugby Spiel"
+      ]
     },
     {
       "title": "Basket, ball and mask",
       "kind": "detail",
-      "description": "Still life on empty paper: a heavy metal basket, a round ball with a water-drop symbol, a mask, snorkel, fins and a water polo cap. Tidy, arrows only for labels. Vermilion ball is the key colour.",
+      "description": "A still life on a plain background: a round metal basket, a ball, a diving mask, snorkel and fins. No people. No text, no numbers, no logos, no brands. Vermilion cap is the key colour.",
       "famousFor": "The weighted basket and sinking ball are the props that define the sport.",
-      "alt": "A tidy illustration of a metal basket, a ball, mask, snorkel, fins and a cap on plain paper.",
-      "referenceSearch": ["underwater rugby ball", "scuba mask snorkel"]
+      "alt": "Illustration of a metal basket, a ball, a mask, a snorkel and a pair of fins",
+      "referenceSearch": [
+        "underwater rugby ball",
+        "scuba mask snorkel"
+      ]
     }
   ]
 }

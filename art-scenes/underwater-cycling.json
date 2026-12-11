@@ -4,34 +4,46 @@
     {
       "title": "Pedalling along the pool floor",
       "kind": "hero",
-      "description": "Wide cutaway of a swimming pool: Pip pedals a chunky weighted bicycle along the bottom, a small air-tank on his back, bubbles rising, with Moss swimming alongside as a safety diver and Dot waving from the pool deck above. Lane lines on the floor and ripples at the surface. Blue water is the accent; the bike frame is vermilion.",
+      "description": "An adult scuba diver with tank and mask riding a heavy bicycle along a sandy sea bed in clear blue water, small fish and weed around, bubbles rising. No text, no numbers, no logos, no brands. Vermilion bicycle frame is the key colour.",
       "famousFor": "A diver riding a bike along the bottom, feet never touching the floor, is the sport's whole image.",
-      "alt": "A cartoon diver pedals a bicycle along a pool bottom with bubbles rising and a safety diver alongside.",
-      "referenceSearch": ["underwater cycling", "underwater bike race"]
+      "alt": "Illustration of a scuba diver riding a bicycle along a sandy sea bed",
+      "referenceSearch": [
+        "underwater cycling",
+        "underwater bike race"
+      ]
     },
     {
       "title": "Wheels in the sand",
       "kind": "action",
-      "description": "Close view of Pip's legs and pedals on a sea-bed track: the wheels digging little clouds, bubbles from his mask, a cone marker on the sea bed and a tiny fish. The bike drawn accurately with solid frame and thick tyres. Vermilion frame is the key colour.",
+      "description": "Two adult scuba divers riding ordinary-looking heavy bicycles with normal spoked wheels side by side along a sandy sea bed, wheels rolling on the sand, a rope with floats marking the course. No stands. No text, no numbers, no logos, no brands. Vermilion bicycle frame is the key colour.",
       "famousFor": "The weighted bike staying planted on the bottom is the trick that makes it possible.",
-      "alt": "A cartoon diver pedals a weighted bicycle on the sea bed, bubbles rising and a cone marker nearby.",
-      "referenceSearch": ["underwater bicycle diving", "Guernsey underwater cycle race"]
+      "alt": "Illustration of two scuba divers racing bicycles on the sea bed between ropes",
+      "referenceSearch": [
+        "underwater bicycle diving",
+        "Guernsey underwater cycle race"
+      ]
     },
     {
       "title": "Race day at the bay",
       "kind": "moment",
-      "description": "A harbour bay seen half above, half below: on the pier Bram holds a start flag while a row of divers on bikes line up on the sea bed below, bubbles rising, support divers waiting. A boat on the surface and a few spectators in clothes. Vermilion flag is the key colour.",
+      "description": "An adult scuba diver pedalling a bicycle along the tiled floor of a deep swimming pool, lane lines on the bottom, a safety diver watching nearby. No text, no numbers, no logos, no brands. Vermilion bicycle frame is the key colour.",
       "famousFor": "A line of divers on bicycles waiting for the start on the sea bed is the most striking image of the races.",
-      "alt": "Cartoon divers on bicycles line up on a sea bed beneath a pier where a flag is raised.",
-      "referenceSearch": ["Havelet Bay Guernsey", "underwater bike race Guernsey"]
+      "alt": "Illustration of a diver cycling along a pool floor as a safety diver watches",
+      "referenceSearch": [
+        "Havelet Bay Guernsey",
+        "underwater bike race Guernsey"
+      ]
     },
     {
       "title": "Weighted bike and tank",
       "kind": "detail",
-      "description": "Still life on empty paper: a chunky weighted bicycle, a scuba tank, a mask, a pair of fins, a regulator and a stopwatch, neatly arranged. Arrows only for labels. Blue accent; the bike is vermilion.",
+      "description": "A still life on a plain background: a heavy steel bicycle, a scuba tank, a diving mask and fins. No people. No text, no numbers, no logos, no brands. Vermilion bicycle frame is the key colour.",
       "famousFor": "The dense, specially built bike and scuba kit are what make riding below possible.",
-      "alt": "A tidy illustration of a chunky bicycle, scuba tank, mask, fins and stopwatch on plain paper.",
-      "referenceSearch": ["scuba tank", "scuba mask fins"]
+      "alt": "Illustration of a bicycle, a scuba tank, a diving mask and a pair of fins",
+      "referenceSearch": [
+        "scuba tank",
+        "scuba mask fins"
+      ]
     }
   ]
 }

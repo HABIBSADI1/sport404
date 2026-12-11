@@ -4,34 +4,46 @@
     {
       "title": "Wrestling the ball on the bottom",
       "kind": "hero",
-      "description": "Wide cutaway of a deep pool: five snorkellers per team wearing water-polo caps in two colours crowd the floor, one holding a big football-like ball, others pulling at him, bubbles and snorkel tubes poking above. Pool deck and wall at the side, spectators on the deck. Blue water is the accent; the ball is vermilion.",
+      "description": "Adult snorkellers in a deep indoor pool wrestling for a ball near the pool floor, masks, snorkels, fins and water polo caps, seen underwater. No text, no numbers, no logos, no brands. Vermilion caps on one team are the key colour.",
       "famousFor": "A scrum of snorkellers wrestling for a sinking ball on the pool floor is the game's central image.",
-      "alt": "Cartoon snorkellers in two cap colours scramble on a pool floor for a ball while snorkels rise to the surface.",
-      "referenceSearch": ["underwater football Canada", "underwater football Winnipeg"]
+      "alt": "Illustration of snorkellers wrestling for a ball near the floor of a deep pool",
+      "referenceSearch": [
+        "underwater football Canada",
+        "underwater football Winnipeg"
+      ]
     },
     {
       "title": "Scoring on the deck",
       "kind": "action",
-      "description": "Close view at the pool wall: Dot surfaces beside the wall with the ball in both hands, fins just visible below, her head above the water just enough to rest the ball on the deck edge. Bram's arm reaches in a tackle below. Water ripples and a few droplets in blue.",
+      "description": "Split view at the waterline of a pool wall: an adult snorkeller in a one-piece swimsuit stays in the water up to the chest, reaching up and pressing a ball onto the pool edge with one hand, while underwater below teammates block defenders. Only the hand and ball touch the deck. No text, no numbers, no logos. Vermilion cap is the key colour.",
       "famousFor": "Resting the ball on the deck while still gripping it is how a goal is scored.",
-      "alt": "A cartoon swimmer rests a ball on the pool edge while a rival reaches from below.",
-      "referenceSearch": ["underwater football", "pool deck snorkeller"]
+      "alt": "Illustration of a player pressing the ball onto the pool deck to score",
+      "referenceSearch": [
+        "underwater football",
+        "pool deck snorkeller"
+      ]
     },
     {
       "title": "Breath-holding duel",
       "kind": "moment",
-      "description": "Half above, half below: a snorkeller with the ball hovers near the bottom while a defender with fins up and arms out shadows him, others bob at the surface breathing through tubes, a dotted breath line from the carrier up. The pool lane ropes in vermilion, a clock shown as a plain circle symbol.",
+      "description": "Underwater view of an adult snorkeller passing a ball to a teammate along the bottom of a deep pool, another player diving down from the surface. No text, no numbers, no logos, no brands. Vermilion cap is the key colour.",
       "famousFor": "The ball carrier must stay submerged, so every attack is a breath-holding duel.",
-      "alt": "Cartoon swimmers duel underwater with the ball while teammates breathe at the surface through snorkels.",
-      "referenceSearch": ["underwater football game", "snorkel swimming pool"]
+      "alt": "Illustration of a snorkeller passing the ball along the bottom of a deep pool",
+      "referenceSearch": [
+        "underwater football game",
+        "snorkel swimming pool"
+      ]
     },
     {
       "title": "Mask, snorkel and salt ball",
       "kind": "detail",
-      "description": "Still life on empty paper: a mask, a snorkel, a pair of fins, a water-polo cap, and a rounded sinking football with a salt-water drop symbol. Arrows only for labels. Blue accent; the ball is vermilion.",
+      "description": "A still life on a plain background: a diving mask, a snorkel, a pair of fins, a water polo cap and a small ball. No people. No text, no numbers, no logos, no brands. Vermilion cap is the key colour.",
       "famousFor": "Basic snorkelling kit and a ball filled to sink are the only gear.",
-      "alt": "A tidy illustration of a mask, snorkel, fins, swim cap and a weighted ball on plain paper.",
-      "referenceSearch": ["snorkel mask fins", "water polo cap"]
+      "alt": "Illustration of a mask, snorkel, fins, water polo cap and a small ball",
+      "referenceSearch": [
+        "snorkel mask fins",
+        "water polo cap"
+      ]
     }
   ]
 }
