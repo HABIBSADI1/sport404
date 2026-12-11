@@ -4,34 +4,46 @@
     {
       "title": "Three teams, three goals",
       "kind": "hero",
-      "description": "Wide view of a hexagonal pitch on grass with a goal on every second side, three teams in three bib colours: vermilion, charcoal and an accent colour. Pip, Dot, Bram and Moss chase the ball around the centre, spectators in a ring around the pitch. Vermilion bibs are the key colour.",
+      "description": "Wide view of a city park on a grey afternoon: three teams of adult players in three plain bib colours chase one football on a six-sided pitch marked with string and cones, with three small goals. No text, no numbers, no logos. Vermilion bibs on one team are the key colour.",
       "famousFor": "A six-sided pitch with three teams and three goals is what makes this football unlike any other.",
-      "alt": "Cartoon players of three bib colours chase a ball on a hexagonal pitch with a goal on three sides.",
-      "referenceSearch": ["three-sided football", "Asger Jorn three-sided football"]
+      "alt": "Illustration of three teams chasing one ball on a six-sided pitch in a park",
+      "referenceSearch": [
+        "three-sided football",
+        "Asger Jorn three-sided football"
+      ]
     },
     {
       "title": "Defending two attackers",
       "kind": "action",
-      "description": "Close view of Bram in goal diving at the near post as two attackers in different bibs shoot at his goal from both sides at once, the ball in the middle, motion lines, a goalpost frame with netting. Vermilion bibs are the key colour.",
+      "description": "Close view of three adult players from three teams in different plain bibs converging on a football at once, legs tangled. No text, no numbers, no logos. Vermilion bib is the key colour.",
       "famousFor": "A defence under pressure from two teams at once is the quirk of the format.",
-      "alt": "A cartoon goalkeeper dives as two attackers in different bibs shoot at his goal.",
-      "referenceSearch": ["three-sided football match", "hexagonal football pitch"]
+      "alt": "Illustration of three players from three teams converging on the same ball",
+      "referenceSearch": [
+        "three-sided football match",
+        "hexagonal football pitch"
+      ]
     },
     {
       "title": "Fewest goals conceded wins",
       "kind": "moment",
-      "description": "The final whistle: three team captains stand in a triangle on the pitch, holding up three scoreboards drawn only with tally marks, one winner with a medal and a smaller tally lifted on shoulders. Pip, Dot and Moss are the captains. Vermilion medal is the key colour.",
+      "description": "An adult goalkeeper in a plain bib dives at one of three small goals on a hexagonal park pitch while players from two other teams look on. No text, no numbers, no logos. Vermilion bib is the key colour.",
       "famousFor": "The winner is the team that concedes the fewest goals, which flips normal football logic.",
-      "alt": "Three cartoon captains stand in a triangle with tally scoreboards as one is lifted by teammates.",
-      "referenceSearch": ["three-sided football tournament", "Three-sided football Jorn"]
+      "alt": "Illustration of a keeper diving at one of three goals on a hexagonal pitch",
+      "referenceSearch": [
+        "three-sided football tournament",
+        "Three-sided football Jorn"
+      ]
     },
     {
       "title": "Hexagon and bibs",
       "kind": "detail",
-      "description": "A tidy still life on empty paper: a hexagon pitch outline drawn on paper with a goal on alternate sides, a football, three bibs in different colours and a whistle. No people, no text, small arrows. Vermilion bib is the key colour.",
+      "description": "A still life on a plain background: a football, three folded bibs in three colours, a few cones and a coil of string. No people. No text, no numbers, no logos. Vermilion bib is the key colour.",
       "famousFor": "The hexagonal pitch and three sets of bibs make this a game of triples.",
-      "alt": "Neat illustration of a hexagonal pitch plan, a football, three bibs and a whistle.",
-      "referenceSearch": ["football pitch hexagon", "football bibs"]
+      "alt": "Illustration of a football, bibs in three colours, cones and a coil of string",
+      "referenceSearch": [
+        "football pitch hexagon",
+        "football bibs"
+      ]
     }
   ]
 }

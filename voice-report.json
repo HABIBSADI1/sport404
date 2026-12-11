@@ -1,17 +1,17 @@
 [
   {
-    "slug": "three-legged-race",
-    "words": 1528,
+    "slug": "toe-wrestling",
+    "words": 1562,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
     "adverbs": 10,
     "whStart": 1,
-    "passive": 0,
-    "burst": 0.5033589890439069,
+    "passive": 5,
+    "burst": 0.5208694693600844,
     "dupSentences": 0,
-    "score": 2.181500872600349,
+    "score": 3.245127329634372,
     "flags": []
   }
 ]

@@ -4,34 +4,46 @@
     {
       "title": "Toe to toe at the pub",
       "kind": "hero",
-      "description": "Wide Peak District pub interior with a small wooden platform in the middle. Pip and Dot sit on opposite sides of a low wooden frame, bare feet locked at the big toes, grimacing with effort, with Moss refereeing and a crowd on benches with pints leaning in. A trophy sits on a bar. Vermilion beanie and frame are the key colour.",
+      "description": "Wide view of a sunny English village garden: two barefoot adults sit on the ground facing each other with right feet on a low wooden frame, big toes locked, an adult referee crouching beside them and adult spectators cheering with raised fists. Nobody holds a drink. No glasses, no bottles. No text, no numbers, no logos. Vermilion referee shirt is the key colour.",
       "famousFor": "Two people locking big toes and pushing in front of a rowdy pub crowd is the heart of the world championship.",
-      "alt": "Two cartoon people lock big toes in a wooden frame while a referee and a pub crowd watch.",
-      "referenceSearch": ["World Toe Wrestling Championship", "toe wrestling"]
+      "alt": "Illustration of two barefoot wrestlers locking toes on a frame as a crowd cheers",
+      "referenceSearch": [
+        "World Toe Wrestling Championship",
+        "toe wrestling"
+      ]
     },
     {
       "title": "The toedium",
       "kind": "action",
-      "description": "Close view of two bare feet locked at the big toes in a low wooden frame, one foot pushed sideways and the other pushing hard, little motion lines, two hands gripping the frame's edges above, pairs of knees behind. Vermilion frame is the key colour.",
+      "description": "Close view of two bare adult feet on a low wooden frame, big toes hooked together, soles flat against each other, one foot pushing the other sideways. Rolled-up trousers. No text, no numbers, no logos. Vermilion trouser cuff is the key colour.",
       "famousFor": "Locked big toes pressed against a wooden frame is the sport's unmistakable image.",
-      "alt": "Two bare feet locked at the big toes in a wooden frame with motion lines around them.",
-      "referenceSearch": ["toe wrestling feet", "toedium"]
+      "alt": "Illustration of two bare feet with big toes hooked together on a wooden frame",
+      "referenceSearch": [
+        "toe wrestling feet",
+        "toedium"
+      ]
     },
     {
       "title": "The champion's trophy",
       "kind": "moment",
-      "description": "A pub bar with Bram, the champion, holding a trophy shaped like a foot above his head, a banner of plain stripes behind, friends clapping, a basin of water at his side with a towel as a foot bath, and a plaster box on the bar. Vermilion trophy is the key colour.",
+      "description": "An adult referee in a plain shirt inspecting a bare adult foot before a bout, the wrestler seated on a bench in a pub garden. No text, no numbers, no logos. Vermilion shirt is the key colour.",
       "famousFor": "A foot-shaped trophy raised in a pub marks a champion of this unusual sport.",
-      "alt": "A cartoon champion holds a foot-shaped trophy high in a pub while friends clap and a foot bath waits.",
-      "referenceSearch": ["toe wrestling champion", "Peak District pub"]
+      "alt": "Illustration of a referee inspecting a wrestler's bare foot before a bout",
+      "referenceSearch": [
+        "toe wrestling champion",
+        "Peak District pub"
+      ]
     },
     {
       "title": "Frame and foot bath",
       "kind": "detail",
-      "description": "A tidy still life on empty paper: a low wooden toedium frame, a basin of water with a towel, a box of plasters, a foot-shaped trophy and a ribbon rosette. No people, no text, small arrows. Vermilion rosette is the key colour.",
+      "description": "A still life on a plain background: a small low wooden frame for two feet, a towel and a pair of removed shoes and socks. No people. No text, no numbers, no logos. Vermilion towel is the key colour.",
       "famousFor": "A simple wooden frame and a foot bath are the contest's humble equipment.",
-      "alt": "Neat illustration of a low wooden frame, a basin and towel, plasters and a foot trophy.",
-      "referenceSearch": ["foot bath basin", "wooden frame"]
+      "alt": "Illustration of a low wooden toe wrestling frame, a towel, shoes and socks",
+      "referenceSearch": [
+        "foot bath basin",
+        "wooden frame"
+      ]
     }
   ]
 }
