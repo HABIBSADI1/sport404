@@ -4,34 +4,46 @@
     {
       "title": "Polo on the elephant field",
       "kind": "hero",
-      "description": "A wide grassy field at the edge of a jungle with distant hills. Two calm, healthy cartoon elephants, each carrying two riders: a mahout up front and a player with a long cane mallet behind. Pip and Dot on one, Moss and Bram on the other, circling a small ball. A line of spectators under a tent. The ball and a saddle cloth are vermilion.",
+      "description": "An empty grass polo field at the edge of a jungle at dawn, a pair of long cane polo mallets and a white ball lying on the grass, no animals. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion mallet grips are the key colour.",
       "famousFor": "Players on elephant backs reaching down with long mallets is the unmistakable image of elephant polo.",
-      "alt": "Cartoon elephants with two riders each, a mahout and a player with a long mallet, circling a ball on a grassy field edged by jungle.",
-      "referenceSearch": ["elephant polo Nepal Meghauli", "World Elephant Polo Championship"]
+      "alt": "Illustration of two cane polo mallets and a ball on an empty jungle-edge field",
+      "referenceSearch": [
+        "elephant polo Nepal Meghauli",
+        "World Elephant Polo Championship"
+      ]
     },
     {
       "title": "The long-handled swing",
       "kind": "action",
-      "description": "Close view: a calm elephant stands still while Dot leans out with a very long cane mallet, swinging for a small ball on the grass, ponytail flying, the mahout Bram holding the ears steady in front. Motion arc behind the mallet. The mallet head is vermilion.",
+      "description": "Wild elephants walking freely through tall grass in a national park, watched by adult tourists from a distant jeep. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion jeep is the key colour.",
       "famousFor": "A player stretching from an elephant's back with a long cane mallet to strike the ball defines the game.",
-      "alt": "A cartoon player on a calm elephant's back swinging a long cane mallet at a ball on the ground.",
-      "referenceSearch": ["elephant polo mallet", "elephant polo match"]
+      "alt": "Illustration of wild elephants walking through tall grass watched from a jeep",
+      "referenceSearch": [
+        "elephant polo mallet",
+        "elephant polo match"
+      ]
     },
     {
       "title": "Jungle edge at Chitwan",
       "kind": "moment",
-      "description": "A misty riverside meadow at the edge of a national park with tall grass, tree silhouettes and a river. A calm elephant stands with a mahout looking on, a simple polo goal with two posts nearby, no players. Pip and Moss sit on the grass in the distance. The goal flags are vermilion.",
+      "description": "Close view of a long bamboo polo mallet with a standard mallet head beside a small white polo ball on grass. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion grip tape is the key colour.",
       "famousFor": "The sport began beside Chitwan National Park in Nepal in 1982 and ended there after welfare campaigns.",
-      "alt": "Misty meadow beside a jungle and river with a calm elephant, a mahout, two goal posts with vermilion flags and two onlookers.",
-      "referenceSearch": ["Chitwan National Park Meghauli", "Tiger Tops Nepal Chitwan"]
+      "alt": "Illustration of a long bamboo polo mallet and a white ball on grass",
+      "referenceSearch": [
+        "Chitwan National Park Meghauli",
+        "Tiger Tops Nepal Chitwan"
+      ]
     },
     {
       "title": "Mallet and ball",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: a very long cane mallet with a polo head, a small white polo ball, a goal flag, a mahout's hook-free cloth saddle blanket, a trophy cup and a water bucket. The blanket is vermilion. No people, no animals, no text.",
+      "description": "Adult visitors at a no-riding elephant sanctuary watching elephants bathe in a river from a respectful distance. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion shirts are the key colour.",
       "famousFor": "The long cane mallet is the unique tool that stretches polo from an elephant's back.",
-      "alt": "Neat illustration of a long cane mallet, a small ball, a goal flag, a vermilion saddle blanket, a trophy and a bucket.",
-      "referenceSearch": ["polo mallet ball", "elephant polo"]
+      "alt": "Illustration of visitors watching elephants bathe in a river from a distance",
+      "referenceSearch": [
+        "polo mallet ball",
+        "elephant polo"
+      ]
     }
   ]
 }

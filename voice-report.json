@@ -1,17 +1,17 @@
 [
   {
-    "slug": "crawling-races",
-    "words": 1573,
+    "slug": "ferret-legging",
+    "words": 1542,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 13,
-    "whStart": 0,
+    "adverbs": 11,
+    "whStart": 3,
     "passive": 3,
-    "burst": 0.5271965574408938,
+    "burst": 0.5315421988394211,
     "dupSentences": 0,
-    "score": 3.45249535524377,
+    "score": 3.1095715626416967,
     "flags": []
   }
 ]
