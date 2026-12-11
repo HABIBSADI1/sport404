@@ -40,12 +40,24 @@
   ],
   "curling": [
     {
+      "file": "curling.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "curling-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "curling-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
       "file": "curling-4.webp",
       "scene": 4,
-      "title": "File:Curling at Hamilton Vic Curling Club, Hamilton, Ontario (2481254012).jpg",
-      "author": "Ken Lund from Reno, Nevada, USA",
-      "license": "CC BY-SA 2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Curling_at_Hamilton_Vic_Curling_Club,_Hamilton,_Ontario_(2481254012).jpg"
+      "author": "Sport 404 illustration"
     }
   ],
   "biathlon": [
@@ -3564,6 +3576,50 @@
     },
     {
       "file": "canoe-slalom-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
+  ],
+  "beer-can-regatta": [
+    {
+      "file": "beer-can-regatta.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "beer-can-regatta-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "beer-can-regatta-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "beer-can-regatta-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
+  ],
+  "beer-crate-running": [
+    {
+      "file": "beer-crate-running.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "beer-crate-running-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "beer-crate-running-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "beer-crate-running-4.webp",
       "scene": 4,
       "author": "Sport 404 illustration"
     }

@@ -4,34 +4,47 @@
     {
       "title": "Teams with a crate on the trail",
       "kind": "hero",
-      "description": "Wide view of a leafy park path with trees and a signpost shown as an arrow. Four teams in matching costumes march or jog, each pair carrying a crate of bottles slung between them on a pole: Pip and Dot in matching T-shirts, Bram and Moss as a pair of cartoon knights. Other walkers cheer from a bench. Vermilion is the crates.",
+      "description": "Four adult friends in fancy dress carrying a crate of plain unlabelled brown bottles between them along a country path through fields. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion crate is the key colour.",
       "famousFor": "Teams in costumes carrying a crate along a park path is the sociable image of Kastenlauf.",
-      "alt": "Cartoon teams in matching costumes carry crates of bottles slung between them along a leafy park trail.",
-      "referenceSearch": ["Kastenlauf", "Bierkastenlauf", "beer crate relay race"]
+      "alt": "Illustration of four friends in fancy dress carrying a bottle crate on a path",
+      "referenceSearch": [
+        "Kastenlauf",
+        "Bierkastenlauf",
+        "beer crate relay race"
+      ]
     },
     {
       "title": "Hauling the crate uphill",
       "kind": "action",
-      "description": "Close view of Bram and Dot carrying a crate between them up a gentle slope, arms straining, Pip and Moss behind pushing from the sides, a cap on the back of the crate. A wooden signpost arrow points the way. Vermilion is the crate.",
+      "description": "Two adults sharing the weight of a bottle crate with a shoulder strap, walking along a park path past trees. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion crate is the key colour.",
       "famousFor": "Team-hauling the crate across the course is the effort and teamwork the race is built on.",
-      "alt": "Cartoon teammates carry a crate of bottles up a slope while others push from behind.",
-      "referenceSearch": ["beer crate carry team", "Kastenlauf team costumes"]
+      "alt": "Illustration of two people sharing a crate's weight with straps in a park",
+      "referenceSearch": [
+        "beer crate carry team",
+        "Kastenlauf team costumes"
+      ]
     },
     {
       "title": "Crossing the line together",
       "kind": "moment",
-      "description": "At the finish line banner drawn as plain bunting, a team of four crosses together with arms linked and an empty crate held high above their heads, bottle caps in a little bag dangling, a crowd of friends cheering with flags. Tired but smiling dot faces. Vermilion is the crate.",
+      "description": "Close view of a plastic crate of plain unlabelled brown glass bottles next to a small cloth bag full of bottle caps on grass. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion crate is the key colour.",
       "famousFor": "Finishing together with the empty crate held high is the whole point of the race.",
-      "alt": "A cartoon team crosses a finish line with arms linked and an empty crate held high while friends cheer.",
-      "referenceSearch": ["Kastenlauf finish", "crate relay finish line"]
+      "alt": "Illustration of a red crate of brown bottles beside a bag of bottle caps",
+      "referenceSearch": [
+        "Kastenlauf finish",
+        "crate relay finish line"
+      ]
     },
     {
       "title": "Crate, caps and costumes",
       "kind": "detail",
-      "description": "Tidy still life on empty paper: a wooden crate of bottles, a cloth bag for caps, a pair of walking shoes, a small fancy-dress hat, a carrying pole and a map with a route line drawn as a dotted trail, arranged with small arrows and no lettering. Vermilion is the crate.",
+      "description": "Adult teams in costumes crossing a finish line in a park with empty crates held up, a volunteer handing out water and bins for bottles nearby. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Adults only. Vermilion crate is the key colour.",
       "famousFor": "A crate, a cap bag and comfy shoes are all a team needs for the walk.",
-      "alt": "A neat illustration of a crate of bottles, a cap bag, walking shoes, a hat, a pole and a route map on plain paper.",
-      "referenceSearch": ["beer crate", "walking shoes"]
+      "alt": "Illustration of costumed teams crossing a park finish line holding up crates",
+      "referenceSearch": [
+        "beer crate",
+        "walking shoes"
+      ]
     }
   ]
 }

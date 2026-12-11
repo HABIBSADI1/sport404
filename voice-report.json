@@ -1,17 +1,19 @@
 [
   {
-    "slug": "canoe-slalom",
-    "words": 1536,
-    "slop": 0,
-    "slopHits": [],
+    "slug": "beer-crate-running",
+    "words": 1466,
+    "slop": 1,
+    "slopHits": [
+      "dive into"
+    ],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 3,
+    "adverbs": 4,
     "whStart": 0,
     "passive": 2,
-    "burst": 0.5007258508151041,
+    "burst": 0.5133853917278522,
     "dupSentences": 0,
-    "score": 1.0720942982456139,
+    "score": 3.4223248329660336,
     "flags": []
   }
 ]
