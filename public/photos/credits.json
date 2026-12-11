@@ -3457,5 +3457,27 @@
       "scene": 4,
       "author": "Sport 404 illustration"
     }
+  ],
+  "tombstoning": [
+    {
+      "file": "tombstoning.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "tombstoning-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "tombstoning-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "tombstoning-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
   ]
 }

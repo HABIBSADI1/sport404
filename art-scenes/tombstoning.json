@@ -4,34 +4,46 @@
     {
       "title": "Leap from the harbour wall",
       "kind": "hero",
-      "description": "Wide seaside view: a stone harbour wall and pier on the left, a calm sea below. Pip, Dot and Bram stand in a row on the wall edge while Moss, arms straight at his sides, drops feet-first and rigid mid-air above the water. A few spectators in clothes lean on a railing, a lifebuoy hangs on a post. Vermilion beanie on Pip and the lifebuoy are the key colour.",
+      "description": "A lone adult jumping feet-first, body straight and arms tucked, from a rocky sea cliff into deep blue-green water below, seen from a distance, waves and rocks at the base. No text, no numbers, no logos, no brands, no flags. Adults only. No injury, no blood. Vermilion swim shorts are the key colour.",
       "famousFor": "The rigid, upright feet-first drop from a pier or harbour wall gives the activity its gravestone name.",
-      "alt": "Cartoon friends on a harbour wall watch a tall friend drop feet-first and stiff into the sea.",
-      "referenceSearch": ["tombstoning harbour wall jump", "jumping off pier into sea"]
+      "alt": "Illustration of a person jumping feet-first from a rocky sea cliff into the sea",
+      "referenceSearch": [
+        "tombstoning harbour wall jump",
+        "jumping off pier into sea"
+      ]
     },
     {
       "title": "Straight as a headstone",
       "kind": "action",
-      "description": "Close view of Moss falling in mid-air above the sea, body stiff and upright, feet together, arms pressed to his sides, round glasses catching the light, a few splash lines below. A small gull flies past. Empty sky and sea give breathing space; the lifebuoy-red band on a pier post is the vermilion accent.",
+      "description": "An adult coasteering group in helmets, wetsuits and buoyancy aids on a low rocky ledge, a guide pointing at the water below before anyone jumps. No text, no numbers, no logos, no brands, no flags. Adults only. No injury, no blood. Vermilion buoyancy aids are the key colour.",
       "famousFor": "The straight, stiff body shape is exactly what the name tombstoning describes.",
-      "alt": "A cartoon figure falls feet-first with a straight body above the sea, with a few splash marks below.",
-      "referenceSearch": ["tombstoning jump", "cliff jumping feet first"]
+      "alt": "Illustration of a guide in a helmet checking the water below with a coasteering group",
+      "referenceSearch": [
+        "tombstoning jump",
+        "cliff jumping feet first"
+      ]
     },
     {
       "title": "The warning on the cliff top",
       "kind": "moment",
-      "description": "A quiet cliff top above the sea with nobody jumping: a coastguard sign shown only as a red triangle with a wave symbol, a lifebuoy on a post, a rope barrier and a tiny lifeboat on the water far below. Pip and Dot stand back from the edge reading the sign, thinking. Vermilion triangle and lifebuoy are key colour.",
+      "description": "View down from a harbour wall at low tide, showing shallow water with rocks and a rusty chain visible just under the surface. No people. No text, no numbers, no logos, no brands, no flags. Adults only. No injury, no blood. Vermilion buoy is the key colour.",
       "famousFor": "Coastguards and lifeboat crews warn against jumping, so the warning sign at the edge is part of the scene.",
-      "alt": "Two cartoon friends step back from a cliff edge beside a warning sign and lifebuoy, with a lifeboat far below.",
-      "referenceSearch": ["Plymouth Hoe diving platform", "coastguard warning sign cliff"]
+      "alt": "Illustration of shallow water at low tide with rocks and a chain under the surface",
+      "referenceSearch": [
+        "Plymouth Hoe diving platform",
+        "coastguard warning sign cliff"
+      ]
     },
     {
       "title": "Cold water and a rescue kit",
       "kind": "detail",
-      "description": "Neat still life on empty paper: a lifebuoy ring, a coiled rescue rope, a thermometer showing cold water as a small blue bulb, a folded towel, a whistle and a rescue throw bag. Drawn tidy, labels shown as simple arrows only, no lettering. Vermilion lifebuoy is the key colour.",
+      "description": "An alert adult swimmer in a wetsuit treading water near rocks, head up, eyes open, calmly raising one arm to wave to an approaching orange lifeboat crew who are reaching out to help. Clearly a safe rescue. No text, no numbers, no logos, no brands, no flags. Adults only. No injury, no blood. Vermilion lifejackets on the crew are the key colour.",
       "famousFor": "Safety gear and cold water are the real story behind the jump.",
-      "alt": "A tidy illustration of a lifebuoy, rescue rope, thermometer, towel, whistle and throw bag on plain paper.",
-      "referenceSearch": ["lifebuoy ring", "rescue throw bag"]
+      "alt": "Illustration of a swimmer waving to a lifeboat crew reaching out to help",
+      "referenceSearch": [
+        "lifebuoy ring",
+        "rescue throw bag"
+      ]
     }
   ]
 }

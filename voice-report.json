@@ -1,17 +1,17 @@
 [
   {
-    "slug": "zorbing",
-    "words": 1567,
+    "slug": "tombstoning",
+    "words": 1593,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 8,
+    "adverbs": 9,
     "whStart": 0,
-    "passive": 5,
-    "burst": 0.5062082742621281,
+    "passive": 2,
+    "burst": 0.5457017851489657,
     "dupSentences": 0,
-    "score": 2.906584858899542,
+    "score": 2.409554960848449,
     "flags": []
   }
 ]
