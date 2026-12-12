@@ -4,34 +4,46 @@
     {
       "title": "Match day park",
       "kind": "hero",
-      "description": "Empty rugby pitch on a sunny city park, seen from a hillside, with the goalposts, a chalked halfway line, a banner without text on the fence, a ball resting on a kicking tee and a distant crowd of tiny silhouettes in coats and scarves sitting on a bank. No people on the pitch. A vermilion ball is the key colour.",
+      "description": "A rugby ball resting on a frosty grass pitch at dusk with goal posts and a distant city stadium under a cold winter sky. No people at all, no bodies, no nudity. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Vermilion sky glow is the key colour.",
       "famousFor": "The Dunedin park where a lighthearted curtain-raiser is played before Test matches is the setting people associate with the fixture.",
-      "alt": "A sunny empty rugby pitch with goalposts and a ball on a tee, with a distant crowd in coats on a grassy bank.",
-      "referenceSearch": ["Kettle Park Dunedin", "Dunedin rugby park"]
+      "alt": "Illustration of a rugby ball on a frosty pitch below goal posts and a city stadium",
+      "referenceSearch": [
+        "Kettle Park Dunedin",
+        "Dunedin rugby park"
+      ]
     },
     {
       "title": "The oval ball",
       "kind": "action",
-      "description": "Still life close-up on the pitch grass: a rugby ball with a hand-drawn wavy motion trail, as though tossed, a scrum cap, a pair of boots and a corner flag. No people. A scattering of autumn leaves drifts across the frame. The ball is vermilion.",
+      "description": "An empty winter rugby pitch with a pile of discarded towels, sneakers and a rugby ball near the touchline, steam rising from a thermos. No people at all, no bodies, no nudity. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Vermilion towel is the key colour.",
       "famousFor": "A ball spinning across a frosty pitch captures the playful spirit of the fixture without any fuss.",
-      "alt": "A rugby ball, boots, a scrum cap and a corner flag lie on the grass with motion lines and drifting leaves.",
-      "referenceSearch": ["rugby ball on grass", "rugby corner flag"]
+      "alt": "Illustration of a rugby ball, boots, a towel and a steaming flask by the touchline",
+      "referenceSearch": [
+        "rugby ball on grass",
+        "rugby corner flag"
+      ]
     },
     {
       "title": "Dunny-din trophy",
       "kind": "moment",
-      "description": "A tidy table at the edge of the pitch holding a small humorous trophy made from a toilet seat on a plinth, a bunch of ribbons and a stack of folded coats. Behind it, a grassy bank with distant silhouettes of spectators in clothes cheering. No people up close. The ribbons are vermilion.",
+      "description": "Close view of a toilet-seat shaped novelty trophy made of polished wood standing on a bench beside a rugby ball. No people at all, no bodies, no nudity. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Vermilion ribbon is the key colour.",
       "famousFor": "The comic Dunny-din trophy, awarded to the winners, captures the tongue-in-cheek tone of the fixture.",
-      "alt": "A comic trophy on a plinth with ribbons sits on a table beside folded coats with spectators far away on a bank.",
-      "referenceSearch": ["Dunedin rugby fixture crowd", "trophy plinth ribbons"]
+      "alt": "Illustration of a wooden toilet-seat trophy tied with a red ribbon beside a ball",
+      "referenceSearch": [
+        "Dunedin rugby fixture crowd",
+        "trophy plinth ribbons"
+      ]
     },
     {
       "title": "Matchday kit",
       "kind": "detail",
-      "description": "A field-guide still life on empty paper: a rugby ball, a kicking tee, a whistle, a folded black flag, a towel and a pair of flip-flops. No people. Neatly arranged with arrows only (no lettering). Vermilion whistle.",
+      "description": "A cold southern university city at twilight with hills, old stone buildings and a floodlit rugby ground in the distance. No people at all, no bodies, no nudity. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Vermilion rooftops are the key colour.",
       "famousFor": "A ball, a tee and a whistle are all that is needed for a pick-up game.",
-      "alt": "A tidy illustration of a rugby ball, a kicking tee, a whistle, a flag, a towel and flip-flops.",
-      "referenceSearch": ["rugby ball kicking tee", "referee whistle"]
+      "alt": "Illustration of a hillside university city at dusk with a floodlit rugby ground",
+      "referenceSearch": [
+        "rugby ball kicking tee",
+        "referee whistle"
+      ]
     }
   ]
 }

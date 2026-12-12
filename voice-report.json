@@ -1,17 +1,19 @@
 [
   {
-    "slug": "makepung",
-    "words": 1581,
+    "slug": "nude-sports",
+    "words": 1491,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 9,
+    "adverbs": 17,
     "whStart": 1,
-    "passive": 8,
-    "burst": 0.5099134295803828,
+    "passive": 9,
+    "burst": 0.503503804479677,
     "dupSentences": 0,
-    "score": 3.802295111593024,
-    "flags": []
+    "score": 5.918228324193527,
+    "flags": [
+      "adverbs 11/1k"
+    ]
   }
 ]

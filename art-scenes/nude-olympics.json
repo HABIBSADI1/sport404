@@ -4,34 +4,46 @@
     {
       "title": "Maslin Beach carnival",
       "kind": "hero",
-      "description": "A wide empty Australian beach with golden cliffs and a long curve of surf, a sack-race lane marked by cones and ropes, a volleyball net and a rack of hanging towels. Only tiny far-off silhouettes in hats and coats stand on the cliff top. No figures in the foreground. A vermilion banner (no text, just a ring symbol) flutters.",
+      "description": "Golden striated sand cliffs above a quiet Australian beach with a tug-of-war rope lying on the sand and a hessian sack beside it, bright summer sun. No people at all, no bodies, no nudity. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Vermilion rope is the key colour.",
       "famousFor": "A long golden cliff-backed beach is the setting for Australia's best-known beach games.",
-      "alt": "An empty golden beach beneath cliffs with a sack race lane, a volleyball net and towels, with tiny far-off silhouettes.",
-      "referenceSearch": ["Maslin Beach South Australia", "Maslin Beach cliffs"]
+      "alt": "Illustration of a tug-of-war rope and a hessian sack below golden beach cliffs",
+      "referenceSearch": [
+        "Maslin Beach South Australia",
+        "Maslin Beach cliffs"
+      ]
     },
     {
       "title": "Sacks and ropes",
       "kind": "action",
-      "description": "Close still life on sand: a row of sacks laid out at a start line, a coiled tug-of-war rope, a water balloon and a pair of frisbees, with footprints leading away. No people. The rope is vermilion.",
+      "description": "An empty beach race course marked with small cones and hessian sacks, a frisbee and water balloons in a bucket, turquoise gulf water. No people at all, no bodies, no nudity. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Vermilion bucket is the key colour.",
       "famousFor": "Sack races, tug-of-war and water balloons are the simple games of the carnival.",
-      "alt": "A start line of sacks, a coiled rope, a water balloon and frisbees on sand with footprints leading away.",
-      "referenceSearch": ["sack race beach", "tug of war rope sand"]
+      "alt": "Illustration of sacks, cones, a frisbee and water balloons set out on a beach",
+      "referenceSearch": [
+        "sack race beach",
+        "tug of war rope sand"
+      ]
     },
     {
       "title": "The Olympic naming row",
       "kind": "moment",
-      "description": "A symbolic scene: a tall official-looking desk on the sand with a stack of papers weighted by a stone, a stop-hand signboard drawn with a ring symbol, and a small folding chair. A beach umbrella and a surfboard stand nearby. No people. Vermilion stop hand.",
+      "description": "Close view of sunscreen bottle, sunhat, beach towel and doughnuts on a plate on the sand. No people at all, no bodies, no nudity. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Vermilion hat is the key colour.",
       "famousFor": "The Olympic committee's objection to the Nude Olympics name is the odd legal twist the event is known for.",
-      "alt": "A desk with papers and a stop-hand sign set up on a beach beside an umbrella and surfboard, with no people.",
-      "referenceSearch": ["Maslin Beach Nude Games", "Byron Bay beach sports"]
+      "alt": "Illustration of a sunhat, sunscreen and doughnuts on a striped beach towel",
+      "referenceSearch": [
+        "Maslin Beach Nude Games",
+        "Byron Bay beach sports"
+      ]
     },
     {
       "title": "Carnival kit",
       "kind": "detail",
-      "description": "A field-guide still life on empty paper: a sack, a coil of rope, a frisbee, a water balloon, a bottle of sunscreen, a hat and a folded towel. Neatly arranged with arrows only (no lettering). Vermilion rope.",
+      "description": "A sandcastle on a sunny Australian beach below honeycomb-textured cliffs at sunset over the gulf. No people at all, no bodies, no nudity. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Vermilion sunset is the key colour.",
       "famousFor": "Sacks, ropes and frisbees are the simple kit of the beach games.",
-      "alt": "A tidy illustration of a sack, a rope, a frisbee, a water balloon, sunscreen, a hat and a towel.",
-      "referenceSearch": ["sack race", "frisbee"]
+      "alt": "Illustration of a sandcastle below honeycomb cliffs at sunset over the sea",
+      "referenceSearch": [
+        "sack race",
+        "frisbee"
+      ]
     }
   ]
 }

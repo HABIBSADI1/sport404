@@ -4,34 +4,46 @@
     {
       "title": "Baker Beach under the bridge",
       "kind": "hero",
-      "description": "An empty wide beach with a long suspension bridge in morning fog beyond a cliff, a volleyball net set up on the sand, a javelin and a frisbee lying beside a pile of folded towels, and a distant sprinkle of tiny silhouettes in coats walking the shore. No figures in the foreground. A vermilion bridge and net cord.",
+      "description": "An empty sandy beach below a red suspension bridge in fog, with an olive wreath resting on a finish-line ribbon stretched across the sand. No people at all, no bodies, no nudity. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Vermilion bridge is the key colour.",
       "famousFor": "A foggy San Francisco beach with the great bridge in the distance is the setting everyone connects with the games.",
-      "alt": "An empty foggy beach with a suspension bridge beyond the cliff, a volleyball net, a javelin and towels on the sand.",
-      "referenceSearch": ["Baker Beach San Francisco", "Baker Beach Golden Gate Bridge"]
+      "alt": "Illustration of an olive wreath on a finish ribbon on a beach below a red bridge",
+      "referenceSearch": [
+        "Baker Beach San Francisco",
+        "Baker Beach Golden Gate Bridge"
+      ]
     },
     {
       "title": "Olive wreath and track",
       "kind": "action",
-      "description": "Close view of sand with a painted start line, a pair of footprints leading away and a javelin standing upright in the sand beside a frisbee. No people, only objects and footprints. A vermilion line is drawn on the sand.",
+      "description": "A beach scene with a javelin stuck upright in the sand, a frisbee and a volleyball by a net, waves and coastal cliffs behind. No people at all, no bodies, no nudity. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Vermilion frisbee is the key colour.",
       "famousFor": "Footprints leading from a sand start line suggest the sprints of the games without showing anyone.",
-      "alt": "A sand start line with footprints, a javelin in the sand and a frisbee beside it.",
-      "referenceSearch": ["beach volleyball net sand", "javelin on grass"]
+      "alt": "Illustration of a javelin, frisbee and volleyball net on a sandy Pacific beach",
+      "referenceSearch": [
+        "beach volleyball net sand",
+        "javelin on grass"
+      ]
     },
     {
       "title": "A wreath for the winner",
       "kind": "moment",
-      "description": "A small wooden podium on the sand with a handmade olive wreath resting on top, a thermos and a stack of towels, the foggy bridge behind. No people. Tiny coat-wearing silhouettes clap in the far distance. The wreath ribbon is vermilion.",
+      "description": "Close view of a handmade olive wreath lying on folded beach towels on the sand. No people at all, no bodies, no nudity. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Vermilion towel is the key colour.",
       "famousFor": "A handmade olive wreath, copied from the ancient Greek games, is the only prize.",
-      "alt": "A small wooden podium on a beach holds an olive wreath with a ribbon while a foggy bridge looms behind.",
-      "referenceSearch": ["olive wreath", "Baker Beach Presidio"]
+      "alt": "Illustration of a handmade olive wreath resting on a folded red beach towel",
+      "referenceSearch": [
+        "olive wreath",
+        "Baker Beach Presidio"
+      ]
     },
     {
       "title": "Beach games kit",
       "kind": "detail",
-      "description": "A field-guide still life on empty paper: a javelin, a frisbee, a volleyball, an olive wreath, a folded towel and a bottle of sunscreen. Neatly arranged with arrows only (no lettering). Vermilion volleyball stripe.",
+      "description": "Old concrete coastal gun emplacement in sand dunes above a foggy Pacific beach with cypress trees. No people at all, no bodies, no nudity. No text, no numbers, no letters, no logos, no brands, no labels, no flags. Vermilion wildflowers are the key colour.",
       "famousFor": "A javelin, a frisbee and an olive wreath capture the ancient Greek spirit of the day.",
-      "alt": "A tidy illustration of a javelin, a frisbee, a volleyball, an olive wreath, a towel and sunscreen.",
-      "referenceSearch": ["olive wreath crown", "frisbee javelin beach"]
+      "alt": "Illustration of an old concrete gun emplacement in the dunes above a foggy beach",
+      "referenceSearch": [
+        "olive wreath crown",
+        "frisbee javelin beach"
+      ]
     }
   ]
 }
