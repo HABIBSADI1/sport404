@@ -1,0 +1,49 @@
+{
+  "slug": "sailing",
+  "scenes": [
+    {
+      "title": "Mark rounding",
+      "kind": "hero",
+      "description": "A fleet of small single-handed racing dinghies with plain sails heeling in a fresh breeze as they approach a round orange buoy on a blue sea, adult sailors hiking out. Vermilion sail is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Fleet racing around the buoys.",
+      "alt": "Illustration of a fleet of dinghies racing towards a buoy",
+      "referenceSearch": [
+        "dinghy fleet racing mark",
+        "olympic sailing fleet"
+      ]
+    },
+    {
+      "title": "Hiking out",
+      "kind": "action",
+      "description": "An adult sailor in a plain buoyancy aid leaning far out over the side of a small dinghy, feet under the strap, holding the mainsheet, spray flying. Vermilion sail is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Sailors hike out to keep the boat level.",
+      "alt": "Illustration of a sailor hiking out over the side of a dinghy",
+      "referenceSearch": [
+        "dinghy hiking out",
+        "laser sailor hiking"
+      ]
+    },
+    {
+      "title": "Catamaran",
+      "kind": "moment",
+      "description": "A two-person mixed crew racing a small catamaran with one hull lifted out of the water, both adults on trapeze wires, on a bright sea. Vermilion sail is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The mixed catamaran event.",
+      "alt": "Illustration of a catamaran flying a hull with two sailors on the trapeze",
+      "referenceSearch": [
+        "nacra 17 catamaran",
+        "catamaran flying hull"
+      ]
+    },
+    {
+      "title": "Harbour start",
+      "kind": "detail",
+      "description": "Several plain keelboats with white sails jostling near a start line marked by a small committee boat, in a sunny harbour. Vermilion sail is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Boats jockey for position at the start.",
+      "alt": "Illustration of sailing boats jostling at a start line",
+      "referenceSearch": [
+        "sailing race start line",
+        "regatta start"
+      ]
+    }
+  ]
+}

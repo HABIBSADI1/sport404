@@ -1,0 +1,49 @@
+{
+  "slug": "marathon",
+  "scenes": [
+    {
+      "title": "On the road",
+      "kind": "hero",
+      "description": "A pack of adult marathon runners in plain vests and shorts racing along a wide city road lined with trees and spectators behind barriers. Vermilion running vest is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Big-city road marathons.",
+      "alt": "Illustration of marathon runners racing along a city road",
+      "referenceSearch": [
+        "city marathon pack",
+        "marathon runners road"
+      ]
+    },
+    {
+      "title": "The long stride",
+      "kind": "action",
+      "description": "A single adult distance runner in a plain vest running alone on an empty country road at dawn, mid-stride. Vermilion running vest is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The solitary long run.",
+      "alt": "Illustration of a lone runner on a country road at dawn",
+      "referenceSearch": [
+        "marathon long run",
+        "distance runner road"
+      ]
+    },
+    {
+      "title": "Drinks station",
+      "kind": "moment",
+      "description": "An adult marathon runner grabbing a plain paper cup of water from a table at a roadside drinks station, other runners behind. Vermilion running vest is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Drink stations along the course.",
+      "alt": "Illustration of a runner taking a cup at a drinks station",
+      "referenceSearch": [
+        "marathon water station",
+        "runner taking cup"
+      ]
+    },
+    {
+      "title": "The finish",
+      "kind": "detail",
+      "description": "An exhausted but happy adult runner crossing a plain finish line tape with arms raised, on a city street. Vermilion running vest is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Finishing is the goal for most runners.",
+      "alt": "Illustration of a runner crossing the finish line with arms raised",
+      "referenceSearch": [
+        "marathon finish line",
+        "runner arms raised finish"
+      ]
+    }
+  ]
+}

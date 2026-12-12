@@ -1,0 +1,49 @@
+{
+  "slug": "lacrosse",
+  "scenes": [
+    {
+      "title": "Ground ball",
+      "kind": "hero",
+      "description": "Several adult lacrosse players in plain jerseys, helmets and gloves racing to scoop a ball off a grass field with netted sticks. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Stick, ball and speed.",
+      "alt": "Illustration of lacrosse players racing for the ball with netted sticks on a grass field",
+      "referenceSearch": [
+        "lacrosse ground ball",
+        "field lacrosse players"
+      ]
+    },
+    {
+      "title": "The shot",
+      "kind": "action",
+      "description": "An adult lacrosse attacker in a plain jersey and helmet whipping a shot at a netted goal while a padded goalie reaches with a wide stick. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Shooting past the goalie.",
+      "alt": "Illustration of a lacrosse player shooting at goal past a goalie",
+      "referenceSearch": [
+        "lacrosse shot goal",
+        "lacrosse goalie save"
+      ]
+    },
+    {
+      "title": "Face-off",
+      "kind": "moment",
+      "description": "Two adult lacrosse players crouched at midfield with stick heads flat on the grass either side of a ball, waiting for the whistle. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Each quarter starts with a face-off.",
+      "alt": "Illustration of two lacrosse players crouched for a face-off",
+      "referenceSearch": [
+        "lacrosse face off",
+        "faceoff crouch"
+      ]
+    },
+    {
+      "title": "Stick and ball",
+      "kind": "detail",
+      "description": "A plain wooden lacrosse stick with a netted head lying on grass beside a solid rubber ball, no markings. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "A netted stick and a rubber ball.",
+      "alt": "Illustration of a wooden lacrosse stick and ball on grass",
+      "referenceSearch": [
+        "wooden lacrosse stick",
+        "lacrosse stick ball"
+      ]
+    }
+  ]
+}

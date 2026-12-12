@@ -1,0 +1,49 @@
+{
+  "slug": "diving",
+  "scenes": [
+    {
+      "title": "From the tower",
+      "kind": "hero",
+      "description": "An adult diver in a plain swimsuit somersaulting in a tuck position in mid-air beside a high concrete diving platform above an indoor pool. Vermilion swimsuit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Somersaults from the 10 m platform.",
+      "alt": "Illustration of a diver somersaulting from a high platform above a pool",
+      "referenceSearch": [
+        "olympic platform diving",
+        "10m diving somersault"
+      ]
+    },
+    {
+      "title": "Springboard",
+      "kind": "action",
+      "description": "An adult diver in a plain swimsuit taking off from a flexing springboard, arms raised, above an indoor pool. Vermilion swimsuit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The springboard launches the diver upward.",
+      "alt": "Illustration of a diver taking off from a springboard",
+      "referenceSearch": [
+        "springboard diving takeoff",
+        "3m springboard"
+      ]
+    },
+    {
+      "title": "The entry",
+      "kind": "moment",
+      "description": "An adult diver entering the water vertically, hands first, with a tiny splash, in an indoor pool. Vermilion swimsuit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "A clean entry with little splash scores highly.",
+      "alt": "Illustration of a diver entering the water with a small splash",
+      "referenceSearch": [
+        "diving rip entry",
+        "diver entry water"
+      ]
+    },
+    {
+      "title": "Synchro",
+      "kind": "detail",
+      "description": "Two adult divers in matching plain swimsuits diving side by side in the same pike position from twin platforms. Vermilion swimsuits are the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Synchronised diving pairs divers side by side.",
+      "alt": "Illustration of two divers performing a synchronised dive",
+      "referenceSearch": [
+        "synchronised diving",
+        "synchro platform diving"
+      ]
+    }
+  ]
+}

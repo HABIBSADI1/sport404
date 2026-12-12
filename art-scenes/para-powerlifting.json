@@ -1,0 +1,49 @@
+{
+  "slug": "para-powerlifting",
+  "scenes": [
+    {
+      "title": "The press",
+      "kind": "hero",
+      "description": "An adult Para powerlifter in a plain singlet lying on a bench pressing a heavily loaded barbell upwards, arms nearly locked, spotters standing behind. Vermilion singlet is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The bench press.",
+      "alt": "Illustration of a Para powerlifter pressing a loaded barbell on a bench",
+      "referenceSearch": [
+        "para powerlifting bench press",
+        "paralympic powerlifting"
+      ]
+    },
+    {
+      "title": "Lowering the bar",
+      "kind": "action",
+      "description": "An adult powerlifter on a bench lowering a loaded barbell towards the chest with steady control, face focused. Vermilion singlet is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Control on the way down.",
+      "alt": "Illustration of a powerlifter lowering the bar to the chest",
+      "referenceSearch": [
+        "bench press lowering bar",
+        "powerlifter bench"
+      ]
+    },
+    {
+      "title": "Good lift",
+      "kind": "moment",
+      "description": "An adult powerlifter sitting up on a bench and raising a fist after a successful lift, the barbell back on its rack. Vermilion singlet is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "A good lift.",
+      "alt": "Illustration of a powerlifter celebrating a good lift on the bench",
+      "referenceSearch": [
+        "powerlifter celebration",
+        "bench press success"
+      ]
+    },
+    {
+      "title": "Loaded bar",
+      "kind": "detail",
+      "description": "A barbell resting on its rack above a padded bench, loaded with large plain weight plates and collars. Vermilion singlet is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The bar and plates.",
+      "alt": "Illustration of a loaded barbell on a bench press rack",
+      "referenceSearch": [
+        "barbell plates rack",
+        "bench press barbell"
+      ]
+    }
+  ]
+}

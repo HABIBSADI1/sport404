@@ -265,6 +265,51 @@
       "archery",
       "shooting",
       "triathlon"
+    ],
+    "18-olympic-c": [
+      "rowing",
+      "canoe-sprint",
+      "sailing",
+      "surfing",
+      "road-cycling",
+      "track-cycling",
+      "mountain-biking",
+      "bmx-racing",
+      "skateboarding",
+      "dressage",
+      "eventing",
+      "show-jumping",
+      "cricket",
+      "flag-football",
+      "lacrosse",
+      "squash",
+      "baseball",
+      "softball"
+    ],
+    "19-winter-olympic": [
+      "ice-hockey",
+      "figure-skating",
+      "alpine-skiing",
+      "ski-jumping",
+      "cross-country-skiing",
+      "freestyle-skiing",
+      "snowboarding",
+      "speed-skating",
+      "bobsleigh"
+    ],
+    "20-paralympic": [
+      "wheelchair-basketball",
+      "wheelchair-tennis",
+      "para-athletics",
+      "para-swimming",
+      "para-powerlifting",
+      "para-judo",
+      "para-cycling",
+      "para-table-tennis",
+      "wheelchair-curling",
+      "para-alpine-skiing",
+      "para-nordic-skiing",
+      "para-snowboard"
     ]
   }
 }

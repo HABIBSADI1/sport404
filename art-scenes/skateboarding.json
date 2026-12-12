@@ -1,0 +1,49 @@
+{
+  "slug": "skateboarding",
+  "scenes": [
+    {
+      "title": "Above the bowl",
+      "kind": "hero",
+      "description": "An adult skateboarder in a plain T-shirt and helmet flying above the lip of a smooth concrete skatepark bowl, grabbing the board. Vermilion T-shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Park skating in the bowl.",
+      "alt": "Illustration of a skateboarder in the air above a concrete bowl",
+      "referenceSearch": [
+        "skatepark bowl air",
+        "park skateboarding aerial"
+      ]
+    },
+    {
+      "title": "Handrail",
+      "kind": "action",
+      "description": "An adult street skateboarder in a plain T-shirt grinding down a metal handrail beside concrete stairs in an empty plaza. Vermilion T-shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Street skating on rails and ledges.",
+      "alt": "Illustration of a skateboarder grinding down a handrail",
+      "referenceSearch": [
+        "skateboard handrail grind",
+        "street skateboarding rail"
+      ]
+    },
+    {
+      "title": "The ollie",
+      "kind": "moment",
+      "description": "An adult skateboarder popping an ollie on a flat empty car park, board level in the air under their feet. Vermilion T-shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The ollie underpins almost every trick.",
+      "alt": "Illustration of a skateboarder doing an ollie on flat ground",
+      "referenceSearch": [
+        "skateboard ollie flat ground",
+        "ollie"
+      ]
+    },
+    {
+      "title": "Board and wheels",
+      "kind": "detail",
+      "description": "A plain wooden skateboard deck with no graphics lying upside down on concrete, showing metal trucks and four urethane wheels, beside a plain helmet. Vermilion T-shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Urethane wheels revived the sport in 1972.",
+      "alt": "Illustration of an upturned skateboard and a helmet on concrete",
+      "referenceSearch": [
+        "skateboard trucks wheels",
+        "upside down skateboard"
+      ]
+    }
+  ]
+}

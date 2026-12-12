@@ -1,0 +1,49 @@
+{
+  "slug": "mountain-biking",
+  "scenes": [
+    {
+      "title": "Forest trail",
+      "kind": "hero",
+      "description": "An adult mountain biker in a plain jersey and helmet riding a full-suspension bike down a rocky, rooty forest trail between pine trees. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Cross-country over roots and rocks.",
+      "alt": "Illustration of a mountain biker riding a rocky forest trail",
+      "referenceSearch": [
+        "mountain bike forest trail",
+        "xc mountain bike rocks"
+      ]
+    },
+    {
+      "title": "The climb",
+      "kind": "action",
+      "description": "An adult cross-country racer in plain kit grinding up a steep dusty dirt climb on a hardtail mountain bike, out of the saddle. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Climbs reward steady power.",
+      "alt": "Illustration of a mountain biker climbing a steep dirt track",
+      "referenceSearch": [
+        "xc race climb",
+        "mountain bike climbing"
+      ]
+    },
+    {
+      "title": "Drop",
+      "kind": "moment",
+      "description": "An adult mountain biker in a plain jersey and full-face helmet in mid-air off a small rock drop on a hillside trail. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Technical drops on modern courses.",
+      "alt": "Illustration of a mountain biker jumping off a rock drop",
+      "referenceSearch": [
+        "mountain bike drop",
+        "mtb jump rock"
+      ]
+    },
+    {
+      "title": "Trailside fix",
+      "kind": "detail",
+      "description": "An adult mountain biker kneeling beside an upturned plain mountain bike on a forest path, fixing a tyre with a small pump and tools. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Self-reliance on the trail.",
+      "alt": "Illustration of a mountain biker fixing a tyre on the trail",
+      "referenceSearch": [
+        "mtb trailside repair",
+        "fixing flat tyre trail"
+      ]
+    }
+  ]
+}

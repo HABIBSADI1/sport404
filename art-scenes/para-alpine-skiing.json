@@ -1,0 +1,49 @@
+{
+  "slug": "para-alpine-skiing",
+  "scenes": [
+    {
+      "title": "Sit-ski turn",
+      "kind": "hero",
+      "description": "An adult sit-skier in a plain race suit and helmet carving a turn on a mono-ski around a slalom gate, outriggers touching the snow. Vermilion race suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Racing on a mono-ski.",
+      "alt": "Illustration of a sit-skier carving a turn with outriggers on a race course",
+      "referenceSearch": [
+        "sit ski slalom",
+        "mono ski racer"
+      ]
+    },
+    {
+      "title": "Guided descent",
+      "kind": "action",
+      "description": "An adult skier in a plain bib following closely behind a guide in a bright vest down a steep groomed race course. Vermilion race suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Following the guide's calls.",
+      "alt": "Illustration of a vision-impaired skier following a guide down a course",
+      "referenceSearch": [
+        "visually impaired skier guide",
+        "para alpine guide"
+      ]
+    },
+    {
+      "title": "One ski, two outriggers",
+      "kind": "moment",
+      "description": "An adult standing skier on a single ski with an outrigger in each hand speeding through a giant slalom gate. Vermilion race suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Standing on one ski.",
+      "alt": "Illustration of a standing skier on one ski with outriggers",
+      "referenceSearch": [
+        "three track skiing",
+        "outrigger skiing"
+      ]
+    },
+    {
+      "title": "The mono-ski",
+      "kind": "detail",
+      "description": "An empty mono-ski with a moulded bucket seat on a suspension frame over a single ski, two outriggers leaning against it in the snow. Vermilion race suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Seat, frame and single ski.",
+      "alt": "Illustration of an empty mono-ski with outriggers in the snow",
+      "referenceSearch": [
+        "mono ski equipment",
+        "sit ski bucket"
+      ]
+    }
+  ]
+}

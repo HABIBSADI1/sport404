@@ -1,0 +1,49 @@
+{
+  "slug": "bobsleigh",
+  "scenes": [
+    {
+      "title": "Banked curve",
+      "kind": "hero",
+      "description": "A four-person bobsleigh with a plain unmarked body racing high on a steep banked ice curve, crew tucked in helmets. Vermilion sled is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Racing down the ice.",
+      "alt": "Illustration of a four-man bobsleigh racing through a banked ice curve",
+      "referenceSearch": [
+        "four man bobsleigh curve",
+        "bobsled banked turn"
+      ]
+    },
+    {
+      "title": "The push",
+      "kind": "action",
+      "description": "Four adult athletes in plain suits and helmets sprinting and pushing a bobsleigh from the start on an icy track. Vermilion sled is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The push start.",
+      "alt": "Illustration of a bobsleigh crew pushing the sled at the start",
+      "referenceSearch": [
+        "bobsleigh push start",
+        "bobsled start"
+      ]
+    },
+    {
+      "title": "Jumping in",
+      "kind": "moment",
+      "description": "A two-person bobsleigh crew in plain suits leaping into the sled as it gathers speed down the start straight. Vermilion sled is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Jumping in at speed.",
+      "alt": "Illustration of two athletes jumping into a bobsleigh",
+      "referenceSearch": [
+        "two man bobsleigh loading",
+        "bobsled crew boarding"
+      ]
+    },
+    {
+      "title": "The track",
+      "kind": "detail",
+      "description": "An empty concrete ice track snaking down a forested hillside through tight curves under floodlights, winter dusk. Vermilion sled is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Curves and a labyrinth.",
+      "alt": "Illustration of an empty bobsleigh track winding down a hillside",
+      "referenceSearch": [
+        "bobsleigh track aerial",
+        "bobsled track curves"
+      ]
+    }
+  ]
+}

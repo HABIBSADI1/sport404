@@ -1,0 +1,49 @@
+{
+  "slug": "ice-hockey",
+  "scenes": [
+    {
+      "title": "The shot",
+      "kind": "hero",
+      "description": "An adult ice hockey forward in a plain jersey and helmet firing a shot at a padded goaltender crouched in a blue crease on white ice. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Puck, stick and net.",
+      "alt": "Illustration of an ice hockey forward shooting at a goaltender",
+      "referenceSearch": [
+        "ice hockey shot goalie",
+        "hockey forward shooting"
+      ]
+    },
+    {
+      "title": "Faceoff",
+      "kind": "action",
+      "description": "Two adult ice hockey centres in plain jerseys crouched with sticks on the ice as an official drops a black puck between them. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Play restarts with a faceoff.",
+      "alt": "Illustration of a faceoff with an official dropping the puck",
+      "referenceSearch": [
+        "ice hockey faceoff",
+        "puck drop"
+      ]
+    },
+    {
+      "title": "Pond hockey",
+      "kind": "moment",
+      "description": "Several adults in plain winter clothes and skates playing an informal hockey game on a frozen lake ringed by snowy pine trees. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Hockey began on frozen ponds.",
+      "alt": "Illustration of adults playing pond hockey on a frozen lake",
+      "referenceSearch": [
+        "pond hockey frozen lake",
+        "outdoor hockey"
+      ]
+    },
+    {
+      "title": "Puck and stick",
+      "kind": "detail",
+      "description": "A black rubber puck on scratched white ice beside the blade of a plain wooden hockey stick with no markings. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "A vulcanised rubber puck.",
+      "alt": "Illustration of a hockey puck beside a stick blade on the ice",
+      "referenceSearch": [
+        "hockey puck stick ice",
+        "puck on ice"
+      ]
+    }
+  ]
+}

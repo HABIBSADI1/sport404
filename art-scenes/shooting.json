@@ -1,0 +1,49 @@
+{
+  "slug": "shooting",
+  "scenes": [
+    {
+      "title": "Air rifle",
+      "kind": "hero",
+      "description": "An adult sport shooter in a plain stiff shooting jacket standing side-on, aiming a plain air rifle at a distant small target in a bright indoor range. Vermilion shooting jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The 10 m air rifle.",
+      "alt": "Illustration of an air rifle shooter aiming in the standing position",
+      "referenceSearch": [
+        "10m air rifle standing",
+        "olympic air rifle shooter"
+      ]
+    },
+    {
+      "title": "Clay",
+      "kind": "action",
+      "description": "An adult shotgun shooter in a plain vest and cap firing an over-and-under shotgun at an orange clay target bursting in the sky, on an open grass field. Vermilion shooting jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Trap and skeet at flying clays.",
+      "alt": "Illustration of a shotgun shooter hitting a clay target",
+      "referenceSearch": [
+        "trap shooting clay burst",
+        "skeet shooter"
+      ]
+    },
+    {
+      "title": "Prone",
+      "kind": "moment",
+      "description": "An adult rifle shooter in a plain shooting jacket lying prone on a mat, rifle shouldered, at an outdoor range. Vermilion shooting jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Rifle three positions includes prone.",
+      "alt": "Illustration of a rifle shooter in the prone position",
+      "referenceSearch": [
+        "50m rifle prone",
+        "three positions shooter"
+      ]
+    },
+    {
+      "title": "The target",
+      "kind": "detail",
+      "description": "A plain round paper ring target with a tight group of small holes in the black centre, pinned on a frame, with no numbers or writing. Vermilion shooting jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Precision down to tenths of a ring.",
+      "alt": "Illustration of a ring target with a tight group of shots",
+      "referenceSearch": [
+        "shooting target group",
+        "10m target holes"
+      ]
+    }
+  ]
+}

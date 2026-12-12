@@ -1,0 +1,49 @@
+{
+  "slug": "eventing",
+  "scenes": [
+    {
+      "title": "Log fence",
+      "kind": "hero",
+      "description": "An adult event rider in a plain body protector and helmet jumping a solid log fence on a grassy cross-country course, trees behind. Vermilion saddle pad is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Cross-country over solid fences.",
+      "alt": "Illustration of an eventing horse and rider jumping a log fence on a cross-country course",
+      "referenceSearch": [
+        "eventing cross country log",
+        "horse trials cross country"
+      ]
+    },
+    {
+      "title": "Water jump",
+      "kind": "action",
+      "description": "An adult rider and horse splashing through a water complex on a cross-country course after jumping in. Vermilion saddle pad is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Water is a classic cross-country test.",
+      "alt": "Illustration of an eventing horse splashing through a water jump",
+      "referenceSearch": [
+        "eventing water complex",
+        "cross country water jump"
+      ]
+    },
+    {
+      "title": "Final phase",
+      "kind": "moment",
+      "description": "An adult rider in a plain jacket and helmet clearing a coloured pole fence in a grass show jumping arena. Vermilion saddle pad is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Show jumping comes last.",
+      "alt": "Illustration of an event rider clearing a show jump in the final phase",
+      "referenceSearch": [
+        "eventing show jumping phase",
+        "horse trials jumping"
+      ]
+    },
+    {
+      "title": "Course walk",
+      "kind": "detail",
+      "description": "A solid stone wall cross-country fence on a green hillside with a plain wooden numberless marker post beside it, no people. Vermilion saddle pad is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Fences are solid, built from natural objects.",
+      "alt": "Illustration of a stone wall fence on a cross-country course",
+      "referenceSearch": [
+        "cross country stone wall fence",
+        "eventing fence"
+      ]
+    }
+  ]
+}

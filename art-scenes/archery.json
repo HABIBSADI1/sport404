@@ -1,0 +1,49 @@
+{
+  "slug": "archery",
+  "scenes": [
+    {
+      "title": "Full draw",
+      "kind": "hero",
+      "description": "An adult archer in a plain shirt at full draw with a recurve bow with stabilisers, standing side-on on a grass outdoor range with round targets in the distance. Vermilion shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The Olympic recurve bow.",
+      "alt": "Illustration of an archer drawing a recurve bow at an outdoor range",
+      "referenceSearch": [
+        "olympic recurve archer full draw",
+        "target archery range"
+      ]
+    },
+    {
+      "title": "The target",
+      "kind": "detail",
+      "description": "A round archery target face with white, black, blue, red and gold rings, with several arrows grouped in the gold centre, on a straw boss, with no numbers or writing. Vermilion shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Ten rings, gold in the middle.",
+      "alt": "Illustration of arrows grouped in the gold centre of a target",
+      "referenceSearch": [
+        "archery target gold arrows",
+        "target face arrows"
+      ]
+    },
+    {
+      "title": "The line",
+      "kind": "action",
+      "description": "A row of adult archers in plain clothes standing side by side on a shooting line, bows raised, on a sunny grass field. Vermilion shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Archers shoot together from one line.",
+      "alt": "Illustration of a row of archers shooting from a line",
+      "referenceSearch": [
+        "archery shooting line",
+        "archers in a row"
+      ]
+    },
+    {
+      "title": "Collecting arrows",
+      "kind": "moment",
+      "description": "Two adult archers walking up to a target on a grass range to pull out their arrows, quivers at their hips. Vermilion shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Arrows are collected after each end.",
+      "alt": "Illustration of archers collecting arrows from a target",
+      "referenceSearch": [
+        "archers collecting arrows",
+        "archery target walk"
+      ]
+    }
+  ]
+}

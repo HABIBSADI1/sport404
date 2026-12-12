@@ -1,0 +1,49 @@
+{
+  "slug": "surfing",
+  "scenes": [
+    {
+      "title": "In the tube",
+      "kind": "hero",
+      "description": "An adult surfer in plain board shorts crouching low on a surfboard inside the hollow tube of a large turquoise breaking wave. Vermilion surfboard is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The tube ride, surfing's ultimate manoeuvre.",
+      "alt": "Illustration of a surfer riding inside the tube of a breaking wave",
+      "referenceSearch": [
+        "surfer barrel tube ride",
+        "surfing tube"
+      ]
+    },
+    {
+      "title": "Cutback",
+      "kind": "action",
+      "description": "An adult surfer in a plain wetsuit carving a hard turn on the face of a wave, spray flying off the tail of the board. Vermilion surfboard is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Turns and cutbacks on the wave face.",
+      "alt": "Illustration of a surfer carving a turn with spray flying",
+      "referenceSearch": [
+        "surfing cutback spray",
+        "surfer carving turn"
+      ]
+    },
+    {
+      "title": "Paddling out",
+      "kind": "moment",
+      "description": "An adult surfer lying on a board paddling out through small white water towards the waves at sunrise on a sandy beach. Vermilion surfboard is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Paddling out beyond the breaking waves.",
+      "alt": "Illustration of a surfer paddling out at sunrise",
+      "referenceSearch": [
+        "surfer paddling out sunrise",
+        "paddle out surf"
+      ]
+    },
+    {
+      "title": "Wax and fins",
+      "kind": "detail",
+      "description": "A plain surfboard lying on sand, its deck rubbed with a bar of plain surf wax, a coiled leash beside it, fins at the tail, with no logos. Vermilion surfboard is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Wax for grip and a leash for safety.",
+      "alt": "Illustration of a surfboard with wax and a leash on the sand",
+      "referenceSearch": [
+        "surfboard wax leash sand",
+        "surf gear beach"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "speed-skating",
+  "scenes": [
+    {
+      "title": "The curve",
+      "kind": "hero",
+      "description": "An adult long track speed skater in a plain hooded skin suit leaning low into a curve on an indoor 400 m oval, one hand on the ice. Vermilion skin suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Racing round the oval.",
+      "alt": "Illustration of a long track speed skater leaning into a curve on an indoor oval",
+      "referenceSearch": [
+        "long track speed skating curve",
+        "speed skater oval"
+      ]
+    },
+    {
+      "title": "Short track pack",
+      "kind": "action",
+      "description": "Several adult short track skaters in plain suits and helmets leaning hard into a tight turn on a small rink, close together. Vermilion skin suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Pack racing in short track.",
+      "alt": "Illustration of short track skaters racing in a tight pack",
+      "referenceSearch": [
+        "short track speed skating pack",
+        "short track race"
+      ]
+    },
+    {
+      "title": "Team pursuit",
+      "kind": "moment",
+      "description": "Three adult speed skaters in matching plain suits skating in a tight line one behind the other on an oval. Vermilion skin suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Three skaters in line.",
+      "alt": "Illustration of three speed skaters in a team pursuit line",
+      "referenceSearch": [
+        "team pursuit speed skating",
+        "speed skating team"
+      ]
+    },
+    {
+      "title": "Clap skate",
+      "kind": "detail",
+      "description": "Close-up of a speed skating boot with a long blade hinged at the front, the heel lifted away from the blade, on ice. Vermilion skin suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The blade hinged at the front.",
+      "alt": "Illustration of a clap skate with its blade hinged at the front",
+      "referenceSearch": [
+        "clap skate hinge",
+        "speed skate blade"
+      ]
+    }
+  ]
+}

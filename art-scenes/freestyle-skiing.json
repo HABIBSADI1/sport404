@@ -1,0 +1,49 @@
+{
+  "slug": "freestyle-skiing",
+  "scenes": [
+    {
+      "title": "Aerial flip",
+      "kind": "hero",
+      "description": "An adult aerial skier in a plain jacket upside down mid back flip high above a steep snowy kicker, blue winter sky. Vermilion jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Flips and twists off the kicker.",
+      "alt": "Illustration of a freestyle skier flipping above an aerials jump",
+      "referenceSearch": [
+        "aerial skiing flip",
+        "freestyle aerials"
+      ]
+    },
+    {
+      "title": "Moguls",
+      "kind": "action",
+      "description": "An adult mogul skier in a plain suit absorbing a line of tight snow bumps with knees driving, spray of snow. Vermilion jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Speed and technique over the bumps.",
+      "alt": "Illustration of a mogul skier racing through a field of bumps",
+      "referenceSearch": [
+        "mogul skiing bumps",
+        "moguls competition"
+      ]
+    },
+    {
+      "title": "Ski cross",
+      "kind": "moment",
+      "description": "Four adult ski cross racers in plain bibs and helmets leaning into a high banked turn side by side on a snowy course. Vermilion jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Four skiers race at once.",
+      "alt": "Illustration of four ski cross racers in a banked turn",
+      "referenceSearch": [
+        "ski cross race banked turn",
+        "skier cross heat"
+      ]
+    },
+    {
+      "title": "Twin-tips",
+      "kind": "detail",
+      "description": "A pair of plain twin-tip skis with upturned tails standing in snow beside a terrain park rail, no graphics. Vermilion jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Twin-tips for landing backwards.",
+      "alt": "Illustration of twin-tip skis beside a terrain park rail",
+      "referenceSearch": [
+        "twin tip skis",
+        "terrain park rail"
+      ]
+    }
+  ]
+}

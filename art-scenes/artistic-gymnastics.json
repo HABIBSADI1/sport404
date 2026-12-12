@@ -1,0 +1,49 @@
+{
+  "slug": "artistic-gymnastics",
+  "scenes": [
+    {
+      "title": "On the beam",
+      "kind": "hero",
+      "description": "An adult female gymnast in a plain long-sleeved leotard performing a split leap on a narrow balance beam in a bright arena. Vermilion leotard is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The balance beam, 10 cm wide.",
+      "alt": "Illustration of a gymnast performing on the balance beam",
+      "referenceSearch": [
+        "balance beam leap",
+        "gymnast beam split"
+      ]
+    },
+    {
+      "title": "Still rings",
+      "kind": "action",
+      "description": "An adult male gymnast in a plain singlet and long trousers holding a cross position on the still rings, arms straight out. Vermilion leotard is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Strength holds on the still rings.",
+      "alt": "Illustration of a gymnast holding a cross on the still rings",
+      "referenceSearch": [
+        "iron cross rings",
+        "still rings gymnast"
+      ]
+    },
+    {
+      "title": "Vault",
+      "kind": "moment",
+      "description": "An adult gymnast in a plain leotard flying upside down over a vault table in a gymnasium, hands just leaving the table. Vermilion leotard is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The vault table replaced the old horse in 2004.",
+      "alt": "Illustration of a gymnast vaulting over a vault table",
+      "referenceSearch": [
+        "gymnastics vault table",
+        "vault handspring"
+      ]
+    },
+    {
+      "title": "Chalk",
+      "kind": "detail",
+      "description": "Close view of an adult gymnast's hands in plain leather grips rubbing white chalk from a bowl, in a gym. Vermilion leotard is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Grips and chalk for the bars.",
+      "alt": "Illustration of a gymnast chalking their hands and grips",
+      "referenceSearch": [
+        "gymnastics chalk bowl",
+        "gymnast grips chalk"
+      ]
+    }
+  ]
+}

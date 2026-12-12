@@ -1,0 +1,49 @@
+{
+  "slug": "track-cycling",
+  "scenes": [
+    {
+      "title": "On the banking",
+      "kind": "hero",
+      "description": "Several adult track cyclists in plain skinsuits and aero helmets racing high on the steep wooden banking of an indoor velodrome. Vermilion skinsuit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Racing on the banked oval.",
+      "alt": "Illustration of track cyclists racing on the banking of a velodrome",
+      "referenceSearch": [
+        "velodrome banking race",
+        "track cycling bunch"
+      ]
+    },
+    {
+      "title": "Team pursuit",
+      "kind": "action",
+      "description": "Four adult track cyclists in matching plain skinsuits riding nose to tail in a tight line on a velodrome straight, low on aerobars. Vermilion skinsuit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Teams ride in each other's slipstream.",
+      "alt": "Illustration of a team pursuit squad riding in a tight line",
+      "referenceSearch": [
+        "team pursuit line",
+        "track cycling team"
+      ]
+    },
+    {
+      "title": "Madison change",
+      "kind": "moment",
+      "description": "Two adult track cyclists in plain skinsuits on a velodrome, one hand-slinging the other forward by the hand. Vermilion skinsuit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The Madison hand-sling.",
+      "alt": "Illustration of two riders making a hand-sling change in a Madison",
+      "referenceSearch": [
+        "madison hand sling",
+        "madison cycling exchange"
+      ]
+    },
+    {
+      "title": "The track bike",
+      "kind": "detail",
+      "description": "A plain fixed-gear track bicycle with no brakes and disc wheels leaning against the wooden boards of a velodrome, no logos. Vermilion skinsuit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Fixed gear and no brakes.",
+      "alt": "Illustration of a track bike with disc wheels in a velodrome",
+      "referenceSearch": [
+        "track bike fixed gear",
+        "velodrome bicycle"
+      ]
+    }
+  ]
+}

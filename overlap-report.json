@@ -1,12 +1,12 @@
 [
   {
-    "slug": "swimming",
-    "words": 1282,
-    "sourcesOk": 2,
-    "sourcesTotal": 2,
-    "ratio8": 0.029019607843137254,
-    "longestRun": 18,
-    "sample": "in 1538 nikolaus wynmann a swiss german professor of languages wrote the earliest known complete book about swimming",
+    "slug": "para-snowboard",
+    "words": 1264,
+    "sourcesOk": 4,
+    "sourcesTotal": 4,
+    "ratio8": 0.011933174224343675,
+    "longestRun": 13,
+    "sample": "snowboard cross team snowboard cross banked slalom dual banked slalom and giant slalom",
     "flag": true
   }
 ]

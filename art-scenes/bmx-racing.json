@@ -1,0 +1,49 @@
+{
+  "slug": "bmx-racing",
+  "scenes": [
+    {
+      "title": "Over the jump",
+      "kind": "hero",
+      "description": "Several adult BMX racers in plain jerseys and full-face helmets flying over a dirt jump on an outdoor BMX track, bikes in mid-air. Vermilion race jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Jumps and berms on a single lap.",
+      "alt": "Illustration of BMX riders racing over a jump on a dirt track",
+      "referenceSearch": [
+        "bmx race jump",
+        "olympic bmx track"
+      ]
+    },
+    {
+      "title": "Gate drop",
+      "kind": "action",
+      "description": "A row of adult BMX racers poised on their bikes behind a metal start gate at the top of a steep start ramp. Vermilion race jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Racing begins when the gate drops.",
+      "alt": "Illustration of BMX riders waiting at the start gate",
+      "referenceSearch": [
+        "bmx start gate",
+        "bmx gate drop"
+      ]
+    },
+    {
+      "title": "The berm",
+      "kind": "moment",
+      "description": "A pack of adult BMX racers leaning hard through a steep banked dirt corner, dust kicking up. Vermilion race jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Banked turns called berms.",
+      "alt": "Illustration of BMX racers leaning through a banked corner",
+      "referenceSearch": [
+        "bmx berm corner",
+        "bmx racers turn"
+      ]
+    },
+    {
+      "title": "The bike",
+      "kind": "detail",
+      "description": "A plain 20-inch BMX race bike with no logos leaning against a hay bale beside a dirt track. Vermilion race jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Class bikes use 20-inch wheels.",
+      "alt": "Illustration of a BMX race bike beside a dirt track",
+      "referenceSearch": [
+        "bmx race bike",
+        "20 inch bmx"
+      ]
+    }
+  ]
+}

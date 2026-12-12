@@ -1,0 +1,49 @@
+{
+  "slug": "para-athletics",
+  "scenes": [
+    {
+      "title": "Wheelchair racer",
+      "kind": "hero",
+      "description": "An adult wheelchair racer in a plain vest and helmet leaning low in a three-wheeled racing chair, pushing hard around a running track bend. Vermilion vest is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Racing chairs on the track.",
+      "alt": "Illustration of a wheelchair racer pushing a racing chair around a running track",
+      "referenceSearch": [
+        "wheelchair racing track",
+        "para athletics wheelchair race"
+      ]
+    },
+    {
+      "title": "Guide runner",
+      "kind": "action",
+      "description": "An adult visually impaired sprinter and a sighted guide running in step on a track, linked at the hand by a short tether. Vermilion vest is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Running with a sighted guide.",
+      "alt": "Illustration of a visually impaired runner and guide linked by a tether",
+      "referenceSearch": [
+        "guide runner tether",
+        "visually impaired sprint"
+      ]
+    },
+    {
+      "title": "Blade jump",
+      "kind": "moment",
+      "description": "An adult long jumper with a running blade prosthesis on one leg taking off from the board into the sand pit. Vermilion vest is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Long jump on a prosthesis.",
+      "alt": "Illustration of a long jumper with a running blade taking off",
+      "referenceSearch": [
+        "para long jump prosthesis",
+        "blade jumper"
+      ]
+    },
+    {
+      "title": "Racing chair",
+      "kind": "detail",
+      "description": "An empty three-wheeled racing wheelchair with a long front wheel and angled rear wheels parked on a running track lane. Vermilion vest is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Built for speed.",
+      "alt": "Illustration of an empty three-wheeled racing wheelchair on a track",
+      "referenceSearch": [
+        "racing wheelchair",
+        "wheelchair racing chair"
+      ]
+    }
+  ]
+}

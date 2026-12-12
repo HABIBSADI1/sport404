@@ -1,0 +1,49 @@
+{
+  "slug": "baseball",
+  "scenes": [
+    {
+      "title": "The pitch",
+      "kind": "hero",
+      "description": "An adult pitcher in a plain uniform throwing toward home plate where an adult batter waits and an adult catcher crouches in plain protective gear, green field. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Pitcher against batter.",
+      "alt": "Illustration of a pitcher throwing to a batter with a catcher crouched behind home plate",
+      "referenceSearch": [
+        "baseball pitcher batter catcher",
+        "baseball pitch"
+      ]
+    },
+    {
+      "title": "The swing",
+      "kind": "action",
+      "description": "An adult batter in a plain uniform and helmet swinging a wooden bat through a pitch, dust at home plate. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Hit it into fair territory.",
+      "alt": "Illustration of a baseball batter swinging at a pitch",
+      "referenceSearch": [
+        "baseball swing",
+        "batter hitting"
+      ]
+    },
+    {
+      "title": "Slide into base",
+      "kind": "moment",
+      "description": "An adult runner sliding feet first into a base as an adult fielder reaches down with a glove to tag him, dust flying. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Safe or out at the base.",
+      "alt": "Illustration of a baseball runner sliding into a base under a tag",
+      "referenceSearch": [
+        "baseball slide tag",
+        "stolen base slide"
+      ]
+    },
+    {
+      "title": "Glove and ball",
+      "kind": "detail",
+      "description": "A plain leather baseball glove with no logos holding a white baseball with red stitching, resting on infield dirt beside a wooden bat. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Glove, ball and bat.",
+      "alt": "Illustration of a baseball glove and ball beside a wooden bat",
+      "referenceSearch": [
+        "baseball glove ball",
+        "leather baseball glove"
+      ]
+    }
+  ]
+}

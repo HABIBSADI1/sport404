@@ -1,0 +1,49 @@
+{
+  "slug": "para-swimming",
+  "scenes": [
+    {
+      "title": "Backstroke",
+      "kind": "hero",
+      "description": "An adult Para swimmer in a plain swim cap racing backstroke down a pool lane, arm reaching back, lane ropes either side. Vermilion swim cap is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Racing in the pool.",
+      "alt": "Illustration of a Para swimmer racing backstroke in a pool lane",
+      "referenceSearch": [
+        "para swimming backstroke",
+        "paralympic swimmer"
+      ]
+    },
+    {
+      "title": "The tapper",
+      "kind": "action",
+      "description": "A poolside helper leaning over the end of a lane holding a long pole with a soft tip, about to tap an approaching swimmer wearing black goggles. Vermilion swim cap is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "A tap to signal the wall.",
+      "alt": "Illustration of a tapper signalling a blind swimmer at the wall",
+      "referenceSearch": [
+        "para swimming tapper",
+        "blind swimmer tapping pole"
+      ]
+    },
+    {
+      "title": "In-water start",
+      "kind": "moment",
+      "description": "Several adult swimmers in the water at the start of a race, holding the starting block handles, waiting for the signal. Vermilion swim cap is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Starting in the water.",
+      "alt": "Illustration of swimmers starting a race from in the water",
+      "referenceSearch": [
+        "in water start swimming",
+        "backstroke start"
+      ]
+    },
+    {
+      "title": "Black goggles",
+      "kind": "detail",
+      "description": "A pair of fully blacked-out swimming goggles resting on the edge of a pool deck beside a swim cap. Vermilion swim cap is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Blacked-out goggles for S11.",
+      "alt": "Illustration of blacked-out swimming goggles on a pool deck",
+      "referenceSearch": [
+        "blackout goggles swimming",
+        "swim goggles poolside"
+      ]
+    }
+  ]
+}

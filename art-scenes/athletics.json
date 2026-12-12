@@ -1,0 +1,49 @@
+{
+  "slug": "athletics",
+  "scenes": [
+    {
+      "title": "The sprint",
+      "kind": "hero",
+      "description": "Adult sprinters in plain vests and shorts racing in separate lanes on a red running track in a stadium. Vermilion track is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Sprinters in lanes are the classic image of athletics.",
+      "alt": "Illustration of sprinters racing in lanes on a running track",
+      "referenceSearch": [
+        "olympic 100m sprint",
+        "track sprint lanes"
+      ]
+    },
+    {
+      "title": "High jump",
+      "kind": "action",
+      "description": "An adult high jumper in plain kit arching backwards over a bar above a landing mat. Vermilion mat is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The high jump is decided by height.",
+      "alt": "Illustration of a high jumper clearing a bar",
+      "referenceSearch": [
+        "high jump fosbury",
+        "high jump bar"
+      ]
+    },
+    {
+      "title": "Javelin",
+      "kind": "moment",
+      "description": "An adult javelin thrower in plain kit releasing a javelin on a grass field beside a track. Vermilion track is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The throws include the javelin, discus, shot and hammer.",
+      "alt": "Illustration of a javelin thrower releasing a throw",
+      "referenceSearch": [
+        "javelin throw",
+        "athletics javelin"
+      ]
+    },
+    {
+      "title": "Relay",
+      "kind": "detail",
+      "description": "Two adult relay runners in plain kit passing a plain baton in the changeover zone on a red track. Vermilion baton is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Relay teams of four pass a baton.",
+      "alt": "Illustration of relay runners passing a baton",
+      "referenceSearch": [
+        "relay baton exchange",
+        "4x100 relay"
+      ]
+    }
+  ]
+}

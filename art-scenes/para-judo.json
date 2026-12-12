@@ -1,0 +1,49 @@
+{
+  "slug": "para-judo",
+  "scenes": [
+    {
+      "title": "Starting grip",
+      "kind": "hero",
+      "description": "Two adult judoka in plain white judogi facing each other on a mat, each already holding the other's jacket lapel and sleeve, referee nearby. Vermilion belt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Every bout starts gripped.",
+      "alt": "Illustration of two Para judoka gripping each other's jackets at the start of a bout",
+      "referenceSearch": [
+        "para judo grip start",
+        "blind judo kumikata"
+      ]
+    },
+    {
+      "title": "The throw",
+      "kind": "action",
+      "description": "An adult judoka in a plain white judogi throwing an opponent over the hip onto the mat. Vermilion belt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "A throw from close range.",
+      "alt": "Illustration of a Para judoka throwing an opponent over the hip",
+      "referenceSearch": [
+        "para judo throw",
+        "judo hip throw"
+      ]
+    },
+    {
+      "title": "Led to the centre",
+      "kind": "moment",
+      "description": "A referee in a suit gently guiding an adult judoka by the arm to the centre of the mat, the judoka's jacket has a red circle on the back. Vermilion belt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The referee guides J1 athletes.",
+      "alt": "Illustration of a referee guiding a blind judoka to the centre of the mat",
+      "referenceSearch": [
+        "referee guiding blind judoka",
+        "para judo referee"
+      ]
+    },
+    {
+      "title": "Red circle",
+      "kind": "detail",
+      "description": "The back of a plain white judo jacket with a back number patch and a bright red circle sewn beside it. Vermilion belt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The J1 marking.",
+      "alt": "Illustration of a judo jacket back with a red circle marking",
+      "referenceSearch": [
+        "judogi back patch",
+        "red circle judogi"
+      ]
+    }
+  ]
+}

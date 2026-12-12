@@ -1,0 +1,49 @@
+{
+  "slug": "ski-jumping",
+  "scenes": [
+    {
+      "title": "V-style flight",
+      "kind": "hero",
+      "description": "An adult ski jumper in a plain one-piece suit and helmet flying high above a steep snowy landing hill, skis spread in a V, forest below. Vermilion jumping suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Flying in the V-style.",
+      "alt": "Illustration of a ski jumper in the V-style flying above a landing hill",
+      "referenceSearch": [
+        "ski jumper v style flight",
+        "ski jumping flight"
+      ]
+    },
+    {
+      "title": "Take-off",
+      "kind": "action",
+      "description": "An adult ski jumper springing off the end of an icy take-off table, body extending forward over the skis. Vermilion jumping suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The take-off decides the jump.",
+      "alt": "Illustration of a ski jumper springing off the take-off table",
+      "referenceSearch": [
+        "ski jump takeoff table",
+        "ski jumping take off"
+      ]
+    },
+    {
+      "title": "Telemark landing",
+      "kind": "moment",
+      "description": "An adult ski jumper landing on a steep snowy slope in the Telemark position, one ski ahead of the other, arms out. Vermilion jumping suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Land in the Telemark position.",
+      "alt": "Illustration of a ski jumper landing in the Telemark position",
+      "referenceSearch": [
+        "telemark landing ski jumping",
+        "ski jump landing"
+      ]
+    },
+    {
+      "title": "The hill",
+      "kind": "detail",
+      "description": "A large empty ski jumping hill seen from below, the long in-run tower rising against a pale winter sky above a snowy landing slope. Vermilion jumping suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "In-run, table and landing hill.",
+      "alt": "Illustration of a ski jumping hill with its in-run tower",
+      "referenceSearch": [
+        "ski jumping hill",
+        "ski jump tower"
+      ]
+    }
+  ]
+}

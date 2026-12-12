@@ -1,0 +1,49 @@
+{
+  "slug": "marathon-swimming",
+  "scenes": [
+    {
+      "title": "The pack",
+      "kind": "hero",
+      "description": "A pack of adult swimmers in plain caps racing front crawl in open sea water past a large plain round buoy, distant coastline. Vermilion buoy is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Mass racing around buoys in open water.",
+      "alt": "Illustration of a pack of swimmers racing in open water past a buoy",
+      "referenceSearch": [
+        "olympic marathon swimming",
+        "open water 10km race"
+      ]
+    },
+    {
+      "title": "Sighting",
+      "kind": "action",
+      "description": "An adult swimmer in a plain cap and goggles lifting their eyes forward during front crawl in a lake to sight a distant buoy. Vermilion cap is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Sighting keeps swimmers on course.",
+      "alt": "Illustration of an open water swimmer lifting their head to sight",
+      "referenceSearch": [
+        "open water sighting",
+        "open water swimmer lake"
+      ]
+    },
+    {
+      "title": "Channel kit",
+      "kind": "moment",
+      "description": "Close view of a plain swim cap, goggles and a folded towel on a pebble beach at the water's edge in early morning light. Vermilion cap is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Channel attire is a cap, goggles and a plain suit.",
+      "alt": "Illustration of a swim cap and goggles on a pebble beach",
+      "referenceSearch": [
+        "channel swimming kit",
+        "open water swim beach"
+      ]
+    },
+    {
+      "title": "Safety kayak",
+      "kind": "detail",
+      "description": "An adult in a plain kayak paddling beside two adult swimmers in plain caps in a calm lake. Vermilion kayak is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Kayaks and boats give safety cover.",
+      "alt": "Illustration of a kayaker escorting swimmers in a lake",
+      "referenceSearch": [
+        "open water kayak escort",
+        "swim safety kayak"
+      ]
+    }
+  ]
+}

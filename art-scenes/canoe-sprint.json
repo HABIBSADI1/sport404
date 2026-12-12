@@ -1,0 +1,49 @@
+{
+  "slug": "canoe-sprint",
+  "scenes": [
+    {
+      "title": "Lane race",
+      "kind": "hero",
+      "description": "Several adult sprint kayakers in plain vests racing side by side in narrow kayaks in buoyed lanes on a calm lake, wing paddles flashing. Vermilion racing vest is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Lane racing on flat water.",
+      "alt": "Illustration of sprint kayakers racing in lanes on a calm lake",
+      "referenceSearch": [
+        "canoe sprint K1 race",
+        "sprint kayak lanes"
+      ]
+    },
+    {
+      "title": "Kneeling canoe",
+      "kind": "action",
+      "description": "An adult sprint canoeist kneeling on one knee in a narrow open canoe, driving a single-bladed paddle on one side, on calm water. Vermilion racing vest is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Canoeists kneel and paddle on one side.",
+      "alt": "Illustration of a sprint canoeist kneeling and paddling on one side",
+      "referenceSearch": [
+        "sprint canoe C1",
+        "canoeist kneeling paddle"
+      ]
+    },
+    {
+      "title": "K4",
+      "kind": "moment",
+      "description": "Four adult kayakers in a long four-person racing kayak paddling in perfect unison on a lake. Vermilion racing vest is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The four-person K4.",
+      "alt": "Illustration of a four-person kayak racing in unison",
+      "referenceSearch": [
+        "K4 kayak",
+        "kayak four race"
+      ]
+    },
+    {
+      "title": "Wing paddle",
+      "kind": "detail",
+      "description": "Close view of a spoon-shaped wing paddle blade pulling through calm water beside the narrow bow of a racing kayak. Vermilion racing vest is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The wing paddle adds lift.",
+      "alt": "Illustration of a wing paddle blade pulling through the water",
+      "referenceSearch": [
+        "wing paddle kayak",
+        "kayak paddle blade water"
+      ]
+    }
+  ]
+}

@@ -1,17 +1,17 @@
 [
   {
-    "slug": "swimming",
-    "words": 1299,
+    "slug": "para-snowboard",
+    "words": 1248,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
     "adverbs": 2,
-    "whStart": 1,
-    "passive": 5,
-    "burst": 0.5139412114005989,
+    "whStart": 0,
+    "passive": 9,
+    "burst": 0.5519773154677821,
     "dupSentences": 0,
-    "score": 1.4936074506785006,
+    "score": 2.469671905155776,
     "flags": []
   }
 ]

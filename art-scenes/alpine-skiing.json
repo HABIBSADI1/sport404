@@ -1,0 +1,49 @@
+{
+  "slug": "alpine-skiing",
+  "scenes": [
+    {
+      "title": "The tuck",
+      "kind": "hero",
+      "description": "An adult downhill ski racer in a plain skin-tight suit and helmet crouched in a tuck, speeding down a steep groomed course with safety nets at the side. Vermilion race suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Downhill speed.",
+      "alt": "Illustration of a downhill ski racer in a tuck on a steep snowy course",
+      "referenceSearch": [
+        "downhill ski racer tuck",
+        "alpine downhill"
+      ]
+    },
+    {
+      "title": "Slalom gates",
+      "kind": "action",
+      "description": "An adult slalom skier in a plain suit and shin guards knocking aside a hinged pole while carving through alternating red and blue gates. Vermilion race suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Cross-blocking the gates.",
+      "alt": "Illustration of a slalom skier knocking aside a gate",
+      "referenceSearch": [
+        "slalom skier gate",
+        "slalom cross block"
+      ]
+    },
+    {
+      "title": "Giant slalom turn",
+      "kind": "moment",
+      "description": "An adult ski racer leaning deep into a carved turn around a gate panel, spray of snow behind, mountains in the distance. Vermilion race suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Carving on the edge.",
+      "alt": "Illustration of a giant slalom skier carving a turn",
+      "referenceSearch": [
+        "giant slalom carve",
+        "ski racer turn"
+      ]
+    },
+    {
+      "title": "Skis and boots",
+      "kind": "detail",
+      "description": "A pair of plain race skis with no graphics and rigid plastic ski boots clicked into bindings, standing in fresh snow. Vermilion race suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Fixed-heel bindings.",
+      "alt": "Illustration of race skis and boots in the snow",
+      "referenceSearch": [
+        "alpine ski bindings boots",
+        "race skis"
+      ]
+    }
+  ]
+}

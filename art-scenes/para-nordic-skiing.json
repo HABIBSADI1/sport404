@@ -1,0 +1,49 @@
+{
+  "slug": "para-nordic-skiing",
+  "scenes": [
+    {
+      "title": "Sit-ski trail",
+      "kind": "hero",
+      "description": "An adult sit-skier in a plain race suit poling hard in a two-ski sit-ski along a groomed snowy forest trail. Vermilion race suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Racing in a sit-ski.",
+      "alt": "Illustration of a sit-skier poling along a snowy cross-country trail",
+      "referenceSearch": [
+        "nordic sit ski",
+        "para cross country sitting"
+      ]
+    },
+    {
+      "title": "Guided skier",
+      "kind": "action",
+      "description": "An adult skier in a plain bib skating behind a guide in a bright vest on a groomed cross-country course, both wearing headsets. Vermilion race suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Racing with a guide.",
+      "alt": "Illustration of a vision-impaired cross-country skier following a guide",
+      "referenceSearch": [
+        "para nordic guide",
+        "blind cross country skier"
+      ]
+    },
+    {
+      "title": "Shooting by sound",
+      "kind": "moment",
+      "description": "An adult Para biathlete lying prone at a shooting range, aiming a rifle with a headset on, targets in the distance. Vermilion race suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Aiming by sound.",
+      "alt": "Illustration of a blind biathlete aiming a rifle with a headset",
+      "referenceSearch": [
+        "para biathlon shooting",
+        "blind biathlon rifle"
+      ]
+    },
+    {
+      "title": "Standing skier",
+      "kind": "detail",
+      "description": "An adult standing cross-country skier with one arm skiing with a single pole up a gentle snowy rise. Vermilion race suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "One pole, two skis.",
+      "alt": "Illustration of a standing Para Nordic skier climbing with one pole",
+      "referenceSearch": [
+        "para nordic standing skier",
+        "one pole skiing"
+      ]
+    }
+  ]
+}

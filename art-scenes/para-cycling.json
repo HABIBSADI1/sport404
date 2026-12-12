@@ -1,0 +1,49 @@
+{
+  "slug": "para-cycling",
+  "scenes": [
+    {
+      "title": "Tandem on the track",
+      "kind": "hero",
+      "description": "Two adult riders in matching plain skinsuits and aero helmets racing a tandem bike around the banked boards of an indoor velodrome. Vermilion skinsuit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "A pilot and a visually impaired rider.",
+      "alt": "Illustration of a tandem with a sighted pilot and a visually impaired rider racing on a velodrome",
+      "referenceSearch": [
+        "para cycling tandem velodrome",
+        "tandem track cycling"
+      ]
+    },
+    {
+      "title": "Handbike",
+      "kind": "action",
+      "description": "An adult handcyclist lying low in a sleek three-wheeled handbike, cranking with both arms along a road course. Vermilion skinsuit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Racing with the arms.",
+      "alt": "Illustration of a handcyclist racing a handbike on a road",
+      "referenceSearch": [
+        "handbike race road",
+        "handcycling"
+      ]
+    },
+    {
+      "title": "Road race",
+      "kind": "moment",
+      "description": "A small group of adult Para cyclists in plain jerseys on standard road bikes riding together through a countryside road bend. Vermilion skinsuit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Racing on the road.",
+      "alt": "Illustration of Para cyclists riding together in a road race",
+      "referenceSearch": [
+        "para cycling road race",
+        "paracycling peloton"
+      ]
+    },
+    {
+      "title": "Tricycle",
+      "kind": "detail",
+      "description": "A racing tricycle with two rear wheels and drop handlebars parked on a road beside the start line. Vermilion skinsuit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Three wheels for balance.",
+      "alt": "Illustration of a racing tricycle parked by a start line",
+      "referenceSearch": [
+        "racing tricycle para cycling",
+        "trike racing"
+      ]
+    }
+  ]
+}

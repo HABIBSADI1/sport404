@@ -1,0 +1,49 @@
+{
+  "slug": "squash",
+  "scenes": [
+    {
+      "title": "Glass court rally",
+      "kind": "hero",
+      "description": "Two adult squash players in plain shirts mid-rally inside a glass-walled court, one stretching to hit a low ball. Vermilion shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Fight for the T.",
+      "alt": "Illustration of two squash players in a glass-walled court during a rally",
+      "referenceSearch": [
+        "squash glass court rally",
+        "professional squash"
+      ]
+    },
+    {
+      "title": "Drop shot",
+      "kind": "action",
+      "description": "An adult squash player lunging deep into a front corner of a white-walled court to play a soft drop shot. Vermilion shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Drop shots make the opponent run.",
+      "alt": "Illustration of a squash player lunging for a drop shot in the front corner",
+      "referenceSearch": [
+        "squash lunge drop shot",
+        "squash front corner"
+      ]
+    },
+    {
+      "title": "The serve",
+      "kind": "moment",
+      "description": "An adult squash player standing with one foot in a service box about to serve, opponent waiting in the opposite back quarter. Vermilion shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Serve from the box.",
+      "alt": "Illustration of a squash player about to serve from the service box",
+      "referenceSearch": [
+        "squash serve service box",
+        "squash serving"
+      ]
+    },
+    {
+      "title": "Racket and ball",
+      "kind": "detail",
+      "description": "A plain squash racket with no logos lying on a wooden court floor beside a small black ball with two small yellow dots. Vermilion shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "A hollow rubber ball.",
+      "alt": "Illustration of a squash racket and ball on a wooden floor",
+      "referenceSearch": [
+        "squash racket ball",
+        "squash ball double yellow dot"
+      ]
+    }
+  ]
+}

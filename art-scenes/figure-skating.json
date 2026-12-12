@@ -1,0 +1,49 @@
+{
+  "slug": "figure-skating",
+  "scenes": [
+    {
+      "title": "The spin",
+      "kind": "hero",
+      "description": "An adult figure skater in a plain costume spinning fast on one foot in the centre of a white ice rink, arms drawn in. Vermilion costume is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Spins on the sweet spot.",
+      "alt": "Illustration of a figure skater in a spin on the ice",
+      "referenceSearch": [
+        "figure skating spin",
+        "layback spin"
+      ]
+    },
+    {
+      "title": "The jump",
+      "kind": "action",
+      "description": "An adult male figure skater in a plain costume rotating high in the air during a jump above an empty white rink. Vermilion costume is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Triples and quads.",
+      "alt": "Illustration of a figure skater rotating in a jump",
+      "referenceSearch": [
+        "figure skating jump",
+        "quad jump"
+      ]
+    },
+    {
+      "title": "Pairs lift",
+      "kind": "moment",
+      "description": "An adult pairs couple in plain costumes, the man gliding while holding the woman overhead in a lift on the ice. Vermilion costume is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Lifts in pair skating.",
+      "alt": "Illustration of a pairs couple performing an overhead lift",
+      "referenceSearch": [
+        "pair skating lift",
+        "overhead lift ice"
+      ]
+    },
+    {
+      "title": "The blade",
+      "kind": "detail",
+      "description": "Close view of a white figure skate boot and steel blade with jagged toe picks resting on scratched ice. Vermilion costume is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Toe picks launch the jumps.",
+      "alt": "Illustration of a figure skate blade with toe picks on the ice",
+      "referenceSearch": [
+        "figure skate blade toe pick",
+        "figure skate"
+      ]
+    }
+  ]
+}

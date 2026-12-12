@@ -1,0 +1,49 @@
+{
+  "slug": "road-cycling",
+  "scenes": [
+    {
+      "title": "Peloton",
+      "kind": "hero",
+      "description": "A large peloton of adult road cyclists in plain jerseys and helmets racing along a country road between fields, tightly bunched. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The peloton on the open road.",
+      "alt": "Illustration of a peloton of road cyclists racing through the countryside",
+      "referenceSearch": [
+        "peloton country road",
+        "road race bunch"
+      ]
+    },
+    {
+      "title": "The climb",
+      "kind": "action",
+      "description": "A lone adult road cyclist in a plain jersey standing on the pedals, attacking up a steep mountain hairpin road. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Climbs are where races split.",
+      "alt": "Illustration of a cyclist attacking on a mountain road",
+      "referenceSearch": [
+        "cyclist climbing mountain hairpin",
+        "road cycling attack climb"
+      ]
+    },
+    {
+      "title": "Time trial",
+      "kind": "moment",
+      "description": "An adult cyclist in a plain skinsuit and aero helmet crouched low on a time trial bike, riding alone on a flat road. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Racing alone against the clock.",
+      "alt": "Illustration of a time trial rider crouched on an aero bike",
+      "referenceSearch": [
+        "time trial cyclist aero",
+        "individual time trial"
+      ]
+    },
+    {
+      "title": "Cobbles",
+      "kind": "detail",
+      "description": "A small group of adult road cyclists in plain kit bouncing over a rough cobbled farm track, dust rising. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Cobbled sectors make races selective.",
+      "alt": "Illustration of cyclists riding over a cobbled road",
+      "referenceSearch": [
+        "paris roubaix cobbles",
+        "cyclists cobbled road"
+      ]
+    }
+  ]
+}

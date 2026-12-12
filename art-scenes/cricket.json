@@ -1,0 +1,49 @@
+{
+  "slug": "cricket",
+  "scenes": [
+    {
+      "title": "The shot",
+      "kind": "hero",
+      "description": "An adult batter in plain white clothing, pads and helmet driving the ball, with an adult wicket-keeper crouched behind three wooden stumps on a green field. Vermilion cap is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Bat against ball on a 22-yard pitch.",
+      "alt": "Illustration of a batter playing a shot as the wicket-keeper crouches behind the stumps",
+      "referenceSearch": [
+        "cricket batter drive",
+        "cricket batting wicket keeper"
+      ]
+    },
+    {
+      "title": "Fast bowler",
+      "kind": "action",
+      "description": "An adult fast bowler in plain whites at the moment of delivery, arm high, front foot landing on the crease. Vermilion cap is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Fast bowlers can top 145 km/h.",
+      "alt": "Illustration of a fast bowler delivering the ball",
+      "referenceSearch": [
+        "cricket fast bowler delivery",
+        "bowling action"
+      ]
+    },
+    {
+      "title": "Bowled",
+      "kind": "moment",
+      "description": "Wooden stumps scattered with bails flying in the air as a hard red ball hits them, an adult batter looking back. Vermilion cap is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Bowled: the ball breaks the wicket.",
+      "alt": "Illustration of bails flying off the stumps as a batter is bowled",
+      "referenceSearch": [
+        "cricket bowled stumps",
+        "bails flying"
+      ]
+    },
+    {
+      "title": "Bat and ball",
+      "kind": "detail",
+      "description": "A plain wooden cricket bat with no markings resting against three stumps on grass beside a red leather ball with a raised seam. Vermilion cap is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Leather ball, wooden bat.",
+      "alt": "Illustration of a cricket bat and red ball beside the stumps",
+      "referenceSearch": [
+        "cricket bat ball stumps",
+        "red cricket ball seam"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "para-snowboard",
+  "scenes": [
+    {
+      "title": "Banked turn",
+      "kind": "hero",
+      "description": "An adult Para snowboarder with a visible prosthetic leg leaning into a steep banked snow turn on a race course, spray of snow. Vermilion jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Riding the banked slalom.",
+      "alt": "Illustration of a Para snowboarder with a prosthetic leg riding a banked turn",
+      "referenceSearch": [
+        "para snowboard banked slalom",
+        "adaptive snowboard prosthetic"
+      ]
+    },
+    {
+      "title": "Snowboard cross",
+      "kind": "action",
+      "description": "Several adult Para snowboarders in plain bibs and helmets racing side by side over a roller on a snowboard cross course. Vermilion jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Racing on a shared course.",
+      "alt": "Illustration of Para snowboarders racing over a roller in snowboard cross",
+      "referenceSearch": [
+        "para snowboard cross race",
+        "snowboard cross heat"
+      ]
+    },
+    {
+      "title": "The start gate",
+      "kind": "moment",
+      "description": "An adult Para snowboarder crouched in a start gate at the top of a course, gripping the handles, ready to push off. Vermilion jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Ready at the start.",
+      "alt": "Illustration of a Para snowboarder crouched in a start gate",
+      "referenceSearch": [
+        "snowboard start gate",
+        "para snowboard start"
+      ]
+    },
+    {
+      "title": "Board and prosthesis",
+      "kind": "detail",
+      "description": "A plain snowboard lying on snow beside a sports prosthetic leg with a snowboard boot fitted to it. Vermilion jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Gear for the SB-LL1 class.",
+      "alt": "Illustration of a snowboard beside a prosthetic leg with a boot",
+      "referenceSearch": [
+        "prosthetic leg snowboard boot",
+        "adaptive snowboard gear"
+      ]
+    }
+  ]
+}

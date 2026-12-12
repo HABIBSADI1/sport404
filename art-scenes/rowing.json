@@ -1,0 +1,49 @@
+{
+  "slug": "rowing",
+  "scenes": [
+    {
+      "title": "The eight",
+      "kind": "hero",
+      "description": "A rowing eight of adult rowers in plain all-in-one suits racing on a calm lake, oars in the water together, a coxswain in the stern. Vermilion rowing suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The eight with a coxswain.",
+      "alt": "Illustration of a rowing eight racing on a calm lake",
+      "referenceSearch": [
+        "rowing eight race",
+        "olympic eight rowing"
+      ]
+    },
+    {
+      "title": "Single scull",
+      "kind": "action",
+      "description": "An adult sculler in a plain suit rowing a narrow single scull with two oars on a misty river at dawn. Vermilion rowing suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Sculling with two oars.",
+      "alt": "Illustration of a single sculler on a misty river",
+      "referenceSearch": [
+        "single scull rowing",
+        "sculler dawn river"
+      ]
+    },
+    {
+      "title": "The catch",
+      "kind": "detail",
+      "description": "Close view of a row of oar blades entering the water at the same moment beside a narrow racing boat, with small splashes. Vermilion rowing suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Blades going in together at the catch.",
+      "alt": "Illustration of oar blades entering the water together",
+      "referenceSearch": [
+        "rowing catch blades",
+        "oars entering water"
+      ]
+    },
+    {
+      "title": "Boathouse",
+      "kind": "moment",
+      "description": "Four adult rowers carrying an upturned racing boat on their shoulders out of a riverside boathouse towards a jetty. Vermilion rowing suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Crews carry their boats to the water.",
+      "alt": "Illustration of rowers carrying a boat out of a boathouse",
+      "referenceSearch": [
+        "rowers carrying boat",
+        "boathouse rowing"
+      ]
+    }
+  ]
+}

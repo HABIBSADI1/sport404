@@ -1,0 +1,49 @@
+{
+  "slug": "dressage",
+  "scenes": [
+    {
+      "title": "Extended trot",
+      "kind": "hero",
+      "description": "An adult dressage rider in a plain dark tailcoat and top hat on a bay horse at an extended trot across a sand arena with white boards. Vermilion saddle pad is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The extended trot.",
+      "alt": "Illustration of a dressage horse and rider at an extended trot in an arena",
+      "referenceSearch": [
+        "dressage extended trot",
+        "grand prix dressage"
+      ]
+    },
+    {
+      "title": "Piaffe",
+      "kind": "action",
+      "description": "A grey dressage horse performing piaffe, trotting on the spot with legs raised, ridden by an adult in plain formal dress. Vermilion saddle pad is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Piaffe, a trot almost on the spot.",
+      "alt": "Illustration of a dressage horse performing piaffe",
+      "referenceSearch": [
+        "dressage piaffe",
+        "horse piaffe"
+      ]
+    },
+    {
+      "title": "The salute",
+      "kind": "moment",
+      "description": "An adult dressage rider halting a dark horse square on the centre line of a sand arena and saluting with one hand lowered. Vermilion saddle pad is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Every test starts and ends with a salute.",
+      "alt": "Illustration of a dressage rider saluting at the halt",
+      "referenceSearch": [
+        "dressage salute halt",
+        "dressage centre line"
+      ]
+    },
+    {
+      "title": "Arena letter",
+      "kind": "detail",
+      "description": "A plain white marker board beside the white fence of a sand dressage arena, with a hoof-printed track in the sand and no writing. Vermilion saddle pad is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Markers show where movements begin.",
+      "alt": "Illustration of a marker board beside a dressage arena",
+      "referenceSearch": [
+        "dressage arena marker",
+        "dressage arena fence"
+      ]
+    }
+  ]
+}

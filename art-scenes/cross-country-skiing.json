@@ -1,0 +1,49 @@
+{
+  "slug": "cross-country-skiing",
+  "scenes": [
+    {
+      "title": "Forest trail",
+      "kind": "hero",
+      "description": "Several adult cross-country skiers in plain race suits striding along a groomed trail through a snowy pine forest. Vermilion race suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Endurance racing on skis.",
+      "alt": "Illustration of cross-country skiers racing along a groomed forest trail",
+      "referenceSearch": [
+        "cross country skiing race forest",
+        "nordic skiing trail"
+      ]
+    },
+    {
+      "title": "Skating",
+      "kind": "action",
+      "description": "An adult skate skier in a plain suit pushing off one ski at an angle on a wide groomed track, poles planted behind. Vermilion race suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Skate technique.",
+      "alt": "Illustration of a skier using the skating technique",
+      "referenceSearch": [
+        "skate skiing technique",
+        "freestyle cross country"
+      ]
+    },
+    {
+      "title": "Classic tracks",
+      "kind": "moment",
+      "description": "An adult skier in a plain suit doing the diagonal stride in two parallel grooves cut into fresh snow, low winter sun. Vermilion race suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The classic diagonal stride.",
+      "alt": "Illustration of a skier striding in classic tracks",
+      "referenceSearch": [
+        "classic cross country tracks",
+        "diagonal stride"
+      ]
+    },
+    {
+      "title": "Wax bench",
+      "kind": "detail",
+      "description": "A pair of narrow cross-country skis upside down on a waxing bench with a waxing iron and plain unlabelled wax blocks. Vermilion race suit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Waxing for grip and glide.",
+      "alt": "Illustration of cross-country skis being waxed on a bench",
+      "referenceSearch": [
+        "ski waxing bench",
+        "cross country ski wax"
+      ]
+    }
+  ]
+}

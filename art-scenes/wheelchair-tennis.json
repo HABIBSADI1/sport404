@@ -1,0 +1,49 @@
+{
+  "slug": "wheelchair-tennis",
+  "scenes": [
+    {
+      "title": "Forehand",
+      "kind": "hero",
+      "description": "An adult wheelchair tennis player in a plain shirt hitting a forehand from a sports wheelchair on a blue hard court, ball on the strings. Vermilion shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Same court, same net.",
+      "alt": "Illustration of a wheelchair tennis player hitting a forehand on a hard court",
+      "referenceSearch": [
+        "wheelchair tennis forehand",
+        "wheelchair tennis player"
+      ]
+    },
+    {
+      "title": "On the move",
+      "kind": "action",
+      "description": "An adult wheelchair tennis player pushing hard across the baseline with racket in hand, chasing a wide ball. Vermilion shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Racing to a wide ball.",
+      "alt": "Illustration of a wheelchair tennis player pushing across the baseline",
+      "referenceSearch": [
+        "wheelchair tennis movement",
+        "wheelchair tennis rally"
+      ]
+    },
+    {
+      "title": "Two bounces",
+      "kind": "moment",
+      "description": "A tennis ball bouncing for a second time just outside the sideline as a wheelchair player reaches for it, motion lines show both bounces. Vermilion shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The ball may bounce twice.",
+      "alt": "Illustration of a tennis ball bouncing twice near a wheelchair player",
+      "referenceSearch": [
+        "wheelchair tennis bounce",
+        "tennis ball bounce court"
+      ]
+    },
+    {
+      "title": "Taped grip",
+      "kind": "detail",
+      "description": "Close-up of an adult hand with a tennis racket taped to it with white sports tape, resting on a wheelchair push rim. Vermilion shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Tape for a secure grip.",
+      "alt": "Illustration of a tennis racket taped to a player's hand",
+      "referenceSearch": [
+        "quad tennis taped racket",
+        "tennis grip tape hand"
+      ]
+    }
+  ]
+}

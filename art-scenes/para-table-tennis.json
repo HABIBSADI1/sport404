@@ -1,0 +1,49 @@
+{
+  "slug": "para-table-tennis",
+  "scenes": [
+    {
+      "title": "Wheelchair backhand",
+      "kind": "hero",
+      "description": "An adult wheelchair table tennis player in a plain shirt hitting a backhand over the net at a blue table, ball in flight. Vermilion shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Table tennis from a wheelchair.",
+      "alt": "Illustration of a wheelchair table tennis player hitting a backhand at the table",
+      "referenceSearch": [
+        "wheelchair table tennis backhand",
+        "para table tennis"
+      ]
+    },
+    {
+      "title": "Standing rally",
+      "kind": "action",
+      "description": "An adult standing Para table tennis player with a prosthetic leg lunging for a forehand at the table. Vermilion shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Standing classes in play.",
+      "alt": "Illustration of a standing Para table tennis player hitting a forehand",
+      "referenceSearch": [
+        "standing para table tennis",
+        "table tennis forehand"
+      ]
+    },
+    {
+      "title": "The serve",
+      "kind": "moment",
+      "description": "An adult wheelchair player tossing the ball up to serve at the end of a table tennis table, opponent in a wheelchair waiting. Vermilion shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Serving to a seated receiver.",
+      "alt": "Illustration of a wheelchair table tennis player serving",
+      "referenceSearch": [
+        "wheelchair table tennis serve",
+        "para table tennis serve"
+      ]
+    },
+    {
+      "title": "Bat and ball",
+      "kind": "detail",
+      "description": "A table tennis bat with red rubber and a white ball resting on the edge of a blue table beside the net post. Vermilion shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Same table, same ball.",
+      "alt": "Illustration of a table tennis bat and ball on the table edge",
+      "referenceSearch": [
+        "table tennis bat ball",
+        "ping pong paddle table"
+      ]
+    }
+  ]
+}

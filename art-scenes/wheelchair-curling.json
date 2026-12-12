@@ -1,0 +1,49 @@
+{
+  "slug": "wheelchair-curling",
+  "scenes": [
+    {
+      "title": "Delivery stick",
+      "kind": "hero",
+      "description": "An adult curler in a plain team jacket seated in a wheelchair on the ice, pushing a granite stone forward with a long delivery stick. Vermilion team jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Delivering with the stick.",
+      "alt": "Illustration of a wheelchair curler pushing a stone with a delivery stick",
+      "referenceSearch": [
+        "wheelchair curling delivery stick",
+        "wheelchair curler"
+      ]
+    },
+    {
+      "title": "Hand delivery",
+      "kind": "action",
+      "description": "An adult wheelchair curler leaning over the side of the chair to release a granite stone by hand on the ice, teammate holding the chair steady from behind. Vermilion team jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Leaning out to release.",
+      "alt": "Illustration of a wheelchair curler releasing a stone by hand",
+      "referenceSearch": [
+        "wheelchair curling hand delivery",
+        "curling stone release"
+      ]
+    },
+    {
+      "title": "In the house",
+      "kind": "moment",
+      "description": "Several red and yellow granite curling stones resting in the rings of the house at the end of the sheet, one stone touching the centre. Vermilion team jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Closest to the centre scores.",
+      "alt": "Illustration of curling stones resting in the house",
+      "referenceSearch": [
+        "curling stones house",
+        "curling rings"
+      ]
+    },
+    {
+      "title": "The stone",
+      "kind": "detail",
+      "description": "A single polished granite curling stone with a plain handle sitting on pebbled ice, the end of a delivery stick bracket fitted over the handle. Vermilion team jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Granite stone and stick bracket.",
+      "alt": "Illustration of a delivery stick bracket fitted over a curling stone handle",
+      "referenceSearch": [
+        "curling stone handle",
+        "delivery stick head"
+      ]
+    }
+  ]
+}

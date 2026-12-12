@@ -1,0 +1,49 @@
+{
+  "slug": "softball",
+  "scenes": [
+    {
+      "title": "Windmill",
+      "kind": "hero",
+      "description": "An adult fastpitch softball pitcher in a plain uniform mid windmill delivery, arm circling, in a dirt pitcher's circle. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Underhand, at speed.",
+      "alt": "Illustration of a fastpitch softball pitcher in the windmill delivery",
+      "referenceSearch": [
+        "softball windmill pitch",
+        "fastpitch pitcher"
+      ]
+    },
+    {
+      "title": "Slap hit",
+      "kind": "action",
+      "description": "An adult left-handed softball batter in a plain uniform and helmet running forward through a short slap swing at home plate. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Slap hitters run as they swing.",
+      "alt": "Illustration of a softball batter making a slap hit",
+      "referenceSearch": [
+        "softball slap hitter",
+        "slap bunt"
+      ]
+    },
+    {
+      "title": "Diving catch",
+      "kind": "moment",
+      "description": "An adult softball outfielder in a plain uniform diving full length on grass to catch a yellow ball in her glove. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "A catch on the run.",
+      "alt": "Illustration of a softball outfielder diving to make a catch",
+      "referenceSearch": [
+        "softball diving catch",
+        "outfield catch softball"
+      ]
+    },
+    {
+      "title": "Ball and glove",
+      "kind": "detail",
+      "description": "A bright yellow softball with red stitching resting in a plain leather glove on infield dirt beside an aluminium bat with no markings. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "A bigger ball than baseball.",
+      "alt": "Illustration of a yellow softball in a glove beside a bat",
+      "referenceSearch": [
+        "softball glove ball",
+        "yellow softball"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "show-jumping",
+  "scenes": [
+    {
+      "title": "Over the oxer",
+      "kind": "hero",
+      "description": "An adult show jumper in a plain dark jacket and helmet on a bay horse clearing a wide coloured pole fence in a sand arena. Vermilion jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Clear the poles, beat the clock.",
+      "alt": "Illustration of a show jumper clearing a coloured fence in an arena",
+      "referenceSearch": [
+        "show jumping oxer",
+        "grand prix show jumping"
+      ]
+    },
+    {
+      "title": "Pole down",
+      "kind": "action",
+      "description": "A horse clipping a top pole so it falls from the cups of a fence while the adult rider looks ahead, sand arena. Vermilion jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Each knock-down costs four faults.",
+      "alt": "Illustration of a horse knocking a pole from a show jump",
+      "referenceSearch": [
+        "show jumping knockdown",
+        "rail down"
+      ]
+    },
+    {
+      "title": "Course walk",
+      "kind": "moment",
+      "description": "Several adult riders in plain jackets walking on foot between coloured fences in an empty arena, counting strides. Vermilion jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Riders walk the course to plan strides.",
+      "alt": "Illustration of riders walking a show jumping course on foot",
+      "referenceSearch": [
+        "show jumping course walk",
+        "riders walking course"
+      ]
+    },
+    {
+      "title": "Fence detail",
+      "kind": "detail",
+      "description": "Close view of striped poles resting in metal cups on wooden wing stands, with plain flower boxes below, no writing. Vermilion jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Poles fall when hit.",
+      "alt": "Illustration of striped poles resting on a show jumping fence",
+      "referenceSearch": [
+        "show jumping poles cups",
+        "show jump wing"
+      ]
+    }
+  ]
+}

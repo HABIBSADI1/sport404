@@ -1,0 +1,49 @@
+{
+  "slug": "snowboarding",
+  "scenes": [
+    {
+      "title": "Halfpipe air",
+      "kind": "hero",
+      "description": "An adult snowboarder in a plain jacket and helmet grabbing the board high above the lip of a snowy halfpipe wall, blue sky. Vermilion jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Tricks in the halfpipe.",
+      "alt": "Illustration of a snowboarder grabbing the board above a halfpipe wall",
+      "referenceSearch": [
+        "snowboard halfpipe grab",
+        "halfpipe snowboarding"
+      ]
+    },
+    {
+      "title": "Carving",
+      "kind": "action",
+      "description": "An adult snowboarder in a plain jacket laying a deep heelside carve on a groomed slope, body low to the snow. Vermilion jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Turning on the edge.",
+      "alt": "Illustration of a snowboarder carving a deep turn on a groomed slope",
+      "referenceSearch": [
+        "snowboard carve heelside",
+        "snowboarder carving"
+      ]
+    },
+    {
+      "title": "Snowboard cross",
+      "kind": "moment",
+      "description": "Four adult snowboarders in plain bibs and helmets racing side by side over a jump on a snowboard cross course. Vermilion jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Racing four at a time.",
+      "alt": "Illustration of snowboard cross riders racing over a jump",
+      "referenceSearch": [
+        "snowboard cross race",
+        "boardercross"
+      ]
+    },
+    {
+      "title": "Board and bindings",
+      "kind": "detail",
+      "description": "A plain snowboard with no graphics and two black bindings lying on fresh snow beside a pair of gloves with wrist guards. Vermilion jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Two feet, one board.",
+      "alt": "Illustration of a snowboard with bindings lying in the snow",
+      "referenceSearch": [
+        "snowboard bindings snow",
+        "snowboard on snow"
+      ]
+    }
+  ]
+}

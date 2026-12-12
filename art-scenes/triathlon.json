@@ -1,0 +1,49 @@
+{
+  "slug": "triathlon",
+  "scenes": [
+    {
+      "title": "Swim exit",
+      "kind": "hero",
+      "description": "Adult triathletes in plain trisuits and swim caps running out of the sea onto a beach towards a transition area, goggles pushed up. Vermilion trisuit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The swim leg in open water.",
+      "alt": "Illustration of triathletes running out of the sea towards transition",
+      "referenceSearch": [
+        "triathlon swim exit beach",
+        "triathletes running out of water"
+      ]
+    },
+    {
+      "title": "On the bike",
+      "kind": "action",
+      "description": "An adult triathlete in a plain trisuit and helmet riding a road bike along a coastal road, low on the handlebars. Vermilion trisuit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The 40 km bike leg.",
+      "alt": "Illustration of a triathlete riding a road bike along the coast",
+      "referenceSearch": [
+        "triathlon bike leg",
+        "triathlete cycling"
+      ]
+    },
+    {
+      "title": "Transition",
+      "kind": "moment",
+      "description": "An adult triathlete in a transition area racking a bike and pulling on running shoes, rows of bikes on racks behind. Vermilion trisuit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The changeover counts towards the time.",
+      "alt": "Illustration of a triathlete changing shoes in the transition area",
+      "referenceSearch": [
+        "triathlon transition area",
+        "triathlete changing shoes"
+      ]
+    },
+    {
+      "title": "The run",
+      "kind": "detail",
+      "description": "An adult triathlete in a plain trisuit running along a city waterfront road towards a plain finish arch, other runners behind. Vermilion trisuit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "The 10 km run decides the race.",
+      "alt": "Illustration of a triathlete running the final leg",
+      "referenceSearch": [
+        "triathlon run leg",
+        "triathlete running finish"
+      ]
+    }
+  ]
+}

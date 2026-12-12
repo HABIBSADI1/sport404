@@ -1,0 +1,49 @@
+{
+  "slug": "flag-football",
+  "scenes": [
+    {
+      "title": "The deflag",
+      "kind": "hero",
+      "description": "An adult defender in a plain T-shirt reaching to pull a cloth flag from the belt of an adult ball carrier running with an American football on a grass field. Vermilion bib is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Pull the flag, end the play.",
+      "alt": "Illustration of a flag football defender pulling the flag from a running ball carrier",
+      "referenceSearch": [
+        "flag football deflag",
+        "flag pull"
+      ]
+    },
+    {
+      "title": "The pass",
+      "kind": "action",
+      "description": "An adult quarterback in a plain shirt and flag belt throwing a spiral pass downfield on a grass pitch, a receiver running in the distance. Vermilion bib is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Passing drives the game.",
+      "alt": "Illustration of a flag football quarterback throwing a pass",
+      "referenceSearch": [
+        "flag football quarterback pass",
+        "flag football throw"
+      ]
+    },
+    {
+      "title": "Touchdown",
+      "kind": "moment",
+      "description": "An adult receiver in a plain shirt and flag belt catching the ball in a painted end zone, flags still on the belt. Vermilion bib is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Score in the end zone.",
+      "alt": "Illustration of a flag football receiver catching the ball in the end zone",
+      "referenceSearch": [
+        "flag football touchdown catch",
+        "end zone catch"
+      ]
+    },
+    {
+      "title": "Flag belt",
+      "kind": "detail",
+      "description": "A plain flag belt with two cloth flags lying on green grass beside an American football with no markings. Vermilion bib is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. Adults only.",
+      "famousFor": "Every player wears a flag belt.",
+      "alt": "Illustration of a flag belt beside a football on grass",
+      "referenceSearch": [
+        "flag football belt flags",
+        "flag belt"
+      ]
+    }
+  ]
+}
