@@ -4,34 +4,46 @@
     {
       "title": "Carrying the bale between pubs",
       "kind": "hero",
-      "description": "Wide Pennine village street in West Yorkshire with stone cottages and a hill behind. Pairs of runners in fancy dress, among them Pip and Dot as a pair of pirates, run carrying a big bale of straw between them, with a crowd cheering from the roadside. A pub sign shows only a barrel symbol. Vermilion bale string and Pip's beanie are the key colour.",
+      "description": "Wide Pennine village lane in West Yorkshire with stone cottages and a green hill behind. Pairs of adult runners in fancy dress carry big bales of straw between them uphill, adult spectators cheering along stone walls. Vermilion costumes are the key colour.",
       "famousFor": "Fancy-dress pairs carrying a straw bale through a hilly village between pubs is the heart of this charity race.",
-      "alt": "Cartoon pairs in fancy dress carry a bale of straw through a hilly village street while crowds cheer.",
-      "referenceSearch": ["Oxenhope Straw Race", "Oxenhope village"]
+      "alt": "Costumed pairs carrying straw bales up a stone-walled Pennine lane as people cheer",
+      "referenceSearch": [
+        "Oxenhope Straw Race",
+        "Oxenhope village"
+      ]
     },
     {
       "title": "Heave the bale",
       "kind": "action",
-      "description": "Close view of Bram and Moss in matching costumes, each gripping one end of a huge straw bale, leaning into a steep street uphill, straw bits flying. A sweating dot-face expression and a cheering child at the roadside. Vermilion bale string is the key colour.",
+      "description": "Close view of two adult runners in matching pirate costumes, each gripping one end of a big straw bale, leaning into a steep lane, straw bits flying. Vermilion bale string is the key colour.",
       "famousFor": "Hauling a heavy bale up a hill is the physical challenge in the middle of the fun.",
-      "alt": "Two cartoon runners in costume haul a huge straw bale between them up a hill street.",
-      "referenceSearch": ["straw bale carrying race", "Oxenhope race"]
+      "alt": "Two runners dressed as pirates hauling a straw bale up a steep slope",
+      "referenceSearch": [
+        "straw bale carrying race",
+        "Oxenhope race"
+      ]
     },
     {
       "title": "A pint at every stop",
       "kind": "moment",
-      "description": "Outside a stone pub, two costumed runners set down their bale and gulp from big glasses while friends hand them more and cheering spectators gather. A pub sign with a barrel symbol, bunting, and a sponsor collection tin shown as a plain bucket. Vermilion bucket is the key colour.",
+      "description": "Outside a stone village pub with a plain hanging sign showing only a barrel symbol: a straw bale resting on the cobbles beside a bench with a few pint glasses of ale, bunting overhead. No people. Vermilion bunting is the key colour.",
       "famousFor": "Stopping at each pub for a drink is the tradition that started with a bet in 1976.",
-      "alt": "Costumed cartoon runners drink outside a stone pub with a bale at their feet while crowds cheer.",
-      "referenceSearch": ["Oxenhope Straw Race pub", "West Yorkshire village fancy dress race"]
+      "alt": "Straw bale and pints of ale on a bench outside a stone village pub with bunting",
+      "referenceSearch": [
+        "Oxenhope Straw Race pub",
+        "West Yorkshire village fancy dress race"
+      ]
     },
     {
       "title": "Bale and costume kit",
       "kind": "detail",
-      "description": "A tidy still life on empty paper: a big straw bale with vermilion string, a pirate hat, a feather boa, a pair of sturdy shoes and a charity collection bucket. No people, no text, small arrows. Vermilion string and bucket are the key colour.",
+      "description": "A tidy still life on empty paper: a big straw bale with vermilion string, a pirate hat, a feather boa, sturdy shoes and work gloves. No people, no text, small arrows. Vermilion string is the key colour.",
       "famousFor": "A heavy straw bale and a silly costume are all you need.",
-      "alt": "Neat illustration of a straw bale, a pirate hat, a feather boa, shoes and a collection bucket.",
-      "referenceSearch": ["straw bale", "fancy dress pirate hat"]
+      "alt": "Straw bale, pirate hat, feather boa, sturdy shoes and work gloves laid out",
+      "referenceSearch": [
+        "straw bale",
+        "fancy dress pirate hat"
+      ]
     }
   ]
 }

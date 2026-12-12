@@ -4,34 +4,46 @@
     {
       "title": "Arena showdown",
       "kind": "hero",
-      "description": "Wide indoor pitch with a goal at each end: two teams of four in glowing light-up jerseys, one carrying a huge round ball and sprinting to the goal while a defender lunges with a stubby stun-gun handset shown as a rounded wand with tiny zigzag symbols. Spectators in silhouette behind barriers. Vermilion ball is the key colour.",
+      "description": "Wide indoor arena pitch with a goal at each end and bright floodlights: adult players in glowing light-up jerseys running, one carrying a huge round ball towards the goal. Every player has empty open hands except the ball carrier; nobody holds any object, device, wand or weapon. Vermilion ball is the key colour.",
       "famousFor": "A runner with a huge ball and defenders holding hand-held zappers made this sport a media curiosity.",
-      "alt": "Cartoon teams in light-up jerseys race for goal with a huge ball while a defender lunges with a hand-held wand.",
-      "referenceSearch": ["Ultimate Tazer Ball", "indoor soccer arena"]
+      "alt": "Players in light-up jerseys on an indoor pitch as one carries a big red ball",
+      "referenceSearch": [
+        "Ultimate Tazer Ball",
+        "indoor soccer arena"
+      ]
     },
     {
       "title": "Carrying the big ball",
       "kind": "action",
-      "description": "Close view: Dot hugs a ball nearly as big as herself, bent forward and running full speed, while a defender reaches with a wand and a small lightning-bolt symbol floats at its tip. Her ponytail streams back. Speed lines and the floor's goal line sketched. Vermilion ball is the key colour.",
+      "description": "Close view of an adult player in a light-up jersey hugging a huge round ball and running at full speed, speed lines behind, arena lights. No weapons or devices. Vermilion ball is the key colour.",
       "famousFor": "Only the carrier can be stunned outside the shock zone, so the carrier runs for the goal.",
-      "alt": "A cartoon player runs with a very large ball while a defender reaches with a wand showing a small lightning symbol.",
-      "referenceSearch": ["tazer ball", "medicine ball run"]
+      "alt": "Player in a glowing jersey sprinting with a huge red ball as two opponents chase",
+      "referenceSearch": [
+        "tazer ball",
+        "medicine ball run"
+      ]
     },
     {
       "title": "The shock zone",
       "kind": "moment",
-      "description": "A goal mouth with a marked half-circle on the floor and a lightning-bolt symbol painted inside it. Pip drops the ball into the goal with both hands while Bram dashes towards him, everyone grinning, a floodlight glow shown as a few halftone dots. Crowd silhouettes behind a barrier.",
+      "description": "An empty goal mouth on an indoor pitch with a marked half-circle zone on the floor, a huge round ball resting in the net, floodlight glow. No people. Vermilion ball is the key colour.",
       "famousFor": "The zone in front of the goal, where anyone can be stunned, is what defines the scoring contest.",
-      "alt": "A cartoon player drops a huge ball into a goal inside a painted zone while a defender races in.",
-      "referenceSearch": ["indoor soccer goal", "ultimate tazer ball Bangkok"]
+      "alt": "Empty indoor goal with a big red ball resting in the net under floodlights",
+      "referenceSearch": [
+        "indoor soccer goal",
+        "ultimate tazer ball Bangkok"
+      ]
     },
     {
       "title": "Wand, ball and jersey",
       "kind": "detail",
-      "description": "Still life on empty paper: a stubby rounded handheld zapper wand with a lightning-bolt symbol, a huge round ball, a light-up jersey, a helmet and a small goal flag. Neat, arrows only. Vermilion ball is the key colour.",
+      "description": "A tidy still life on empty paper: a huge round ball, a light-up jersey, a helmet and a whistle. No weapons, no devices, no text, small arrows. Vermilion ball is the key colour.",
       "famousFor": "The oversized ball and hand-held wands are the kit the sport is remembered for.",
-      "alt": "A tidy illustration of a handheld wand, a huge ball, a light-up jersey and a helmet on plain paper.",
-      "referenceSearch": ["medicine ball", "sports jersey"]
+      "alt": "Big red ball, light-up jersey, helmet and whistle laid out as a kit guide",
+      "referenceSearch": [
+        "medicine ball",
+        "sports jersey"
+      ]
     }
   ]
 }

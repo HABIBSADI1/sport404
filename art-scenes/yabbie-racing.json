@@ -4,34 +4,46 @@
     {
       "title": "Races in the main street",
       "kind": "hero",
-      "description": "Wide outback street scene: a painted ring on a gravel road with a crowd of spectators in hats on tin-roof verandas and old trucks, small yabbies in the middle of the ring crawling outward, a caller Bram with a megaphone and Pip with a clipboard. Red dust, a long road. Vermilion ring lines.",
+      "description": "Wide outback town street at dusk: a large painted ring on gravel outside an old pub with a tin-roof veranda, adult spectators in hats watching from grandstands, small healthy yabbies crawling outward from the centre. Vermilion ring line is the key colour.",
       "famousFor": "Yabbies crawling out of a painted ring in an outback street is the quirky picture of the race.",
-      "alt": "Cartoon spectators in hats watch small crayfish crawl across a painted ring on an outback street.",
-      "referenceSearch": ["Windorah yabby races", "Birdsville yabby race"]
+      "alt": "Yabbies crawling out of a painted ring on gravel as an outback crowd watches",
+      "referenceSearch": [
+        "Windorah yabby races",
+        "Birdsville yabby race"
+      ]
     },
     {
       "title": "Release from the middle",
       "kind": "action",
-      "description": "Close view of Dot lifting a bucket from the centre of the ring, with small numbered yabbies tipped out and scuttling towards the edge, a few spectators crouched around, hats and boots. Calm, healthy yabbies. Vermilion ring line.",
+      "description": "Close view of small healthy yabbies scuttling across gravel towards a painted vermilion line, an adult's boots at the edge of frame. Calm, healthy animals.",
       "famousFor": "The release from the middle of the ring starts the whole race.",
-      "alt": "A cartoon girl lifts a bucket to release small crayfish in a ring while a crowd leans in.",
-      "referenceSearch": ["yabby race", "yabby racing Australia"]
+      "alt": "Yabbies scuttling across gravel towards a painted red finish line",
+      "referenceSearch": [
+        "yabby race",
+        "yabby racing Australia"
+      ]
     },
     {
       "title": "The winner crosses the line",
       "kind": "moment",
-      "description": "One yabby crosses the outer line first, while the crowd cheers, Moss points with a flag, Pip holds up a fist. Outback dust, a racecourse and a long road. Vermilion line and flag.",
+      "description": "An outback creek at sunset with a few yabbies in the shallow water among reeds and a bucket on the bank, gum trees and red earth. No people. Vermilion bucket is the key colour.",
       "famousFor": "The crowd erupting when a yabby crosses the line first is the whole excitement.",
-      "alt": "A cartoon crowd cheers as one small crayfish crosses a painted line first in a ring.",
-      "referenceSearch": ["Windorah yabby race winner", "outback pub races"]
+      "alt": "Yabbies in a shallow outback creek at sunset beside a red bucket",
+      "referenceSearch": [
+        "Windorah yabby race winner",
+        "outback pub races"
+      ]
     },
     {
       "title": "Yabbies and programme",
       "kind": "detail",
-      "description": "Still life on empty paper: a bucket with a few yabbies, a painted ring plan, a race programme shown as a plain folded sheet with arrows, a hat, a pen and a trophy. Calm, healthy yabbies. Vermilion bucket is the key colour.",
+      "description": "A tidy still life on empty paper: a bucket of water with a few yabbies, a plain folded sheet, a wide-brimmed hat and a small trophy. No text, small arrows. Calm, healthy yabbies. Vermilion bucket is the key colour.",
       "famousFor": "The bucket of yabbies and the programme are the iconic props.",
-      "alt": "A tidy illustration of a bucket with crayfish, a programme sheet, a hat and a trophy on plain paper.",
-      "referenceSearch": ["yabby crayfish", "outback hat"]
+      "alt": "Bucket of yabbies, folded programme, bush hat and small trophy laid out",
+      "referenceSearch": [
+        "yabby crayfish",
+        "outback hat"
+      ]
     }
   ]
 }

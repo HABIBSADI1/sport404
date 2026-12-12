@@ -1,19 +1,17 @@
 [
   {
-    "slug": "sheep-counting",
-    "words": 1436,
+    "slug": "yabbie-racing",
+    "words": 1568,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 15,
+    "adverbs": 8,
     "whStart": 0,
-    "passive": 7,
-    "burst": 0.5408678320032598,
+    "passive": 2,
+    "burst": 0.5346979385881214,
     "dupSentences": 0,
-    "score": 5.323999413575722,
-    "flags": [
-      "adverbs 10/1k"
-    ]
+    "score": 2.182607982952217,
+    "flags": []
   }
 ]

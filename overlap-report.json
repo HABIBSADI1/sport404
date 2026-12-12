@@ -1,12 +1,12 @@
 [
   {
-    "slug": "sheep-counting",
-    "words": 1380,
-    "sourcesOk": 3,
-    "sourcesTotal": 3,
-    "ratio8": 0.0065549890750182084,
-    "longestRun": 11,
-    "sample": "up to 60 000 sheep a day at the auction yards",
-    "flag": false
+    "slug": "straw-race",
+    "words": 1447,
+    "sourcesOk": 4,
+    "sourcesTotal": 4,
+    "ratio8": 0.005555555555555556,
+    "longestRun": 14,
+    "sample": "half a century of a tiny pennine village raising serious money for the people",
+    "flag": true
   }
 ]

@@ -4,34 +4,46 @@
     {
       "title": "Sheep sprint on the farm track",
       "kind": "hero",
-      "description": "Wide sunny farm field with a short fenced track, low hurdles, bunting of plain triangles and hay-bale seating. Five fluffy sheep trot along in lanes, some with tiny knitted jockeys on their backs, while Pip, Dot, Bram and Moss cheer from the rail. A red barn behind. Vermilion jockey jackets and bunting are the key colour.",
+      "description": "Wide sunny farm field with a short fenced track, low hurdles, plain triangle bunting and hay-bale seating. Five fluffy healthy sheep trot along in lanes, some with tiny knitted jockeys on their backs, while adult spectators cheer from behind the fence. Vermilion knitted jockeys are the key colour.",
       "famousFor": "A lane of sheep with tiny knitted jockeys bounding towards a bucket of food is the joyful image of country sheep racing.",
-      "alt": "Cartoon sheep with tiny jockeys trot along a short fenced track while onlookers cheer.",
-      "referenceSearch": ["sheep racing", "Booligal sheep races"]
+      "alt": "Sheep with knitted toy jockeys racing in lanes past low hurdles as a crowd cheers",
+      "referenceSearch": [
+        "sheep racing",
+        "Booligal sheep races"
+      ]
     },
     {
       "title": "Over the low jump",
       "kind": "action",
-      "description": "Close view of one fluffy sheep hopping over a low hurdle, ears flapping, a tiny vermilion knitted jockey bouncing on its back, and Pip in his vermilion beanie running alongside holding a feed bucket. Straw and dust puffs. Calm and happy.",
+      "description": "Close view of one fluffy healthy sheep hopping over a low hurdle, a tiny vermilion knitted jockey toy on its back, straw and dust puffs. Calm and happy animal.",
       "famousFor": "A sheep hopping a low jump with a tiny jockey aboard is the most photographed moment of these races.",
-      "alt": "A cartoon sheep with a tiny jockey hops over a low hurdle as a boy runs alongside.",
-      "referenceSearch": ["sheep race jump jockey", "Sheep Grand National"]
+      "alt": "Sheep with a knitted toy jockey leaping a red and white hurdle on a straw track",
+      "referenceSearch": [
+        "sheep race jump jockey",
+        "Sheep Grand National"
+      ]
     },
     {
       "title": "Feed bucket finish",
       "kind": "moment",
-      "description": "The finish line at the end of the track: a row of sheep crowding around a bucket of feed, one winner with a rosette, Dot holding a ribbon, Bram with a megaphone cone and children watching on hay bales. Vermilion rosette is the key colour.",
+      "description": "The finish of a country sheep race: a few calm sheep crowding around a feed bucket at the end of the track, one wearing a rosette, adult spectators on hay bales behind. Vermilion rosette is the key colour.",
       "famousFor": "The scramble towards the feed bucket decides the race and delights the crowd.",
-      "alt": "Cartoon sheep crowd around a feed bucket at a finish line while children cheer.",
-      "referenceSearch": ["sheep race finish", "Booligal New South Wales"]
+      "alt": "Sheep gathered round a feed bucket at the finish, one wearing a red rosette",
+      "referenceSearch": [
+        "sheep race finish",
+        "Booligal New South Wales"
+      ]
     },
     {
       "title": "Jockey kit",
       "kind": "detail",
-      "description": "A tidy still life on empty paper: three tiny knitted jockey figures, a low hurdle, a feed bucket, a rosette ribbon and a starter flag. No people, no animals, no text, small arrows. Vermilion jockey jackets are the key colour.",
+      "description": "A tidy still life on empty paper: three tiny knitted jockey figures, a low hurdle, a feed bucket and a rosette without text. No people, no animals, no text, small arrows. Vermilion jockey jackets are the key colour.",
       "famousFor": "Tiny knitted jockeys and a feed bucket are the quirky kit of a sheep race.",
-      "alt": "Neat illustration of knitted jockeys, a low hurdle, a feed bucket and a rosette.",
-      "referenceSearch": ["knitted jockey toy", "feed bucket"]
+      "alt": "Three knitted jockey toys, a low hurdle, a feed bucket and a red rosette laid out",
+      "referenceSearch": [
+        "knitted jockey toy",
+        "feed bucket"
+      ]
     }
   ]
 }
