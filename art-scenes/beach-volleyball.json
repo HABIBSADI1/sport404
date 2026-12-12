@@ -1,0 +1,49 @@
+{
+  "slug": "beach-volleyball",
+  "scenes": [
+    {
+      "title": "The dive",
+      "kind": "hero",
+      "description": "An adult beach volleyball player in plain vermilion sportswear diving full length in golden sand to save the ball, partner watching, net and blue sea behind. Vermilion sportswear is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "Diving saves in the sand are the defining image of beach volleyball.",
+      "alt": "Illustration of a beach volleyball player diving in the sand to save the ball",
+      "referenceSearch": [
+        "beach volleyball dive",
+        "beach volleyball dig sand"
+      ]
+    },
+    {
+      "title": "Block at the net",
+      "kind": "action",
+      "description": "An adult beach volleyball player jumping to spike over the net while an opponent jumps to block, sand flying, sunny beach. Vermilion top is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "The attack against a single blocker is the key duel of the game.",
+      "alt": "Illustration of a beach volleyball player spiking over the net past a blocker",
+      "referenceSearch": [
+        "beach volleyball spike block",
+        "beach volleyball net"
+      ]
+    },
+    {
+      "title": "Ball on the sand",
+      "kind": "moment",
+      "description": "Close view of a plain white and yellow volleyball resting on smooth sand beside a boundary rope, net post blurred behind. Vermilion boundary rope is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "The ball landing on the sand is how every rally ends.",
+      "alt": "Illustration of a volleyball resting on the sand beside the boundary rope",
+      "referenceSearch": [
+        "beach volleyball ball sand",
+        "beach volleyball court line"
+      ]
+    },
+    {
+      "title": "Courts at sunset",
+      "kind": "detail",
+      "description": "Several public beach volleyball courts on a wide beach at sunset, adult friends playing casual games, palm trees behind. Vermilion sky is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "Public beach courts are where the sport began and where most people play.",
+      "alt": "Illustration of adults playing on public beach volleyball courts at sunset",
+      "referenceSearch": [
+        "public beach volleyball courts",
+        "santa monica beach volleyball"
+      ]
+    }
+  ]
+}

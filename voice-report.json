@@ -1,17 +1,17 @@
 [
   {
-    "slug": "volleyball",
-    "words": 1510,
+    "slug": "handball",
+    "words": 1459,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 6,
+    "adverbs": 13,
     "whStart": 0,
-    "passive": 5,
-    "burst": 0.6319606307997788,
+    "passive": 9,
+    "burst": 0.5226920349531203,
     "dupSentences": 0,
-    "score": 2.314602321159268,
+    "score": 4.734776707118763,
     "flags": []
   }
 ]

@@ -1,0 +1,49 @@
+{
+  "slug": "handball",
+  "scenes": [
+    {
+      "title": "The jump shot",
+      "kind": "hero",
+      "description": "An adult handball player in plain vermilion kit leaping over the goal area line to throw the ball at goal while a goalkeeper in plain navy spreads arms and legs, indoor court. Vermilion kit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "The flying jump shot over the goal area is handball's signature move.",
+      "alt": "Illustration of a handball player leaping over the goal area to shoot past the goalkeeper",
+      "referenceSearch": [
+        "handball jump shot",
+        "handball goalkeeper save"
+      ]
+    },
+    {
+      "title": "Breaking through",
+      "kind": "action",
+      "description": "An adult handball player dribbling the ball past two defenders in plain kits on an indoor court. Vermilion kit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "Attackers driving at a defensive wall is constant in handball.",
+      "alt": "Illustration of a handball player dribbling past two defenders",
+      "referenceSearch": [
+        "handball attack defence",
+        "handball dribble"
+      ]
+    },
+    {
+      "title": "The save",
+      "kind": "moment",
+      "description": "An adult handball goalkeeper stretching a leg and arm to block a shot in front of a plain goal with a white net, indoor court. Vermilion jersey is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "Goalkeepers facing dozens of shots make spectacular saves.",
+      "alt": "Illustration of a handball goalkeeper stretching to save a shot",
+      "referenceSearch": [
+        "handball goalkeeper",
+        "handball save"
+      ]
+    },
+    {
+      "title": "Team huddle",
+      "kind": "detail",
+      "description": "Seven adult handball players in plain matching kit huddling with arms around shoulders on an indoor court before a match. Vermilion kit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "Teams gather before every match and after every goal.",
+      "alt": "Illustration of a handball team huddling before a match",
+      "referenceSearch": [
+        "handball team huddle",
+        "handball celebration"
+      ]
+    }
+  ]
+}

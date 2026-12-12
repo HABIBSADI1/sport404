@@ -1,0 +1,49 @@
+{
+  "slug": "field-hockey",
+  "scenes": [
+    {
+      "title": "Charge to goal",
+      "kind": "hero",
+      "description": "Adult field hockey players in plain vermilion and plain navy kits chasing a small white ball across blue artificial turf towards a goal with a white net, goalkeeper in full padded kit waiting. Vermilion kits are the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "Players racing the ball into the shooting circle is the classic hockey picture.",
+      "alt": "Illustration of hockey players chasing the ball across blue turf towards the goal",
+      "referenceSearch": [
+        "field hockey attack goal",
+        "field hockey blue turf"
+      ]
+    },
+    {
+      "title": "Dribbling",
+      "kind": "action",
+      "description": "An adult field hockey player bent low dribbling the ball with a curved stick past a defender on blue turf. Vermilion kit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "Close control with the flat face of the stick is the core skill.",
+      "alt": "Illustration of a hockey player dribbling past a defender with a curved stick",
+      "referenceSearch": [
+        "field hockey dribble",
+        "field hockey tackle"
+      ]
+    },
+    {
+      "title": "Stick and ball",
+      "kind": "moment",
+      "description": "Close view of a curved field hockey stick resting next to a small white ball on blue artificial turf at the edge of a white circle line. Vermilion stick grip is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "The curved stick and hard ball define the sport.",
+      "alt": "Illustration of a hockey stick and ball on blue turf at the edge of the circle",
+      "referenceSearch": [
+        "field hockey stick ball",
+        "hockey circle line"
+      ]
+    },
+    {
+      "title": "Penalty corner",
+      "kind": "detail",
+      "description": "Adult field hockey players crouching at the edge of the shooting circle waiting for a penalty corner, defenders with masks by the goal, blue turf. Vermilion kits are the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "The penalty corner is hockey's great set piece.",
+      "alt": "Illustration of hockey players lining up for a penalty corner",
+      "referenceSearch": [
+        "field hockey penalty corner",
+        "short corner hockey"
+      ]
+    }
+  ]
+}
