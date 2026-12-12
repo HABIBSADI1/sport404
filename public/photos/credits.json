@@ -4789,5 +4789,71 @@
       "scene": 4,
       "author": "Sport 404 illustration"
     }
+  ],
+  "taekwondo": [
+    {
+      "file": "taekwondo.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "taekwondo-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "taekwondo-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "taekwondo-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
+  ],
+  "weightlifting": [
+    {
+      "file": "weightlifting.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "weightlifting-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "weightlifting-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "weightlifting-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
+  ],
+  "swimming": [
+    {
+      "file": "swimming.webp",
+      "scene": 1,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "swimming-2.webp",
+      "scene": 2,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "swimming-3.webp",
+      "scene": 3,
+      "author": "Sport 404 illustration"
+    },
+    {
+      "file": "swimming-4.webp",
+      "scene": 4,
+      "author": "Sport 404 illustration"
+    }
   ]
 }

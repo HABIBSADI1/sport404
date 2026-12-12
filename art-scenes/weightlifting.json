@@ -1,0 +1,49 @@
+{
+  "slug": "weightlifting",
+  "scenes": [
+    {
+      "title": "Overhead",
+      "kind": "hero",
+      "description": "An adult weightlifter in a plain singlet holding a loaded barbell overhead with straight arms on a wooden lifting platform, arena lights. Vermilion bumper plates are the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "Holding the bar still overhead completes the lift.",
+      "alt": "Illustration of a weightlifter holding a loaded barbell overhead",
+      "referenceSearch": [
+        "olympic weightlifting overhead",
+        "weightlifting jerk"
+      ]
+    },
+    {
+      "title": "The snatch",
+      "kind": "action",
+      "description": "An adult weightlifter in a plain singlet catching a barbell overhead in a deep squat on a wooden platform. Vermilion bumper plates are the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "The snatch takes the bar overhead in one movement.",
+      "alt": "Illustration of a weightlifter catching a snatch in a deep squat",
+      "referenceSearch": [
+        "weightlifting snatch squat",
+        "olympic snatch"
+      ]
+    },
+    {
+      "title": "Chalk and bar",
+      "kind": "moment",
+      "description": "Close view of a chalk bowl beside a loaded barbell with plain rubber bumper plates resting on a wooden platform. Vermilion plates are the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "Chalk and bumper plates are the lifter's tools.",
+      "alt": "Illustration of a chalk bowl beside a loaded barbell",
+      "referenceSearch": [
+        "weightlifting chalk barbell",
+        "bumper plates barbell"
+      ]
+    },
+    {
+      "title": "Training hall",
+      "kind": "detail",
+      "description": "Adults training in a weightlifting gym with several wooden platforms and barbells, one lifter pulling a bar from the floor, a coach watching. Vermilion plates are the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "Weightlifting clubs train on platforms with bumper plates.",
+      "alt": "Illustration of adults training on platforms in a weightlifting gym",
+      "referenceSearch": [
+        "weightlifting club gym",
+        "weightlifting platforms"
+      ]
+    }
+  ]
+}

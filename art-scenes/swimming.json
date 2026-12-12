@@ -1,0 +1,49 @@
+{
+  "slug": "swimming",
+  "scenes": [
+    {
+      "title": "The race",
+      "kind": "hero",
+      "description": "Adult swimmers in plain caps and goggles racing front crawl in separate lanes of an indoor pool, lane ropes between them, bright light. Vermilion lane ropes are the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "Lane racing in a 50-metre pool is the classic image.",
+      "alt": "Illustration of swimmers racing in lanes in an indoor pool",
+      "referenceSearch": [
+        "olympic swimming race",
+        "freestyle lanes"
+      ]
+    },
+    {
+      "title": "Butterfly",
+      "kind": "action",
+      "description": "An adult swimmer in a plain cap and goggles swimming butterfly, both arms sweeping forward over the water, in a pool lane. Vermilion cap is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "Butterfly is the most dramatic stroke.",
+      "alt": "Illustration of a swimmer swimming butterfly",
+      "referenceSearch": [
+        "butterfly stroke swimmer",
+        "swimming butterfly"
+      ]
+    },
+    {
+      "title": "Cap and goggles",
+      "kind": "moment",
+      "description": "Close view of a plain swim cap and a pair of goggles resting on a pool's edge beside the water. Vermilion cap is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "Cap and goggles are the swimmer's kit.",
+      "alt": "Illustration of a swim cap and goggles on the pool edge",
+      "referenceSearch": [
+        "swim cap goggles",
+        "swimming kit poolside"
+      ]
+    },
+    {
+      "title": "The start",
+      "kind": "detail",
+      "description": "Adult swimmers in plain caps diving from starting blocks into an indoor pool at the start of a race. Vermilion caps are the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "The dive from the blocks starts every race except backstroke.",
+      "alt": "Illustration of swimmers diving from starting blocks",
+      "referenceSearch": [
+        "swimming race start dive",
+        "starting blocks swimmers"
+      ]
+    }
+  ]
+}

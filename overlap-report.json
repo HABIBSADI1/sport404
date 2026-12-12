@@ -1,12 +1,12 @@
 [
   {
-    "slug": "judo",
-    "words": 1383,
+    "slug": "swimming",
+    "words": 1282,
     "sourcesOk": 2,
     "sourcesTotal": 2,
-    "ratio8": 0.0014534883720930232,
-    "longestRun": 9,
-    "sample": "the modern long sleeved judogi was adopted in 1906",
-    "flag": false
+    "ratio8": 0.029019607843137254,
+    "longestRun": 18,
+    "sample": "in 1538 nikolaus wynmann a swiss german professor of languages wrote the earliest known complete book about swimming",
+    "flag": true
   }
 ]

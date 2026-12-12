@@ -1,0 +1,49 @@
+{
+  "slug": "taekwondo",
+  "scenes": [
+    {
+      "title": "High kick",
+      "kind": "hero",
+      "description": "An adult taekwondo athlete in a plain white dobok, padded body protector and headgear landing a high roundhouse kick on an opponent's body protector, on a competition mat under arena lights. Vermilion body protector is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "Head-height kicks are taekwondo's trademark.",
+      "alt": "Illustration of a taekwondo athlete landing a high kick on an opponent's body protector",
+      "referenceSearch": [
+        "olympic taekwondo kick",
+        "taekwondo kyorugi"
+      ]
+    },
+    {
+      "title": "Spinning kick",
+      "kind": "action",
+      "description": "An adult taekwondo athlete in a plain white dobok and padded gear performing a spinning back kick on a competition mat. Vermilion body protector is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "Spinning kicks earn bonus points.",
+      "alt": "Illustration of a taekwondo athlete performing a spinning kick",
+      "referenceSearch": [
+        "taekwondo spinning kick",
+        "taekwondo tornado kick"
+      ]
+    },
+    {
+      "title": "Dobok and belt",
+      "kind": "moment",
+      "description": "Close view of a folded plain white taekwondo uniform with a black belt resting on a wooden floor. Vermilion floor mat is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "The dobok is taekwondo's uniform.",
+      "alt": "Illustration of a folded taekwondo uniform with a black belt",
+      "referenceSearch": [
+        "taekwondo dobok",
+        "taekwondo uniform"
+      ]
+    },
+    {
+      "title": "Patterns class",
+      "kind": "detail",
+      "description": "Several adults in plain white doboks practising a pattern together in a bright training hall, all in the same stance. Vermilion mat is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "Patterns called poomsae are part of every class.",
+      "alt": "Illustration of adults practising a taekwondo pattern in a training hall",
+      "referenceSearch": [
+        "taekwondo poomsae class",
+        "taekwondo dojang"
+      ]
+    }
+  ]
+}

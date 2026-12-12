@@ -1,17 +1,17 @@
 [
   {
-    "slug": "wrestling",
-    "words": 1373,
+    "slug": "swimming",
+    "words": 1299,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 9,
-    "whStart": 0,
-    "passive": 8,
-    "burst": 0.543277566392784,
+    "adverbs": 2,
+    "whStart": 1,
+    "passive": 5,
+    "burst": 0.5139412114005989,
     "dupSentences": 0,
-    "score": 3.769154774180987,
+    "score": 1.4936074506785006,
     "flags": []
   }
 ]

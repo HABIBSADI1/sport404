@@ -31,9 +31,9 @@ Priority B: individual and combat sports
 - [x] wrestling, freestyle and Greco-Roman: `wrestling`
 - [x] boxing: `boxing`
 - [x] judo: `judo`
-- [ ] taekwondo: `taekwondo`
-- [ ] weightlifting: `weightlifting`
-- [ ] swimming: `swimming`
+- [x] taekwondo: `taekwondo`
+- [x] weightlifting: `weightlifting`
+- [x] swimming: `swimming`
 - [ ] marathon swimming: `marathon-swimming`
 - [ ] diving: `diving`
 - [ ] athletics, track and field overview: `athletics`
