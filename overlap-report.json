@@ -1,12 +1,12 @@
 [
   {
-    "slug": "real-ale-wobble",
-    "words": 1479,
+    "slug": "sheep-counting",
+    "words": 1380,
     "sourcesOk": 3,
     "sourcesTotal": 3,
-    "ratio8": 0.004755434782608696,
-    "longestRun": 10,
-    "sample": "through some of the most unspoilt mountains and forestry in",
+    "ratio8": 0.0065549890750182084,
+    "longestRun": 11,
+    "sample": "up to 60 000 sheep a day at the auction yards",
     "flag": false
   }
 ]

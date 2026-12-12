@@ -4,34 +4,46 @@
     {
       "title": "Dogs paddling across Pittwater",
       "kind": "hero",
-      "description": "Wide sunny harbour scene with blue water between a small bushy island and a wharf on the mainland. A dozen happy dogs of different shapes paddle across, heads up, with kayaks and small boats alongside carrying owners in Santa hats, and crowds waving on the wharf. Pip's vermilion beanie and one dog's vermilion lifejacket are the key colour.",
+      "description": "Wide sunny harbour scene with blue water between a small bushy island and a wharf on the mainland. Several happy dogs of different shapes paddle across, heads up, with kayaks carrying adults in Santa hats alongside, adult crowds waving on the shore. One dog's vermilion lifejacket is the key colour.",
       "famousFor": "Dozens of dogs swimming across the water on Christmas Eve while crowds cheer is the festive image of the race.",
-      "alt": "Cartoon dogs swim across a harbour with kayaks and boats alongside and crowds on the wharf.",
-      "referenceSearch": ["Scotland Island Pittwater", "Church Point Pittwater wharf"]
+      "alt": "Dogs in life jackets swimming across a harbour beside kayaks as crowds wave",
+      "referenceSearch": [
+        "Scotland Island Pittwater",
+        "Church Point Pittwater wharf"
+      ]
     },
     {
       "title": "Paddling for the shore",
       "kind": "action",
-      "description": "Close view of a happy dog with ears floating, front paws paddling and tongue out, in a small ripple, with Dot in a kayak beside it holding out a paddle and smiling. A vermilion dog vest is the key colour. Water shown as simple wave lines.",
+      "description": "Close view of a happy dog in a vermilion lifejacket swimming with ears floating and front paws paddling, an adult in a kayak close beside it. Water shown as simple wave lines. Calm, happy mood.",
       "famousFor": "A determined dog paddling next to its owner's kayak is the heart of the race.",
-      "alt": "A cartoon dog in a red vest paddles through water beside a kayak.",
-      "referenceSearch": ["dog swimming kayak", "Scotland Island 500 dog race"]
+      "alt": "Dog in a life jacket swimming beside a smiling paddler in a red kayak",
+      "referenceSearch": [
+        "dog swimming kayak",
+        "Scotland Island 500 dog race"
+      ]
     },
     {
       "title": "The wharf welcome",
       "kind": "moment",
-      "description": "The mainland wharf at the finish: a wet dog shaking spray in flat arcs while Bram holds out a big towel, children cheering, Christmas bunting of plain triangles and a small trophy of dog food tins stacked up. Boats moored behind. Vermilion bunting flags are the key colour.",
+      "description": "The mainland beach at the finish: a wet dog shaking spray in flat arcs while one adult woman holds out a big towel and two adult men clap, plain triangle bunting and a stack of plain dog food tins. Boats moored behind. Only grown adults, no children. Vermilion bunting is the key colour.",
       "famousFor": "Shaking and cheering at the wharf on Christmas Eve gives the race its warm community feel.",
-      "alt": "A wet cartoon dog shakes spray at a wharf while a man holds a towel and children cheer.",
-      "referenceSearch": ["Church Point wharf Christmas", "dog shaking water"]
+      "alt": "Wet dog shaking off on the beach as a woman holds a towel and two men clap",
+      "referenceSearch": [
+        "Church Point wharf Christmas",
+        "dog shaking water"
+      ]
     },
     {
       "title": "The paddle pack",
       "kind": "detail",
-      "description": "A tidy still life on empty paper: a dog lifebuoy-style vest, a kayak paddle, a tennis ball, a towel, a bag of dog food and a small trophy cup. No people, no text, small arrows. Vermilion dog vest is the key colour.",
+      "description": "A tidy still life on empty paper: a dog lifejacket with a handle, a kayak paddle, a towel, a large tin of dog food, a bottle of beer without label and a small trophy bowl. No people, no text, small arrows. Vermilion dog vest is the key colour.",
       "famousFor": "A vest, paddle and bag of dog food are the traditional race-day supplies and prize.",
-      "alt": "Neat illustration of a dog life vest, a paddle, a ball, a towel and a trophy cup.",
-      "referenceSearch": ["dog life jacket", "kayak paddle"]
+      "alt": "Dog life jacket, paddle, towel, dog food tin, bottle and trophy bowl laid out",
+      "referenceSearch": [
+        "dog life jacket",
+        "kayak paddle"
+      ]
     }
   ]
 }

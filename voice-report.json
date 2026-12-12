@@ -1,17 +1,19 @@
 [
   {
-    "slug": "running-of-the-nudes",
-    "words": 1493,
+    "slug": "sheep-counting",
+    "words": 1436,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 11,
+    "adverbs": 15,
     "whStart": 0,
-    "passive": 4,
-    "burst": 0.5442766818784789,
+    "passive": 7,
+    "burst": 0.5408678320032598,
     "dupSentences": 0,
-    "score": 3.364996245103412,
-    "flags": []
+    "score": 5.323999413575722,
+    "flags": [
+      "adverbs 10/1k"
+    ]
   }
 ]
