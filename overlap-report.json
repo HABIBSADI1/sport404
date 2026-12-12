@@ -1,12 +1,12 @@
 [
   {
-    "slug": "3x3-basketball",
-    "words": 1363,
+    "slug": "judo",
+    "words": 1383,
     "sourcesOk": 2,
     "sourcesTotal": 2,
-    "ratio8": 0.011799410029498525,
-    "longestRun": 16,
-    "sample": "not dribble inside the arc with their back or side to the basket for more than",
-    "flag": true
+    "ratio8": 0.0014534883720930232,
+    "longestRun": 9,
+    "sample": "the modern long sleeved judogi was adopted in 1906",
+    "flag": false
   }
 ]

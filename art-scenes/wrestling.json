@@ -1,0 +1,49 @@
+{
+  "slug": "wrestling",
+  "scenes": [
+    {
+      "title": "Locked up",
+      "kind": "hero",
+      "description": "Two adult wrestlers in plain singlets, one vermilion and one navy, grappling chest to chest in the centre circle of a cushioned mat, arena lights. Vermilion singlet is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "Two wrestlers locked together on the mat is the sport's defining image.",
+      "alt": "Illustration of two wrestlers grappling on a mat in a centre circle",
+      "referenceSearch": [
+        "olympic wrestling",
+        "greco roman clinch"
+      ]
+    },
+    {
+      "title": "The takedown",
+      "kind": "action",
+      "description": "An adult wrestler in a vermilion singlet shooting low for an opponent's legs on a wrestling mat. Vermilion singlet is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "The leg attack is freestyle's signature move.",
+      "alt": "Illustration of a wrestler shooting low for a takedown",
+      "referenceSearch": [
+        "freestyle wrestling takedown",
+        "wrestling double leg"
+      ]
+    },
+    {
+      "title": "Wrestling shoes",
+      "kind": "moment",
+      "description": "Close view of a pair of plain high-top wrestling shoes resting on the edge of a blue wrestling mat by the circle line. Vermilion shoes are the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "Light, high-top shoes are the wrestler's main kit.",
+      "alt": "Illustration of wrestling shoes on the edge of the mat",
+      "referenceSearch": [
+        "wrestling shoes mat",
+        "wrestling mat circle"
+      ]
+    },
+    {
+      "title": "The handshake",
+      "kind": "detail",
+      "description": "Two adult wrestlers in plain singlets shaking hands at the centre of the mat before a bout, a referee in plain clothes between them. Vermilion singlet is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "Every bout starts and ends with a handshake.",
+      "alt": "Illustration of two wrestlers shaking hands before a bout",
+      "referenceSearch": [
+        "wrestling handshake",
+        "wrestling referee start"
+      ]
+    }
+  ]
+}

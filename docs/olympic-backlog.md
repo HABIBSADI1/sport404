@@ -28,9 +28,9 @@ Priority A: the most searched team and ball sports
 - [x] golf: `golf`
 
 Priority B: individual and combat sports
-- [ ] wrestling, freestyle and Greco-Roman: `wrestling`
-- [ ] boxing: `boxing`
-- [ ] judo: `judo`
+- [x] wrestling, freestyle and Greco-Roman: `wrestling`
+- [x] boxing: `boxing`
+- [x] judo: `judo`
 - [ ] taekwondo: `taekwondo`
 - [ ] weightlifting: `weightlifting`
 - [ ] swimming: `swimming`

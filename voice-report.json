@@ -1,17 +1,17 @@
 [
   {
-    "slug": "golf",
-    "words": 1399,
+    "slug": "wrestling",
+    "words": 1373,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 7,
+    "adverbs": 9,
     "whStart": 0,
-    "passive": 9,
-    "burst": 0.5269914384682043,
+    "passive": 8,
+    "burst": 0.543277566392784,
     "dupSentences": 0,
-    "score": 3.4860398119869176,
+    "score": 3.769154774180987,
     "flags": []
   }
 ]

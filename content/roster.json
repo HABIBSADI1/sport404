@@ -249,6 +249,22 @@
       "badminton",
       "golf",
       "3x3-basketball"
+    ],
+    "17-olympic-individual": [
+      "wrestling",
+      "boxing",
+      "judo",
+      "taekwondo",
+      "weightlifting",
+      "swimming",
+      "marathon-swimming",
+      "diving",
+      "athletics",
+      "marathon",
+      "artistic-gymnastics",
+      "archery",
+      "shooting",
+      "triathlon"
     ]
   }
 }

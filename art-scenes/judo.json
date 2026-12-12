@@ -1,0 +1,49 @@
+{
+  "slug": "judo",
+  "scenes": [
+    {
+      "title": "The throw",
+      "kind": "hero",
+      "description": "An adult judoka in a white judogi throwing an opponent in a blue judogi through the air onto a tatami mat, both in plain uniforms, arena lights. Vermilion mat border is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "A clean throw for ippon is judo's defining moment.",
+      "alt": "Illustration of a judoka throwing an opponent onto the mat",
+      "referenceSearch": [
+        "judo throw ippon",
+        "judo seoi nage"
+      ]
+    },
+    {
+      "title": "Grip fight",
+      "kind": "action",
+      "description": "Two adult judoka in plain white and blue judogi gripping each other's lapels and sleeves, leaning for advantage on a tatami. Vermilion mat area is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "The battle for grips decides most contests.",
+      "alt": "Illustration of two judoka gripping lapels and sleeves",
+      "referenceSearch": [
+        "judo grip fighting",
+        "judo kumikata"
+      ]
+    },
+    {
+      "title": "Belt and jacket",
+      "kind": "moment",
+      "description": "Close view of a folded plain white judogi with a black belt resting on top, on a tatami mat. Vermilion mat is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "The judogi and belt are judo's uniform.",
+      "alt": "Illustration of a folded judogi with a black belt on a mat",
+      "referenceSearch": [
+        "judogi black belt",
+        "judo uniform folded"
+      ]
+    },
+    {
+      "title": "The bow",
+      "kind": "detail",
+      "description": "Two adult judoka in plain judogi bowing to each other on a tatami mat in a quiet dojo. Vermilion mat border is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "The bow before and after practice is central to judo.",
+      "alt": "Illustration of two judoka bowing to each other in a dojo",
+      "referenceSearch": [
+        "judo bow dojo",
+        "judo rei"
+      ]
+    }
+  ]
+}

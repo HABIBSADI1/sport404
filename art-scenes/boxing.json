@@ -1,0 +1,49 @@
+{
+  "slug": "boxing",
+  "scenes": [
+    {
+      "title": "In the ring",
+      "kind": "hero",
+      "description": "Two adult boxers in plain vermilion and plain navy shorts and plain gloves exchanging punches in a roped ring under bright lights, no blood. Vermilion gloves are the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "Two boxers trading punches in the ring is the classic image.",
+      "alt": "Illustration of two boxers trading punches in a ring under bright lights",
+      "referenceSearch": [
+        "boxing ring bout",
+        "olympic boxing"
+      ]
+    },
+    {
+      "title": "Pad work",
+      "kind": "action",
+      "description": "An adult boxer throwing a jab into a coach's focus pads in a boxing gym. Vermilion gloves are the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "Pad work with a coach is the core of boxing training.",
+      "alt": "Illustration of a boxer punching a coach's pads in a gym",
+      "referenceSearch": [
+        "boxing pad work",
+        "boxing coach mitts"
+      ]
+    },
+    {
+      "title": "Gloves and wraps",
+      "kind": "moment",
+      "description": "Close view of a pair of plain boxing gloves and rolled hand wraps on a wooden bench. Vermilion gloves are the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "Gloves and wraps protect the hands.",
+      "alt": "Illustration of boxing gloves and hand wraps on a bench",
+      "referenceSearch": [
+        "boxing gloves hand wraps",
+        "boxing equipment"
+      ]
+    },
+    {
+      "title": "Gym",
+      "kind": "detail",
+      "description": "Adults training in a boxing gym with heavy bags hanging, one skipping rope, a ring in the background. Vermilion heavy bag is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, plain kit with no markings. No blood, no injuries. Adults only.",
+      "famousFor": "The boxing gym is where the sport lives.",
+      "alt": "Illustration of adults training in a boxing gym with heavy bags",
+      "referenceSearch": [
+        "boxing gym bags",
+        "boxing training gym"
+      ]
+    }
+  ]
+}
