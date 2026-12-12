@@ -13,19 +13,19 @@ IPC programme pages when each page is written; this list was drafted from memory
 ## Summer Olympics: still to write (45)
 
 Priority A: the most searched team and ball sports
-- [ ] football: `football`
-- [ ] basketball: `basketball`
-- [ ] 3x3 basketball: `3x3-basketball`
-- [ ] volleyball: `volleyball`
-- [ ] beach volleyball: `beach-volleyball`
-- [ ] handball: `handball`
-- [ ] field hockey: `field-hockey`
-- [ ] rugby sevens: `rugby-sevens`
-- [ ] water polo: `water-polo`
-- [ ] tennis: `tennis`
-- [ ] table tennis: `table-tennis`
-- [ ] badminton: `badminton`
-- [ ] golf: `golf`
+- [x] football: `football`
+- [x] basketball: `basketball`
+- [x] 3x3 basketball: `3x3-basketball`
+- [x] volleyball: `volleyball`
+- [x] beach volleyball: `beach-volleyball`
+- [x] handball: `handball`
+- [x] field hockey: `field-hockey`
+- [x] rugby sevens: `rugby-sevens`
+- [x] water polo: `water-polo`
+- [x] tennis: `tennis`
+- [x] table tennis: `table-tennis`
+- [x] badminton: `badminton`
+- [x] golf: `golf`
 
 Priority B: individual and combat sports
 - [ ] wrestling, freestyle and Greco-Roman: `wrestling`

@@ -1,0 +1,49 @@
+{
+  "slug": "badminton",
+  "scenes": [
+    {
+      "title": "The smash",
+      "kind": "hero",
+      "description": "An adult badminton player in plain vermilion sportswear leaping high to smash a white feathered shuttlecock over a net, opponent crouching ready, indoor green court. Vermilion top is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers, plain shoes with no markings. Adults only.",
+      "famousFor": "The jump smash is badminton's most spectacular shot.",
+      "alt": "Illustration of a badminton player leaping to smash the shuttlecock over the net",
+      "referenceSearch": [
+        "badminton jump smash",
+        "badminton smash net"
+      ]
+    },
+    {
+      "title": "The lunge",
+      "kind": "action",
+      "description": "An adult badminton player lunging low to the front of the court to lift a shuttlecock just above the floor. Vermilion top is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers, plain shoes with no markings. Adults only.",
+      "famousFor": "Deep lunges to the net are constant in rallies.",
+      "alt": "Illustration of a badminton player lunging to reach a low shuttlecock",
+      "referenceSearch": [
+        "badminton lunge net",
+        "badminton footwork"
+      ]
+    },
+    {
+      "title": "Shuttle and racket",
+      "kind": "moment",
+      "description": "Close view of a white feathered shuttlecock and a plain badminton racket resting on a green court near a white line. Vermilion racket frame is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers, plain shoes with no markings. Adults only.",
+      "famousFor": "The feathered shuttle defines the sport.",
+      "alt": "Illustration of a feathered shuttlecock and racket on a court",
+      "referenceSearch": [
+        "badminton shuttlecock feathers",
+        "badminton racket court"
+      ]
+    },
+    {
+      "title": "Doubles",
+      "kind": "detail",
+      "description": "Two pairs of adult badminton players playing doubles in a sports hall, one pair in attacking front-and-back position. Vermilion tops are the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers, plain shoes with no markings. Adults only.",
+      "famousFor": "Doubles is the most popular way to play.",
+      "alt": "Illustration of adults playing doubles badminton in a sports hall",
+      "referenceSearch": [
+        "badminton doubles",
+        "doubles badminton formation"
+      ]
+    }
+  ]
+}

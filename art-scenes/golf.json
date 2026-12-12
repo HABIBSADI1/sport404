@@ -1,0 +1,49 @@
+{
+  "slug": "golf",
+  "scenes": [
+    {
+      "title": "The swing",
+      "kind": "hero",
+      "description": "An adult golfer in plain clothing finishing a full swing on a bright green fairway, the ball flying towards a distant flag on a green, rolling hills behind. Vermilion sweater is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers, plain shoes with no markings. Adults only.",
+      "famousFor": "The full swing down the fairway is golf's classic image.",
+      "alt": "Illustration of a golfer finishing a swing on a green fairway",
+      "referenceSearch": [
+        "golf swing fairway",
+        "golf drive follow through"
+      ]
+    },
+    {
+      "title": "Out of the bunker",
+      "kind": "action",
+      "description": "An adult golfer splashing a ball out of a sand bunker beside a green. Vermilion top is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers, plain shoes with no markings. Adults only.",
+      "famousFor": "Bunker shots are one of golf's tests.",
+      "alt": "Illustration of a golfer splashing the ball out of a bunker",
+      "referenceSearch": [
+        "golf bunker shot",
+        "sand trap golf"
+      ]
+    },
+    {
+      "title": "On the green",
+      "kind": "moment",
+      "description": "Close view of a white golf ball rolling towards the hole on a smooth green, a plain flagstick in the cup. Vermilion flag is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers, plain shoes with no markings. Adults only.",
+      "famousFor": "The final putt decides every hole.",
+      "alt": "Illustration of a golf ball rolling towards the hole on the green",
+      "referenceSearch": [
+        "golf putt hole",
+        "golf green flag"
+      ]
+    },
+    {
+      "title": "Links course",
+      "kind": "detail",
+      "description": "Adult golfers walking with bags on a coastal links course beside the sea, dunes and long grass. Vermilion jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers, plain shoes with no markings. Adults only.",
+      "famousFor": "Seaside links courses are where golf began.",
+      "alt": "Illustration of golfers walking on a coastal links course",
+      "referenceSearch": [
+        "links golf course coast",
+        "scottish links golf"
+      ]
+    }
+  ]
+}

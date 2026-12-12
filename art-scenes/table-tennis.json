@@ -1,0 +1,49 @@
+{
+  "slug": "table-tennis",
+  "scenes": [
+    {
+      "title": "Fast rally",
+      "kind": "hero",
+      "description": "Two adult table tennis players in plain sportswear in a fast rally across a dark blue table with a white net, a small white ball mid-air, indoor hall. Vermilion shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers, plain shoes with no markings. Adults only.",
+      "famousFor": "A fast rally across the table is the defining image.",
+      "alt": "Illustration of two table tennis players in a fast rally across the table",
+      "referenceSearch": [
+        "table tennis rally",
+        "ping pong match"
+      ]
+    },
+    {
+      "title": "Topspin loop",
+      "kind": "action",
+      "description": "An adult table tennis player lunging to hit a powerful forehand loop with a plain red rubber racket, ball blurred with motion. Vermilion shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers, plain shoes with no markings. Adults only.",
+      "famousFor": "The topspin loop is the signature attacking stroke.",
+      "alt": "Illustration of a table tennis player hitting a powerful forehand",
+      "referenceSearch": [
+        "table tennis forehand loop",
+        "table tennis topspin"
+      ]
+    },
+    {
+      "title": "The serve toss",
+      "kind": "moment",
+      "description": "Close view of an adult hand with an open palm tossing a small white ball upward beside the edge of a dark blue table, a plain racket in the other hand. Vermilion racket rubber is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers, plain shoes with no markings. Adults only.",
+      "famousFor": "Every point starts with the open-palm toss.",
+      "alt": "Illustration of a table tennis serve toss from an open palm",
+      "referenceSearch": [
+        "table tennis serve toss",
+        "ping pong serve"
+      ]
+    },
+    {
+      "title": "Park table",
+      "kind": "detail",
+      "description": "Adult friends playing table tennis on an outdoor concrete table in a city park with trees. Vermilion jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers, plain shoes with no markings. Adults only.",
+      "famousFor": "Public tables let anyone play.",
+      "alt": "Illustration of adults playing table tennis on an outdoor park table",
+      "referenceSearch": [
+        "outdoor table tennis park",
+        "public ping pong table"
+      ]
+    }
+  ]
+}

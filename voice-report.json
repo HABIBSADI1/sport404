@@ -1,7 +1,7 @@
 [
   {
-    "slug": "tennis",
-    "words": 1523,
+    "slug": "golf",
+    "words": 1399,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
@@ -9,9 +9,9 @@
     "adverbs": 7,
     "whStart": 0,
     "passive": 9,
-    "burst": 0.5599082334783955,
+    "burst": 0.5269914384682043,
     "dupSentences": 0,
-    "score": 3.296769791304572,
+    "score": 3.4860398119869176,
     "flags": []
   }
 ]

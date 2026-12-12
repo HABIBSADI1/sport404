@@ -1,0 +1,49 @@
+{
+  "slug": "3x3-basketball",
+  "scenes": [
+    {
+      "title": "Drive to the hoop",
+      "kind": "hero",
+      "description": "An adult 3x3 basketball player in plain vermilion kit driving past a defender towards a single hoop on an outdoor half court in a city square, two other players nearby. Vermilion kit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers, plain shoes with no markings. Adults only.",
+      "famousFor": "Attacking a single hoop on an outdoor court is the essence of 3x3.",
+      "alt": "Illustration of a 3x3 basketball player driving to the hoop on an outdoor court",
+      "referenceSearch": [
+        "3x3 basketball outdoor",
+        "streetball drive"
+      ]
+    },
+    {
+      "title": "Shot from the arc",
+      "kind": "action",
+      "description": "An adult basketball player shooting from beyond the arc on an outdoor half court while a defender jumps to contest. Vermilion kit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers, plain shoes with no markings. Adults only.",
+      "famousFor": "Two-point shots from outside the arc swing games.",
+      "alt": "Illustration of a 3x3 player shooting from outside the arc",
+      "referenceSearch": [
+        "3x3 two point shot",
+        "outdoor basketball jump shot"
+      ]
+    },
+    {
+      "title": "Ball and hoop",
+      "kind": "moment",
+      "description": "Close view of an orange basketball resting on an outdoor court on the painted arc line, a single hoop above. Vermilion court paint is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers, plain shoes with no markings. Adults only.",
+      "famousFor": "The single hoop and arc define the half-court game.",
+      "alt": "Illustration of a basketball resting on the arc beneath a single hoop",
+      "referenceSearch": [
+        "3x3 court arc",
+        "outdoor hoop ball"
+      ]
+    },
+    {
+      "title": "Street tournament",
+      "kind": "detail",
+      "description": "Several adult 3x3 teams playing on temporary outdoor courts in a city square, spectators standing around. Vermilion kits are the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers, plain shoes with no markings. Adults only.",
+      "famousFor": "Street tournaments in city squares are where 3x3 lives.",
+      "alt": "Illustration of 3x3 basketball games on courts in a city square",
+      "referenceSearch": [
+        "3x3 tournament city",
+        "streetball event"
+      ]
+    }
+  ]
+}
