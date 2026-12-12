@@ -1,0 +1,49 @@
+{
+  "slug": "football",
+  "scenes": [
+    {
+      "title": "Through on goal",
+      "kind": "hero",
+      "description": "Adult footballers in plain vermilion and plain navy kits chasing a ball across a green pitch towards a goal with a white net, a goalkeeper crouching ready. Vermilion kits are the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "A forward bearing down on goal is the defining picture of football.",
+      "alt": "Illustration of footballers chasing the ball across a green pitch towards goal",
+      "referenceSearch": [
+        "football match goal attack",
+        "soccer striker goalkeeper"
+      ]
+    },
+    {
+      "title": "The header",
+      "kind": "action",
+      "description": "Two adult footballers in plain kits leaping together to head a ball in midair above a green pitch. Vermilion kit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "Aerial duels for headers happen in every match.",
+      "alt": "Illustration of two footballers leaping to head the ball",
+      "referenceSearch": [
+        "football header duel",
+        "soccer aerial challenge"
+      ]
+    },
+    {
+      "title": "Ball on the spot",
+      "kind": "moment",
+      "description": "Close view of a plain white football resting on the penalty spot on cut grass, the goal and its net out of focus behind. Vermilion corner flag pole in the distance is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "The penalty kick is football's tensest set piece.",
+      "alt": "Illustration of a football on the penalty spot in front of goal",
+      "referenceSearch": [
+        "penalty spot football",
+        "soccer ball penalty"
+      ]
+    },
+    {
+      "title": "Park kickabout",
+      "kind": "detail",
+      "description": "Adult friends playing a casual football game in a city park, two folded jackets marking a goal, trees behind. Vermilion jacket is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "Football needs only a ball and a space, which is why it is played everywhere.",
+      "alt": "Illustration of adults playing casual football in a park with jackets for goalposts",
+      "referenceSearch": [
+        "park football casual",
+        "jumpers for goalposts"
+      ]
+    }
+  ]
+}

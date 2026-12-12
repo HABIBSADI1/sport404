@@ -1,12 +1,12 @@
 [
   {
-    "slug": "straw-race",
-    "words": 1447,
-    "sourcesOk": 4,
-    "sourcesTotal": 4,
-    "ratio8": 0.005555555555555556,
-    "longestRun": 14,
-    "sample": "half a century of a tiny pennine village raising serious money for the people",
-    "flag": true
+    "slug": "volleyball",
+    "words": 1490,
+    "sourcesOk": 3,
+    "sourcesTotal": 3,
+    "ratio8": 0.009440323668240054,
+    "longestRun": 11,
+    "sample": "william g morgan a ymca physical education director in holyoke massachusetts",
+    "flag": false
   }
 ]

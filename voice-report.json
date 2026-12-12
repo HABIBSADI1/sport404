@@ -1,17 +1,17 @@
 [
   {
-    "slug": "yabbie-racing",
-    "words": 1568,
+    "slug": "volleyball",
+    "words": 1510,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 8,
+    "adverbs": 6,
     "whStart": 0,
-    "passive": 2,
-    "burst": 0.5346979385881214,
+    "passive": 5,
+    "burst": 0.6319606307997788,
     "dupSentences": 0,
-    "score": 2.182607982952217,
+    "score": 2.314602321159268,
     "flags": []
   }
 ]

@@ -112,6 +112,13 @@ export const categories = {
     description:
       "Lesser-known Olympic and Paralympic sports are real medal events that most spectators only meet every few years: sliding down an ice track headfirst, rolling leather balls at a jack, or skiing and shooting in the same race.",
   },
+  "major-sports": {
+    label: t("Major Sports"),
+    heading: "Major Olympic & World Sports",
+    hue: 230,
+    description:
+      "Major sports are the games most of the world already plays and watches, from football and basketball to volleyball and tennis. Each page sets out the rules, the history and the simplest way to start.",
+  },
   events: {
     label: t("Novelty Events & Charity Races"),
     heading: "Novelty Events & Charity Races",

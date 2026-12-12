@@ -234,6 +234,21 @@
       "tug-of-war",
       "basque-pelota",
       "rope-climbing"
+    ],
+    "16-major-olympic": [
+      "football",
+      "basketball",
+      "volleyball",
+      "beach-volleyball",
+      "handball",
+      "field-hockey",
+      "rugby-sevens",
+      "water-polo",
+      "tennis",
+      "table-tennis",
+      "badminton",
+      "golf",
+      "3x3-basketball"
     ]
   }
 }

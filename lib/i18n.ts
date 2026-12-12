@@ -114,6 +114,7 @@ const fa: Record<string, string> = {
   "Festivals & Multi-Sport Games": "جشنواره‌ها و بازی‌های چندرشته‌ای",
   "Olympic & Paralympic": "المپیک و پارالمپیک",
   "Summer Olympics": "المپیک تابستانی",
+  "Major Sports": "ورزش‌های اصلی",
   "Winter Olympics": "المپیک زمستانی",
   Paralympics: "پارالمپیک",
   "Former Olympic Sports": "رشته‌های سابق المپیک",

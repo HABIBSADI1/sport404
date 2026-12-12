@@ -1,0 +1,49 @@
+{
+  "slug": "volleyball",
+  "scenes": [
+    {
+      "title": "The spike",
+      "kind": "hero",
+      "description": "An adult volleyball player in a plain vermilion top leaping high to spike a ball over a net while two opponents in plain navy jump to block, indoor court. Vermilion top is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "The spike against a jumping block is the signature moment of volleyball.",
+      "alt": "Illustration of a volleyball player leaping to spike the ball over the net past a block",
+      "referenceSearch": [
+        "volleyball spike block",
+        "volleyball attack net"
+      ]
+    },
+    {
+      "title": "The dig",
+      "kind": "action",
+      "description": "An adult volleyball player diving low to dig a ball with joined forearms just above the floor of an indoor court, knee pads on. Vermilion top is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "Diving digs keep rallies alive.",
+      "alt": "Illustration of a volleyball player diving to dig the ball off the floor",
+      "referenceSearch": [
+        "volleyball dig dive",
+        "volleyball defence pass"
+      ]
+    },
+    {
+      "title": "The set",
+      "kind": "moment",
+      "description": "An adult volleyball setter pushing the ball high with fingertips near the net, a teammate approaching to attack. Vermilion top is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "The overhead set links defence to attack.",
+      "alt": "Illustration of a volleyball setter pushing the ball high for a teammate",
+      "referenceSearch": [
+        "volleyball setter set",
+        "overhead set volleyball"
+      ]
+    },
+    {
+      "title": "Team huddle",
+      "kind": "detail",
+      "description": "Six adult volleyball players in plain matching tops huddling with hands joined in the middle on an indoor court between points. Vermilion tops are the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "Teams huddle after every rally, a ritual of the sport.",
+      "alt": "Illustration of a volleyball team joining hands on court between points",
+      "referenceSearch": [
+        "volleyball team huddle",
+        "volleyball celebration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "basketball",
+  "scenes": [
+    {
+      "title": "The jump shot",
+      "kind": "hero",
+      "description": "An adult basketball player in a plain vermilion vest rising to shoot at an orange hoop with a white net, two defenders in plain navy jumping to contest, indoor wooden court. Vermilion vest is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "The jump shot over a defender is the classic basketball image.",
+      "alt": "Illustration of a basketball player rising to shoot at a hoop as defenders jump",
+      "referenceSearch": [
+        "basketball jump shot",
+        "basketball defender contest"
+      ]
+    },
+    {
+      "title": "Driving to the basket",
+      "kind": "action",
+      "description": "An adult basketball player dribbling low past a defender on a wooden indoor court, the hoop ahead. Vermilion vest is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "Dribbling past a defender is the core skill of the game.",
+      "alt": "Illustration of a basketball player dribbling past a defender towards the hoop",
+      "referenceSearch": [
+        "basketball dribble drive",
+        "crossover basketball"
+      ]
+    },
+    {
+      "title": "Through the net",
+      "kind": "moment",
+      "description": "Close view of a plain orange basketball dropping through a white net on an orange rim, a plain glass backboard behind. Vermilion rim is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "The swish of a ball through the net is the sound of the game.",
+      "alt": "Illustration of a basketball dropping cleanly through the net",
+      "referenceSearch": [
+        "basketball net swish",
+        "basketball hoop close up"
+      ]
+    },
+    {
+      "title": "Outdoor court",
+      "kind": "detail",
+      "description": "Adult friends playing a half-court game on an outdoor public basketball court with a chain fence and city buildings behind at sunset. Vermilion top is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "Pick-up games on public courts are where most people play.",
+      "alt": "Illustration of adults playing a half-court game on an outdoor court",
+      "referenceSearch": [
+        "outdoor basketball court pickup",
+        "streetball half court"
+      ]
+    }
+  ]
+}
