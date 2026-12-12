@@ -103,8 +103,8 @@ export const getAllPosts = cache((): Post[] => {
 export const getSport = (slug: string) => getAllSports().find((s) => s.slug === slug);
 export const getPost = (slug: string) => getAllPosts().find((p) => p.slug === slug);
 
-export const getSportsBy = (key: "category" | "region" | "difficulty", value: string) =>
-  getAllSports().filter((s) => s[key] === value);
+export const getSportsBy = (key: "category" | "region" | "difficulty" | "tag", value: string) =>
+  getAllSports().filter((s) => (key === "tag" ? (s.tags as string[]).includes(value) : s[key] === value));
 
 /** Explicit `related` first, then same category, then same region. */
 export function getRelatedSports(sport: Sport, limit = 3): Sport[] {

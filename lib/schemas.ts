@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { categories, difficulties, keysOf, regions } from "./taxonomy.ts";
+import { categories, difficulties, keysOf, regions, tags } from "./taxonomy.ts";
 import { authors } from "./site.ts";
 
 const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "Use YYYY-MM-DD");
@@ -16,6 +16,8 @@ export const sportSchema = z.object({
   /** Meta description, ~150–160 chars. */
   description: z.string().min(70).max(170),
   category: z.enum(keysOf(categories)),
+  /** Extra labels; a sport may carry several (e.g. summer-olympics + paralympics). */
+  tags: z.array(z.enum(keysOf(tags))).default([]),
   region: z.enum(keysOf(regions)),
   difficulty: z.enum(keysOf(difficulties)),
   origin: z.object({ country: z.string(), year: z.string() }),

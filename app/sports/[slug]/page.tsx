@@ -29,7 +29,7 @@ import { getAllSports, getRelatedSports, getSport, type Heading } from "@/lib/co
 import { Mdx } from "@/lib/mdx";
 import { articleLd, buildMetadata, faqLd } from "@/lib/seo";
 import { authors } from "@/lib/site";
-import { categories, difficulties, regions } from "@/lib/taxonomy";
+import { categories, difficulties, regions, tags } from "@/lib/taxonomy";
 import { creditsFor, galleryFor, photoFor, sceneAlt } from "@/lib/images";
 import { formatDate } from "@/lib/utils";
 import { t } from "@/lib/i18n";
@@ -174,6 +174,7 @@ export default async function SportPage({ params }: PageProps<"/sports/[slug]">)
                   [category.label, `/categories/${sport.category}`],
                   [regions[sport.region].label, `/regions/${sport.region}`],
                   [difficulties[sport.difficulty].label, `/difficulty/${sport.difficulty}`],
+                  ...sport.tags.map((tag) => [tags[tag].label, `/tags/${tag}`]),
                 ].map(([label, href]) => (
                   <Link
                     key={href}

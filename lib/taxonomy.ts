@@ -183,6 +183,34 @@ export const regions = {
   },
 } as const;
 
+/** Cross-cutting labels: unlike `category`, a sport can carry several. */
+export const tags = {
+  "summer-olympics": {
+    label: t("Summer Olympics"),
+    heading: "Summer Olympic Sports",
+    description:
+      "Summer Olympic sports are on the programme of the Summer Games, held every four years. This list covers the disciplines we have written up so far, from fencing and canoe slalom to sport climbing.",
+  },
+  "winter-olympics": {
+    label: t("Winter Olympics"),
+    heading: "Winter Olympic Sports",
+    description:
+      "Winter Olympic sports are contested on snow and ice at the Winter Games, from sliding sports such as luge and skeleton to curling, biathlon and ski mountaineering.",
+  },
+  paralympics: {
+    label: t("Paralympics"),
+    heading: "Paralympic Sports",
+    description:
+      "Paralympic sports are medal events at the Summer or Winter Paralympic Games for athletes with impairments, including goalball, boccia, wheelchair rugby and para ice hockey.",
+  },
+  "former-olympic": {
+    label: t("Former Olympic Sports"),
+    heading: "Former Olympic Sports",
+    description:
+      "Former Olympic sports were once part of the Games and later dropped, such as tug of war and rope climbing, which last appeared in the early 20th century.",
+  },
+} as const;
+
 export const difficulties = {
   beginner: {
     label: t("Beginner"),
@@ -204,6 +232,7 @@ export const difficulties = {
 export type CategoryId = keyof typeof categories;
 export type RegionId = keyof typeof regions;
 export type DifficultyId = keyof typeof difficulties;
+export type TagId = keyof typeof tags;
 
 export const keysOf = <T extends object>(o: T) => Object.keys(o) as [keyof T & string, ...(keyof T & string)[]];
 
@@ -221,6 +250,12 @@ export const facets = {
     title: "Regions",
     items: regions as Record<string, { label: string; description: string }>,
     heading: (label: string) => `Unusual Sports from ${label}`,
+  },
+  tag: {
+    path: "tags",
+    title: "Tags",
+    items: tags as Record<string, { label: string; description: string }>,
+    heading: (label: string) => Object.values(tags).find((c) => c.label === label)?.heading ?? label,
   },
   difficulty: {
     path: "difficulty",
