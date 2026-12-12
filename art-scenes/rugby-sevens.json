@@ -1,0 +1,49 @@
+{
+  "slug": "rugby-sevens",
+  "scenes": [
+    {
+      "title": "Breaking clear",
+      "kind": "hero",
+      "description": "An adult rugby sevens player in plain vermilion kit sprinting clear with an oval ball under one arm as two defenders in plain navy chase across a wide green pitch, H-shaped posts in the distance. Vermilion kit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "A runner breaking into open space is the essence of sevens.",
+      "alt": "Illustration of a rugby sevens player sprinting clear with the ball as defenders chase",
+      "referenceSearch": [
+        "rugby sevens break",
+        "rugby sevens try run"
+      ]
+    },
+    {
+      "title": "The tackle",
+      "kind": "action",
+      "description": "An adult rugby player in plain kit making a low tackle on a ball carrier in plain vermilion on green grass. Vermilion kit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "One-on-one tackles decide sevens matches.",
+      "alt": "Illustration of a rugby sevens tackle on a ball carrier",
+      "referenceSearch": [
+        "rugby sevens tackle",
+        "rugby tackle low"
+      ]
+    },
+    {
+      "title": "Try line",
+      "kind": "moment",
+      "description": "Close view of an oval rugby ball grounded on the white try line on green grass, the base of tall white posts behind. Vermilion post padding is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "Grounding the ball over the line is how tries are scored.",
+      "alt": "Illustration of a rugby ball grounded on the try line by the posts",
+      "referenceSearch": [
+        "rugby ball try line",
+        "rugby posts padding"
+      ]
+    },
+    {
+      "title": "Seven in a huddle",
+      "kind": "detail",
+      "description": "Seven adult rugby players in plain matching kit standing in a tight huddle with arms linked on a green pitch, crowd stand blurred behind. Vermilion kit is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "Teams huddle between matches at sevens tournaments.",
+      "alt": "Illustration of a rugby sevens team huddling on the pitch",
+      "referenceSearch": [
+        "rugby sevens team huddle",
+        "sevens tournament team"
+      ]
+    }
+  ]
+}

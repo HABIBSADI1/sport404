@@ -1,22 +1,12 @@
 [
   {
-    "slug": "field-hockey",
-    "words": 1519,
-    "sourcesOk": 3,
-    "sourcesTotal": 3,
-    "ratio8": 0.011904761904761904,
+    "slug": "tennis",
+    "words": 1496,
+    "sourcesOk": 2,
+    "sourcesTotal": 2,
+    "ratio8": 0.011417058428475487,
     "longestRun": 15,
-    "sample": "the first national association for women was the irish ladies hockey union established in 1894",
-    "flag": true
-  },
-  {
-    "slug": "handball",
-    "words": 1435,
-    "sourcesOk": 3,
-    "sourcesTotal": 3,
-    "ratio8": 0.009103641456582634,
-    "longestRun": 15,
-    "sample": "professional teams now typically score between 20 and 35 goals each though lower scores were",
+    "sample": "with two local doctors they founded the world s first tennis club on avenue road",
     "flag": true
   }
 ]

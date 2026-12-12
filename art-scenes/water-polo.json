@@ -1,0 +1,49 @@
+{
+  "slug": "water-polo",
+  "scenes": [
+    {
+      "title": "The shot",
+      "kind": "hero",
+      "description": "An adult water polo player in a plain vermilion cap rising high out of blue pool water to throw a yellow ball at a floating goal, a goalkeeper in a red cap reaching up, splashes around. Vermilion cap is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "A player rising out of the water to shoot is the defining water polo image.",
+      "alt": "Illustration of a water polo player rising from the water to shoot at goal",
+      "referenceSearch": [
+        "water polo shot",
+        "water polo goalkeeper"
+      ]
+    },
+    {
+      "title": "Fight for position",
+      "kind": "action",
+      "description": "Two adult water polo players in plain caps jostling for position in blue water near the goal, one holding a yellow ball high with one hand. Vermilion cap is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only. Both caps are completely plain with no markings or numbers.",
+      "famousFor": "The battle in front of goal is constant.",
+      "alt": "Illustration of two water polo players jostling for position near the goal",
+      "referenceSearch": [
+        "water polo centre forward",
+        "water polo defence"
+      ]
+    },
+    {
+      "title": "Ball on the water",
+      "kind": "moment",
+      "description": "Close view of a yellow water polo ball floating on rippling blue water beside lane ropes. Vermilion lane rope floats are the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "The floating ball is at the heart of every play.",
+      "alt": "Illustration of a water polo ball floating on rippling water",
+      "referenceSearch": [
+        "water polo ball",
+        "pool water lane rope"
+      ]
+    },
+    {
+      "title": "Poolside team",
+      "kind": "detail",
+      "description": "Adult water polo players in swimsuits and plain caps sitting on the pool edge with legs in the water, listening to a coach, indoor pool. Vermilion caps are the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "Teams gather at the poolside between quarters.",
+      "alt": "Illustration of water polo players sitting at the poolside listening to a coach",
+      "referenceSearch": [
+        "water polo team poolside",
+        "water polo coach"
+      ]
+    }
+  ]
+}

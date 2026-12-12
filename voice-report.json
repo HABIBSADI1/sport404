@@ -1,17 +1,17 @@
 [
   {
-    "slug": "handball",
-    "words": 1459,
+    "slug": "tennis",
+    "words": 1523,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 13,
+    "adverbs": 7,
     "whStart": 0,
     "passive": 9,
-    "burst": 0.5226920349531203,
+    "burst": 0.5599082334783955,
     "dupSentences": 0,
-    "score": 4.734776707118763,
+    "score": 3.296769791304572,
     "flags": []
   }
 ]

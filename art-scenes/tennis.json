@@ -1,0 +1,49 @@
+{
+  "slug": "tennis",
+  "scenes": [
+    {
+      "title": "The serve",
+      "kind": "hero",
+      "description": "An adult tennis player in plain white clothing tossing a yellow ball high and arching back to serve on a green grass court, white lines and a net ahead. Vermilion headband is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "The serve is the signature shot of tennis.",
+      "alt": "Illustration of a tennis player serving on a grass court",
+      "referenceSearch": [
+        "tennis serve grass court",
+        "tennis service toss"
+      ]
+    },
+    {
+      "title": "Forehand on clay",
+      "kind": "action",
+      "description": "An adult tennis player hitting a powerful forehand on a red clay court, dust kicking up. Vermilion clay is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only. Plain white shoes with no markings, stripes or swooshes.",
+      "famousFor": "Long baseline rallies on clay show the sport at its most physical.",
+      "alt": "Illustration of a tennis player hitting a forehand on a red clay court",
+      "referenceSearch": [
+        "tennis forehand clay",
+        "tennis baseline rally"
+      ]
+    },
+    {
+      "title": "Racket and balls",
+      "kind": "moment",
+      "description": "Close view of a tennis racket lying on a blue hard court beside three yellow balls and the baseline. Vermilion racket frame is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "The racket and felt ball are the sport's tools.",
+      "alt": "Illustration of a tennis racket and balls on a hard court",
+      "referenceSearch": [
+        "tennis racket balls",
+        "hard court baseline"
+      ]
+    },
+    {
+      "title": "Park doubles",
+      "kind": "detail",
+      "description": "Two pairs of adult friends playing doubles on a public park tennis court with a chain fence and trees, sunny day. Vermilion shirt is the key colour. No text, no numbers, no letters, no logos, no brands, no labels, no flags, no shirt numbers. Adults only.",
+      "famousFor": "Public park courts are where most people play.",
+      "alt": "Illustration of adults playing doubles on a public park tennis court",
+      "referenceSearch": [
+        "park tennis doubles",
+        "public tennis court"
+      ]
+    }
+  ]
+}
