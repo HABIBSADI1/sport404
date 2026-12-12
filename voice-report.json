@@ -1,19 +1,17 @@
 [
   {
-    "slug": "nude-sports",
-    "words": 1491,
+    "slug": "running-of-the-nudes",
+    "words": 1493,
     "slop": 0,
     "slopHits": [],
     "emDash": 0,
     "binary": 0,
-    "adverbs": 17,
-    "whStart": 1,
-    "passive": 9,
-    "burst": 0.503503804479677,
+    "adverbs": 11,
+    "whStart": 0,
+    "passive": 4,
+    "burst": 0.5442766818784789,
     "dupSentences": 0,
-    "score": 5.918228324193527,
-    "flags": [
-      "adverbs 11/1k"
-    ]
+    "score": 3.364996245103412,
+    "flags": []
   }
 ]
