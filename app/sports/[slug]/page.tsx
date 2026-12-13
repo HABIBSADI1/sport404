@@ -187,10 +187,11 @@ export default async function SportPage({ params }: PageProps<"/sports/[slug]">)
               </div>
               <h1 className="text-4xl leading-[1.02] font-semibold sm:text-5xl xl:text-6xl">
                 {t("What Is {0}?", sport.title)}
-                <span className="mt-3 block font-sans text-lg font-normal tracking-normal text-[oklch(0.88_0.03_85)] sm:text-xl">
-                  {sport.tagline}
-                </span>
               </h1>
+              {/* Outside the H1 so the heading is just the question; -mt pulls it back to the old spacing. */}
+              <p className="-mt-3 font-sans text-lg font-normal tracking-normal text-[oklch(0.88_0.03_85)] sm:text-xl">
+                {sport.tagline}
+              </p>
               <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-[oklch(0.85_0.02_85)]">
                 <span>
                   {t("By")}{" "}

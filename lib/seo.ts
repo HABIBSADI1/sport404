@@ -29,7 +29,8 @@ export function buildMetadata({
 }: MetaInput): Metadata {
   const url = absoluteUrl(path);
   return {
-    title,
+    // Drop the " | Sport 404" suffix (layout template) when it would push the title past ~60 chars and get it cut in results.
+    title: `${title} | ${site.name}`.length > 60 ? { absolute: title } : title,
     description,
     keywords: keywords ? [...keywords] : undefined,
     // Page-level `alternates` replaces the layout's, so the feed link lives here.
