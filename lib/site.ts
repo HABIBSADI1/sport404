@@ -28,6 +28,7 @@ export const site = {
     { label: t("Sports"), href: "/sports" },
     { label: t("Explore"), href: "/explore" },
     { label: t("Guides"), href: "/blog" },
+    { label: t("Events"), href: "/events" },
     { label: t("About"), href: "/about" },
   ],
 } as const;

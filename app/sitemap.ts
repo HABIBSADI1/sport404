@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { getAllPosts, getAllSports, getSportsBy } from "@/lib/content";
+import { getAllEvents, getAllPosts, getAllSports, getSportsBy } from "@/lib/content";
 import { absoluteUrl } from "@/lib/site";
 import { facets, type FacetKey } from "@/lib/taxonomy";
 
@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/sports",
     "/explore",
     "/sports-by-country",
+    "/events",
     "/blog",
     "/about",
     "/contact",
@@ -24,7 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/site-map",
   ].map((path) => ({
     url: absoluteUrl(path),
-    lastModified: ["/", "/sports", "/explore", "/sports-by-country", "/blog"].includes(path) ? latest : undefined,
+    lastModified: ["/", "/sports", "/explore", "/sports-by-country", "/events", "/blog"].includes(path) ? latest : undefined,
     priority: path === "/" ? 1 : 0.6,
   }));
 
@@ -39,6 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...staticPages,
     ...sports.map((s) => ({ url: absoluteUrl(`/sports/${s.slug}`), lastModified: s.updated, priority: 0.9 })),
     ...posts.map((p) => ({ url: absoluteUrl(`/blog/${p.slug}`), lastModified: p.updated, priority: 0.7 })),
+    ...getAllEvents().map((e) => ({ url: absoluteUrl(`/events/${e.slug}`), lastModified: e.updated, priority: 0.7 })),
     ...facetPages,
   ];
 }

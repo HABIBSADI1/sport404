@@ -25,13 +25,13 @@ import { Toc } from "@/components/sport/toc";
 import { SportGrid } from "@/components/sport/sport-card";
 import { toCard } from "@/lib/to-card";
 import { VideoEmbed } from "@/components/sport/video-embed";
-import { getAllSports, getRelatedSports, getSport, type Heading } from "@/lib/content";
+import { getAllSports, getEventsForSport, getRelatedSports, getSport, type Heading } from "@/lib/content";
 import { Mdx } from "@/lib/mdx";
 import { articleLd, buildMetadata, faqLd } from "@/lib/seo";
 import { authors } from "@/lib/site";
 import { categories, difficulties, regions, tags } from "@/lib/taxonomy";
 import { creditsFor, galleryFor, photoFor, sceneAlt } from "@/lib/images";
-import { formatDate } from "@/lib/utils";
+import { eventWhen, formatDate } from "@/lib/utils";
 import { t } from "@/lib/i18n";
 
 export const dynamicParams = false;
@@ -90,6 +90,7 @@ export default async function SportPage({ params }: PageProps<"/sports/[slug]">)
   // Our own illustrations share one credit line instead of repeating it per image.
   const credits = creditsFor(sport.slug).filter((c, i, all) => c.page || all.findIndex((x) => !x.page && x.author === c.author) === i);
   const related = getRelatedSports(sport, 3);
+  const upcoming = getEventsForSport(sport.slug);
   const author = authors[sport.author];
   const quickId = "how-to-play-quick-guide";
   // Optional sections (video is added per sport later) appear on the page and in the TOC only when they have data.
@@ -387,6 +388,21 @@ export default async function SportPage({ params }: PageProps<"/sports/[slug]">)
                 </li>
               ))}
             </ol>
+            {upcoming.map((ev) => (
+              <Link
+                key={ev.slug}
+                href={`/events/${ev.slug}`}
+                className="mt-6 flex items-center justify-between gap-4 rounded-2xl border border-primary/40 bg-primary/5 p-5 hover:bg-primary/10"
+              >
+                <span>
+                  <span className="block text-xs font-semibold tracking-widest text-primary uppercase">{t("Next edition")}</span>
+                  <span className="mt-1 block font-semibold">
+                    {ev.name} {ev.date.slice(0, 4)}: {eventWhen(ev)}
+                  </span>
+                </span>
+                <ArrowRightIcon className="size-5 shrink-0 text-primary" aria-hidden />
+              </Link>
+            ))}
 
             {sport.records && (
               <>

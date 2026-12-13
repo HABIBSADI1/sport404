@@ -88,5 +88,25 @@ export const postSchema = z.object({
   keywords: z.array(z.string()).default([]),
 });
 
+/** One edition of a sport's flagship event. The URL has no year; next year the same file gets new dates. */
+export const eventSchema = z.object({
+  name: z.string().min(3),
+  slug,
+  sport: slug,
+  seoTitle: z.string().min(15).max(52).optional(),
+  place: z.string(),
+  /** YYYY-MM-DD when the date is fixed by custom or announced; YYYY-MM when only the month is known. */
+  date: z.string().regex(/^\d{4}-\d{2}(-\d{2})?$/, "Use YYYY-MM-DD or YYYY-MM"),
+  end: isoDate.optional(),
+  /** How the date is set, e.g. "Spring Bank Holiday, the last Monday in May". */
+  dateNote: z.string().min(10),
+  description: z.string().min(70).max(170),
+  watch: z.string().min(20).optional(),
+  enter: z.string().min(20).optional(),
+  published: isoDate,
+  updated: isoDate,
+});
+
+export type EventMeta = z.infer<typeof eventSchema>;
 export type SportMeta = z.infer<typeof sportSchema>;
 export type PostMeta = z.infer<typeof postSchema>;

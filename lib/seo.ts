@@ -131,3 +131,18 @@ export const itemListLd = (items: { name: string; href: string }[]) => ({
     name: item.name,
   })),
 });
+
+/** schema.org SportsEvent. Only for full dates: Google treats a guessed day as wrong data. */
+export const eventLd = (e: { name: string; date: string; end?: string; place: string; description: string; slug: string }, image?: string) => ({
+  "@context": "https://schema.org",
+  "@type": "SportsEvent",
+  name: `${e.name} ${e.date.slice(0, 4)}`,
+  startDate: e.date,
+  endDate: e.end ?? e.date,
+  eventStatus: "https://schema.org/EventScheduled",
+  eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+  location: { "@type": "Place", name: e.place.split(",")[0], address: e.place },
+  description: e.description,
+  url: absoluteUrl(`/events/${e.slug}`),
+  ...(image ? { image: [absoluteUrl(image)] } : {}),
+});

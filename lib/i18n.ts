@@ -37,6 +37,8 @@ const fa: Record<string, string> = {
   Sitemap: "نقشهٔ سایت",
   "All sports": "همهٔ ورزش‌ها",
   "Sports by country": "ورزش‌ها بر اساس کشور",
+  Events: "رویدادها",
+  "Next edition": "دورهٔ بعدی",
   Site: "سایت",
   Follow: "دنبال کنید",
   "What Is {0}?": "{0} چیست؟",

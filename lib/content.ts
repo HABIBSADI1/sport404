@@ -3,7 +3,7 @@ import path from "node:path";
 import { cache } from "react";
 import { parse as parseYaml } from "yaml";
 import type { z } from "zod";
-import { postSchema, sportSchema, type PostMeta, type SportMeta } from "./schemas.ts";
+import { eventSchema, postSchema, sportSchema, type EventMeta, type PostMeta, type SportMeta } from "./schemas.ts";
 import { faOverlay } from "./fa-content.ts";
 import { isFa } from "./i18n.ts";
 
@@ -119,3 +119,21 @@ export function getRelatedSports(sport: Sport, limit = 3): Sport[] {
     .slice(0, limit)
     .map(({ s }) => s);
 }
+
+export type SportEvent = EventMeta & { body: string };
+
+/** Events whose sport is visible, soonest first. Each must point at a real sport, or the build fails. */
+export const getAllEvents = cache((): SportEvent[] => {
+  const known = new Set(getEverySport().map((s) => s.slug));
+  return load("events", eventSchema)
+    .map(({ meta, body }) => {
+      if (!known.has(meta.sport)) throw new Error(`content/events/${meta.slug}.mdx: unknown sport ${meta.sport}`);
+      if (meta.end && meta.end < meta.date) throw new Error(`content/events/${meta.slug}.mdx: end is before date`);
+      return { ...meta, body };
+    })
+    .filter((e) => isVisibleSport(e.sport))
+    .sort((a, b) => a.date.localeCompare(b.date));
+});
+
+export const getEvent = (slug: string) => getAllEvents().find((e) => e.slug === slug);
+export const getEventsForSport = (sport: string) => getAllEvents().filter((e) => e.sport === sport);

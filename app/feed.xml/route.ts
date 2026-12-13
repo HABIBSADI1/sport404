@@ -1,4 +1,4 @@
-import { getAllPosts, getAllSports } from "@/lib/content";
+import { getAllEvents, getAllPosts, getAllSports } from "@/lib/content";
 import { absoluteUrl, site } from "@/lib/site";
 
 // RSS of the newest go-lives, built from content so new pages are discovered without waiting for a sitemap recrawl.
@@ -11,6 +11,7 @@ export function GET() {
   const items = [
     ...getAllSports().map((s) => ({ ...s, path: `/sports/${s.slug}` })),
     ...getAllPosts().map((p) => ({ ...p, path: `/blog/${p.slug}` })),
+    ...getAllEvents().map((e) => ({ title: `${e.name} ${e.date.slice(0, 4)}`, summary: e.description, published: e.published, path: `/events/${e.slug}` })),
   ]
     .sort((a, b) => b.published.localeCompare(a.published))
     .slice(0, 30);
