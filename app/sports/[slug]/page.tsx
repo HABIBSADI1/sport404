@@ -44,7 +44,7 @@ export async function generateMetadata({ params }: PageProps<"/sports/[slug]">) 
   const sport = getSport((await params).slug);
   if (!sport) return {};
   return buildMetadata({
-    title: `${sport.title}: Rules, History & How to Play`,
+    title: sport.seoTitle ?? `${sport.title}: Rules, History & How to Play`,
     description: sport.description,
     path: `/sports/${sport.slug}`,
     keywords: sport.keywords,

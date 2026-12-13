@@ -20,7 +20,7 @@ export function facetMetadata(key: FacetKey, id: string): Metadata {
   const item = facet.items[id];
   if (!item) return {};
   return buildMetadata({
-    title: facet.heading(item.label),
+    title: ("seoTitle" in item && item.seoTitle) || facet.heading(item.label),
     description: item.description.slice(0, 160),
     path: `/${facet.path}/${id}`,
     // Thin pages (no sports yet) stay out of the index until they have content.

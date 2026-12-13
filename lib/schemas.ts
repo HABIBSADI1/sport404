@@ -15,6 +15,8 @@ export const sportSchema = z.object({
   summary: z.string().min(120).max(480),
   /** Meta description, ~150–160 chars. */
   description: z.string().min(70).max(170),
+  /** Optional search-result title; " | Sport 404" is appended, so keep it short. */
+  seoTitle: z.string().min(15).max(52).optional(),
   category: z.enum(keysOf(categories)),
   /** Extra labels; a sport may carry several (e.g. summer-olympics + paralympics). */
   tags: z.array(z.enum(keysOf(tags))).default([]),

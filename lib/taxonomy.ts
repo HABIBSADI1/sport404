@@ -3,16 +3,17 @@ import { t } from "./i18n.ts";
  * Facets used to group sports. Descriptions double as intro copy on facet pages,
  * so they are written as direct answers.
  */
-type Category = { label: string; heading: string; hue: number; description: string };
+type Category = { label: string; heading: string; hue: number; description: string; seoTitle?: string };
 
 /** `hue` is an OKLCH hue used for the category's accent colour and generated artwork. */
 export const categories = {
   "ball-games": {
     label: t("Ball Games"),
     heading: "Unusual Ball Games",
+    seoTitle: "Rare Sports Played With a Ball: Unusual Ball Games",
     hue: 175,
     description:
-      "The unusual ball games here reinvent how a ball is played: kicked over a net like volleyball, so large that three teams share it at once, or chased on broomsticks.",
+      "Rare sports played with a ball reinvent the ball game: kicked over a net like volleyball, so large that three teams share it at once, or chased on broomsticks.",
   },
   "stick-and-ball": {
     label: t("Stick & Ball"),
@@ -38,6 +39,7 @@ export const categories = {
   water: {
     label: t("Water"),
     heading: "Unusual Water Sports",
+    seoTitle: "Rare Water Sports: Unusual Games In and Under Water",
     hue: 230,
     description:
       "Unusual water sports are played in, on or under water: hockey and rugby on the pool floor, snorkelling through peat bogs, and boats built from beer cans or giant pumpkins.",
@@ -160,8 +162,9 @@ export const categories = {
 export const regions = {
   asia: {
     label: t("Asia"),
+    seoTitle: "Rare Sports From Asia: Unusual Asian Games",
     description:
-      "Asia is home to some of the oldest unusual sports still played today, from Southeast Asian kick volleyball to South Asian raiding games and Central Asian horseback contests.",
+      "Rare sports from Asia include some of the oldest unusual sports still played today, from Southeast Asian kick volleyball to South Asian raiding games and Central Asian horseback contests.",
   },
   europe: {
     label: t("Europe"),
@@ -248,14 +251,14 @@ export const facets = {
   category: {
     path: "categories",
     title: "Categories",
-    items: categories as Record<string, { label: string; description: string }>,
+    items: categories as Record<string, { label: string; description: string; seoTitle?: string }>,
     heading: (label: string) =>
       Object.values(categories).find((c) => c.label === label)?.heading ?? `Unusual ${label} Sports`,
   },
   region: {
     path: "regions",
     title: "Regions",
-    items: regions as Record<string, { label: string; description: string }>,
+    items: regions as Record<string, { label: string; description: string; seoTitle?: string }>,
     heading: (label: string) => `Unusual Sports from ${label}`,
   },
   tag: {
