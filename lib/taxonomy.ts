@@ -3,12 +3,13 @@ import { t } from "./i18n.ts";
  * Facets used to group sports. Descriptions double as intro copy on facet pages,
  * so they are written as direct answers.
  */
-type Category = { label: string; heading: string; hue: number; description: string; seoTitle?: string };
+type Category = { label: string; heading: string; hue: number; description: string; seoTitle?: string; lead?: string };
 
 /** `hue` is an OKLCH hue used for the category's accent colour and generated artwork. */
 export const categories = {
   "ball-games": {
     label: t("Ball Games"),
+    lead: "Rare sports played with a ball",
     heading: "Unusual Ball Games",
     seoTitle: "Rare Sports Played With a Ball: Unusual Ball Games",
     hue: 175,
@@ -17,6 +18,8 @@ export const categories = {
   },
   "stick-and-ball": {
     label: t("Stick & Ball"),
+    seoTitle: "Rare Sports Played With a Stick: Stick & Ball Games",
+    lead: "Rare sports played with a stick",
     heading: "Unusual Stick & Ball Sports",
     hue: 145,
     description:
@@ -24,6 +27,8 @@ export const categories = {
   },
   "folk-football": {
     label: t("Folk & Mass Football"),
+    seoTitle: "Folk Football: Medieval Mass Ball Games Still Played",
+    lead: "Folk football games still played",
     heading: "Folk Football & Mass Ball Games",
     hue: 95,
     description:
@@ -31,6 +36,8 @@ export const categories = {
   },
   "combat-and-contact": {
     label: t("Combat & Contact"),
+    seoTitle: "Unusual Combat Sports: Weird Wrestling & Fighting",
+    lead: "Unusual combat sports",
     heading: "Unusual Combat & Wrestling Sports",
     hue: 25,
     description:
@@ -38,6 +45,7 @@ export const categories = {
   },
   water: {
     label: t("Water"),
+    lead: "Rare water sports",
     heading: "Unusual Water Sports",
     seoTitle: "Rare Water Sports: Unusual Games In and Under Water",
     hue: 230,
@@ -46,6 +54,8 @@ export const categories = {
   },
   wheels: {
     label: t("Wheels & Unicycles"),
+    seoTitle: "Unusual Sports on Wheels: Bikes, Unicycles & Skates",
+    lead: "Unusual sports on wheels",
     heading: "Unusual Sports on Wheels",
     hue: 260,
     description:
@@ -60,6 +70,8 @@ export const categories = {
   },
   "animal-sports": {
     label: t("Animal Sports"),
+    seoTitle: "Weird Animal Sports & Races Around the World",
+    lead: "Weird animal sports",
     heading: "Unusual Animal Sports & Races",
     hue: 70,
     description:
@@ -74,6 +86,8 @@ export const categories = {
   },
   throwing: {
     label: t("Throwing & Target"),
+    seoTitle: "Weird Throwing Sports & Target Contests",
+    lead: "Weird throwing sports",
     heading: "Unusual Throwing & Target Sports",
     hue: 300,
     description:
@@ -88,6 +102,7 @@ export const categories = {
   },
   extreme: {
     label: t("Extreme & Daredevil"),
+    lead: "Extreme and daredevil sports",
     heading: "Extreme & Daredevil Sports",
     hue: 5,
     description:
@@ -95,6 +110,8 @@ export const categories = {
   },
   "contests-and-challenges": {
     label: t("Contests & Challenges"),
+    seoTitle: "Weird Contests & Championships Around the World",
+    lead: "Weird contests and championships",
     heading: "Unusual Contests & Challenges",
     hue: 330,
     description:
@@ -162,27 +179,36 @@ export const categories = {
 export const regions = {
   asia: {
     label: t("Asia"),
+    lead: "Rare sports from Asia",
     seoTitle: "Rare Sports From Asia: Unusual Asian Games",
     description:
       "Rare sports from Asia include some of the oldest unusual sports still played today, from Southeast Asian kick volleyball to South Asian raiding games and Central Asian horseback contests.",
   },
   europe: {
     label: t("Europe"),
+    seoTitle: "Rare Sports From Europe: Unusual European Games",
+    lead: "Rare sports from Europe",
     description:
       "Europe's rare sports range from prehistoric Gaelic field games to modern inventions born in art galleries and Spanish holiday resorts.",
   },
   americas: {
     label: t("Americas"),
+    seoTitle: "Rare Sports From the Americas: Unusual Games",
+    lead: "Rare sports from the Americas",
     description:
       "The Americas have produced unusual sports designed for inclusion and cooperation, alongside imported games that took on new life far from home.",
   },
   oceania: {
     label: t("Oceania"),
+    seoTitle: "Rare Sports From Oceania: Australia, NZ & Pacific",
+    lead: "Rare sports from Oceania",
     description:
       "Oceania's lesser-known sports often thrive in clubs and schools first, growing into international competitions with surprisingly strong national teams.",
   },
   africa: {
     label: t("Africa"),
+    seoTitle: "Rare Sports From Africa: Unusual African Games",
+    lead: "Rare sports from Africa",
     description:
       "Africa's unusual contests include community traditions and modern competitions that have drawn international attention.",
   },
@@ -251,14 +277,14 @@ export const facets = {
   category: {
     path: "categories",
     title: "Categories",
-    items: categories as Record<string, { label: string; description: string; seoTitle?: string }>,
+    items: categories as Record<string, { label: string; description: string; seoTitle?: string; lead?: string }>,
     heading: (label: string) =>
       Object.values(categories).find((c) => c.label === label)?.heading ?? `Unusual ${label} Sports`,
   },
   region: {
     path: "regions",
     title: "Regions",
-    items: regions as Record<string, { label: string; description: string; seoTitle?: string }>,
+    items: regions as Record<string, { label: string; description: string; seoTitle?: string; lead?: string }>,
     heading: (label: string) => `Unusual Sports from ${label}`,
   },
   tag: {

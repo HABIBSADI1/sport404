@@ -2,7 +2,7 @@ import { ChevronDownIcon } from "lucide-react";
 import { t } from "@/lib/i18n";
 
 /** The answer-first definition: the block AI answer engines and featured snippets quote. */
-export function AnswerBox({ summary }: { summary: string }) {
+export function AnswerBox({ summary }: { summary: React.ReactNode }) {
   return (
     <div className="relative rounded-2xl border border-primary/25 border-s-4 border-s-primary bg-[color-mix(in_oklch,var(--primary)_6%,var(--card))] p-6 shadow-2xl shadow-black/20 ring-1 ring-black/5">
       <p className="mb-2 text-xs font-semibold tracking-widest text-primary uppercase">{t("Quick answer")}</p>

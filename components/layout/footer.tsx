@@ -60,6 +60,7 @@ export function Footer() {
             title={t("Explore")}
             links={[
               { label: t("All sports"), href: "/sports" },
+              { label: t("Sports by country"), href: "/sports-by-country" },
               ...Object.entries(categories)
                 .filter(([slug]) => getSportsBy("category", slug).length > 0)
                 .slice(0, 4)

@@ -36,6 +36,7 @@ const fa: Record<string, string> = {
   "Terms of use": "شرایط استفاده",
   Sitemap: "نقشهٔ سایت",
   "All sports": "همهٔ ورزش‌ها",
+  "Sports by country": "ورزش‌ها بر اساس کشور",
   Site: "سایت",
   Follow: "دنبال کنید",
   "What Is {0}?": "{0} چیست؟",

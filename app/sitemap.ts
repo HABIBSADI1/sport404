@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/",
     "/sports",
     "/explore",
+    "/sports-by-country",
     "/blog",
     "/about",
     "/contact",
@@ -23,7 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/site-map",
   ].map((path) => ({
     url: absoluteUrl(path),
-    lastModified: ["/", "/sports", "/explore", "/blog"].includes(path) ? latest : undefined,
+    lastModified: ["/", "/sports", "/explore", "/sports-by-country", "/blog"].includes(path) ? latest : undefined,
     priority: path === "/" ? 1 : 0.6,
   }));
 

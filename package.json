@@ -8,7 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "test": "node --experimental-strip-types --no-warnings lib/search.test.ts",
+    "test": "node --experimental-strip-types --no-warnings lib/search.test.ts && node --experimental-strip-types --no-warnings lib/countries.test.ts",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "content:check": "node --experimental-strip-types --no-warnings scripts/check-content.ts",

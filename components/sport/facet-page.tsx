@@ -5,6 +5,7 @@ import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { Container } from "@/components/layout/container";
 import { JsonLd } from "@/components/seo/json-ld";
 import { SportGrid } from "./sport-card";
+import { AnswerBox } from "./sections";
 import { toCard } from "@/lib/to-card";
 import { getSportsBy } from "@/lib/content";
 import { buildMetadata, itemListLd } from "@/lib/seo";
@@ -33,6 +34,12 @@ export function FacetPage({ facetKey, id }: { facetKey: FacetKey; id: string }) 
   const item = facet.items[id];
   if (!item) notFound();
   const sports = getSportsBy(facetKey, id);
+  // Major and Olympic sports are not "rare", so they never headline a region's answer.
+  const notRare = new Set(["major-sports", "olympic"]);
+  const picks = sports
+    .filter((s) => facetKey === "category" || !notRare.has(s.category))
+    .sort((a, b) => Number(b.featured) - Number(a.featured))
+    .slice(0, 6);
   const path = `/${facet.path}/${id}`;
 
   return (
@@ -49,6 +56,27 @@ export function FacetPage({ facetKey, id }: { facetKey: FacetKey; id: string }) 
         <p className="mt-5 max-w-[68ch] sm:text-justify text-lg leading-relaxed hyphens-auto text-muted-foreground">
           {item.description}
         </p>
+        {/* Direct answer to "name a rare sport played with a ball"-style searches, featured sports first. */}
+        {"lead" in item && item.lead && picks.length > 1 && (
+          <div className="mt-8">
+            <AnswerBox
+              summary={
+                <>
+                  {item.lead} include{" "}
+                  {picks.map((s, i) => (
+                    <span key={s.slug}>
+                      {i > 0 && (i === picks.length - 1 ? " and " : ", ")}
+                      <Link href={`/sports/${s.slug}`} className="text-primary underline-offset-4 hover:underline">
+                        {s.title}
+                      </Link>
+                    </span>
+                  ))}
+                  .
+                </>
+              }
+            />
+          </div>
+        )}
       </header>
 
       <nav aria-label={`Other ${facet.title.toLowerCase()}`} className="mt-8 flex flex-wrap gap-2">
