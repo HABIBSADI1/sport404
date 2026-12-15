@@ -57,7 +57,9 @@ for (const slug of slugs) {
           if (d.faqs.length < 5) problems.push("v2: faqs need 5+");
           if (d.sources.length < 2) problems.push("v2: sources need 2+");
         }
-        if (/[<{]/.test(body.replace(/`[^`]*`/g, "")))
+        // Plain HTML table tags are allowed (MDX here has no GFM tables); any other < or { is not.
+        const tableTags = /<\/?(?:table|thead|tbody|tr|th|td)>/g;
+        if (/[<{]/.test(body.replace(/`[^`]*`/g, "").replace(tableTags, "")))
           problems.push("body contains < or { (MDX would parse them as JSX)");
       }
     }
