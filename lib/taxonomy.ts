@@ -302,3 +302,6 @@ export const facets = {
 } as const;
 
 export type FacetKey = keyof typeof facets;
+
+/** Facet pages listing fewer sports than this are noindex and left out of the sitemap. */
+export const MIN_INDEXED = 3;

@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getAllEvents, getAllPosts, getAllSports, getSportsBy } from "@/lib/content";
 import { absoluteUrl } from "@/lib/site";
-import { facets, type FacetKey } from "@/lib/taxonomy";
+import { facets, MIN_INDEXED, type FacetKey } from "@/lib/taxonomy";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const sports = getAllSports();
@@ -30,10 +30,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: path === "/" ? 1 : 0.6,
   }));
 
-  // Only facets with content are listed; empty ones are noindex.
+  // Only facets with enough sports are listed; thinner ones are noindex.
   const facetPages = (Object.keys(facets) as FacetKey[]).flatMap((key) =>
     Object.keys(facets[key].items)
-      .filter((id) => getSportsBy(key, id).length > 0)
+      .filter((id) => getSportsBy(key, id).length >= MIN_INDEXED)
       .map((id) => ({ url: absoluteUrl(`/${facets[key].path}/${id}`), lastModified: latest, priority: 0.7 })),
   );
 

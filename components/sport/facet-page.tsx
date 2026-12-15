@@ -7,11 +7,27 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { SportGrid } from "./sport-card";
 import { AnswerBox } from "./sections";
 import { toCard } from "@/lib/to-card";
-import { getSportsBy } from "@/lib/content";
+import { getAllSports, getSportsBy } from "@/lib/content";
 import { buildMetadata, itemListLd } from "@/lib/seo";
-import { facets, type FacetKey } from "@/lib/taxonomy";
+import { facets, MIN_INDEXED, type FacetKey } from "@/lib/taxonomy";
+import { getFacetAbout } from "@/lib/facet-about";
 import { t } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
+
+/** Renders [text](/path) links inside a plain paragraph; links to sports that aren't published stay plain text. */
+function linkify(text: string, live: Set<string>) {
+  return text.split(/(\[[^\]]+\]\([^)]+\))/).map((part, i) => {
+    const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (m && m[2]!.startsWith("/sports/") && !live.has(m[2]!.slice(8))) return m[1];
+    return m ? (
+      <Link key={i} href={m[2]!} className="text-primary underline-offset-4 hover:underline">
+        {m[1]}
+      </Link>
+    ) : (
+      part
+    );
+  });
+}
 
 export const facetParams = (key: FacetKey) =>
   Object.keys(facets[key].items).filter((id) => getSportsBy(key, id).length > 0);
@@ -24,8 +40,8 @@ export function facetMetadata(key: FacetKey, id: string): Metadata {
     title: ("seoTitle" in item && item.seoTitle) || facet.heading(item.label),
     description: item.description.slice(0, 160),
     path: `/${facet.path}/${id}`,
-    // Thin pages (no sports yet) stay out of the index until they have content.
-    noindex: getSportsBy(key, id).length === 0,
+    // Thin pages stay out of the index until they list enough sports to be useful.
+    noindex: getSportsBy(key, id).length < MIN_INDEXED,
   });
 }
 
@@ -34,6 +50,8 @@ export function FacetPage({ facetKey, id }: { facetKey: FacetKey; id: string }) 
   const item = facet.items[id];
   if (!item) notFound();
   const sports = getSportsBy(facetKey, id);
+  const about = getFacetAbout(facetKey, id);
+  const live = new Set(getAllSports().map((s) => s.slug));
   // Major and Olympic sports are not "rare", so they never headline a region's answer.
   const notRare = new Set(["major-sports", "olympic"]);
   const picks = sports
@@ -111,6 +129,32 @@ export function FacetPage({ facetKey, id }: { facetKey: FacetKey; id: string }) 
           </p>
         )}
       </section>
+
+      {about && (
+        <section aria-labelledby="facet-about" className="mt-16 max-w-3xl">
+          <h2 id="facet-about" className="text-2xl font-semibold">
+            {about.heading}
+          </h2>
+          {about.paragraphs.map((p, i) => (
+            <p key={i} className="mt-4 leading-relaxed text-muted-foreground">
+              {linkify(p, live)}
+            </p>
+          ))}
+          {about.sources.length > 0 && (
+            <p className="mt-6 text-sm text-muted-foreground">
+              Sources:{" "}
+              {about.sources.map((s, i) => (
+                <span key={s.url}>
+                  {i > 0 && "; "}
+                  <a href={s.url} rel="noopener" className="underline underline-offset-4">
+                    {s.title}
+                  </a>
+                </span>
+              ))}
+            </p>
+          )}
+        </section>
+      )}
     </Container>
   );
 }
