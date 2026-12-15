@@ -41,8 +41,8 @@ export default function AboutPage() {
       </p>
       <h2>Who writes it</h2>
       <p>
-        Guides are written and edited by the {editors.name}, who check every guide against its sources before it
-        goes live.
+        {site.name} was founded by <Link href={authors["habib-sadi"].url}>{authors["habib-sadi"].name}</Link>, who
+        edits every guide and checks it against its sources before it goes live.
       </p>
       <h2>How the site is funded</h2>
       <p>

@@ -50,7 +50,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
           <h1 className="text-4xl leading-tight font-semibold sm:text-5xl">{post.title}</h1>
           <p className="text-sm text-muted-foreground">
             By{" "}
-            <Link href="/about" rel="author" className="font-medium text-foreground hover:text-primary">
+            <Link href={authors[post.author].url} rel="author" className="font-medium text-foreground hover:text-primary">
               {authors[post.author].name}
             </Link>{" "}
             · Published <time dateTime={post.published}>{formatDate(post.published)}</time>

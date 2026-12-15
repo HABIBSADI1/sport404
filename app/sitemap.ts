@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/events",
     "/blog",
     "/about",
+    "/about/habib-sadi",
     "/contact",
     "/privacy",
     "/terms",

@@ -105,7 +105,11 @@ export const articleLd = (doc: Sport | Post, path: string, ...images: string[]) 
   datePublished: doc.published,
   dateModified: doc.updated,
   inLanguage: "en",
-  author: { "@type": "Organization", name: authors[doc.author].name, url: absoluteUrl("/about") },
+  author: {
+    "@type": authors[doc.author].type,
+    name: authors[doc.author].name,
+    url: absoluteUrl(authors[doc.author].url),
+  },
   publisher: orgRef,
   mainEntityOfPage: { "@type": "WebPage", "@id": absoluteUrl(path) },
   keywords: doc.keywords.join(", "),

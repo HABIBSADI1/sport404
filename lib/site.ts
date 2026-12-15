@@ -39,6 +39,15 @@ export const authors = {
     name: "Sport 404 Editors",
     role: "Editorial team",
     bio: "We research lesser-known sports from governing-body rulebooks, federation records and first-hand accounts from players.",
+    type: "Organization",
+    url: "/about",
+  },
+  "habib-sadi": {
+    name: "Habib Sadi",
+    role: "Founder and editor",
+    bio: "Habib Sadi founded Sport 404 and edits every guide on it. Each profile is compiled from organisers' rules, published results, federation records and local news, checked against the sources listed at the foot of the page, and updated when new results come in.",
+    type: "Person",
+    url: "/about/habib-sadi",
   },
 } as const;
 

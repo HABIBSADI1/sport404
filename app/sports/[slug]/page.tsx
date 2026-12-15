@@ -197,7 +197,7 @@ export default async function SportPage({ params }: PageProps<"/sports/[slug]">)
                 <span>
                   {t("By")}{" "}
                   <Link
-                    href="/about"
+                    href={author.url}
                     rel="author"
                     className="font-medium text-white underline-offset-4 hover:underline"
                   >
