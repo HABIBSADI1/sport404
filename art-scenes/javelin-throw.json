@@ -1,0 +1,37 @@
+{
+  "slug": "javelin-throw",
+  "scenes": [
+    {
+      "title": "Release",
+      "kind": "hero",
+      "description": "An adult javelin thrower in plain athletics kit at the end of a red runway releases the javelin high into a blue sky, throwing arm fully extended, front leg braced at the arc. No text, no logos, no numbers.",
+      "famousFor": "A sprint and an overarm throw, tip first, towards ninety metres.",
+      "alt": "A javelin thrower at the end of the runway releases the javelin high into the sky, arm fully extended",
+      "referenceSearch": ["javelin throw release"]
+    },
+    {
+      "title": "Crossover steps",
+      "kind": "action",
+      "description": "An adult javelin thrower runs sideways along the runway with the javelin drawn back at shoulder height, body leaning back, in the final strides before the throw. No text, no logos, no numbers.",
+      "famousFor": "The thrower must not cross the arc at the end of the runway.",
+      "alt": "A javelin thrower draws the javelin back in the final strides of the run-up",
+      "referenceSearch": ["javelin approach crossover"]
+    },
+    {
+      "title": "Tip first",
+      "kind": "detail",
+      "description": "Close-up of a metal javelin tip stuck into green grass inside a white sector line, the shaft angled up, a small marker beside it. No text, no logos, no numbers.",
+      "famousFor": "A throw counts only if the tip lands first inside the sector.",
+      "alt": "A javelin tip stuck in the grass inside the sector line",
+      "referenceSearch": ["javelin landing tip"]
+    },
+    {
+      "title": "Ancient throw",
+      "kind": "culture",
+      "description": "Ancient Greek-style scene in the manner of a painted vase, not copying any real artefact: an athlete throws a javelin using a leather strap wound around the shaft, columns and spectators behind. No text, no logos, no numbers.",
+      "famousFor": "Ancient Greeks threw with an amentum, a leather strap.",
+      "alt": "An ancient Greek athlete throws a javelin with a leather strap",
+      "referenceSearch": ["ancient javelin amentum"]
+    }
+  ]
+}
