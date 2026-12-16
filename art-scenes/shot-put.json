@@ -1,0 +1,37 @@
+{
+  "slug": "shot-put",
+  "scenes": [
+    {
+      "title": "The push",
+      "kind": "hero",
+      "description": "A powerful adult shot putter in plain athletics kit drives a heavy metal ball away from the neck at the front of a concrete throwing circle, body extended, the curved white toe board at their feet. No text, no logos, no numbers.",
+      "famousFor": "Pushing a 7.26 kg or 4 kg metal ball from the neck.",
+      "alt": "A shot putter drives a heavy metal ball away from the neck at the front of the throwing circle",
+      "referenceSearch": ["shot put release"]
+    },
+    {
+      "title": "The spin",
+      "kind": "action",
+      "description": "An adult shot putter mid-rotation in the circle, shot tucked at the neck, free arm sweeping, feet pivoting, motion blur on the arm. No text, no logos, no numbers.",
+      "famousFor": "Most top men now use the rotational spin technique.",
+      "alt": "A shot putter spins across the circle with the shot at the neck",
+      "referenceSearch": ["shot put spin technique"]
+    },
+    {
+      "title": "Shot and toe board",
+      "kind": "detail",
+      "description": "Close-up of a polished metal shot resting on a concrete circle beside the curved white toe board, a strip of chalk dust, evening light. No text, no logos, no numbers.",
+      "famousFor": "The circle is 2.135 metres across with a 10 cm toe board.",
+      "alt": "A metal shot resting beside the toe board of the throwing circle",
+      "referenceSearch": ["shot put toe board"]
+    },
+    {
+      "title": "Stone put",
+      "kind": "culture",
+      "description": "A Highland games field: an adult athlete in a kilt puts a large round stone from the shoulder, green hills and spectators behind. No text, no logos, no numbers.",
+      "famousFor": "Stone throwing in the Scottish Highlands is the oldest known form of the event.",
+      "alt": "A Highland games athlete in a kilt puts a heavy stone",
+      "referenceSearch": ["highland games stone put"]
+    }
+  ]
+}
