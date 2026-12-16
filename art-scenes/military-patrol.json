@@ -1,0 +1,37 @@
+{
+  "slug": "military-patrol",
+  "scenes": [
+    {
+      "title": "Uphill in file",
+      "kind": "hero",
+      "description": "Four adult soldiers in white winter uniforms and caps ski uphill in single file through a snowy pine forest in the Alps, rifles slung on their backs and packs on, breath visible in the cold air. Adults only. Peaceful sporting scene, no combat. No text, no logos, no numbers.",
+      "famousFor": "Patrols of four soldiers race on skis carrying rifles and packs.",
+      "alt": "Four soldiers in white winter uniforms ski uphill in single file through snowy forest with rifles on their backs",
+      "referenceSearch": ["military patrol skiing"]
+    },
+    {
+      "title": "At the range",
+      "kind": "action",
+      "description": "Three adult skiers lie prone in the snow aiming rifles at distant round targets on a snowy slope, while their patrol leader stands behind them with a pistol holstered, watching. Sporting range, no combat. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Three patrol members shoot while the leader does not.",
+      "alt": "Three patrol skiers shoot prone at a snowy range as their leader watches",
+      "referenceSearch": ["military patrol shooting"]
+    },
+    {
+      "title": "Kit of 1924",
+      "kind": "detail",
+      "description": "Still life in the snow: old wooden cross-country skis with leather bindings, bamboo poles, a vintage bolt-action rifle with a leather sling and a canvas rucksack, early-20th-century style. No text, no logos, no numbers.",
+      "famousFor": "Old-format patrols carried rifles and heavy packs over 25 km.",
+      "alt": "Vintage wooden skis, a rifle and a canvas pack in the snow",
+      "referenceSearch": ["1924 chamonix skis"]
+    },
+    {
+      "title": "Chamonix 1924",
+      "kind": "culture",
+      "description": "Vintage-style scene of the first Winter Games at Chamonix: Mont Blanc's snowy peaks behind, spectators in 1920s coats and hats cheering at a finish line as a patrol of four skiers arrives together. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Military patrol was held at the first Winter Olympics in Chamonix in 1924.",
+      "alt": "A ski patrol crosses the finish at Chamonix 1924 below Mont Blanc",
+      "referenceSearch": ["chamonix 1924 military patrol"]
+    }
+  ]
+}
