@@ -1,0 +1,37 @@
+{
+  "slug": "kaiju-big-battel",
+  "scenes": [
+    {
+      "title": "Monsters in the ring",
+      "kind": "hero",
+      "description": "Inside a wrestling ring with ropes under stage lights, two adult performers in big homemade original monster costumes (one a green lizard-like beast with spikes, one a boxy silver robot) grapple among painted cardboard model skyscrapers, one building toppling. A referee in a black and white striped shirt watches. Dark crowd silhouettes beyond the ropes. Original characters only, not resembling any existing franchise. No text, no logos, no numbers.",
+      "famousFor": "Costumed monster wrestling among cardboard cities, parodying Japanese monster films.",
+      "alt": "Two performers in giant monster costumes wrestle in a ring among cardboard model buildings as a referee watches",
+      "referenceSearch": ["kaiju big battel"]
+    },
+    {
+      "title": "City crusher",
+      "kind": "action",
+      "description": "A performer in a huge furry original monster costume body-slams an opponent in a robot costume onto a row of cardboard skyscrapers in a wrestling ring, cardboard pieces flying, dramatic spotlights. Original characters only. No text, no logos, no numbers.",
+      "famousFor": "The cardboard buildings exist to be destroyed during matches.",
+      "alt": "A monster slams a robot through cardboard skyscrapers in the ring",
+      "referenceSearch": ["monster wrestling cardboard city"]
+    },
+    {
+      "title": "Building the city",
+      "kind": "detail",
+      "description": "Close still life on a workbench: hand-painted cardboard model skyscrapers with drawn windows, rolls of tape, paint pots and brushes, and a large monster mask with googly eyes. No text, no logos, no numbers.",
+      "famousFor": "Homemade costumes and cardboard sets are the heart of the show.",
+      "alt": "Painted cardboard skyscrapers and a monster mask on a workbench",
+      "referenceSearch": ["cardboard city model"]
+    },
+    {
+      "title": "The crowd",
+      "kind": "culture",
+      "description": "Adult fans in a packed music club cheer and point at a wrestling ring under colourful stage lights, some wearing homemade monster masks and holding hand-drawn signs with only drawings of monsters, a commentator with a microphone at a ringside table. No readable text, no logos, no numbers.",
+      "famousFor": "Fans cheer heroes and boo villains through a full evening of matches.",
+      "alt": "Fans in monster masks cheer at ringside in a packed music club",
+      "referenceSearch": ["kaiju big battel crowd"]
+    }
+  ]
+}
