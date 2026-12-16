@@ -1,0 +1,37 @@
+{
+  "slug": "darts",
+  "scenes": [
+    {
+      "title": "Treble twenty",
+      "kind": "hero",
+      "description": "An adult darts player on a brightly lit stage releases a dart towards a sisal dartboard, two darts already clustered in the treble twenty segment, dark background. No text, no logos, no numbers.",
+      "famousFor": "Three darts, a board 1.73 metres off the floor, and a race from 501 to zero.",
+      "alt": "A darts player throws at a dartboard on a brightly lit stage as darts cluster in the treble 20",
+      "referenceSearch": ["darts player throw stage"]
+    },
+    {
+      "title": "Pub night",
+      "kind": "action",
+      "description": "Adults play darts in a cosy traditional English pub, one throwing from the line while friends with pints watch, warm lamplight and wooden beams. No text, no logos, no numbers.",
+      "famousFor": "Darts grew up in English pubs.",
+      "alt": "Friends play darts in a traditional English pub",
+      "referenceSearch": ["pub darts game"]
+    },
+    {
+      "title": "Three darts",
+      "kind": "detail",
+      "description": "Close-up of three slim tungsten darts with coloured flights resting on a wooden table beside a chalk scoreboard eraser. No text, no logos, no numbers.",
+      "famousFor": "A dart may weigh no more than 50 grams.",
+      "alt": "Three tungsten darts with flights on a wooden table",
+      "referenceSearch": ["tungsten darts flights"]
+    },
+    {
+      "title": "Leeds, 1908",
+      "kind": "culture",
+      "description": "Vintage Edwardian courtroom scene: a man in a flat cap throws a dart at a board set up in front of a bewigged magistrate and watching officials. No text, no logos, no numbers.",
+      "famousFor": "In 1908 a Leeds court accepted darts as a game of skill.",
+      "alt": "A man throws a dart in an Edwardian courtroom before a magistrate",
+      "referenceSearch": ["darts 1908 leeds court"]
+    }
+  ]
+}
