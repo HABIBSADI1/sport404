@@ -1,0 +1,37 @@
+{
+  "slug": "muay-thai",
+  "scenes": [
+    {
+      "title": "The clinch",
+      "kind": "hero",
+      "description": "Two adult Muay Thai fighters in plain shorts and gloves lock in the clinch in a roped ring under bright stadium lights, one driving a knee upward, crowd blurred behind. No text, no logos, no numbers.",
+      "famousFor": "Fighters are not separated in the clinch.",
+      "alt": "Two Muay Thai fighters lock in the clinch, one driving a knee upward",
+      "referenceSearch": ["muay thai clinch knee"]
+    },
+    {
+      "title": "Shin kick",
+      "kind": "action",
+      "description": "An adult Muay Thai fighter throws a full-body roundhouse kick landing with the shin as the opponent raises a shin to block, sweat flying. No text, no logos, no numbers.",
+      "famousFor": "Fighters are trained to land kicks with the shin.",
+      "alt": "A Muay Thai fighter lands a roundhouse kick with the shin",
+      "referenceSearch": ["muay thai roundhouse kick shin"]
+    },
+    {
+      "title": "Mongkhon",
+      "kind": "detail",
+      "description": "Close-up of a woven Muay Thai mongkhon headband and cloth pra jiad armband resting on the canvas of a ring corner. No text, no logos, no numbers.",
+      "famousFor": "The mongkhon is traditionally given by the trainer.",
+      "alt": "A Muay Thai mongkhon headband and armband in a ring corner",
+      "referenceSearch": ["mongkhon muay thai headband"]
+    },
+    {
+      "title": "Wai khru",
+      "kind": "culture",
+      "description": "An adult Muay Thai fighter wearing a mongkhon headband kneels and bows in a ring corner during the pre-fight wai khru ritual, musicians with drums and a pipe at ringside. No text, no logos, no numbers.",
+      "famousFor": "The wai khru ram muay honours the fighter's teacher.",
+      "alt": "A Muay Thai fighter bows in the ring during the wai khru ritual",
+      "referenceSearch": ["wai khru ram muay"]
+    }
+  ]
+}
