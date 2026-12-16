@@ -1,0 +1,37 @@
+{
+  "slug": "para-canoe",
+  "scenes": [
+    {
+      "title": "200 metres",
+      "kind": "hero",
+      "description": "An adult para kayaker drives a sleek single sprint kayak down a flat buoyed lane, spray flying from the double-bladed paddle, calm water and lane buoys stretching ahead. Respectful, dignified portrayal. No text, no logos, no numbers.",
+      "famousFor": "200-metre sprints in kayaks and va'a, Paralympic since Rio 2016.",
+      "alt": "A para kayaker drives a single kayak down a flat sprint course with lane buoys and spray from the paddle",
+      "referenceSearch": ["para canoe kayak sprint"]
+    },
+    {
+      "title": "Va'a race",
+      "kind": "action",
+      "description": "Two adult para paddlers race side by side in single outrigger va'a canoes, the small float hull visible beside each boat, single-bladed paddles digging in. Respectful portrayal. No text, no logos, no numbers.",
+      "famousFor": "Va'a outrigger canoes joined the Paralympics at Tokyo 2020.",
+      "alt": "Two para paddlers race single va'a outrigger canoes side by side",
+      "referenceSearch": ["para va'a vl2 race"]
+    },
+    {
+      "title": "Adapted seat",
+      "kind": "detail",
+      "description": "Close-up of the cockpit of a sprint kayak with a moulded, adapted seat and backrest, a paddle resting across it on a dock. No text, no logos, no numbers.",
+      "famousFor": "Seats and grips may be adapted, but athletes may not be attached to the boat.",
+      "alt": "The adapted seat inside a para sprint kayak on a dock",
+      "referenceSearch": ["para canoe adapted seat"]
+    },
+    {
+      "title": "Polynesian roots",
+      "kind": "culture",
+      "description": "A traditional wooden dugout outrigger canoe pulled up on a Pacific beach with palm trees, its float hull attached by curved poles, warm evening light. No people. No text, no logos, no numbers.",
+      "famousFor": "Va'a means boat or canoe in Samoan and Tahitian.",
+      "alt": "A traditional wooden outrigger canoe on a Pacific beach",
+      "referenceSearch": ["traditional va'a outrigger canoe"]
+    }
+  ]
+}
