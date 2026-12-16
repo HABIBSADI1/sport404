@@ -1,0 +1,37 @@
+{
+  "slug": "karate",
+  "scenes": [
+    {
+      "title": "Kumite",
+      "kind": "hero",
+      "description": "A modern competition hall with a blue and red square mat. Two adult karateka in white gi, one with a red belt and one with a blue belt, both wearing red or blue mitts and foot guards, exchange a straight punch and a roundhouse kick, a referee in a dark blazer watching. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Point-scoring sparring with punches and kicks under WKF rules.",
+      "alt": "Two karateka in white gi, one with a red belt and one with a blue belt, exchange a punch and a kick on a competition mat",
+      "referenceSearch": ["karate kumite"]
+    },
+    {
+      "title": "Kata",
+      "kind": "action",
+      "description": "A single adult karateka in a crisp white gi and black belt holds a deep, powerful stance mid-kata on an empty mat, arms in a sharp block, judges seated at the mat edge. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Kata are solo forms judged on technique and athletic performance.",
+      "alt": "A karateka performs a kata in a deep stance as judges watch",
+      "referenceSearch": ["karate kata"]
+    },
+    {
+      "title": "Belts",
+      "kind": "detail",
+      "description": "Close-up of a neatly folded white karate gi with a row of coloured belts beside it, from white through yellow, orange, green, blue, brown to black, on a wooden dojo floor. No text, no logos, no numbers.",
+      "famousFor": "Coloured belts and grades were borrowed from judo.",
+      "alt": "A folded karate gi beside a row of coloured belts on a dojo floor",
+      "referenceSearch": ["karate belts"]
+    },
+    {
+      "title": "Okinawa dojo",
+      "kind": "culture",
+      "description": "A traditional Okinawan-style dojo with wooden floors and open sliding doors onto a garden, an elderly adult teacher in a gi correcting the stance of adult students practising together. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Karate grew up in Okinawa before spreading to mainland Japan.",
+      "alt": "An elderly teacher corrects students in a traditional Okinawan dojo",
+      "referenceSearch": ["okinawa karate dojo"]
+    }
+  ]
+}
