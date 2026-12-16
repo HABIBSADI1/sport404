@@ -1,0 +1,37 @@
+{
+  "slug": "sumo",
+  "scenes": [
+    {
+      "title": "Tachiai",
+      "kind": "hero",
+      "description": "Two heavy adult sumo wrestlers in plain dark mawashi belts collide at the centre of a raised sand-covered ring edged with straw bales, a referee in a traditional silk robe holding a wooden war fan beside them, a hanging roof above. No text, no logos, no numbers.",
+      "famousFor": "Force your opponent out or make him touch down and you win.",
+      "alt": "Two sumo wrestlers in mawashi belts clash at the centre of a ring edged with straw bales",
+      "referenceSearch": ["sumo tachiai clash"]
+    },
+    {
+      "title": "At the edge",
+      "kind": "action",
+      "description": "An adult sumo wrestler grips his opponent's belt and drives him back to the straw-bale edge of the ring, the loser's heels at the line. No text, no logos, no numbers.",
+      "famousFor": "Step out of the ring and the bout is lost.",
+      "alt": "A sumo wrestler drives his opponent to the edge of the ring",
+      "referenceSearch": ["sumo push out ring edge"]
+    },
+    {
+      "title": "Salt and ring",
+      "kind": "detail",
+      "description": "Close-up of a hand scattering white salt over the sand surface of a sumo ring, straw bales of the ring edge in soft focus. No text, no logos, no numbers.",
+      "famousFor": "Salt purification comes from Shinto.",
+      "alt": "Salt scattered over the surface of a sumo ring",
+      "referenceSearch": ["sumo salt throwing"]
+    },
+    {
+      "title": "Morning practice",
+      "kind": "culture",
+      "description": "Early morning in a traditional sumo stable: young adult wrestlers in black cotton belts train in a practice ring with wooden walls, a seated former wrestler watching. No text, no logos, no numbers.",
+      "famousFor": "Every professional wrestler lives and trains in a stable.",
+      "alt": "Young wrestlers train in a sumo stable at dawn",
+      "referenceSearch": ["sumo stable morning practice"]
+    }
+  ]
+}
