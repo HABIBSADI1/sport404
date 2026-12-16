@@ -1,0 +1,37 @@
+{
+  "slug": "long-jump",
+  "scenes": [
+    {
+      "title": "Into the sand",
+      "kind": "hero",
+      "description": "An adult long jumper in plain athletics kit flies through the air with legs reaching forward and arms swinging, about to land in a sand pit as sand sprays, stadium blurred behind. No text, no logos, no numbers.",
+      "famousFor": "A sprint, a take-off from the board and a leap into the sand.",
+      "alt": "A long jumper flies through the air with legs reaching forward above a sand pit as sand sprays",
+      "referenceSearch": ["long jump landing sand"]
+    },
+    {
+      "title": "On the board",
+      "kind": "action",
+      "description": "An adult jumper plants the take-off foot flat on a white board at the end of a red runway, drive knee and arms lifting, at full speed. No text, no logos, no numbers.",
+      "famousFor": "Overstepping the foul line makes the jump a foul.",
+      "alt": "A long jumper takes off from the board at full speed",
+      "referenceSearch": ["long jump takeoff board"]
+    },
+    {
+      "title": "Measuring",
+      "kind": "detail",
+      "description": "Close-up of a raked sand pit with a fresh landing mark, a measuring tape stretched straight back to the white take-off board and a strip of plasticine. No text, no logos, no numbers, no readable markings.",
+      "famousFor": "Jumps are measured from the foul line to the nearest mark in the sand.",
+      "alt": "A tape measures a fresh mark in the sand back to the take-off board",
+      "referenceSearch": ["long jump measurement"]
+    },
+    {
+      "title": "Halteres",
+      "kind": "culture",
+      "description": "Ancient Greek-style scene in the manner of a painted vase, without copying any real artefact: an athlete leaps forward holding a pair of stone hand weights, on a sandy ground with columns behind. No text, no logos, no numbers.",
+      "famousFor": "Ancient Greek jumpers carried hand weights called halteres.",
+      "alt": "An ancient Greek athlete leaps forward holding stone hand weights",
+      "referenceSearch": ["halteres ancient long jump"]
+    }
+  ]
+}
