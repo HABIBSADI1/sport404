@@ -1,0 +1,37 @@
+{
+  "slug": "kickboxing",
+  "scenes": [
+    {
+      "title": "High kick",
+      "kind": "hero",
+      "description": "Two adult kickboxers in plain shorts and gloves in a roped ring under bright lights, one throwing a high roundhouse kick as the other raises a tight guard. No text, no logos, no numbers.",
+      "famousFor": "Punches and kicks under several rule sets.",
+      "alt": "Two kickboxers in a ring, one throwing a high roundhouse kick as the other raises a guard",
+      "referenceSearch": ["kickboxing high kick ring"]
+    },
+    {
+      "title": "Low kick",
+      "kind": "action",
+      "description": "An adult kickboxer chops a low kick into the opponent's thigh with the shin while keeping the hands up, ring ropes behind. No text, no logos, no numbers.",
+      "famousFor": "Low kick rules allow kicks to the thigh.",
+      "alt": "A kickboxer lands a low kick to an opponent's thigh",
+      "referenceSearch": ["kickboxing low kick thigh"]
+    },
+    {
+      "title": "Gloves and wraps",
+      "kind": "detail",
+      "description": "Close-up of a pair of plain red boxing gloves and white hand wraps resting on a ring canvas. No text, no logos, no numbers.",
+      "famousFor": "Oriental rules use 10 oz gloves.",
+      "alt": "Kickboxing gloves and hand wraps on a ring canvas",
+      "referenceSearch": ["kickboxing gloves hand wraps"]
+    },
+    {
+      "title": "Point fighting on the mat",
+      "kind": "culture",
+      "description": "Two adult point fighters in head guards, gloves and foot protectors spar on a blue tatami mat in a sports hall, a referee in white shirt watching. No text, no logos, no numbers.",
+      "famousFor": "WAKO runs four styles on the tatami and three in the ring.",
+      "alt": "Two point fighters spar on a tatami mat under a referee's eye",
+      "referenceSearch": ["point fighting kickboxing tatami"]
+    }
+  ]
+}
