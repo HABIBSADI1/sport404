@@ -1,0 +1,37 @@
+{
+  "slug": "discus-throw",
+  "scenes": [
+    {
+      "title": "Release",
+      "kind": "hero",
+      "description": "An adult discus thrower in plain athletics kit uncoils at the front of a concrete circle inside a tall safety net cage, throwing arm fully extended as the disc spins away into the air. No text, no logos, no numbers.",
+      "famousFor": "Spinning one and a half turns and releasing a heavy disc.",
+      "alt": "A discus thrower uncoils at the front of the circle, arm extended, as the disc spins away",
+      "referenceSearch": ["discus throw release"]
+    },
+    {
+      "title": "In the turn",
+      "kind": "action",
+      "description": "An adult discus thrower mid-spin in the circle, discus held low and far behind, body twisted, feet pivoting on concrete, motion blur. No text, no logos, no numbers.",
+      "famousFor": "The thrower spins about one and a half times across the circle.",
+      "alt": "A discus thrower spins across the circle with the disc held far behind",
+      "referenceSearch": ["discus spin technique"]
+    },
+    {
+      "title": "The disc",
+      "kind": "detail",
+      "description": "Close-up of a discus with a shiny metal rim and dark centre resting on a concrete throwing circle, chalk marks around, soft light. No text, no logos, no numbers.",
+      "famousFor": "Discs have a smooth metal rim and core.",
+      "alt": "A discus with a metal rim resting on the concrete circle",
+      "referenceSearch": ["discus implement"]
+    },
+    {
+      "title": "Discobolus",
+      "kind": "culture",
+      "description": "An original marble statue in classical Greek style of an athlete coiled to throw a discus, standing in a sunlit museum gallery. Not a copy of any specific artwork. No text, no logos, no numbers.",
+      "famousFor": "Ancient Greek statues of discus throwers inspired the modern event.",
+      "alt": "A classical marble statue of an athlete about to throw a discus",
+      "referenceSearch": ["discobolus statue"]
+    }
+  ]
+}
