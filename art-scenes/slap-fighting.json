@@ -1,0 +1,37 @@
+{
+  "slug": "slap-fighting",
+  "scenes": [
+    {
+      "title": "The slap lands",
+      "kind": "hero",
+      "description": "Two adult men in plain dark athletic shirts stand either side of a waist-high round-topped table on a padded square stage with lit edges in a dark arena. The striker swings a flat open hand that lands on the defender's cheek; the defender stands square to the table, chin at its edge, holding a white towel behind his back with both hands. A referee in black stands beside the table. No blood, no injury shown. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Open-handed slaps taken in turn, with the defender not allowed to move.",
+      "alt": "A slap fighter strikes his opponent across the table as the referee watches",
+      "referenceSearch": ["power slap"]
+    },
+    {
+      "title": "Calling the count",
+      "kind": "action",
+      "description": "A striker in a plain shirt stands at the waist-high table, one hand raised in a slow practice swing toward the defender, who waits with chin at the table edge and hands behind his back holding a towel. A referee leans in between them. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Strikers announce their hand and a wind-up count before every slap.",
+      "alt": "A striker takes a practice swing as the defender waits with hands behind his back",
+      "referenceSearch": ["slap fighting"]
+    },
+    {
+      "title": "The stage",
+      "kind": "detail",
+      "description": "Empty padded square stage with glowing edges in a dark arena, a waist-high round-topped striking table in the centre, two marked boxes on the floor either side, a folded white towel and a mouthguard on a stool. No text, no logos, no numbers.",
+      "famousFor": "The table, the boxes and the padded stage.",
+      "alt": "An empty slap fighting stage with the striking table and two marked boxes",
+      "referenceSearch": ["power slap stage"]
+    },
+    {
+      "title": "Ringside judges",
+      "kind": "culture",
+      "description": "Three adult judges in dark suits sit at a ringside table writing on scorecards, while behind them on a lit stage two fighters face each other across the striking table and a doctor with a medical bag stands by. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Judges score damage and recovery on the ten-point must system, with doctors at ringside.",
+      "alt": "Three judges score a slap fighting match as a doctor waits ringside",
+      "referenceSearch": ["slap fighting judges"]
+    }
+  ]
+}
