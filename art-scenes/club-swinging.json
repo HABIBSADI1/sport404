@@ -1,0 +1,37 @@
+{
+  "slug": "club-swinging",
+  "scenes": [
+    {
+      "title": "Circles in the air",
+      "kind": "hero",
+      "description": "A bright, simple wooden-floored gym. An adult man in a plain vest and trousers swings a pair of bottle-shaped wooden Indian clubs in wide circles around his shoulders, motion arcs suggested. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Swinging a pair of wooden clubs in circles and patterns around the body.",
+      "alt": "An athlete swings a pair of wooden Indian clubs in circles around his shoulders in a simple gym",
+      "referenceSearch": ["indian clubs"]
+    },
+    {
+      "title": "Victorian class",
+      "kind": "action",
+      "description": "Vintage-style scene of a late 19th-century gymnasium: rows of adults, men in striped athletic wear and women in long skirts, swing light wooden clubs in unison as an instructor leads from the front. No text, no logos, no numbers.",
+      "famousFor": "In the Victorian craze, classes swung clubs in unison led by an instructor.",
+      "alt": "A Victorian class swings Indian clubs in unison behind an instructor",
+      "referenceSearch": ["victorian indian club class"]
+    },
+    {
+      "title": "Clubs and meels",
+      "kind": "detail",
+      "description": "Still life: a pair of slim painted wooden Indian clubs next to a pair of much larger, heavy carved Persian wooden meels and an iron bow-shaped kabbadeh, on a wooden floor. No text, no logos, no numbers.",
+      "famousFor": "Light Indian clubs grew from heavy Indian mudgar and Persian meels.",
+      "alt": "Light Indian clubs beside heavy Persian meels and an iron kabbadeh",
+      "referenceSearch": ["persian meel"]
+    },
+    {
+      "title": "House of strength",
+      "kind": "culture",
+      "description": "Inside an Iranian zurkhaneh: a domed hall with a sunken octagonal pit where adult men in traditional embroidered knee-length breeches swing heavy wooden meels, while a drummer on a raised platform beats a goblet drum. Adults only, respectful. No text, no logos, no numbers.",
+      "famousFor": "In Iran's zurkhaneh, athletes still swing heavy meels to the beat of a drum.",
+      "alt": "Athletes swing heavy wooden meels in a zurkhaneh pit as a drummer plays",
+      "referenceSearch": ["zurkhaneh"]
+    }
+  ]
+}
