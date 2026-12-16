@@ -1,0 +1,37 @@
+{
+  "slug": "real-tennis",
+  "scenes": [
+    {
+      "title": "Inside the court",
+      "kind": "hero",
+      "description": "Interior of an old indoor real tennis court: high pale stone walls, a sloping wooden penthouse roof running along the side wall, a net sagging in the middle, the wide dedans opening with netting at one end, tall windows letting in light. Two adult players in white with short wooden rackets mid-rally. Adults only. No text, no logos, no numbers.",
+      "famousFor": "The original indoor tennis, played on an asymmetrical court with sloping roofs.",
+      "alt": "Two players with short wooden rackets on an indoor real tennis court with a sloping penthouse roof and the dedans opening behind",
+      "referenceSearch": ["real tennis court"]
+    },
+    {
+      "title": "Off the penthouse",
+      "kind": "action",
+      "description": "An adult player serving, one foot on the floor, sending the ball up onto the sloping penthouse roof so it rolls along it, the receiver waiting at the far end. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Every serve must touch the service penthouse.",
+      "alt": "A real tennis player serves the ball onto the sloping penthouse roof",
+      "referenceSearch": ["real tennis serve"]
+    },
+    {
+      "title": "Handmade balls",
+      "kind": "detail",
+      "description": "Close-up on a wooden workbench: hand-sewn yellow cloth-covered balls, a ball with its cover half removed showing tightly wound string, a needle and thread, and a short lopsided wooden racket. No text, no logos, no numbers.",
+      "famousFor": "Balls are handmade by club professionals with a cork core and cloth cover.",
+      "alt": "Handmade real tennis balls, string and needle beside a wooden racket",
+      "referenceSearch": ["real tennis ball"]
+    },
+    {
+      "title": "The king's game",
+      "kind": "culture",
+      "description": "Painterly Tudor-era scene: a richly dressed king and courtiers watch from a gallery as two players in doublets and hose play in a stone-walled court with a sloping roof, early rackets in hand. No text, no logos, no numbers.",
+      "famousFor": "Henry VIII played on a court he built at Hampton Court in 1530.",
+      "alt": "A Tudor king and courtiers watch a game of real tennis from a gallery",
+      "referenceSearch": ["hampton court real tennis"]
+    }
+  ]
+}
