@@ -1,0 +1,37 @@
+{
+  "slug": "live-pigeon-shooting",
+  "scenes": [
+    {
+      "title": "At the line",
+      "kind": "hero",
+      "description": "Vintage early-1900s scene on a manicured grass ring with a low fence: adult shooters in tweed suits and caps stand at a firing line holding long-barrelled shotguns pointed down, a row of small wooden trap boxes on the grass ahead, spectators under parasols. No birds shown, no blood, no shooting in progress. Adults only. No text, no logos, no numbers.",
+      "famousFor": "A 19th-century shooting sport using traps on a grass ring.",
+      "alt": "Shooters in early 1900s dress stand at a line on a grass ring with shotguns, a row of wooden trap boxes in front of them",
+      "referenceSearch": ["pigeon shooting history"]
+    },
+    {
+      "title": "Clay replaces bird",
+      "kind": "action",
+      "description": "A modern adult clay shooter in a vest and ear defenders swings a shotgun after an orange clay target flying across a clear sky over a field. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Clay targets began to replace live pigeons around 1875.",
+      "alt": "A clay shooter tracks an orange clay target across the sky",
+      "referenceSearch": ["clay pigeon shooting"]
+    },
+    {
+      "title": "Pigeon gun",
+      "kind": "detail",
+      "description": "Close-up of a fine antique side-by-side shotgun with long barrels and an engraved action resting on green baize, next to a small wooden trap box with its lid open and empty. No birds. No text, no logos, no numbers.",
+      "famousFor": "Pigeon guns were heavy, long-barrelled and tightly choked.",
+      "alt": "An antique pigeon gun beside an empty wooden trap box",
+      "referenceSearch": ["pigeon gun antique"]
+    },
+    {
+      "title": "Monte Carlo ring",
+      "kind": "culture",
+      "description": "Belle Époque view of a green shooting ring on a terrace beside the sea below an ornate casino building, elegantly dressed adult spectators watching from a balustrade. No birds, no blood. No text, no logos, no numbers.",
+      "famousFor": "Monaco held pigeon shoots behind the Monte Carlo casino from 1872 to 1960.",
+      "alt": "A Belle Époque shooting ring beside the sea below the Monte Carlo casino",
+      "referenceSearch": ["monte carlo tir aux pigeons"]
+    }
+  ]
+}
