@@ -1,0 +1,37 @@
+{
+  "slug": "fierljeppen",
+  "scenes": [
+    {
+      "title": "Over the canal",
+      "kind": "hero",
+      "description": "A flat green Dutch polder landscape with a calm canal. An adult athlete in a sports top and shorts clings near the top of a very long dark carbon pole tipping forward over the water, legs wrapped round it, heading for a pale sand landing bed on the far bank. A wooden jetty ramp on the near side, spectators sitting on the grassy bank, trees and a low farmhouse under a soft grey-blue sky. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Vaulting across a canal on a pole up to 13.25 metres long.",
+      "alt": "A jumper clings to the top of a long pole tipping over a Dutch canal toward a sand bed as spectators watch from the bank",
+      "referenceSearch": ["fierljeppen"]
+    },
+    {
+      "title": "The leap on",
+      "kind": "action",
+      "description": "Side view: an adult athlete sprints off the end of a wooden jetty and leaps to grab a tall upright pole standing in a canal, arms outstretched, water below. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Every jump starts with a sprint and a leap from the jetty onto the pole.",
+      "alt": "A jumper leaps from the wooden jetty to grab the upright pole in the canal",
+      "referenceSearch": ["fierljeppen insprong"]
+    },
+    {
+      "title": "The mark in the sand",
+      "kind": "detail",
+      "description": "Close view of a smooth raked sand landing bed at a canal edge with a deep footprint mark, a small wooden stake planted beside it and a long measuring tape stretched toward the water. No text, no logos, no numbers.",
+      "famousFor": "Jumps are measured to the mark in the sand closest to the water.",
+      "alt": "A stake marks a landing print in the raked sand beside the canal",
+      "referenceSearch": ["fierljeppen sand"]
+    },
+    {
+      "title": "Wet jump",
+      "kind": "culture",
+      "description": "A summer village competition by a canal: an adult jumper splashes into the water as the pole falls sideways, while spectators on the grassy bank laugh and cheer, bicycles parked nearby, flat Dutch countryside. Adults only. No text, no logos, no numbers.",
+      "famousFor": "A failed jump into the canal is called a natsprong, a wet jump.",
+      "alt": "A jumper splashes into the canal as spectators cheer from the bank",
+      "referenceSearch": ["fierljeppen natsprong"]
+    }
+  ]
+}
