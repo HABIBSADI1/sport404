@@ -1,0 +1,37 @@
+{
+  "slug": "plunge-for-distance",
+  "scenes": [
+    {
+      "title": "The long glide",
+      "kind": "hero",
+      "description": "Early 1900s style scene on a calm lake with a wooden platform at the edge: an adult swimmer in an old-fashioned one-piece costume glides face down just under the surface, arms stretched forward, a long ripple behind him; officials in straw boaters and suits stand on the bank with a measuring tape and a stopwatch. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Dive in, then glide without moving for as far as possible in 60 seconds.",
+      "alt": "A swimmer in an old-fashioned costume glides face down across a calm lake after diving in, officials with a tape on the bank",
+      "referenceSearch": ["plunge for distance"]
+    },
+    {
+      "title": "The take-off",
+      "kind": "action",
+      "description": "An adult swimmer in a vintage costume stands perfectly still at the edge of a low wooden platform, arms raised, about to dive flat and long into still water, spectators on a pier. Adults only. No text, no logos, no numbers.",
+      "famousFor": "The dive had to be from a stationary take-off with no spring.",
+      "alt": "A swimmer poised to dive from a low platform into still water",
+      "referenceSearch": ["vintage diving 1904"]
+    },
+    {
+      "title": "Tape and stopwatch",
+      "kind": "detail",
+      "description": "Close-up of an old brass stopwatch and a coiled cloth measuring tape resting on weathered wooden decking beside the water's edge. No text, no logos, no numbers.",
+      "famousFor": "Plunges were timed to 60 seconds and measured to the farthest part of the body.",
+      "alt": "An old stopwatch and measuring tape on a wooden pool deck",
+      "referenceSearch": ["vintage stopwatch"]
+    },
+    {
+      "title": "Bored spectators",
+      "kind": "culture",
+      "description": "Humorous vintage-style scene: a row of adult spectators in Edwardian dress on a bench by a swimming bath, one yawning, one asleep, one checking a pocket watch, while a single swimmer drifts slowly in the water. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Critics called the plunge the slowest event in athletic competition.",
+      "alt": "Edwardian spectators yawn as a plunger drifts slowly across the bath",
+      "referenceSearch": ["edwardian swimming gala"]
+    }
+  ]
+}
