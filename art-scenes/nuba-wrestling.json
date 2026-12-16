@@ -1,0 +1,37 @@
+{
+  "slug": "nuba-wrestling",
+  "scenes": [
+    {
+      "title": "The throw",
+      "kind": "hero",
+      "description": "A sandy wrestling ring on open ground at late afternoon, low buildings behind. Two adult Nuba wrestlers in athletic shorts and T-shirts in different team colours grapple standing, arms locked, one lifting the other off his feet. A dense crowd of adults stands around the ring. Adults only. Respectful. No text, no logos, no numbers.",
+      "famousFor": "Standing wrestling where the aim is to throw the opponent to the ground.",
+      "alt": "Two Nuba wrestlers in shorts grapple on sandy ground as a crowd watches in a ring",
+      "referenceSearch": ["nuba wrestling"]
+    },
+    {
+      "title": "Locked necks",
+      "kind": "action",
+      "description": "Close view of two adult wrestlers, bodies dusted with sand, heads pressed together and arms reaching for the backs of each other's knees, sand kicked up around their feet, a referee with a whistle watching. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Wrestlers lock necks and reach for the backs of the knees to set up a throw.",
+      "alt": "Two sand-dusted wrestlers lock heads and reach for each other's legs",
+      "referenceSearch": ["sudanese wrestling"]
+    },
+    {
+      "title": "Ash and hills",
+      "kind": "detail",
+      "description": "Historic-style scene: rocky green hills of the Nuba Mountains, a village of round thatched huts, and an adult wrestler from behind with grey ash patterns painted on his back and shoulders, wearing a simple cloth wrap. Respectful, not nude. No text, no logos, no numbers.",
+      "famousFor": "In the past wrestlers fought covered in ash at harvest festivals in the Nuba Mountains.",
+      "alt": "A wrestler with ash patterns on his back looks over the Nuba Mountains",
+      "referenceSearch": ["nuba mountains"]
+    },
+    {
+      "title": "Champion carried",
+      "kind": "culture",
+      "description": "Jubilant adult supporters lift the winning adult wrestler onto their shoulders after a bout, drums and raised hands in the crowd, dusty arena, warm evening light. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Victorious wrestlers are carried on the shoulders of their supporters.",
+      "alt": "Supporters carry a winning Nuba wrestler on their shoulders",
+      "referenceSearch": ["nuba wrestler champion"]
+    }
+  ]
+}
