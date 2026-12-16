@@ -1,0 +1,37 @@
+{
+  "slug": "high-jump",
+  "scenes": [
+    {
+      "title": "The flop",
+      "kind": "hero",
+      "description": "An adult athlete in plain athletics kit arches backwards over a high crossbar in a Fosbury flop, head and shoulders already past the bar, a blue landing mat below, stadium in soft focus. No text, no logos, no numbers.",
+      "famousFor": "Going over the bar backwards, the Fosbury flop.",
+      "alt": "A high jumper arches backwards over the bar in a Fosbury flop above a blue landing mat",
+      "referenceSearch": ["high jump fosbury flop"]
+    },
+    {
+      "title": "The curve",
+      "kind": "action",
+      "description": "An adult high jumper sprints along a curved approach on a red track apron, leaning into the bend, about to plant the take-off foot near the bar. No text, no logos, no numbers.",
+      "famousFor": "A J-shaped approach of eight to ten steps.",
+      "alt": "A high jumper leans into the curved run-up towards the bar",
+      "referenceSearch": ["high jump approach curve"]
+    },
+    {
+      "title": "Bar and mat",
+      "kind": "detail",
+      "description": "Close-up of a high jump crossbar resting on the pegs of an upright standard, a thick blue foam landing mat beneath, early evening light. No text, no logos, no numbers.",
+      "famousFor": "Three misses in a row end a jumper's competition.",
+      "alt": "A high jump bar resting on its standard above the landing mat",
+      "referenceSearch": ["high jump bar standard"]
+    },
+    {
+      "title": "Scissors era",
+      "kind": "culture",
+      "description": "Vintage 1920s-style scene: an adult woman athlete in period kit clears a bar with a scissors jump, one leg over the bar and the other following, into a sand pit, spectators in hats. No text, no logos, no numbers.",
+      "famousFor": "Early jumpers used the scissors before the straddle and the flop.",
+      "alt": "A 1920s athlete clears the bar with a scissors jump",
+      "referenceSearch": ["1928 olympic high jump"]
+    }
+  ]
+}
