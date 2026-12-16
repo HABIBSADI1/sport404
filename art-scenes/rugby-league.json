@@ -1,0 +1,37 @@
+{
+  "slug": "rugby-league",
+  "scenes": [
+    {
+      "title": "Play-the-ball",
+      "kind": "hero",
+      "description": "An adult rugby league player rolls the ball back with his foot after a tackle while a teammate crouches behind to collect it, defenders lined up ahead, floodlit stadium. Generic plain kits. No text, no logos, no numbers.",
+      "famousFor": "Thirteen a side, six tackles to score.",
+      "alt": "A rugby league player plays the ball back with his foot after a tackle as defenders retreat in a floodlit stadium",
+      "referenceSearch": ["rugby league play the ball"]
+    },
+    {
+      "title": "Over the line",
+      "kind": "action",
+      "description": "An adult winger dives to ground an oval ball over the try line in the corner as a covering defender lunges, spray of mud. Generic plain kits. No text, no logos, no numbers.",
+      "famousFor": "A try is worth four points.",
+      "alt": "A winger dives to score a try in the corner",
+      "referenceSearch": ["rugby league try corner"]
+    },
+    {
+      "title": "The posts",
+      "kind": "detail",
+      "description": "Low angle view of tall H-shaped rugby goalposts on a grass pitch with an oval ball on a kicking tee in front, evening light. No text, no logos, no numbers.",
+      "famousFor": "Conversions and penalty goals are worth two points.",
+      "alt": "An oval ball on a kicking tee in front of H-shaped posts",
+      "referenceSearch": ["rugby league goal kick"]
+    },
+    {
+      "title": "Huddersfield 1895",
+      "kind": "culture",
+      "description": "Vintage 1890s scene of Victorian men in suits and moustaches meeting around a table in a hotel room with gas lamps in a northern English town. No text, no logos, no numbers.",
+      "famousFor": "The game began at the George Hotel in Huddersfield in 1895.",
+      "alt": "Victorian club officials meet around a hotel table in 1895",
+      "referenceSearch": ["george hotel huddersfield 1895"]
+    }
+  ]
+}
