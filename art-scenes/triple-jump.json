@@ -1,0 +1,37 @@
+{
+  "slug": "triple-jump",
+  "scenes": [
+    {
+      "title": "The step",
+      "kind": "hero",
+      "description": "An adult triple jumper in plain athletics kit bounds along a red runway mid-step, one knee driving high and arms swinging, the sand pit ahead, stadium blurred behind. No text, no logos, no numbers.",
+      "famousFor": "Three bounds, a hop, a step and a jump, into the sand.",
+      "alt": "A triple jumper bounds along the runway mid-step, one leg driving forward, towards a sand pit",
+      "referenceSearch": ["triple jump step phase"]
+    },
+    {
+      "title": "Final jump",
+      "kind": "action",
+      "description": "An adult triple jumper in flight during the final jump phase, legs reaching forward, about to land in a sand pit with sand spraying. No text, no logos, no numbers.",
+      "famousFor": "The last phase ends like a long jump in the pit.",
+      "alt": "A triple jumper lands in the sand pit at the end of the jump phase",
+      "referenceSearch": ["triple jump landing"]
+    },
+    {
+      "title": "Three footprints",
+      "kind": "detail",
+      "description": "Top-down view of a red runway leading to a sand pit, with chalk-like marks showing the hop, step and jump footprints spaced out and a white take-off board far from the pit. No text, no logos, no numbers.",
+      "famousFor": "Same foot, other foot, then both feet into the sand.",
+      "alt": "Marks showing the hop, step and jump footprints leading to the pit",
+      "referenceSearch": ["triple jump board distance"]
+    },
+    {
+      "title": "Athens 1896",
+      "kind": "culture",
+      "description": "Vintage 1890s-style scene in a marble horseshoe stadium: an adult athlete in old-fashioned kit hops along a dirt track towards a landing area, spectators in Victorian dress. No text, no logos, no numbers.",
+      "famousFor": "The first modern Olympic champion was a triple jumper.",
+      "alt": "An 1890s athlete hops along the track in a marble stadium",
+      "referenceSearch": ["1896 olympics triple jump"]
+    }
+  ]
+}
