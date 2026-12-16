@@ -1,0 +1,37 @@
+{
+  "slug": "cardboard-tube-fighting",
+  "scenes": [
+    {
+      "title": "The duel",
+      "kind": "hero",
+      "description": "Two adults on a sunny grassy park lawn duel with long plain brown cardboard tubes held near one end like swords; one wears a homemade cardboard helmet, the other a cardboard breastplate over a T-shirt; tubes clash mid-air. Smiling spectators sit on the grass behind. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Mock sword fights with cardboard tubes where breaking your tube means losing.",
+      "alt": "Two people in cardboard helmets duel with long cardboard tubes on a grassy park lawn",
+      "referenceSearch": ["cardboard tube fighting"]
+    },
+    {
+      "title": "Team battle",
+      "kind": "action",
+      "description": "A sprawling mass battle in a park: dozens of adults in colourful homemade cardboard armour and costumes charge and swing cardboard tubes, coloured tape marking two teams, bent tubes on the grass. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Team battles end when only one side has unbroken tubes.",
+      "alt": "Dozens of people in cardboard armour clash with tubes in a park team battle",
+      "referenceSearch": ["cardboard tube battle"]
+    },
+    {
+      "title": "Broken tube",
+      "kind": "detail",
+      "description": "Close-up still life on grass: a straight cardboard tube next to one bent sharply in the middle, drooping past 45 degrees, beside a homemade cardboard helmet. No text, no logos, no numbers.",
+      "famousFor": "A tube that sags past 45 degrees when held level is broken, and its owner loses.",
+      "alt": "A straight cardboard tube beside a bent, broken one on the grass",
+      "referenceSearch": ["bent cardboard tube"]
+    },
+    {
+      "title": "Armour workshop",
+      "kind": "culture",
+      "description": "Adults sit on a park lawn making cardboard armour and helmets with tape and scissors, a pile of identical cardboard tubes nearby, others trying on costumes and laughing. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Homemade cardboard armour and costumes gave the league much of its character.",
+      "alt": "People make cardboard helmets and armour on a park lawn beside a pile of tubes",
+      "referenceSearch": ["cardboard armour"]
+    }
+  ]
+}
