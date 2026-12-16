@@ -1,0 +1,37 @@
+{
+  "slug": "para-archery",
+  "scenes": [
+    {
+      "title": "At full draw",
+      "kind": "hero",
+      "description": "An adult para archer seated in a wheelchair draws a compound bow on a sunny outdoor range, targets in the distance, calm focus. Respectful, dignified portrayal. No text, no logos, no numbers.",
+      "famousFor": "Recurve and compound archery at every Paralympics since 1960.",
+      "alt": "A para archer in a wheelchair draws a compound bow on an outdoor range with targets in the distance",
+      "referenceSearch": ["para archery wheelchair compound"]
+    },
+    {
+      "title": "Recurve open",
+      "kind": "action",
+      "description": "An adult standing para archer with a prosthetic leg releases an arrow from a recurve bow, the string snapping forward, on a grass range. Respectful portrayal. No text, no logos, no numbers.",
+      "famousFor": "Open recurve and compound events sit alongside the W1 class.",
+      "alt": "A standing para archer releases an arrow from a recurve bow",
+      "referenceSearch": ["para archery recurve open"]
+    },
+    {
+      "title": "The target",
+      "kind": "detail",
+      "description": "Close-up of an archery target face with coloured rings and several arrows grouped in the centre, morning light. No text, no logos, no numbers.",
+      "famousFor": "Arrows closer to the centre score more points.",
+      "alt": "Arrows grouped in the centre of an archery target",
+      "referenceSearch": ["archery target arrows"]
+    },
+    {
+      "title": "Stoke Mandeville 1948",
+      "kind": "culture",
+      "description": "Vintage late-1940s scene on a hospital lawn in England: adult archers in wheelchairs shoot at straw targets while nurses and spectators watch. Respectful portrayal. No text, no logos, no numbers.",
+      "famousFor": "The first Stoke Mandeville Games in 1948 was an archery competition.",
+      "alt": "Archers in wheelchairs shoot at targets on a lawn in 1948",
+      "referenceSearch": ["stoke mandeville games 1948 archery"]
+    }
+  ]
+}
