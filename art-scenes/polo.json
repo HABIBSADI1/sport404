@@ -1,0 +1,37 @@
+{
+  "slug": "polo",
+  "scenes": [
+    {
+      "title": "Full gallop",
+      "kind": "hero",
+      "description": "A wide, flat, bright green polo field under a big sky with a low grandstand and trees in the distance. Four adult riders in two team colours (plain shirts, white breeches, brown boots, helmets) gallop on bay and chestnut horses with bandaged legs and braided tails, one rider leaning out with a long mallet raised to strike a small white ball. Adults only. No text, no logos, no numbers on shirts.",
+      "famousFor": "A team sport on horseback, played on the largest field in sport.",
+      "alt": "Polo players on galloping horses chase the ball across a wide green field with mallets raised",
+      "referenceSearch": ["polo match"]
+    },
+    {
+      "title": "The ride-off",
+      "kind": "action",
+      "description": "Two adult riders from opposing teams press their horses shoulder to shoulder at speed, both leaning to reach the ball, turf flying from the hooves. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Riders push each other off the line of the ball, horse against horse.",
+      "alt": "Two polo riders bump their horses together while racing for the ball",
+      "referenceSearch": ["polo ride off"]
+    },
+    {
+      "title": "Mallet and ball",
+      "kind": "detail",
+      "description": "Close-up on grass: a long polo mallet with a slender cane shaft and a cylindrical wooden head lying next to a small white ball, a riding helmet and leather knee guards beside them. No text, no logos, no numbers.",
+      "famousFor": "The ball is struck with a long mallet from the saddle.",
+      "alt": "A polo mallet, ball, helmet and knee guards on the grass",
+      "referenceSearch": ["polo mallet"]
+    },
+    {
+      "title": "Ancient chovgan",
+      "kind": "culture",
+      "description": "Painterly scene in the style of a Persian miniature: horsemen in flowing robes and turbans play a ball game with curved sticks on a field before a palace with arches, musicians at the side. No text, no logos, no numbers.",
+      "famousFor": "Polo grew from chovgan, the horseback ball game of ancient Iran.",
+      "alt": "Persian-style horsemen play the ancient game of chovgan before a palace",
+      "referenceSearch": ["chovgan miniature"]
+    }
+  ]
+}
