@@ -4855,5 +4855,15 @@
       "scene": 4,
       "author": "Sport 404 illustration"
     }
+  ],
+  "jugger": [
+    {
+      "file": "jugger.webp",
+      "scene": 1,
+      "title": "File:Jugger jump over chain.jpg",
+      "author": "Ruben Wickenhäuser",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Jugger_jump_over_chain.jpg"
+    }
   ]
 }
