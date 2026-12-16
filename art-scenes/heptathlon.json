@@ -1,0 +1,37 @@
+{
+  "slug": "heptathlon",
+  "scenes": [
+    {
+      "title": "Over the bar",
+      "kind": "hero",
+      "description": "An adult woman heptathlete in plain athletics kit clears a high jump bar backwards, while hurdles on the track and the javelin runway are visible in the stadium behind. No text, no logos, no numbers.",
+      "famousFor": "Seven events in two days, scored on points.",
+      "alt": "A heptathlete clears a high jump bar in a stadium with hurdles and the javelin runway behind",
+      "referenceSearch": ["heptathlon high jump"]
+    },
+    {
+      "title": "Hurdles start",
+      "kind": "action",
+      "description": "A line of adult women heptathletes clear the first hurdle of the 100 metres hurdles in unison on a red track, morning light. No text, no logos, no numbers.",
+      "famousFor": "The heptathlon opens with the 100 metres hurdles.",
+      "alt": "Heptathletes clear the first hurdle together in the 100 metres hurdles",
+      "referenceSearch": ["heptathlon 100m hurdles"]
+    },
+    {
+      "title": "Two days of kit",
+      "kind": "detail",
+      "description": "Still life on a track infield: sprint spikes, a high jump shoe, a 4 kg shot and a javelin laid side by side on the grass beside a towel. No text, no logos, no numbers.",
+      "famousFor": "Heptathletes need kit for running, jumping and throwing.",
+      "alt": "Spikes, a shot and a javelin laid out on the grass",
+      "referenceSearch": ["heptathlon equipment"]
+    },
+    {
+      "title": "The 800 metres",
+      "kind": "culture",
+      "description": "Adult women heptathletes cross the finish line of the 800 metres exhausted, then embrace one another on the track as the crowd applauds, evening light. No text, no logos, no numbers.",
+      "famousFor": "The heptathlon ends with the 800 metres on day two.",
+      "alt": "Heptathletes embrace after finishing the 800 metres",
+      "referenceSearch": ["heptathlon 800m finish"]
+    }
+  ]
+}
