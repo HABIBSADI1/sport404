@@ -1,0 +1,37 @@
+{
+  "slug": "bandy",
+  "scenes": [
+    {
+      "title": "The big ice",
+      "kind": "hero",
+      "description": "Adult bandy players on skates in plain kits chase a small cerise ball with long curved sticks across a huge outdoor ice field under winter floodlights, low boards along the sides, spectators in winter coats. No text, no logos, no numbers.",
+      "famousFor": "Eleven a side on ice the size of a football pitch.",
+      "alt": "Bandy players on skates chase a small cerise ball with curved sticks across a large outdoor ice field",
+      "referenceSearch": ["bandy match outdoor ice"]
+    },
+    {
+      "title": "Shoulder to shoulder",
+      "kind": "action",
+      "description": "Two adult bandy players skate shoulder to shoulder at speed, one striking the ball with a curved stick, ice spray from their blades. No text, no logos, no numbers.",
+      "famousFor": "Shouldering is allowed but body checking is illegal.",
+      "alt": "Two bandy players race shoulder to shoulder for the ball",
+      "referenceSearch": ["bandy players skating ball"]
+    },
+    {
+      "title": "Stick and ball",
+      "kind": "detail",
+      "description": "Close-up of a curved bandy stick and a small cerise ball resting on scratched white ice. No text, no logos, no numbers.",
+      "famousFor": "The ball is about the size of a tennis ball, with a cork core.",
+      "alt": "A curved bandy stick beside a cerise bandy ball on ice",
+      "referenceSearch": ["bandy ball stick"]
+    },
+    {
+      "title": "The Fens, 1880s",
+      "kind": "culture",
+      "description": "Vintage 1880s scene of men in caps and long scarves playing bandy on a frozen fen in flat English countryside, bare trees and a windmill on the horizon. No text, no logos, no numbers.",
+      "famousFor": "Bandy's first rules were published in England in 1882.",
+      "alt": "Men play early bandy on a frozen fen in the English countryside",
+      "referenceSearch": ["bandy history fens 1880s"]
+    }
+  ]
+}
