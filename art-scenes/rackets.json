@@ -1,0 +1,37 @@
+{
+  "slug": "rackets",
+  "scenes": [
+    {
+      "title": "The tall court",
+      "kind": "hero",
+      "description": "Inside a tall, enclosed rackets court with smooth dark grey walls and a very high ceiling, skylights above. Two adult players in white with long wooden rackets, one mid-swing, a small white ball flying off the front wall above a low board. Adults only. No text, no logos, no numbers.",
+      "famousFor": "A fast wall game with a hard white ball in a big four-walled court.",
+      "alt": "Two players in white swing long rackets in a tall, dark-walled rackets court as a small white ball flies off the front wall",
+      "referenceSearch": ["rackets court"]
+    },
+    {
+      "title": "At full stretch",
+      "kind": "action",
+      "description": "An adult player lunges low to reach a fast ball near the side wall, racket at full stretch, the opponent stepping clear behind, both wearing protective glasses. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Play is fast and the ball hard, so eye protection makes sense.",
+      "alt": "A rackets player lunges to return a fast ball near the side wall",
+      "referenceSearch": ["rackets sport"]
+    },
+    {
+      "title": "Ball and bat",
+      "kind": "detail",
+      "description": "Close-up on a dark stone floor: a long, slender wooden racket with a small strung head beside a small hard white ball, and a pair of protective glasses. No text, no logos, no numbers.",
+      "famousFor": "The ball is 1.5 inches across and weighs about an ounce.",
+      "alt": "A long wooden rackets racket beside a small hard white ball",
+      "referenceSearch": ["rackets ball"]
+    },
+    {
+      "title": "Prison yard origins",
+      "kind": "culture",
+      "description": "Painterly 18th-century London scene: men in breeches and waistcoats play a ball game with rackets against a high brick prison wall in a crowded yard, others watching. No text, no logos, no numbers.",
+      "famousFor": "Rackets began in London's debtors' prisons in the 18th century.",
+      "alt": "Eighteenth-century debtors play rackets against a prison wall",
+      "referenceSearch": ["fleet prison rackets"]
+    }
+  ]
+}
