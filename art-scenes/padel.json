@@ -1,0 +1,37 @@
+{
+  "slug": "padel",
+  "scenes": [
+    {
+      "title": "Off the glass",
+      "kind": "hero",
+      "description": "Four adult padel players rally inside a blue artificial-grass court enclosed by glass walls and black mesh, one player returning a ball that has bounced off the back glass, bright sunny club setting. No text, no logos, no numbers.",
+      "famousFor": "Doubles on a glass-walled court, invented in Acapulco in 1969.",
+      "alt": "Four padel players rally inside a glass-walled court as one plays the ball off the back wall",
+      "referenceSearch": ["padel doubles glass wall"]
+    },
+    {
+      "title": "Bandeja",
+      "kind": "action",
+      "description": "An adult padel player near the net hits a sliced overhead with a solid perforated racket, partner ready beside, opponents at the back glass. No text, no logos, no numbers.",
+      "famousFor": "Overheads like the bandeja keep opponents pinned back.",
+      "alt": "A padel player hits a sliced overhead near the net",
+      "referenceSearch": ["padel bandeja overhead"]
+    },
+    {
+      "title": "Stringless racket",
+      "kind": "detail",
+      "description": "Close-up of a solid padel racket with a perforated face and a yellow ball resting on artificial grass beside the glass wall. No text, no logos, no numbers.",
+      "famousFor": "Padel rackets have no strings.",
+      "alt": "A perforated padel racket and ball on artificial grass",
+      "referenceSearch": ["padel racket ball"]
+    },
+    {
+      "title": "Acapulco, 1969",
+      "kind": "culture",
+      "description": "Vintage late-1960s scene at a Mexican seaside villa: adults in white sports clothes play a racket game in a walled backyard court, palm trees and the Pacific behind. No text, no logos, no numbers.",
+      "famousFor": "Enrique Corcuera invented padel at his home in Acapulco.",
+      "alt": "Players in 1960s whites on a walled court at a seaside villa in Acapulco",
+      "referenceSearch": ["padel origin acapulco corcuera"]
+    }
+  ]
+}
