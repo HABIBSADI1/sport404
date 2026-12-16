@@ -1,0 +1,37 @@
+{
+  "slug": "shovel-racing",
+  "scenes": [
+    {
+      "title": "Down the chute",
+      "kind": "hero",
+      "description": "An adult racer in a full-face helmet, goggles and a snug speed suit sits in the scoop of a large metal grain shovel, gripping the handle that runs up between their legs, leaning back with feet pointed downhill, sliding fast down a straight groomed snow course with snow banks on each side and orange safety netting beyond. Pine trees and a blue sky. Spray of snow behind the shovel. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Riding an ordinary grain shovel down a ski slope at around 60 mph.",
+      "alt": "A helmeted racer rides a grain shovel down a straight snow course",
+      "referenceSearch": ["shovel racing"]
+    },
+    {
+      "title": "Spin out",
+      "kind": "action",
+      "description": "An adult racer in a helmet spinning sideways on a grain shovel in a spray of snow on a groomed slope, arms out, while spectators behind orange netting react. Adults only. No text, no logos, no numbers.",
+      "famousFor": "With almost no steering, racers often spin like tops when they lose control.",
+      "alt": "A shovel racer spins out in a spray of snow",
+      "referenceSearch": ["shovel race crash"]
+    },
+    {
+      "title": "Waxing up",
+      "kind": "detail",
+      "description": "Close still life on snow: a large metal grain shovel turned upside down, a bar of ski wax beside it, a helmet and goggles, and a painted seat area inside the scoop with taped grip on the handle. No text, no logos, no numbers.",
+      "famousFor": "Only grain shovels are allowed; wax, tape and paint are the only changes.",
+      "alt": "A grain shovel, ski wax, helmet and goggles laid on the snow",
+      "referenceSearch": ["grain shovel"]
+    },
+    {
+      "title": "Finish line crowd",
+      "kind": "culture",
+      "description": "Bottom of a snowy ski slope on a sunny day: a finish arch over the course, adult spectators in winter jackets on wooden bleachers and along orange netting cheering, a racer on a shovel crossing the line, pine forest behind. No text on the arch, no logos, no numbers.",
+      "famousFor": "The Angel Fire championship weekend draws more than 100 racers and a crowd at the finish.",
+      "alt": "Spectators cheer from the bleachers as a shovel racer crosses the finish",
+      "referenceSearch": ["angel fire shovel races"]
+    }
+  ]
+}
