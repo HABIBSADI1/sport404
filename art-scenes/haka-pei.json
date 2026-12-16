@@ -1,0 +1,37 @@
+{
+  "slug": "haka-pei",
+  "scenes": [
+    {
+      "title": "Down Maunga Pu'i",
+      "kind": "hero",
+      "description": "A steep, long, bright green grassy volcano slope on a Pacific island under a blue sky with white clouds. An adult Polynesian man wearing only a simple loincloth and white and ochre body paint sits upright on a sled made of two pale green banana tree trunks lashed together side by side with rope and short wooden stakes, feet forward, gripping the stakes, speeding downhill with grass flying. Crowds of adult spectators line the ridge at the top and gather at the bottom. Adults only. Respectful, not exoticised. No text, no logos, no numbers.",
+      "famousFor": "Riding two lashed banana trunks down a steep volcano slope at up to 80 km/h.",
+      "alt": "A painted rider sits on a sled of two banana trunks speeding down a steep grassy volcano slope as crowds watch",
+      "referenceSearch": ["haka pei"]
+    },
+    {
+      "title": "Airborne",
+      "kind": "action",
+      "description": "Close side view on a steep grass slope: the banana-trunk sled bounces off the ground with an adult rider in a loincloth and body paint holding on tight, both briefly in the air. Adults only. No text, no logos, no numbers.",
+      "famousFor": "With no brakes or steering, sleds bounce and leave the ground.",
+      "alt": "A haka pei rider and his banana-trunk sled bounce into the air on the slope",
+      "referenceSearch": ["haka pei rapa nui"]
+    },
+    {
+      "title": "Building the sled",
+      "kind": "detail",
+      "description": "Two freshly cut pale green banana tree trunks lying side by side on grass, being lashed together with natural rope and pierced with short wooden stakes for hands and feet; adult hands tying the rope; a pot of white and ochre paint nearby. No text, no logos, no numbers.",
+      "famousFor": "The sled is two banana trunks joined with rope and stakes.",
+      "alt": "Hands lash two banana trunks together with rope and wooden stakes",
+      "referenceSearch": ["banana trunk"]
+    },
+    {
+      "title": "Tapati crowd",
+      "kind": "culture",
+      "description": "Festival scene at the foot of a green volcano slope on Easter Island: adult islanders and visitors in colourful clothes, some with flower crowns and body paint, cheering as a rider reaches the flat; a moai statue far in the background on the coast. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Haka pei is the most watched contest of the Tapati Rapa Nui festival.",
+      "alt": "Festival crowds cheer at the foot of the slope as a rider reaches the bottom",
+      "referenceSearch": ["tapati rapa nui"]
+    }
+  ]
+}
