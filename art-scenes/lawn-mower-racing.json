@@ -1,0 +1,37 @@
+{
+  "slug": "lawn-mower-racing",
+  "scenes": [
+    {
+      "title": "Into the bend",
+      "kind": "hero",
+      "description": "Wide view of a grass oval track with straw-bale edges in the English countryside: four adult drivers in full-face helmets, gloves and long-sleeved racing overalls race small ride-on lawn mowers and lawn tractors with bonnets through a bend, kicking up grass clippings. The mowers have no cutting blades. Spectators lean on a rope fence. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Ride-on mowers racing wheel to wheel at about 50 mph on a grass track.",
+      "alt": "Drivers in helmets race ride-on lawn mowers through a bend on a grass track",
+      "referenceSearch": ["lawn mower racing"]
+    },
+    {
+      "title": "Running behind",
+      "kind": "action",
+      "description": "An adult driver in a helmet and gloves sprints behind a petrol cylinder lawn mower with a heavy rear roller, gripping the handles as it races across a grass field; the cutting cylinder is covered. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Group 1, the original class, where the driver runs behind the mower.",
+      "alt": "A driver runs behind a cylinder mower in the original walk-behind class",
+      "referenceSearch": ["lawn mower race group 1"]
+    },
+    {
+      "title": "Into the night",
+      "kind": "detail",
+      "description": "Night scene on a grass track: ride-on lawn mowers with small headlights race through the dark, their beams cutting across the grass, a pit area with a gazebo and team mates holding helmets at the side. Adults only. No text, no logos, no numbers.",
+      "famousFor": "The 12-hour race runs through the night using only the mowers' own lights.",
+      "alt": "Ride-on mowers race through the night with their small headlights on",
+      "referenceSearch": ["12 hour lawn mower race"]
+    },
+    {
+      "title": "Pub green start",
+      "kind": "culture",
+      "description": "A village green with a country pub and a cricket pitch in the background: an adult groundsman mows the pitch while a group of adults outside the pub watch him, pints in hand. No text on signs, no logos, no numbers.",
+      "famousFor": "The sport was dreamt up in 1973 by drinkers at a Sussex pub watching the groundsman mow the cricket pitch.",
+      "alt": "Drinkers outside a village pub watch a groundsman mowing the cricket pitch",
+      "referenceSearch": ["village cricket green pub"]
+    }
+  ]
+}
