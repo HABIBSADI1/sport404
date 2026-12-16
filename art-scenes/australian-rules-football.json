@@ -1,0 +1,37 @@
+{
+  "slug": "australian-rules-football",
+  "scenes": [
+    {
+      "title": "Speccy",
+      "kind": "hero",
+      "description": "An adult Australian rules footballer leaps high above a pack of players to take a mark, arms stretched to an oval ball, on a sunlit cricket oval with a packed stadium behind. Generic sleeveless guernseys. No text, no logos, no numbers.",
+      "famousFor": "Eighteen a side on a cricket oval, four posts at each end.",
+      "alt": "An Australian rules footballer leaps high over a pack to take a mark on a sunlit oval before a packed crowd",
+      "referenceSearch": ["afl high mark"]
+    },
+    {
+      "title": "Running bounce",
+      "kind": "action",
+      "description": "An adult player sprints along the wing bouncing an oval ball off the turf while an opponent chases, boundary line and crowd beyond. Generic sleeveless guernseys. No text, no logos, no numbers.",
+      "famousFor": "Runners must bounce the ball every 15 metres.",
+      "alt": "A player bounces the ball while running along the wing",
+      "referenceSearch": ["afl running bounce"]
+    },
+    {
+      "title": "Four posts",
+      "kind": "detail",
+      "description": "Low angle view of the four posts at one end of an oval, two tall central goal posts flanked by shorter behind posts, an oval ball sailing between the tall posts against a blue sky. No text, no logos, no numbers.",
+      "famousFor": "A goal scores six points, a behind one.",
+      "alt": "A ball sails between the two tall goal posts",
+      "referenceSearch": ["afl goal posts behind posts"]
+    },
+    {
+      "title": "Richmond Paddock, 1858",
+      "kind": "culture",
+      "description": "Vintage 1850s scene of schoolboys and young men in caps and long trousers playing a rough football game on an open grassy paddock near gum trees, Melbourne skyline of the period in the distance. No text, no logos, no numbers.",
+      "famousFor": "The game began in Melbourne in 1858 and 1859.",
+      "alt": "Young men play an early football match on a grassy paddock in the 1850s",
+      "referenceSearch": ["richmond paddock 1858 football"]
+    }
+  ]
+}
