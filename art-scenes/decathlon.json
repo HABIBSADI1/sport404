@@ -1,0 +1,37 @@
+{
+  "slug": "decathlon",
+  "scenes": [
+    {
+      "title": "Ten events",
+      "kind": "hero",
+      "description": "An adult decathlete in plain athletics kit clears a hurdle on a red track, while in the stadium infield behind a pole vault runway and a javelin area are visible. No text, no logos, no numbers.",
+      "famousFor": "Ten track and field events in two days, scored on points.",
+      "alt": "A decathlete clears a hurdle on the track with the pole vault and javelin areas visible in the stadium behind",
+      "referenceSearch": ["decathlon hurdles"]
+    },
+    {
+      "title": "Final lap",
+      "kind": "action",
+      "description": "A group of exhausted adult decathletes run the last lap of the 1500 metres together under evening floodlights, some grimacing, crowd standing. No text, no logos, no numbers.",
+      "famousFor": "The decathlon ends with the 1500 metres on day two.",
+      "alt": "Tired decathletes run the final lap of the 1500 metres under floodlights",
+      "referenceSearch": ["decathlon 1500m finish"]
+    },
+    {
+      "title": "Kit bag",
+      "kind": "detail",
+      "description": "Still life on a track infield: sprint spikes, throwing shoes, a javelin, a discus, a shot and a vaulting pole laid side by side on the grass. No text, no logos, no numbers.",
+      "famousFor": "Decathletes need equipment for ten different events.",
+      "alt": "Spikes, a javelin, discus, shot and vaulting pole laid out on the grass",
+      "referenceSearch": ["decathlon equipment"]
+    },
+    {
+      "title": "Stockholm 1912",
+      "kind": "culture",
+      "description": "Vintage 1912-style scene: an adult athlete in early 20th-century kit throws a javelin in a brick Olympic stadium, spectators in straw hats in the stands. No text, no logos, no numbers.",
+      "famousFor": "The modern decathlon made its Olympic debut at Stockholm in 1912.",
+      "alt": "A 1912 athlete throws a javelin in a brick stadium",
+      "referenceSearch": ["1912 stockholm decathlon"]
+    }
+  ]
+}
