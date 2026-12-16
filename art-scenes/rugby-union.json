@@ -1,0 +1,37 @@
+{
+  "slug": "rugby-union",
+  "scenes": [
+    {
+      "title": "Scrum down",
+      "kind": "hero",
+      "description": "Two adult rugby packs of eight in plain contrasting jerseys locked together in a scrum on a muddy grass pitch, steam rising, the scrum-half crouched at the side holding the oval ball. Adults only. No text, no logos, no numbers on shirts.",
+      "famousFor": "A 15-a-side contact game with scrums, lineouts and backward passes.",
+      "alt": "Two rugby packs locked together in a scrum on a muddy pitch as the scrum-half waits with the ball",
+      "referenceSearch": ["rugby union scrum"]
+    },
+    {
+      "title": "Lineout",
+      "kind": "action",
+      "description": "An adult forward is lifted high by two team-mates to catch an oval ball at a lineout near the touchline, opponents jumping beside them, stadium crowd blurred behind. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Lineouts restart play after the ball goes into touch.",
+      "alt": "A lifted forward catches the ball at a rugby lineout",
+      "referenceSearch": ["rugby lineout"]
+    },
+    {
+      "title": "Ball and posts",
+      "kind": "detail",
+      "description": "A worn leather-look oval rugby ball resting on a kicking tee on grass, tall H-shaped goalposts in soft focus behind under an evening sky. No text, no logos, no numbers.",
+      "famousFor": "Conversions, penalties and drop goals go over the crossbar.",
+      "alt": "An oval rugby ball on a kicking tee in front of H-shaped posts",
+      "referenceSearch": ["rugby ball kicking tee"]
+    },
+    {
+      "title": "Paris 1924",
+      "kind": "culture",
+      "description": "Vintage 1920s-style scene: two rugby teams in old-fashioned long-sleeved jerseys and long shorts contest the ball in a crowded stadium, spectators in hats and coats. Adults only. No text, no logos, no numbers.",
+      "famousFor": "The United States won the last Olympic rugby union gold in 1924.",
+      "alt": "Rugby players in 1920s kit contest the ball in a crowded stadium",
+      "referenceSearch": ["1924 olympic rugby"]
+    }
+  ]
+}
