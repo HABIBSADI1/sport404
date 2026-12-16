@@ -1,0 +1,37 @@
+{
+  "slug": "formula-1",
+  "scenes": [
+    {
+      "title": "Wheel to wheel",
+      "kind": "hero",
+      "description": "Two open-wheel single-seater racing cars with halo cockpit frames race side by side into a corner at dusk, sparks flying from under their floors, floodlit grandstands behind. Plain generic liveries. No text, no logos, no numbers.",
+      "famousFor": "Open-wheel grand prix racing since 1950.",
+      "alt": "Two open-wheel Formula 1 cars race wheel to wheel into a corner at dusk, sparks flying beneath their floors",
+      "referenceSearch": ["formula 1 cars wheel to wheel corner"]
+    },
+    {
+      "title": "Pit stop",
+      "kind": "action",
+      "description": "An adult pit crew in fireproof overalls and helmets changes all four tyres on a single-seater car in a blur of movement in the pit lane. Plain generic team colours. No text, no logos, no numbers.",
+      "famousFor": "Pirelli supplies tyres to every team.",
+      "alt": "A pit crew changes tyres on a Formula 1 car in the pit lane",
+      "referenceSearch": ["formula 1 pit stop"]
+    },
+    {
+      "title": "The halo",
+      "kind": "detail",
+      "description": "Close-up of a single-seater cockpit with the curved titanium halo frame above, a driver's helmet and gloved hands on the steering wheel inside. Plain colours. No text, no logos, no numbers.",
+      "famousFor": "The halo protects the driver's head.",
+      "alt": "The halo frame above a Formula 1 cockpit",
+      "referenceSearch": ["f1 halo cockpit"]
+    },
+    {
+      "title": "Silverstone, 1950",
+      "kind": "culture",
+      "description": "Vintage 1950 scene of front-engined cigar-shaped racing cars speeding past a crowd behind straw bales on a former airfield circuit in England, drivers in cloth helmets and goggles. No text, no logos, no numbers.",
+      "famousFor": "The first World Championship race was held at Silverstone in 1950.",
+      "alt": "Vintage racing cars speed past a crowd at Silverstone in 1950",
+      "referenceSearch": ["1950 british grand prix silverstone"]
+    }
+  ]
+}
