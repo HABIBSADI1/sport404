@@ -1,0 +1,37 @@
+{
+  "slug": "horse-racing",
+  "scenes": [
+    {
+      "title": "Home straight",
+      "kind": "hero",
+      "description": "Thoroughbred racehorses ridden by adult jockeys in bright plain-coloured silks thunder down the home straight of a grass course past a packed grandstand, turf flying. No text, no logos, no numbers.",
+      "famousFor": "Flat races, steeplechases and harness racing worldwide.",
+      "alt": "Racehorses and jockeys in bright silks thunder down the home straight of a grass course past a packed grandstand",
+      "referenceSearch": ["horse racing home straight"]
+    },
+    {
+      "title": "Over the fence",
+      "kind": "action",
+      "description": "Several steeplechase horses and adult jockeys leap a large spruce fence together on a misty winter racecourse. No text, no logos, no numbers.",
+      "famousFor": "Jump racing is called National Hunt in Britain and Ireland.",
+      "alt": "Steeplechasers leap a big fence together on a misty course",
+      "referenceSearch": ["steeplechase fence jump"]
+    },
+    {
+      "title": "Harness racing",
+      "kind": "detail",
+      "description": "A trotting horse pulls an adult driver in a light two-wheeled sulky along a dirt oval under evening lights. No text, no logos, no numbers.",
+      "famousFor": "In harness racing horses trot or pace while pulling a sulky.",
+      "alt": "A trotting horse pulls a driver in a sulky on a dirt track",
+      "referenceSearch": ["harness racing sulky"]
+    },
+    {
+      "title": "Epsom, 1780",
+      "kind": "culture",
+      "description": "Vintage 18th-century painting-style scene of racehorses with outstretched legs galloping across open downland, Georgian spectators in tricorn hats and carriages watching. No text, no logos, no numbers.",
+      "famousFor": "The Derby was first run at Epsom in 1780.",
+      "alt": "Georgian-era racehorses gallop across the downs before spectators",
+      "referenceSearch": ["epsom derby 18th century painting"]
+    }
+  ]
+}
