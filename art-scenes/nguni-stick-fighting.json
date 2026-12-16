@@ -1,0 +1,37 @@
+{
+  "slug": "nguni-stick-fighting",
+  "scenes": [
+    {
+      "title": "Shield and stick",
+      "kind": "hero",
+      "description": "Green rolling hills of rural KwaZulu-Natal under a wide sky. Two young adult Zulu men face each other in a fighting stance, each holding an oval brown-and-white cowhide shield together with a long defending stick in the left hand and a shorter attacking stick raised in the right. A large crowd of adults stands in a wide ring on the grass watching. Adults only. Respectful. No text, no logos, no numbers.",
+      "famousFor": "Fighting with an attacking stick, a long defending stick and a cowhide shield.",
+      "alt": "Two Zulu stick fighters with shields and sticks face each other on a grassy hillside as a crowd watches in a ring",
+      "referenceSearch": ["zulu stick fighting"]
+    },
+    {
+      "title": "The exchange",
+      "kind": "action",
+      "description": "Mid-fight: one adult fighter swings his short stick downward while the other blocks with the long stick and shield held high, dust rising from the grass, spectators leaning in. Adults only. No blood. No text, no logos, no numbers.",
+      "famousFor": "The long ubhoko is used only to defend; the short induku attacks.",
+      "alt": "A stick fighter blocks a downward blow with his long stick and shield",
+      "referenceSearch": ["induku fight"]
+    },
+    {
+      "title": "The weapons",
+      "kind": "detail",
+      "description": "Still life on grass: an oval brown-and-white cowhide shield, a long thin tapering wooden stick, a shorter thicker stick with a hide-bound grip, and a short stick with antelope-skin strings tied to it. No text, no logos, no numbers.",
+      "famousFor": "The induku, ubhoko, ihawu shield and umsila make up a fighter's kit.",
+      "alt": "A cowhide shield and three fighting sticks laid on the grass",
+      "referenceSearch": ["ihawu shield"]
+    },
+    {
+      "title": "Herd boys",
+      "kind": "culture",
+      "description": "Teenage herd boys aged about 15 to 17 spar playfully with thin switches on a hillside while cattle graze behind them, an older youth watching, warm evening light. Wholesome, no violence, no injuries. No text, no logos, no numbers.",
+      "famousFor": "Boys learn stick fighting while herding cattle, starting with switches.",
+      "alt": "Herd boys spar with thin sticks on a hillside as cattle graze",
+      "referenceSearch": ["herd boys stick fighting"]
+    }
+  ]
+}
