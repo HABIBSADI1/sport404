@@ -2,15 +2,36 @@
   "slug": "jugger",
   "scenes": [
     {
-      "title": "The chain",
+      "title": "Into the middle",
       "kind": "hero",
-      "description": "An adult player swinging the soft jugger chain at an opponent with a padded weapon (adults only). No text, no logos.",
-      "famousFor": "The chain is the longest weapon and costs eight stones.",
-      "alt": "A jugger chain player crouches as an opponent with a shield and long padded weapon leaps in on a grass field",
-      "referenceSearch": [
-        "jugger kette",
-        "jugger chain"
-      ]
+      "description": "Wide view of a grass pitch: two teams of five adults in plain red or white shirts, shorts and knee pads. In each team four players carry padded foam weapons (a long foam sword, a long foam staff, a round padded shield with a short foam sword, and one player swinging a soft padded ball on a chain) while the fifth player, the runner, is unarmed. The red runner sprints carrying a grey foam ball shaped like a dog's skull toward a low round foam goal mound with a hollow on top at the end of the pitch. All weapons are thick foam with taped grips, nothing metal or sharp. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Padded swords, staffs and a chain clashing around an unarmed runner who carries a skull-shaped ball to the goal.",
+      "alt": "Two jugger teams with padded foam weapons fight as an unarmed runner carries the skull-shaped ball toward the goal mound",
+      "referenceSearch": ["jugger"]
+    },
+    {
+      "title": "Over the chain",
+      "kind": "action",
+      "description": "Close action on grass: an adult chain player crouches low and swings a long chain ending in a soft black padded ball along the ground, while an adult opponent with a round padded shield and a short padded foam sword jumps over the chain. Plain shirts, knee pads, gloves. Weapons are thick foam, nothing sharp. Adults only. No text, no logos, no numbers.",
+      "famousFor": "The chain is the longest weapon and a hit with it costs eight stones.",
+      "alt": "A jugger chain player swings the padded ball low as an opponent with a shield jumps over the chain",
+      "referenceSearch": ["jugger chain"]
+    },
+    {
+      "title": "The kit",
+      "kind": "detail",
+      "description": "Still life laid flat on grass: a long padded foam sword with a taped grip, a long foam staff, a two-metre staff padded at both ends, a round padded shield, a short padded foam sword, a chain with a soft black padded ball on the end, a grey foam ball shaped like a dog's skull, and a gumshield. No text, no logos, no numbers.",
+      "famousFor": "Home-made padded weapons in fixed lengths.",
+      "alt": "Jugger kit on the grass: padded swords, staffs, a shield, the chain and the foam skull ball",
+      "referenceSearch": ["jugger pompfen"]
+    },
+    {
+      "title": "Counting stones",
+      "kind": "culture",
+      "description": "Sideline of a grass pitch: an adult timekeeper beats a large standing drum with a stick while on the pitch an adult player in a plain shirt kneels on one knee with a padded foam sword resting on the ground beside them, waiting out their penalty, and a few adult spectators watch from folding chairs. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Time and penalties are counted in stones, beats of a drum every 1.5 seconds.",
+      "alt": "A timekeeper beats the drum as a hit jugger player kneels out their penalty",
+      "referenceSearch": ["jugger trommel"]
     }
   ]
 }
