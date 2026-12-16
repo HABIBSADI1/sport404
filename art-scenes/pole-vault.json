@@ -1,0 +1,37 @@
+{
+  "slug": "pole-vault",
+  "scenes": [
+    {
+      "title": "Over the bar",
+      "kind": "hero",
+      "description": "An adult athlete in a plain athletics kit arches upside down over a high crossbar at night, a bent fibreglass pole springing away below, stadium floodlights and blurred crowd behind. No text, no logos, no numbers.",
+      "famousFor": "Vaulting over a bar six metres up with a flexible pole.",
+      "alt": "A pole vaulter arches over a high bar with a bent pole springing away beneath, stadium lights behind",
+      "referenceSearch": ["pole vault clearance"]
+    },
+    {
+      "title": "The plant",
+      "kind": "action",
+      "description": "An adult vaulter at full sprint drives the pole tip into the box at the end of the runway, the pole beginning to bend, drive knee lifting. No text, no logos, no numbers.",
+      "famousFor": "The plant and take-off turn sprint speed into height.",
+      "alt": "A vaulter plants the pole in the box as it starts to bend",
+      "referenceSearch": ["pole vault plant takeoff"]
+    },
+    {
+      "title": "Box and mats",
+      "kind": "detail",
+      "description": "Low angle view of the metal pole vault box sunk into a red runway, the thick blue foam landing mats and empty crossbar on its standards behind, soft morning light. No text, no logos, no numbers.",
+      "famousFor": "The box is about 20 cm deep and the mats up to 1.5 m thick.",
+      "alt": "The pole vault box at the end of the runway with landing mats and crossbar behind",
+      "referenceSearch": ["pole vault box"]
+    },
+    {
+      "title": "Bamboo days",
+      "kind": "culture",
+      "description": "Vintage early-1900s scene: an adult athlete in old-fashioned athletics kit vaults with a long bamboo pole over a bar onto a sand pit, spectators in boater hats. No text, no logos, no numbers.",
+      "famousFor": "Bamboo poles arrived in 1904 before fibreglass and carbon.",
+      "alt": "An early 1900s vaulter clears a bar with a bamboo pole",
+      "referenceSearch": ["pole vault bamboo history"]
+    }
+  ]
+}

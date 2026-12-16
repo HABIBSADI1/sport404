@@ -338,7 +338,16 @@
       "military-patrol",
       "art-competitions",
       "equestrian-vaulting",
-      "rugby-union"
+      "rugby-union",
+      "pole-vault",
+      "high-jump",
+      "long-jump",
+      "triple-jump",
+      "shot-put",
+      "discus-throw",
+      "javelin-throw",
+      "decathlon",
+      "heptathlon"
     ]
   }
 }
