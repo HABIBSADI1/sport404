@@ -1,0 +1,37 @@
+{
+  "slug": "bird-singing-contests",
+  "scenes": [
+    {
+      "title": "The hour of counting",
+      "kind": "hero",
+      "description": "A quiet Flemish village lawn under trees: a long row of small closed wooden boxes set on the grass a couple of metres apart, and behind each an adult man on a folding stool holding a long wooden stick and a piece of chalk, marking tallies. Brick houses in the background, soft morning light. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Flemish finch contests count every complete song in an hour, chalked on a stick.",
+      "alt": "Men sit on stools on a lawn beside a row of small wooden finch boxes, chalking songs on long sticks",
+      "referenceSearch": ["vinkenzetting"]
+    },
+    {
+      "title": "Cages on the poles",
+      "kind": "action",
+      "description": "Early morning at a tropical bird-singing ground: dozens of ornate bamboo birdcages hoisted high on tall metal poles in rows, adult owners below looking up and listening, palm trees and apartment blocks in the soft dawn background. Adults only. No text, no logos, no numbers.",
+      "famousFor": "In Southeast Asia, cages are hung high on poles and birds are judged on their song.",
+      "alt": "Rows of birdcages hang from tall poles as owners listen below at dawn",
+      "referenceSearch": ["bird singing contest cages poles"]
+    },
+    {
+      "title": "The tally stick",
+      "kind": "detail",
+      "description": "Close-up still life: a long wooden stick covered in neat white chalk tally marks, a stub of chalk, and a small closed wooden finch box with a tiny opening, on grass. No text, no logos, no numbers.",
+      "famousFor": "Each complete chaffinch song earns one chalk mark; one stick holds up to 800.",
+      "alt": "A wooden tally stick covered in chalk marks beside a small finch box",
+      "referenceSearch": ["vinkensport stick"]
+    },
+    {
+      "title": "Sunday finch race",
+      "kind": "culture",
+      "description": "A Sunday morning in a city park: two small cages with little dark finches hang on a horizontal wooden pole, a judge leaning in to listen while a group of adult men in caps watch closely, some holding small covered cages. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Guyanese finch races pit two birds against each other to a set number of whistles.",
+      "alt": "Men gather around two finch cages on a pole as a judge listens",
+      "referenceSearch": ["twa-twa finch race"]
+    }
+  ]
+}
