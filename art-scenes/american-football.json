@@ -1,0 +1,37 @@
+{
+  "slug": "american-football",
+  "scenes": [
+    {
+      "title": "The snap",
+      "kind": "hero",
+      "description": "An adult quarterback in helmet and pads drops back to throw as linemen clash at the line of scrimmage in a packed evening stadium under floodlights. Generic plain uniforms. No text, no logos, no numbers.",
+      "famousFor": "Eleven a side, four downs to gain ten yards.",
+      "alt": "A quarterback in helmet and pads prepares to throw as linemen clash at the line of scrimmage in a packed stadium",
+      "referenceSearch": ["american football quarterback throw"]
+    },
+    {
+      "title": "Touchdown catch",
+      "kind": "action",
+      "description": "An adult wide receiver leaps to catch a spiralling oval ball in the end zone as a defender reaches, grass flying. Generic plain uniforms. No text, no logos, no numbers.",
+      "famousFor": "A touchdown is worth six points.",
+      "alt": "A receiver leaps to catch the ball in the end zone",
+      "referenceSearch": ["touchdown catch end zone"]
+    },
+    {
+      "title": "Helmet and ball",
+      "kind": "detail",
+      "description": "Close-up of a football helmet with face mask resting beside a leather oval ball with white laces on turf with painted yard lines. No text, no logos, no numbers.",
+      "famousFor": "Helmets and pads are required for tackle football.",
+      "alt": "A football helmet beside a leather ball on the turf",
+      "referenceSearch": ["american football helmet ball"]
+    },
+    {
+      "title": "1869",
+      "kind": "culture",
+      "description": "Vintage 1860s scene of two college teams of young men in caps and long trousers scrambling for a round ball on a grass field, spectators in period dress watching. No text, no logos, no numbers.",
+      "famousFor": "The first game, Rutgers against Princeton, was played in 1869.",
+      "alt": "College players in 1860s dress scramble for the ball on a grass field",
+      "referenceSearch": ["rutgers princeton 1869 football"]
+    }
+  ]
+}

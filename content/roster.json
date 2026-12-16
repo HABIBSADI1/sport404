@@ -351,7 +351,24 @@
       "coastal-rowing",
       "para-shooting",
       "para-archery",
-      "para-canoe"
+      "para-canoe",
+      "american-football",
+      "rugby-league",
+      "australian-rules-football",
+      "gaelic-football",
+      "darts",
+      "snooker",
+      "formula-1",
+      "horse-racing",
+      "padel",
+      "pickleball",
+      "netball",
+      "korfball",
+      "floorball",
+      "bandy",
+      "sumo",
+      "muay-thai",
+      "kickboxing"
     ]
   }
 }
