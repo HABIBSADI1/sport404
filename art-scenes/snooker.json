@@ -1,0 +1,37 @@
+{
+  "slug": "snooker",
+  "scenes": [
+    {
+      "title": "On the black",
+      "kind": "hero",
+      "description": "An adult snooker player in waistcoat and bow tie bends low over a green baize table to line up a shot at the black ball, red balls clustered nearby, a single bright lamp above in a dark arena. No text, no logos, no numbers.",
+      "famousFor": "Fifteen reds, six colours and a 12-foot table.",
+      "alt": "A snooker player bends low over a green table to line up a shot at the black as red balls sit around the spot",
+      "referenceSearch": ["snooker player cueing black"]
+    },
+    {
+      "title": "The break-off",
+      "kind": "action",
+      "description": "Overhead view of a full snooker table as the white cue ball strikes the triangle of fifteen reds, the six colours on their spots. No text, no logos, no numbers.",
+      "famousFor": "A frame begins with 15 reds in a triangle.",
+      "alt": "The cue ball strikes the triangle of reds at the start of a frame",
+      "referenceSearch": ["snooker break off overhead"]
+    },
+    {
+      "title": "Ball values",
+      "kind": "detail",
+      "description": "Close-up of glossy snooker balls in a row on green cloth, yellow, green, brown, blue, pink and black, with one red and the white. No text, no logos, no numbers.",
+      "famousFor": "Colours score from 2 for the yellow to 7 for the black.",
+      "alt": "Snooker colours lined up on the green cloth",
+      "referenceSearch": ["snooker balls colours"]
+    },
+    {
+      "title": "Officers' mess, 1875",
+      "kind": "culture",
+      "description": "Vintage 1870s scene of British army officers in red uniforms playing a cue game on a large billiard table in a colonial officers' mess in India, ceiling fans and lamps. No text, no logos, no numbers.",
+      "famousFor": "Snooker was devised by army officers in India in 1875.",
+      "alt": "Army officers play a cue game in a colonial officers' mess",
+      "referenceSearch": ["snooker origin india officers mess"]
+    }
+  ]
+}
