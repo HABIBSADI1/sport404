@@ -1,0 +1,37 @@
+{
+  "slug": "netball",
+  "scenes": [
+    {
+      "title": "The shot",
+      "kind": "hero",
+      "description": "An adult goal shooter in a position bib shoots one-handed at a high ring with no backboard while a defender stands an arm's length away with arms raised, indoor arena with crowd. Bibs plain, no letters. No text, no logos, no numbers.",
+      "famousFor": "Seven a side, and a ring with no backboard 3.05 metres up.",
+      "alt": "A netball goal shooter shoots at a ring with no backboard as a defender stands at the required distance",
+      "referenceSearch": ["netball goal shooter shot"]
+    },
+    {
+      "title": "Three seconds",
+      "kind": "action",
+      "description": "An adult centre player lands on one foot after catching the ball and fires a quick chest pass as an opponent closes, court lines dividing the thirds visible. No text, no logos, no numbers.",
+      "famousFor": "Players must pass within three seconds and cannot run with the ball.",
+      "alt": "A netball player pivots and passes as an opponent closes in",
+      "referenceSearch": ["netball centre pass pivot"]
+    },
+    {
+      "title": "Ring and post",
+      "kind": "detail",
+      "description": "Low angle view of a slim netball goal post with a metal ring and white net against arena lights, the curved shooting circle line on the court below. No text, no logos, no numbers.",
+      "famousFor": "Only two positions may shoot, from inside the circle.",
+      "alt": "A netball goal post and ring above the shooting circle",
+      "referenceSearch": ["netball goal post ring"]
+    },
+    {
+      "title": "Hampstead, 1890s",
+      "kind": "culture",
+      "description": "Vintage 1890s scene of young women in long skirts and blouses playing an early ball game with baskets on poles in a college gymnasium, a teacher watching. No text, no logos, no numbers.",
+      "famousFor": "Netball grew from early women's basketball in the 1890s.",
+      "alt": "Women in 1890s dress play an early form of netball in a gym",
+      "referenceSearch": ["early netball 1890s women"]
+    }
+  ]
+}
