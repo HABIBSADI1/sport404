@@ -1,0 +1,37 @@
+{
+  "slug": "floorball",
+  "scenes": [
+    {
+      "title": "On the rink",
+      "kind": "hero",
+      "description": "Adult floorball players in plain kits chase a small white plastic ball with holes across an indoor rink enclosed by low white boards with rounded corners, a kneeling goalkeeper in padded kit without a stick guarding a small goal. No text, no logos, no numbers.",
+      "famousFor": "Light sticks, a holed plastic ball and low boards.",
+      "alt": "Floorball players chase a holed plastic ball across an indoor rink as the goalkeeper kneels in goal",
+      "referenceSearch": ["floorball match indoor rink"]
+    },
+    {
+      "title": "Low stick",
+      "kind": "action",
+      "description": "An adult floorball player shoots a wrist shot with the stick kept below knee height while a defender shadows shoulder to shoulder without checking, sports hall lights above. No text, no logos, no numbers.",
+      "famousFor": "Checking is banned and sticks stay below the knee.",
+      "alt": "A floorball player shoots with a low stick as a defender shadows",
+      "referenceSearch": ["floorball shot wrist"]
+    },
+    {
+      "title": "Ball and blade",
+      "kind": "detail",
+      "description": "Close-up of a white plastic floorball with many round holes resting against the curved plastic blade of a floorball stick on a sports hall floor. No text, no logos, no numbers.",
+      "famousFor": "The ball has 26 holes, each 10 mm across.",
+      "alt": "A holed floorball ball against a stick blade",
+      "referenceSearch": ["floorball ball stick blade"]
+    },
+    {
+      "title": "Goalkeeper on her knees",
+      "kind": "culture",
+      "description": "An adult female floorball goalkeeper in a cage helmet and padded kit kneels wide in front of a small goal, gloved hands spread, no stick, teammates in the background. No text, no logos, no numbers.",
+      "famousFor": "Floorball goalkeepers play without a stick.",
+      "alt": "A floorball goalkeeper kneels in goal without a stick",
+      "referenceSearch": ["floorball goalkeeper"]
+    }
+  ]
+}
