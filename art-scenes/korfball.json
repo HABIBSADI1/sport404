@@ -1,0 +1,37 @@
+{
+  "slug": "korfball",
+  "scenes": [
+    {
+      "title": "At the korf",
+      "kind": "hero",
+      "description": "An adult female korfball player shoots at a netless wicker-style basket on top of a tall pole in an indoor hall while a female defender reaches to block, male players moving in the background. Plain kits. No text, no logos, no numbers.",
+      "famousFor": "Four men and four women per team, shooting at a basket on a 3.5-metre pole.",
+      "alt": "A korfball player shoots at a netless basket on a tall pole while a defender of the same gender reaches to block",
+      "referenceSearch": ["korfball shot basket pole"]
+    },
+    {
+      "title": "Mixed zone",
+      "kind": "action",
+      "description": "Two men and two women from each team move around the post inside one half of an indoor court, passing quickly, each marking an opponent of the same gender. Plain kits. No text, no logos, no numbers.",
+      "famousFor": "Players may only defend an opponent of the same gender.",
+      "alt": "Mixed korfball players pass around the post in one zone",
+      "referenceSearch": ["korfball zone attack"]
+    },
+    {
+      "title": "The basket",
+      "kind": "detail",
+      "description": "Close-up of a cylindrical netless korfball basket mounted on top of a slim pole, seen from below against the high ceiling of a sports hall. No text, no logos, no numbers.",
+      "famousFor": "The korf has no net and no backboard.",
+      "alt": "A netless korfball basket on top of its pole",
+      "referenceSearch": ["korfball basket korf"]
+    },
+    {
+      "title": "Amsterdam, 1902",
+      "kind": "culture",
+      "description": "Vintage 1900s scene of Dutch schoolchildren and a moustached teacher playing a ball game with a basket on a tall pole on a vacant city lot, brick houses behind. No text, no logos, no numbers.",
+      "famousFor": "Nico Broekhuysen created korfball for his pupils in 1902.",
+      "alt": "Schoolchildren and their teacher play early korfball on a city lot",
+      "referenceSearch": ["korfball history 1902 broekhuysen"]
+    }
+  ]
+}
