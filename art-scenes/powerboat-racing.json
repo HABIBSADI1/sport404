@@ -1,0 +1,37 @@
+{
+  "slug": "powerboat-racing",
+  "scenes": [
+    {
+      "title": "Full throttle",
+      "kind": "hero",
+      "description": "Two sleek racing catamaran powerboats with enclosed cockpits skim across a sunlit harbour at high speed, throwing up long white rooster-tail spray, city waterfront and buoys in the background. No text, no logos, no numbers, no sponsor markings.",
+      "famousFor": "Racing motorboats at high speed on inshore circuits and the open sea.",
+      "alt": "Two racing powerboats skim across a harbour at high speed throwing up spray behind them",
+      "referenceSearch": ["f1 powerboat"]
+    },
+    {
+      "title": "Offshore",
+      "kind": "action",
+      "description": "A large offshore racing catamaran launches off a wave on open grey-green sea, hull clear of the water, spray everywhere, a helicopter far in the distance. No text, no logos, no numbers.",
+      "famousFor": "Class 1 offshore boats of about five tonnes race on the open sea.",
+      "alt": "An offshore racing powerboat leaps off a wave on the open sea",
+      "referenceSearch": ["offshore powerboat racing"]
+    },
+    {
+      "title": "Spirit of speed",
+      "kind": "detail",
+      "description": "A long, slender jet-powered record hydroplane painted in plain blue and white sits on a trailer at the edge of a calm reservoir at dawn, hills behind. No text, no logos, no numbers.",
+      "famousFor": "The water speed record of 317.6 mph has stood since 1978.",
+      "alt": "A jet-powered record hydroplane on a trailer beside a calm reservoir at dawn",
+      "referenceSearch": ["spirit of australia boat"]
+    },
+    {
+      "title": "Southampton 1908",
+      "kind": "culture",
+      "description": "Edwardian-era scene: early wooden motor launches with crews in caps and oilskins battle choppy grey waves in a gale on a wide estuary, spectators on a steamer. No text, no logos, no numbers.",
+      "famousFor": "At the 1908 Olympics a gale meant only one boat finished each race.",
+      "alt": "Edwardian motorboats battle a gale on Southampton Water in 1908",
+      "referenceSearch": ["1908 olympics motorboat"]
+    }
+  ]
+}
