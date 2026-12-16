@@ -1,0 +1,37 @@
+{
+  "slug": "para-shooting",
+  "scenes": [
+    {
+      "title": "Steady aim",
+      "kind": "hero",
+      "description": "An adult para shooter seated in a wheelchair at a shooting table aims an air rifle in a calm, brightly lit indoor range, targets far down the lanes. Respectful, dignified portrayal. No text, no logos, no numbers.",
+      "famousFor": "Rifle and pistol precision for athletes with physical impairments.",
+      "alt": "A para shooter in a wheelchair aims an air rifle at a shooting table in a calm indoor range",
+      "referenceSearch": ["para shooting air rifle"]
+    },
+    {
+      "title": "Pistol line",
+      "kind": "action",
+      "description": "A row of adult para pistol shooters, some seated, some standing, aim air pistols one-handed down a range, total concentration. Respectful portrayal. No text, no logos, no numbers.",
+      "famousFor": "SH1 pistol shooters hold the gun without a stand.",
+      "alt": "Para pistol shooters aim down the range in a row",
+      "referenceSearch": ["para shooting pistol sh1"]
+    },
+    {
+      "title": "Rifle stand",
+      "kind": "detail",
+      "description": "Close-up of an air rifle resting on a spring-loaded support stand on a shooting table, the shooter's hands on the grip. No text, no logos, no numbers.",
+      "famousFor": "SH2 shooters use a stand to support the rifle.",
+      "alt": "An air rifle resting on a spring-loaded stand on a shooting table",
+      "referenceSearch": ["sh2 rifle stand"]
+    },
+    {
+      "title": "The target",
+      "kind": "culture",
+      "description": "Close-up of a round paper target with a tight cluster of shots near the bullseye, lit by a range lamp. No numbers, no text, no logos.",
+      "famousFor": "Each shot is scored in tenths, up to 10.9.",
+      "alt": "A target with a tight group of shots around the bullseye",
+      "referenceSearch": ["shooting target decimal scoring"]
+    }
+  ]
+}
