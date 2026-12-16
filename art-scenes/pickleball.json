@@ -1,0 +1,37 @@
+{
+  "slug": "pickleball",
+  "scenes": [
+    {
+      "title": "Dink rally",
+      "kind": "hero",
+      "description": "Four adult pickleball players of mixed ages trade soft dink shots at a low net on a bright outdoor hard court with painted kitchen lines, sunny park setting. No text, no logos, no numbers.",
+      "famousFor": "A backyard paddle game from 1965 that boomed across America.",
+      "alt": "Four pickleball players play a soft dink rally at the net on an outdoor court with a low net and painted kitchen lines",
+      "referenceSearch": ["pickleball doubles dink"]
+    },
+    {
+      "title": "Underarm serve",
+      "kind": "action",
+      "description": "An adult player serves underarm with a solid paddle from behind the baseline, the perforated plastic ball rising, partner waiting at the side. No text, no logos, no numbers.",
+      "famousFor": "The serve is underarm and must bounce before the return.",
+      "alt": "A pickleball player serves underarm with a solid paddle",
+      "referenceSearch": ["pickleball underarm serve"]
+    },
+    {
+      "title": "Paddle and ball",
+      "kind": "detail",
+      "description": "Close-up of a solid composite pickleball paddle and a bright yellow plastic ball with round holes resting on a court beside a painted line. No text, no logos, no numbers.",
+      "famousFor": "The ball has 26 to 40 round holes.",
+      "alt": "A pickleball paddle and perforated plastic ball on the court",
+      "referenceSearch": ["pickleball paddle ball holes"]
+    },
+    {
+      "title": "Bainbridge Island, 1965",
+      "kind": "culture",
+      "description": "Vintage 1960s summer backyard scene on a wooded Pacific Northwest island: families with wooden paddles play over a low net on a small paved court, evergreens behind. No text, no logos, no numbers.",
+      "famousFor": "Pickleball was invented on Bainbridge Island in 1965.",
+      "alt": "Families play an improvised paddle game in a 1960s backyard",
+      "referenceSearch": ["pickleball origin bainbridge island 1965"]
+    }
+  ]
+}
