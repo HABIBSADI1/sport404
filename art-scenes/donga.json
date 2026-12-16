@@ -1,0 +1,37 @@
+{
+  "slug": "donga",
+  "scenes": [
+    {
+      "title": "The duel",
+      "kind": "hero",
+      "description": "Open grassy ground in the hills of south-western Ethiopia, green mountains behind. Two young adult Suri men with bodies decorated in pale clay patterns and colourful bead strings raise long thin wooden poles overhead to strike, wearing simple wrapped cloths and headdresses. A large ring of villagers in bright wrapped blankets watches. Adults only. Respectful, dignified, fully clothed in cloth wraps. No text, no logos, no numbers.",
+      "famousFor": "Ceremonial stick duels between young men of two villages.",
+      "alt": "Two Suri fighters with painted bodies duel with long poles on open ground as villagers watch in a ring under the hills",
+      "referenceSearch": ["suri donga"]
+    },
+    {
+      "title": "The strike",
+      "kind": "action",
+      "description": "Close side view: one adult fighter brings his long pole down while the other blocks with his own pole held high across his body, dust and dry grass flying, a referee figure with a stick standing close. Adults only. No blood. Wrapped cloths. No text, no logos, no numbers.",
+      "famousFor": "Referees watch every duel; hitting a man who is down is forbidden.",
+      "alt": "A donga fighter blocks a downward strike with his pole as a referee watches",
+      "referenceSearch": ["saginay stick fight"]
+    },
+    {
+      "title": "Clay and beads",
+      "kind": "detail",
+      "description": "Close-up of an adult man's shoulder and arm decorated with white and ochre clay patterns, strings of colourful beads around the neck, a long wooden pole held upright beside him. No face. No text, no logos, no numbers.",
+      "famousFor": "Fighters paint themselves with clay and wear bead strings given by young women.",
+      "alt": "A fighter's arm painted with clay patterns and hung with bead strings beside his pole",
+      "referenceSearch": ["suri body paint"]
+    },
+    {
+      "title": "Carried in triumph",
+      "kind": "culture",
+      "description": "A cheering crowd of villagers lifts the winning young adult fighter on a platform of wooden poles toward a group of young adult women in colourful wraps and bead necklaces, hills in late light. Adults only. Joyful, dignified. No text, no logos, no numbers.",
+      "famousFor": "The champion may be carried on poles to the young women of the village.",
+      "alt": "Villagers carry the winning fighter on a platform of poles toward young women",
+      "referenceSearch": ["suri stick fighting winner"]
+    }
+  ]
+}
