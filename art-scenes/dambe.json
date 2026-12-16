@@ -1,0 +1,37 @@
+{
+  "slug": "dambe",
+  "scenes": [
+    {
+      "title": "Spear and shield",
+      "kind": "hero",
+      "description": "Open-air sand arena in a northern Nigerian town in late afternoon light. Two lean adult male fighters in shorts face off: one holds his right fist, wrapped in cloth and bound with knotted cord, drawn back like a spear while his open left hand stretches forward; the other raises his open hand to fend him off. A referee in a plain shirt stands between them. Spectators crowd the edges under awnings. Adults only. Respectful. No text, no logos, no numbers.",
+      "famousFor": "Hausa boxing with one cord-bound striking fist and one open shielding hand.",
+      "alt": "Two dambe fighters face off in a sand ring, one with his cord-bound fist drawn back and the other with his open hand raised",
+      "referenceSearch": ["dambe"]
+    },
+    {
+      "title": "The kill",
+      "kind": "action",
+      "description": "Mid-bout in a sand ring: one adult fighter lands a punch with his cord-wrapped fist as his opponent stumbles with one knee touching the sand, sand spraying, crowd behind leaping to its feet. Adults only. No blood. No text, no logos, no numbers.",
+      "famousFor": "A fighter touching the ground is a kill, ending the round.",
+      "alt": "A dambe fighter's opponent drops to one knee in the sand",
+      "referenceSearch": ["dambe knockdown"]
+    },
+    {
+      "title": "Binding the spear",
+      "kind": "detail",
+      "description": "Close-up of adult hands wrapping a fist in strips of cloth and then binding it tightly with knotted cord, a small leather amulet on a string around the wrist, sand in the background. No text, no logos, no numbers.",
+      "famousFor": "The spear fist is wrapped in cloth and covered with tightly knotted cord.",
+      "alt": "Hands bind a fist in cloth and knotted cord before a dambe bout",
+      "referenceSearch": ["dambe hand wrap"]
+    },
+    {
+      "title": "Drums at the ring",
+      "kind": "culture",
+      "description": "At the edge of a sand arena, adult drummers with hourglass talking drums and a chanter call a fighter to the ring, while spectators in colourful clothes and caps watch, a fighter stretching nearby. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Drums and chants call fighters to the ring and taunt their rivals.",
+      "alt": "Drummers and a chanter call a dambe fighter to the ring as spectators watch",
+      "referenceSearch": ["dambe drummers"]
+    }
+  ]
+}
