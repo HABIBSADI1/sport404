@@ -1,0 +1,37 @@
+{
+  "slug": "equestrian-vaulting",
+  "scenes": [
+    {
+      "title": "Stand at the canter",
+      "kind": "hero",
+      "description": "In an indoor sand arena, an adult vaulter in a plain unitard balances standing upright with arms spread on the back of a calm cantering bay horse wearing a white padded surcingle with handles; an adult lunger in the centre holds the long lunge line. No text, no logos, no numbers.",
+      "famousFor": "Gymnastics on the back of a cantering horse on a lunge line.",
+      "alt": "A vaulter in a unitard balances in a stand on a cantering horse while a lunger holds the line from the centre of the arena",
+      "referenceSearch": ["equestrian vaulting stand"]
+    },
+    {
+      "title": "Pas de deux",
+      "kind": "action",
+      "description": "Two adult vaulters perform a lift on a cantering grey horse in an arena, one kneeling and supporting the other in an elegant pose, dust in the light. No text, no logos, no numbers.",
+      "famousFor": "Pairs perform freestyles together on one horse.",
+      "alt": "Two vaulters perform a lift together on a cantering grey horse",
+      "referenceSearch": ["vaulting pas de deux"]
+    },
+    {
+      "title": "The surcingle",
+      "kind": "detail",
+      "description": "Close-up of a horse's back fitted with a thick white back pad and a padded leather surcingle with two raised handles, side reins attached, against a sand arena. No text, no logos, no numbers.",
+      "famousFor": "Vaulters hold handles on a surcingle instead of riding in a saddle.",
+      "alt": "A vaulting surcingle with two handles over a thick back pad on a horse",
+      "referenceSearch": ["vaulting surcingle"]
+    },
+    {
+      "title": "Antwerp 1920",
+      "kind": "culture",
+      "description": "Vintage-style scene in a 1920 stadium: a young man in a white athletic outfit springs onto a cantering horse led on a circle, spectators in period hats watching from the stands. Adults only. No text, no logos, no numbers.",
+      "famousFor": "Vaulting was an Olympic sport once, at Antwerp in 1920.",
+      "alt": "A vaulter springs onto a cantering horse in a 1920 stadium",
+      "referenceSearch": ["1920 olympics vaulting"]
+    }
+  ]
+}
