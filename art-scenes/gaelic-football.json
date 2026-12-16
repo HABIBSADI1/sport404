@@ -1,0 +1,37 @@
+{
+  "slug": "gaelic-football",
+  "scenes": [
+    {
+      "title": "The solo",
+      "kind": "hero",
+      "description": "An adult Gaelic footballer toe-kicks a round ball from foot to hand as he sprints past a defender on a lush green pitch before a huge packed stadium on a bright summer day. Generic plain county-style jerseys. No text, no logos, no numbers.",
+      "famousFor": "Ireland's amateur county game, fifteen a side.",
+      "alt": "A Gaelic footballer soloes the ball off his foot as he runs past a defender in front of a packed stadium",
+      "referenceSearch": ["gaelic football solo run"]
+    },
+    {
+      "title": "High catch",
+      "kind": "action",
+      "description": "Two adult midfielders leap together to catch a high ball at midfield, arms outstretched, other players watching below. Generic plain jerseys. No text, no logos, no numbers.",
+      "famousFor": "A clean catch from a long kick earns a mark.",
+      "alt": "Two midfielders leap to catch a high ball",
+      "referenceSearch": ["gaelic football high catch midfield"]
+    },
+    {
+      "title": "H-shaped posts",
+      "kind": "detail",
+      "description": "Close-up of H-shaped goalposts with a net under the crossbar, a white umpire's flag resting by the post on the grass. No text, no logos, no numbers.",
+      "famousFor": "A goal under the bar is worth three, a point over it one.",
+      "alt": "H-shaped goalposts with a net below the crossbar",
+      "referenceSearch": ["gaelic football goalposts"]
+    },
+    {
+      "title": "Thurles, 1884",
+      "kind": "culture",
+      "description": "Vintage 1880s scene of Irish men in Victorian suits and moustaches gathered around a billiard table in a hotel room, papers spread out, gas lamps glowing. No text, no logos, no numbers.",
+      "famousFor": "The GAA was founded in Hayes' Hotel, Thurles, in 1884.",
+      "alt": "Victorian men meet around a billiard table in an Irish hotel in 1884",
+      "referenceSearch": ["hayes hotel thurles 1884 gaa"]
+    }
+  ]
+}
