@@ -1,0 +1,37 @@
+{
+  "slug": "art-competitions",
+  "scenes": [
+    {
+      "title": "Gallery of the Games",
+      "kind": "hero",
+      "description": "A 1920s museum gallery hung with framed paintings of runners, swimmers and rowers and bronze sculptures of athletes on plinths; an adult painter in a smock works at an easel on a canvas of a sprinter, visitors in 1920s clothes look on. No text, no logos, no numbers.",
+      "famousFor": "Olympic medals for sport-inspired art from 1912 to 1948.",
+      "alt": "A painter at an easel paints a runner in a 1920s gallery hung with sports paintings and sculptures",
+      "referenceSearch": ["olympic art competition 1928"]
+    },
+    {
+      "title": "Sculptor at work",
+      "kind": "action",
+      "description": "An adult sculptor in an apron shapes a clay figure of a boxer in mid-punch in a sunlit studio, tools on a bench. No text, no logos, no numbers.",
+      "famousFor": "Sculpture was one of the five art categories.",
+      "alt": "A sculptor shapes a clay statue of a boxer in a sunlit studio",
+      "referenceSearch": ["olympic sculpture boxer"]
+    },
+    {
+      "title": "The five arts",
+      "kind": "detail",
+      "description": "Still life on a wooden table: an architect's stadium drawing, a handwritten poem, sheet music, a paint palette with brushes and a small bronze horse statuette, around a plain gold medal. No text, no logos, no numbers, no readable writing.",
+      "famousFor": "Architecture, literature, music, painting and sculpture.",
+      "alt": "Stadium plans, a poem, sheet music, a paint palette and a bronze horse around a medal",
+      "referenceSearch": ["pentathlon of the muses"]
+    },
+    {
+      "title": "Swimmers on canvas",
+      "kind": "culture",
+      "description": "An expressive early-20th-century style oil painting of swimmers diving into a river from a riverbank, loose brushwork, displayed on an easel in an exhibition hall. Original composition. No text, no logos, no numbers.",
+      "famousFor": "Paintings of sport won Olympic medals, including a 1924 silver for a scene of swimmers.",
+      "alt": "An expressive oil painting of swimmers diving into a river shown in an exhibition hall",
+      "referenceSearch": ["olympic art painting swimming"]
+    }
+  ]
+}
