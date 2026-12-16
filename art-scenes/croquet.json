@@ -1,0 +1,37 @@
+{
+  "slug": "croquet",
+  "scenes": [
+    {
+      "title": "On the lawn",
+      "kind": "hero",
+      "description": "A striped, closely mown green croquet lawn on a sunny afternoon, an old clubhouse and trees behind. Two adult players dressed in white stand with mallets near a white iron hoop; blue, red, black and yellow balls rest on the grass, a striped peg in the middle distance. Adults only. No text, no logos, no numbers.",
+      "famousFor": "A lawn game of mallets, balls, hoops and a central peg.",
+      "alt": "Players in white with mallets on a striped green croquet lawn, coloured balls lined up near a hoop",
+      "referenceSearch": ["croquet lawn"]
+    },
+    {
+      "title": "The croquet stroke",
+      "kind": "action",
+      "description": "Low close view of an adult player's mallet swinging down to strike a ball placed touching another ball, both balls beginning to move apart across the grass, a hoop ahead. Adults only. No text, no logos, no numbers.",
+      "famousFor": "After a roquet, the croquet stroke sends both balls moving.",
+      "alt": "A mallet strikes one croquet ball placed against another on the lawn",
+      "referenceSearch": ["croquet stroke"]
+    },
+    {
+      "title": "Hoop and ball",
+      "kind": "detail",
+      "description": "Extreme close-up at ground level of a ball passing through a narrow white cast-iron hoop, with barely any gap either side, short grass in sharp focus. No text, no logos, no numbers.",
+      "famousFor": "At top level the hoops are barely wider than the ball.",
+      "alt": "A croquet ball squeezes through a narrow iron hoop",
+      "referenceSearch": ["croquet hoop"]
+    },
+    {
+      "title": "Paris 1900",
+      "kind": "culture",
+      "description": "Vintage-style scene in a Paris park around 1900: adult men in boaters and women in long skirts and hats play croquet on a lawn under trees, spectators on chairs. Sepia-tinted palette. No text, no logos, no numbers.",
+      "famousFor": "Croquet at the 1900 Olympics was the first Olympic sport with women.",
+      "alt": "Men and women in 1900 dress play croquet in a Paris park",
+      "referenceSearch": ["croquet 1900"]
+    }
+  ]
+}
