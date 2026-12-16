@@ -1,0 +1,37 @@
+{
+  "slug": "laamb",
+  "scenes": [
+    {
+      "title": "Grip on the sand",
+      "kind": "hero",
+      "description": "A packed open-air wrestling arena near Dakar under bright sun. Two powerful adult male wrestlers in traditional wrapped loincloths, with small leather charms tied around their arms and waists, grapple on raked sand, one bending low for a leg pickup. A referee in white crouches nearby. Colourful crowd in the stands, flags. Adults only. Respectful. No text, no logos, no numbers.",
+      "famousFor": "Senegalese wrestling, won by putting the opponent's back, head or buttocks on the sand.",
+      "alt": "Two Senegalese wrestlers in loincloths and charms grapple on the sand of a packed arena while a referee watches",
+      "referenceSearch": ["laamb senegal wrestling"]
+    },
+    {
+      "title": "The throw",
+      "kind": "action",
+      "description": "An adult wrestler lifts and throws his opponent backward onto the sand in a big arena, sand flying, the crowd on its feet behind. Adults only. No text, no logos, no numbers.",
+      "famousFor": "A fall on the back, head or buttocks ends the bout.",
+      "alt": "A wrestler throws his opponent onto his back in the sand",
+      "referenceSearch": ["lutte senegalaise chute"]
+    },
+    {
+      "title": "Gris-gris",
+      "kind": "detail",
+      "description": "Close-up of a wrestler's muscular arm and waist with several small leather and cowrie-shell charms tied on cords, a patterned cloth loincloth, grains of sand on the skin. No face. No text, no logos, no numbers.",
+      "famousFor": "Wrestlers wear protective charms called gris-gris.",
+      "alt": "Leather and cowrie-shell charms tied around a wrestler's arm and waist",
+      "referenceSearch": ["gris-gris lutte"]
+    },
+    {
+      "title": "The bakk",
+      "kind": "culture",
+      "description": "Before a bout, an adult wrestler dances and chants in the arena surrounded by drummers with tall drums and his entourage in matching clothes, spectators cheering, late afternoon light. Adults only. No text, no logos, no numbers.",
+      "famousFor": "The bakk, a sung and danced boast, opens a wrestler's big day.",
+      "alt": "A wrestler performs his bakk with drummers and his entourage before the bout",
+      "referenceSearch": ["bakk lutteur"]
+    }
+  ]
+}
