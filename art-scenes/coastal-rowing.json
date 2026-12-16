@@ -1,0 +1,37 @@
+{
+  "slug": "coastal-rowing",
+  "scenes": [
+    {
+      "title": "To the buoy",
+      "kind": "hero",
+      "description": "Two adult rowers in sturdy, wide single sculls race side by side towards an orange turning buoy just off a sandy beach, small waves breaking behind them, bright morning sun. No text, no logos, no numbers.",
+      "famousFor": "Sculling at sea, with beach sprints joining the Olympics at LA 2028.",
+      "alt": "Two solo coastal rowers race side by side towards a turning buoy just off a sandy beach as waves break behind them",
+      "referenceSearch": ["beach sprint rowing"]
+    },
+    {
+      "title": "Beach start",
+      "kind": "action",
+      "description": "Adult rowers in athletic kit sprint across wet sand towards coastal rowing boats held at the water's edge by helpers, spray in the air. No text, no logos, no numbers.",
+      "famousFor": "Beach sprints begin with a run across the sand.",
+      "alt": "Rowers sprint across the sand to their boats at the water's edge",
+      "referenceSearch": ["beach sprint start run"]
+    },
+    {
+      "title": "Coastal hull",
+      "kind": "detail",
+      "description": "Close-up of a wide coastal rowing boat hull with high sides and a sliding seat, oars resting on the sand at the shoreline. No text, no logos, no numbers.",
+      "famousFor": "Coastal boats are wider, heavier and more stable than river shells.",
+      "alt": "A wide coastal rowing boat resting at the shoreline",
+      "referenceSearch": ["coastal rowing boat c1x"]
+    },
+    {
+      "title": "Open sea",
+      "kind": "culture",
+      "description": "A coxed quad of four adult rowers and a cox crests a wave far out at sea during an endurance race, a rocky coastline and a lighthouse in the distance. No text, no logos, no numbers.",
+      "famousFor": "Endurance races run 4 to 6 km at sea.",
+      "alt": "A coastal coxed quad crests a wave on the open sea near a rocky coast",
+      "referenceSearch": ["coastal rowing quad sea"]
+    }
+  ]
+}

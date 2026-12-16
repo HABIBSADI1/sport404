@@ -347,7 +347,11 @@
       "discus-throw",
       "javelin-throw",
       "decathlon",
-      "heptathlon"
+      "heptathlon",
+      "coastal-rowing",
+      "para-shooting",
+      "para-archery",
+      "para-canoe"
     ]
   }
 }
