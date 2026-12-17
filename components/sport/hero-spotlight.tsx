@@ -58,18 +58,28 @@ export function HeroSpotlight({ spots, cta, interval = 6000 }: { spots: Spot[]; 
           <span className="shrink-0 text-sm font-medium text-primary group-hover:underline">{cta} →</span>
         </div>
       </Link>
+      {/* Prev/next plus a counter: one dot per sport (200+) overflowed the hero on mobile. */}
       {spots.length > 1 && (
-        <div className="mt-4 flex justify-center gap-2">
-          {spots.map((x, n) => (
-            <button
-              key={x.slug}
-              type="button"
-              aria-label={x.title}
-              aria-current={n === i}
-              onClick={() => setI(n)}
-              className={`h-2 rounded-full transition-all ${n === i ? "w-6 bg-primary" : "w-2 bg-muted-foreground/40 hover:bg-muted-foreground"}`}
-            />
-          ))}
+        <div className="mt-4 flex items-center justify-center gap-4 text-sm text-muted-foreground">
+          <button
+            type="button"
+            aria-label="Previous sport"
+            onClick={() => setI((n) => (n - 1 + spots.length) % spots.length)}
+            className="grid size-9 place-items-center rounded-full border hover:bg-muted rtl:rotate-180"
+          >
+            ←
+          </button>
+          <span className="tabular-nums">
+            {i + 1} / {spots.length}
+          </span>
+          <button
+            type="button"
+            aria-label="Next sport"
+            onClick={() => setI((n) => (n + 1) % spots.length)}
+            className="grid size-9 place-items-center rounded-full border hover:bg-muted rtl:rotate-180"
+          >
+            →
+          </button>
         </div>
       )}
     </div>
