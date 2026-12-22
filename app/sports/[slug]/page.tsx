@@ -22,7 +22,7 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { ReadingProgress } from "@/components/sport/reading-progress";
 import { AnswerBox, Faq, SectionHeading } from "@/components/sport/sections";
 import { Toc } from "@/components/sport/toc";
-import { FavoritesButton } from "@/components/favorites-button";
+import { FavoritesCard, FavoritesInline } from "@/components/favorites-button";
 import { SportGrid } from "@/components/sport/sport-card";
 import { toCard } from "@/lib/to-card";
 import { VideoEmbed } from "@/components/sport/video-embed";
@@ -219,6 +219,8 @@ export default async function SportPage({ params }: PageProps<"/sports/[slug]">)
                 )}
                 <span aria-hidden>·</span>
                 <span>{t("{0} min read", sport.readingMinutes)}</span>
+                <span aria-hidden>·</span>
+                <FavoritesInline />
               </p>
             </div>
             <figure className="lg:col-span-5">
@@ -330,6 +332,8 @@ export default async function SportPage({ params }: PageProps<"/sports/[slug]">)
             <div className="prose prose-lg max-w-none [&>*]:max-w-[68ch] [&>h2:first-child]:mt-0 [&>h2:first-child]:border-0 [&>h2:first-child]:pt-0">
               <Mdx source={sport.body} />
             </div>
+
+            <FavoritesCard className="mt-12" />
 
             {sport.glossary && (
               <>
@@ -541,7 +545,6 @@ export default async function SportPage({ params }: PageProps<"/sports/[slug]">)
               </Link>
               .
             </p>
-            <FavoritesButton className="mt-8" />
           </article>
 
           <aside className="hidden lg:col-span-4 lg:block">

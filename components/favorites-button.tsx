@@ -1,6 +1,7 @@
 "use client";
 
 import Script from "next/script";
+import { sendGAEvent } from "@next/third-parties/google";
 import { StarIcon } from "lucide-react";
 import { site } from "@/lib/site";
 import { t } from "@/lib/i18n";
@@ -20,8 +21,7 @@ let api: FavoritesApi | null = null;
  * Our own button instead of the auto-rendered one, so it works after client-side navigation;
  * until Google's library has loaded, the link falls back to the official deeplink.
  */
-export function FavoritesButton({ className }: { className?: string }) {
-  const host = new URL(site.url).host;
+function FavoritesLink({ placement, className }: { placement: string; className?: string }) {
   return (
     <>
       <Script
@@ -30,7 +30,7 @@ export function FavoritesButton({ className }: { className?: string }) {
         strategy="lazyOnload"
         preferred-sources-control="manual"
         onReady={() => {
-          if (api) return; // footer and article both mount this; init once
+          if (api) return; // several instances per page; init once
           (window.PREFERRED_SOURCE = window.PREFERRED_SOURCE || []).push((p) => {
             p.init({ label: "source" });
             api = p;
@@ -38,22 +38,44 @@ export function FavoritesButton({ className }: { className?: string }) {
         }}
       />
       <a
-        href={`https://www.google.com/preferences/favorites?q=${host}`}
+        href={`https://www.google.com/preferences/favorites?q=${new URL(site.url).host}`}
         target="_blank"
         rel="noopener"
+        data-placement={placement}
         onClick={(e) => {
+          if (window.dataLayer) sendGAEvent("event", "favorites_click", { placement });
           if (!api) return;
           e.preventDefault();
           api.addPreferredSource();
         }}
-        className={cn(
-          "inline-flex items-center gap-2 rounded-full border px-4 py-2 text-sm font-medium hover:bg-muted",
-          className,
-        )}
+        className={cn("inline-flex items-center gap-1.5", className)}
       >
-        <StarIcon className="size-4" aria-hidden />
+        <StarIcon className="size-4 shrink-0" aria-hidden />
         {t("Add to favorites on Google")}
       </a>
     </>
+  );
+}
+
+/** Small link for the article byline, visible above the fold. */
+export function FavoritesInline() {
+  return <FavoritesLink placement="byline" className="font-medium text-white underline-offset-4 hover:underline" />;
+}
+
+/** Card after the main text, where a reader has just finished the guide. */
+export function FavoritesCard({ className }: { className?: string }) {
+  return (
+    <aside className={cn("not-prose flex flex-col gap-4 rounded-2xl border bg-card p-6 sm:flex-row sm:items-center", className)}>
+      <div className="flex-1">
+        <p className="font-display text-lg font-semibold">{t("Want more unusual sports in your Google results?")}</p>
+        <p className="mt-1 text-sm text-muted-foreground">
+          {t("Add {0} to your Google favorites and our guides are more likely to show up for you in Search and AI Mode.", site.name)}
+        </p>
+      </div>
+      <FavoritesLink
+        placement="article-end"
+        className="justify-center rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground hover:bg-primary/90"
+      />
+    </aside>
   );
 }

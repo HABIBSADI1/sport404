@@ -55,6 +55,9 @@ const fa: Record<string, string> = {
     "با کلمات خودمان از منابع بالا نوشته شده. خطایی دیدید؟",
   "Tell us": "به ما بگویید",
   "Add to favorites on Google": "افزودن به موارد دلخواه در گوگل",
+  "Want more unusual sports in your Google results?": "ورزش‌های عجیب بیشتری در نتایج گوگل می‌خواهید؟",
+  "Add {0} to your Google favorites and our guides are more likely to show up for you in Search and AI Mode.":
+    "{0} را به موارد دلخواه گوگل اضافه کنید تا راهنماهای ما در جستجو و AI Mode بیشتر برایتان نمایش داده شوند.",
   "Previous sport A–Z": "ورزش قبلی (الفبایی)",
   "Next sport A–Z": "ورزش بعدی (الفبایی)",
   "Keep exploring": "ادامهٔ کاوش",

@@ -6,7 +6,6 @@ import { site } from "@/lib/site";
 import { Container } from "./container";
 import { t } from "@/lib/i18n";
 import { Wordmark } from "./logo";
-import { FavoritesButton } from "@/components/favorites-button";
 
 const siteLinks = [
   { label: t("About"), href: "/about" },
@@ -55,7 +54,6 @@ export function Footer() {
             <Wordmark className="text-2xl" />
           </div>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">{site.description}</p>
-          <FavoritesButton className="mt-6" />
         </div>
         <nav aria-label="Footer" className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-4">
           <FooterColumn
