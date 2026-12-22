@@ -22,6 +22,7 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { ReadingProgress } from "@/components/sport/reading-progress";
 import { AnswerBox, Faq, SectionHeading } from "@/components/sport/sections";
 import { Toc } from "@/components/sport/toc";
+import { FavoritesButton } from "@/components/favorites-button";
 import { SportGrid } from "@/components/sport/sport-card";
 import { toCard } from "@/lib/to-card";
 import { VideoEmbed } from "@/components/sport/video-embed";
@@ -540,6 +541,7 @@ export default async function SportPage({ params }: PageProps<"/sports/[slug]">)
               </Link>
               .
             </p>
+            <FavoritesButton className="mt-8" />
           </article>
 
           <aside className="hidden lg:col-span-4 lg:block">

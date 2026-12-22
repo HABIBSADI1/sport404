@@ -54,6 +54,7 @@ const fa: Record<string, string> = {
   "Written in our own words from the sources above. Spotted an error?":
     "با کلمات خودمان از منابع بالا نوشته شده. خطایی دیدید؟",
   "Tell us": "به ما بگویید",
+  "Add to favorites on Google": "افزودن به موارد دلخواه در گوگل",
   "Previous sport A–Z": "ورزش قبلی (الفبایی)",
   "Next sport A–Z": "ورزش بعدی (الفبایی)",
   "Keep exploring": "ادامهٔ کاوش",
