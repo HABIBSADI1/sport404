@@ -34,6 +34,13 @@ export default function AboutPage() {
         Every guide lists the sources it draws on, from event organisers and local news to encyclopaedias. Where
         sources disagree, we say so rather than pick one quietly.
       </p>
+      <h2>How the guides are made</h2>
+      <p>
+        We use AI tools to help gather sources and shape first drafts. They do not have the last word. Before a guide
+        goes live, an editor checks every claim against the sources listed on the page, cuts anything that cannot be
+        backed up, and rewrites in our own words. We add what a search result rarely gives you: rules side by side,
+        event dates checked against the organisers, and comparisons between related sports.
+      </p>
       <h2>About the illustrations</h2>
       <p>
         The pictures on {site.name} are stylised illustrations made with AI image tools and checked by an editor. They

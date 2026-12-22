@@ -137,6 +137,11 @@
 .prose :where(p, li) {
   text-wrap: pretty;
 }
+/* Wide tables scroll sideways in their own box instead of widening the page on phones. */
+.prose :where(table) {
+  display: block;
+  overflow-x: auto;
+}
 /* Justify only where lines are long enough not to open wide gaps (phones stay ragged-right). */
 @media (min-width: 40rem) {
   .prose :where(p, li) {
